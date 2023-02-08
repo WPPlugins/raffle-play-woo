@@ -1,0 +1,1749 @@
+msgid ""
+msgstr ""
+"Project-Id-Version: Raffle Play Woo\n"
+"Report-Msgid-Bugs-To: \n"
+"POT-Creation-Date: 2023-02-08 09:54+0000\n"
+"PO-Revision-Date: 2023-02-08 10:18+0000\n"
+"Last-Translator: \n"
+"Language-Team: Korean\n"
+"Language: ko_KR\n"
+"Plural-Forms: nplurals=1; plural=0;\n"
+"MIME-Version: 1.0\n"
+"Content-Type: text/plain; charset=UTF-8\n"
+"Content-Transfer-Encoding: 8bit\n"
+"X-Generator: Loco https://localise.biz/\n"
+"X-Loco-Version: 2.6.3; wp-6.1.1\n"
+"X-Domain: raffle-play-woo"
+
+#: includes/w/W_RafflePlayWoo_Reports.php:112
+msgid " Include the rest of the Countries "
+msgstr " 나머지 국가 포함"
+
+#: raffle-play-woo.php:38
+msgid " WooCommerce is not installed/active"
+msgstr " WooCommerce가 설치/활성화되지 않았습니다"
+
+#: includes/docs/RafflePlayWoo_Docs_Installation.php:21
+msgid "(Add Number of thickets for this raffle product)"
+msgstr "(이 추첨 상품의 덤불 개수 추가)"
+
+#: includes/w/W_RafflePlayWoo_MainPage.php:673
+msgid ""
+"(can be found and edited (styled) under plugin folder /includes/templates )"
+msgstr "(플러그인 폴더 /includes/templates에서 찾아서 편집(스타일 지정)할 수 있음)"
+
+#: includes/d/D_RafflePlayWoo_Main.php:702
+msgid "(D)"
+msgstr "(D)"
+
+#: includes/d/D_RafflePlayWoo_Main.php:675
+msgid "(Deleted)"
+msgstr "(삭제됨)"
+
+#: includes/docs/RafflePlayWoo_Docs_Installation.php:19
+msgid "(Enable the option)"
+msgstr "(옵션 활성화)"
+
+#: includes/w/W_RafflePlayWoo_Reports.php:252
+msgid "(In order to save the column changes, run this report)"
+msgstr "(열 변경 사항을 저장하려면 이 보고서를 실행합니다.)"
+
+#: includes/w/W_RafflePlayWoo_Raffles.php:113
+msgid "(limited to 15 characters)"
+msgstr "(15자로 제한)"
+
+#: includes/w/W_RafflePlayWoo_Reports.php:30
+msgid "(live data)"
+msgstr "(실시간 데이터)"
+
+#: includes/w/W_RafflePlayWoo_Reports.php:74
+msgid "(Monday to Sunday)"
+msgstr "(월요일부터 일요일까지)"
+
+#: includes/w/W_RafflePlayWoo_MainPage.php:613
+msgid "(PDFs are only generated for processing, invoice, and completed orders)"
+msgstr "(PDF는 처리, 송장 및 완료된 주문에 대해서만 생성됩니다.)"
+
+#: includes/d/D_RafflePlayWoo_Main.php:701
+msgid "(T)"
+msgstr "(T)"
+
+#: includes/d/D_RafflePlayWoo_Main.php:674
+msgid "(Terminated)"
+msgstr "(종료됨)"
+
+#: includes/w/W_RafflePlayWoo_MainPage.php:510
+msgid "(Your Message) All raffle tickets have been sold"
+msgstr "(메시지) 모든 추첨 티켓이 판매되었습니다"
+
+#: includes/w/W_RafflePlayWoo_MainPage.php:462
+msgid "(Your Message) The raffle has finished"
+msgstr "(메시지) 추첨이 완료되었습니다"
+
+#: includes/w/W_RafflePlayWoo_MainPage.php:486
+#, php-format
+msgid "(Your Message) The raffle has finished on %s"
+msgstr "(사용자 메시지) 추첨이 %s에서 종료되었습니다"
+
+#: includes/w/W_RafflePlayWoo_MainPage.php:498
+#, php-format
+msgid "(Your Message) The raffle will end on %s"
+msgstr "(사용자 메시지) 추첨은 %s에서 종료됩니다"
+
+#: includes/w/W_RafflePlayWoo_MainPage.php:474
+#, php-format
+msgid "(Your Message) The raffle will start on %s"
+msgstr "(메시지) 추첨은 %s에서 시작됩니다"
+
+#: includes/w/W_RafflePlayWoo_MainPage.php:522
+#: includes/w/W_RafflePlayWoo_MainPage.php:534
+#, php-format
+msgid "(Your Message) There are only %d tickets left"
+msgstr "(사용자 메시지) 남은 티켓이 %d개뿐입니다"
+
+#: includes/docs/RafflePlayWoo_Docs_DefaultRaffle.php:109
+msgid "*** Leave empty not to display ***"
+msgstr "*** 표시하지 않으려면 비워둡니다 ***"
+
+#: includes/docs/RafflePlayWoo_Docs_DefaultRaffle.php:110
+msgid "*** To display copy the short code and paste it into the post/page ***"
+msgstr "*표시하려면** 쇼트 코드를 복사하여 글/페이지에 붙여넣기 ***합니다"
+
+#: includes/docs/RafflePlayWoo_Docs_DefaultRaffle.php:92
+msgid "***Or it can be left empty***"
+msgstr "***또는 비워둘 수도 있습니다***"
+
+#: includes/w/W_RafflePlayWoo_Reports.php:239
+msgid "Add"
+msgstr "추가"
+
+#: includes/docs/RafflePlayWoo_Docs_DefaultRaffle.php:141
+#, php-format
+msgid "Add to Cart (exceeding tickets %d)"
+msgstr "장바구니에 추가(티켓 %d 초과)"
+
+#: includes/w/W_RafflePlayWoo_MainPage.php:517
+#, php-format
+msgid "Add To Cart (limit on - exceeding tickets - %d)"
+msgstr "장바구니에 추가(티켓 한도 초과 - %d)"
+
+#: includes/w/W_RafflePlayWoo_MainPage.php:505
+msgid "Add To Cart (limit on - no tickets left)"
+msgstr "장바구니에 담기(제한됨 - 남은 티켓 없음)"
+
+#: includes/docs/RafflePlayWoo_Docs_DefaultRaffle.php:135
+msgid "Add to Cart (no tickets left)"
+msgstr "장바구니에 담기(남은 티켓 없음)"
+
+#: includes/RafflePlayWoo_Plugin.php:230
+msgid "Address"
+msgstr "주소"
+
+#: includes/d/D_RafflePlayWoo_Reports.php:815
+#: includes/w/W_RafflePlayWoo_Reports.php:265
+msgid "Address One"
+msgstr "주소 하나"
+
+#: includes/d/D_RafflePlayWoo_Reports.php:816
+#: includes/w/W_RafflePlayWoo_Reports.php:266
+msgid "Address Two"
+msgstr "주소 2"
+
+#: includes/w/W_RafflePlayWoo_MainPage.php:421
+msgid "After Billing Address"
+msgstr "청구서 수신 후 주소"
+
+#: includes/w/W_RafflePlayWoo_Reports.php:95
+msgid "All"
+msgstr "모두"
+
+#: includes/docs/RafflePlayWoo_Docs_RafflesSetup.php:17
+msgid "All new raffles cannot be deleted, but can be edited."
+msgstr "모든 새 추첨은 삭제할 수 없지만 편집은 가능합니다."
+
+#: includes/docs/RafflePlayWoo_Docs_Reports.php:9
+msgid "All the report are self explanatory"
+msgstr "모든 보고서는 설명이 필요 없습니다"
+
+#: includes/docs/RafflePlayWoo_Docs_Reports.php:14
+msgid "Allows to export any order field"
+msgstr "모든 주문 필드를 내보낼 수 있습니다"
+
+#: includes/docs/RafflePlayWoo_Docs_DefaultRaffle.php:71
+msgid "Any fields left empty will not be displayed"
+msgstr "비워둔 필드는 표시되지 않습니다"
+
+#: includes/d/D_RafflePlayWoo_Reports.php:420
+msgid "April"
+msgstr "4월"
+
+#: includes/RafflePlayWoo_Plugin.php:234
+msgid "Are you sure you want to delete it?"
+msgstr "정말 삭제하시겠습니까?"
+
+#: includes/RafflePlayWoo_Plugin.php:237
+msgid "Are you sure you want to PERMANENTLY delete this raffle's tickets?"
+msgstr "이 추첨의 티켓을 영구 삭제하시겠습니까?"
+
+#: includes/w/W_RafflePlayWoo_MainPage.php:317
+msgid "At Checkout, do not assign raffle tickets to following orders"
+msgstr "결제 시 다음 주문에 추첨 티켓을 할당하지 마십시오"
+
+#: includes/w/W_RafflePlayWoo_AuditPage.php:11
+msgid "Audit Info"
+msgstr "감사 정보"
+
+#: includes/d/D_RafflePlayWoo_Reports.php:424
+msgid "August"
+msgstr "8월"
+
+#: includes/w/W_RafflePlayWoo_Reports.php:220
+msgid "Available Columns"
+msgstr "사용 가능한 열"
+
+#: includes/w/W_RafflePlayWoo_ViewPage.php:27
+msgid "Backup"
+msgstr "백업"
+
+#: includes/w/W_RafflePlayWoo_ViewPage.php:194
+msgid "Backup Actions"
+msgstr "백업 작업"
+
+#: includes/w/W_RafflePlayWoo_ViewPage.php:218
+msgid "Backup All Live Data"
+msgstr "모든 라이브 데이터 백업"
+
+#: includes/w/W_RafflePlayWoo_ViewPage.php:222
+msgid "Backup Data from Table View"
+msgstr "테이블 보기에서 데이터 백업"
+
+#: includes/w/W_RafflePlayWoo_ViewPage.php:204
+msgid "Backup Name (max 10 characters)*"
+msgstr "백업 이름(최대 10자)*"
+
+#: includes/docs/RafflePlayWoo_Docs_DefaultRaffle.php:179
+msgid ""
+"Before going live with the raffle as a good practice is good to do a few "
+"tests, this will give you an idea how the system works"
+msgstr "추첨을 시작하기 전에 몇 가지 테스트를 수행하면 시스템 작동 방식에 대한 아이디어를 얻을 수 있습니다"
+
+#: includes/w/W_RafflePlayWoo_MainPage.php:411
+msgid "Before Order Info"
+msgstr "주문 전 정보"
+
+#: includes/w/W_RafflePlayWoo_MainPage.php:416
+msgid "Between Order Info and Billing Address"
+msgstr "주문 정보와 청구 주소 사이"
+
+#: includes/w/W_RafflePlayWoo_MainPage.php:895
+#: includes/w/W_RafflePlayWoo_Raffles.php:299
+msgid "Blue"
+msgstr "파란색"
+
+#: includes/docs/RafflePlayWoo_Docs_DefaultRaffle.php:84
+#: includes/w/W_RafflePlayWoo_MainPage.php:378
+msgid "Body Tickets"
+msgstr "바디 티켓"
+
+#: includes/w/W_RafflePlayWoo_MainPage.php:801
+msgid "Business Info Header (html)"
+msgstr "비즈니스 정보 헤더(html)"
+
+#: includes/w/W_RafflePlayWoo_MainPage.php:255
+#: includes/w/W_RafflePlayWoo_Raffles.php:212
+msgid "Buy Out Product "
+msgstr "제품 구매"
+
+#: includes/RafflePlayWoo_Plugin.php:240
+msgid "Buyout"
+msgstr "바이아웃"
+
+#: includes/RafflePlayWoo_Plugin.php:241
+msgid "Buyout Product"
+msgstr "바이아웃 제품"
+
+#: includes/d/D_RafflePlayWoo_Reports.php:146
+msgid "By Raffle Ticket"
+msgstr "추첨 티켓으로"
+
+#: includes/docs/RafflePlayWoo_Docs_Reports.php:13
+msgid "By Raffle Tickets"
+msgstr "추첨 티켓으로"
+
+#: includes/w/W_RafflePlayWoo_Raffles.php:332
+#: includes/w/W_RafflePlayWoo_Reports.php:238
+#: includes/w/W_RafflePlayWoo_ViewPage.php:155
+#: includes/w/W_RafflePlayWoo_ViewPage.php:230
+#: includes/w/W_RafflePlayWoo_Winners.php:104
+msgid "Cancel"
+msgstr "취소"
+
+#: includes/w/W_RafflePlayWoo_MainPage.php:312
+msgid "Cancelled"
+msgstr "취소됨"
+
+#: includes/w/W_RafflePlayWoo_MainPage.php:311
+msgid "Cancelled by an admin or the customer – no further action required"
+msgstr "관리자 또는 고객에 의해 취소 - 추가 조치 필요 없음"
+
+#: includes/RafflePlayWoo_Plugin.php:204
+#: includes/d/D_RafflePlayWoo_Reports.php:817
+#: includes/w/W_RafflePlayWoo_Reports.php:267
+msgid "City"
+msgstr "도시"
+
+#: includes/w/W_RafflePlayWoo_ViewPage.php:156
+msgid "Clear"
+msgstr "지우기"
+
+#: includes/w/W_RafflePlayWoo_Reports.php:57
+msgid "Clear Dates"
+msgstr "날짜 지우기"
+
+#: includes/w/W_RafflePlayWoo_ViewPage.php:31
+msgid "Clear Filter"
+msgstr "필터 지우기"
+
+#: includes/w/W_RafflePlayWoo_ViewPage.php:181
+msgid "Close"
+msgstr "닫기"
+
+#: includes/w/W_RafflePlayWoo_Reports.php:225
+msgid "Col Text"
+msgstr "열 텍스트"
+
+#: includes/RafflePlayWoo_Plugin.php:201
+#: includes/d/D_RafflePlayWoo_Reports.php:469
+#: includes/d/D_RafflePlayWoo_Reports.php:570
+#: includes/d/D_RafflePlayWoo_Reports.php:819
+#: includes/w/W_RafflePlayWoo_Reports.php:269
+msgid "Country"
+msgstr "국가"
+
+#: includes/RafflePlayWoo_Plugin.php:202
+#: includes/d/D_RafflePlayWoo_Reports.php:470
+#: includes/d/D_RafflePlayWoo_Reports.php:571
+#: includes/d/D_RafflePlayWoo_Reports.php:820
+#: includes/w/W_RafflePlayWoo_Reports.php:270
+msgid "County"
+msgstr "카운티"
+
+#: includes/w/W_RafflePlayWoo_MainPage.php:601
+msgid "Create a pdf attachment with the raffle info. Attached to the email"
+msgstr "추첨 정보가 포함된 PDF 첨부파일을 생성합니다. 이메일에 첨부"
+
+#: includes/w/W_RafflePlayWoo_MainPage.php:902
+#: includes/w/W_RafflePlayWoo_Raffles.php:306
+msgid "Custom"
+msgstr "사용자 지정"
+
+#: includes/w/W_RafflePlayWoo_Reports.php:158
+msgid "Custom Currency Symbol"
+msgstr "사용자 지정 통화 기호"
+
+#: includes/docs/RafflePlayWoo_Docs_Reports.php:15
+msgid ""
+"Custom data captured at checkout. Click on the plus button, add the field "
+"META name in the db, and the column name"
+msgstr "결제 시 캡처한 사용자 지정 데이터. 더하기 버튼을 클릭하고 데이터베이스에 메타 이름 필드와 열 이름을 추가합니다"
+
+#: includes/RafflePlayWoo_Plugin.php:196
+msgid "Customer Id"
+msgstr "고객 ID"
+
+#: includes/d/D_RafflePlayWoo_Reports.php:127
+#: includes/w/W_RafflePlayWoo_Reports.php:66
+msgid "Daily Sales"
+msgstr "일일 판매량"
+
+#. Author of the plugin
+msgid "dan009"
+msgstr "dan009"
+
+#: includes/docs/RafflePlayWoo_Docs_DefaultRaffle.php:40
+msgid "Date and time when the raffle tickets are available for purchase"
+msgstr "추첨 티켓을 구매할 수 있는 날짜 및 시간"
+
+#: includes/docs/RafflePlayWoo_Docs_DefaultRaffle.php:45
+msgid "Date and time when the raffle will end"
+msgstr "추첨이 종료되는 날짜와 시간"
+
+#: includes/w/W_RafflePlayWoo_Reports.php:229
+msgid ""
+"DB  Name  is going to be extracted from the order metadata. ( E.g Data "
+"captured at checkout)"
+msgstr "주문 메타데이터에서 DB 이름을 추출합니다. (예: 결제 시 캡처된 데이터)"
+
+#: includes/w/W_RafflePlayWoo_Reports.php:226
+msgid "DB Meta Name"
+msgstr "DB 메타 이름"
+
+#: includes/d/D_RafflePlayWoo_Reports.php:428
+msgid "December"
+msgstr "12월"
+
+#: includes/w/W_RafflePlayWoo_MainPage.php:39
+msgid "Default Raffle"
+msgstr "기본 추첨"
+
+#: includes/w/W_RafflePlayWoo_MainPage.php:287
+msgid "Default Raffle has no products"
+msgstr "기본 추첨에는 제품이 없습니다"
+
+#: includes/w/W_RafflePlayWoo_ViewPage.php:33
+msgid "Delete Raffle Tickets"
+msgstr "추첨 티켓 삭제"
+
+#: includes/w/W_RafflePlayWoo_Info.php:51
+msgid "Doc - Default Raffle Setup"
+msgstr "문서 - 기본 추첨 설정"
+
+#: includes/w/W_RafflePlayWoo_Info.php:67
+msgid "Doc - Email PDF Attachment"
+msgstr "문서 - 이메일 PDF 첨부 파일"
+
+#: includes/w/W_RafflePlayWoo_Info.php:47
+msgid "Doc - Installation"
+msgstr "문서 - 설치"
+
+#: includes/w/W_RafflePlayWoo_Info.php:55
+msgid "Doc - Raffles Setup"
+msgstr "문서 - 추첨 설정"
+
+#: includes/w/W_RafflePlayWoo_Info.php:63
+msgid "Doc - Reports Page"
+msgstr "문서 - 보고서 페이지"
+
+#: includes/w/W_RafflePlayWoo_Info.php:59
+msgid "Doc - Winners Page"
+msgstr "문서 - 수상자 페이지"
+
+#: includes/w/W_RafflePlayWoo_Info.php:115
+msgid "Domain License"
+msgstr "도메인 라이선스"
+
+#: includes/w/W_RafflePlayWoo_Reports.php:209
+msgid "Drag & drop to remove from Report Columns"
+msgstr "보고서 열에서 제거하려면 끌어서 놓기"
+
+#: includes/docs/RafflePlayWoo_Docs_Winners.php:5
+msgid "Due to lack of transparency, we do not provide random winner generator"
+msgstr "투명성 부족으로 인해 무작위 당첨자 생성기를 제공하지 않습니다"
+
+#: includes/RafflePlayWoo_Plugin.php:217
+msgid "Edit Raffle"
+msgstr "추첨 편집"
+
+#: includes/w/W_RafflePlayWoo_MainPage.php:398
+msgid "Eg: Raffle draw is on 25th of June 2021"
+msgstr "예: 추첨은 2021년 6월 25일에 진행됩니다"
+
+#: includes/w/W_RafflePlayWoo_Raffles.php:238
+msgid "Eg: Raffle takes place on 10th of January 2021"
+msgstr "예: 추첨은 2021년 1월 10일에 진행됩니다"
+
+#: includes/RafflePlayWoo_Plugin.php:195
+#: includes/d/D_RafflePlayWoo_Reports.php:821
+#: includes/w/W_RafflePlayWoo_Reports.php:271
+msgid "Email"
+msgstr "이메일"
+
+#: includes/w/W_RafflePlayWoo_Raffles.php:235
+msgid "Email Extra Line Text"
+msgstr "이메일 추가 줄 텍스트"
+
+#: includes/docs/RafflePlayWoo_Docs_DefaultRaffle.php:67
+#: includes/w/W_RafflePlayWoo_MainPage.php:49
+msgid "Email Template"
+msgstr "이메일 템플릿"
+
+#: includes/w/W_RafflePlayWoo_MainPage.php:599
+msgid "Enable PDF Email Attachment"
+msgstr "PDF 이메일 첨부 활성화"
+
+#: includes/RafflePlayWoo_Plugin.php:224
+#: includes/w/W_RafflePlayWoo_Raffles.php:174
+msgid "End Date"
+msgstr "종료 날짜"
+
+#: includes/docs/RafflePlayWoo_Docs_DefaultRaffle.php:126
+#, php-format
+msgid "End date is set as early than today - notify user - %s as end date"
+msgstr "종료 날짜가 오늘보다 일찍 설정됨 - 사용자에게 알림 - %s를 종료 날짜로 알림"
+
+#: includes/w/W_RafflePlayWoo_Info.php:84
+msgid "Enter the license number"
+msgstr "라이선스 번호 입력"
+
+#: includes/RafflePlayWoo_Plugin.php:185
+msgid "Error Parsing Data"
+msgstr "데이터 구문 분석 오류"
+
+#: raffle-play-woo.php:23
+msgid ""
+"Error: plugin \"Raffle Play\" requires a higher version of PHP to be running."
+msgstr "오류: 플러그인 '래플 플레이'를 사용하려면 더 높은 버전의 PHP를 실행해야 합니다."
+
+#: includes/w/W_RafflePlayWoo_ViewPage.php:229
+msgid "Execute"
+msgstr "실행"
+
+#: includes/w/W_RafflePlayWoo_Reports.php:129
+msgid "Export Columns"
+msgstr "내보내기 열"
+
+#: includes/RafflePlayWoo_Plugin.php:231
+#: includes/w/W_RafflePlayWoo_Winners.php:92
+msgid "Extra Info"
+msgstr "추가 정보"
+
+#: includes/w/W_RafflePlayWoo_MainPage.php:393
+msgid ""
+"Extra info about raffle displayed on next table row. Leave empty to skip. Eg:"
+" Raffle draw is on 25th of June 2021. Good Luck!"
+msgstr ""
+"추첨에 대한 추가 정보는 다음 테이블 행에 표시됩니다. 건너뛰려면 비워둡니다. 예: 추첨은 2021년 6월 25일에 진행됩니다. 행운을 "
+"빕니다!"
+
+#: includes/w/W_RafflePlayWoo_MainPage.php:815
+msgid "Extra Info Footer (html)"
+msgstr "추가 정보 바닥글(html)"
+
+#: includes/docs/RafflePlayWoo_Docs_DefaultRaffle.php:89
+msgid "Extra Info Line"
+msgstr "추가 정보 라인"
+
+#: includes/docs/RafflePlayWoo_Docs_DefaultRaffle.php:90
+msgid ""
+"Extra information about the raffle (like when/where the draw is taking place)"
+msgstr "추첨에 대한 추가 정보(추첨 시간/장소 등)"
+
+#: includes/w/W_RafflePlayWoo_MainPage.php:391
+msgid "Extra Line Info"
+msgstr "추가 라인 정보"
+
+#: includes/w/W_RafflePlayWoo_MainPage.php:65
+msgid "Extra Settings"
+msgstr "추가 설정"
+
+#: includes/w/W_RafflePlayWoo_MainPage.php:838
+msgid "Extra Style (CSS)"
+msgstr "추가 스타일(CSS)"
+
+#: includes/w/W_RafflePlayWoo_MainPage.php:307
+msgid "Failed"
+msgstr "실패"
+
+#: includes/d/D_RafflePlayWoo_Reports.php:418
+msgid "February"
+msgstr "2월"
+
+#: includes/w/W_RafflePlayWoo_ViewPage.php:28
+#: includes/w/W_RafflePlayWoo_ViewPage.php:105
+#: includes/w/W_RafflePlayWoo_ViewPage.php:154
+#: includes/w/W_RafflePlayWoo_ViewPage.php:170
+msgid "Filter"
+msgstr "필터"
+
+#: includes/docs/RafflePlayWoo_Docs_Installation.php:49
+msgid "Finish"
+msgstr "완료"
+
+#: includes/RafflePlayWoo_Plugin.php:193
+#: includes/d/D_RafflePlayWoo_Reports.php:813
+#: includes/w/W_RafflePlayWoo_Reports.php:263
+msgid "First Name"
+msgstr "이름"
+
+#: includes/w/W_RafflePlayWoo_MainPage.php:828
+msgid "Footer Height (px)"
+msgstr "바닥글 높이(픽셀)"
+
+#: includes/docs/RafflePlayWoo_Docs_Installation.php:27
+msgid "For now your product is under the Default raffle "
+msgstr "현재 귀하의 제품은 기본 추첨에 속해 있습니다"
+
+#: includes/docs/RafflePlayWoo_Docs_Installation.php:56
+msgid "For suggestions email me at developer@tuskcode.com"
+msgstr "제안 사항이 있으면 developer@tuskcode.com 으로 이메일을 보내주세요"
+
+#: includes/w/W_RafflePlayWoo_ViewPage.php:115
+msgid "From"
+msgstr "에서"
+
+#: includes/w/W_RafflePlayWoo_Reports.php:47
+msgid "From Date"
+msgstr "날짜"
+
+#: includes/w/W_RafflePlayWoo_MainPage.php:45
+msgid "General"
+msgstr "일반"
+
+#: includes/docs/RafflePlayWoo_Docs_DefaultRaffle.php:3
+msgid "General Settings"
+msgstr "일반 설정"
+
+#: includes/w/W_RafflePlayWoo_MainPage.php:175
+#: includes/w/W_RafflePlayWoo_Raffles.php:138
+msgid "Generate Random Tickets "
+msgstr "무작위 티켓 생성"
+
+#: includes/w/W_RafflePlayWoo_MainPage.php:166
+#: includes/w/W_RafflePlayWoo_Raffles.php:128
+msgid ""
+"Generate Random Tickets within the range created by start ticket plus number "
+"of tickets. ***IMPORTANT*** Do not change the raffle ticket system from "
+"random to inline after tickets have been purchased***"
+msgstr ""
+"시작 티켓에 티켓 수를 더하여 생성된 범위 내에서 무작위 티켓을 생성합니다. ***중요*** 티켓을 구매한 후에는 추첨 티켓 시스템을 "
+"무작위에서 인라인으로 변경하지 마세요***"
+
+#: includes/w/W_RafflePlayWoo_Reports.php:185
+msgid "Get Sale By Product"
+msgstr "제품별 판매 가져오기"
+
+#: includes/w/W_RafflePlayWoo_Reports.php:136
+msgid "Go"
+msgstr "이동"
+
+#: includes/docs/RafflePlayWoo_Docs_Installation.php:14
+msgid ""
+"Go to 'Products' page and create a new product. But don't leave the page yet."
+msgstr "'제품' 페이지로 이동하여 새 제품을 생성합니다. 하지만 아직 페이지를 떠나지 마세요."
+
+#: includes/docs/RafflePlayWoo_Docs_Installation.php:35
+msgid ""
+"Go to General Setting (Default Raffle)  and edit the 'Email Template' "
+"section."
+msgstr "일반 설정(기본 추첨)으로 이동하여 '이메일 템플릿' 섹션을 수정합니다."
+
+#: includes/w/W_RafflePlayWoo_MainPage.php:896
+#: includes/w/W_RafflePlayWoo_Raffles.php:300
+msgid "Gold"
+msgstr "골드"
+
+#: includes/w/W_RafflePlayWoo_MainPage.php:897
+#: includes/w/W_RafflePlayWoo_Raffles.php:301
+msgid "Gold Lines"
+msgstr "골드 라인"
+
+#: includes/docs/RafflePlayWoo_Docs_Installation.php:51
+msgid "Good luck, and stay updated for new plugin changes on "
+msgstr "행운을 빌며 새로운 플러그인 변경 사항을 계속 업데이트하세요"
+
+#: includes/w/W_RafflePlayWoo_MainPage.php:898
+#: includes/w/W_RafflePlayWoo_Raffles.php:302
+msgid "Gray"
+msgstr "회색"
+
+#: includes/w/W_RafflePlayWoo_MainPage.php:728
+msgid "Header Logo Image (only .jpeg)"
+msgstr "헤더 로고 이미지(.jpeg만 해당)"
+
+#: includes/docs/RafflePlayWoo_Docs_DefaultRaffle.php:74
+#: includes/w/W_RafflePlayWoo_MainPage.php:353
+msgid "Header Text"
+msgstr "헤더 텍스트"
+
+#: includes/w/W_RafflePlayWoo_MainPage.php:857
+msgid "Hide Terminated Raffles in the Product->Raffles List"
+msgstr "제품->경품 목록에서 종료된 경품 숨기기"
+
+#. URI of the plugin
+msgid "https://tuskcode.com"
+msgstr "https://tuskcode.com"
+
+#: includes/RafflePlayWoo_Plugin.php:205
+msgid "Id"
+msgstr "Id"
+
+#: includes/w/W_RafflePlayWoo_MainPage.php:144
+msgid ""
+"If changing the ticket no while raffle is running, make sure is above the "
+"last used ticket."
+msgstr "추첨이 진행되는 동안 티켓 번호를 변경하는 경우, 마지막으로 사용한 티켓보다 높은 번호인지 확인하세요."
+
+#: includes/w/W_RafflePlayWoo_Reports.php:160
+msgid "If empty, use woocommerce currency"
+msgstr "비어 있는 경우 우커머스 통화 사용"
+
+#: includes/docs/RafflePlayWoo_Docs_RafflesSetup.php:5
+msgid ""
+"If you are planning to run multiple raffles, on this page you can create a "
+"new one"
+msgstr "여러 개의 추첨을 진행하려는 경우 이 페이지에서 새 추첨을 생성할 수 있습니다"
+
+#: includes/docs/RafflePlayWoo_Docs_Installation.php:55
+msgid "If you like this plugin don't forget to rate it"
+msgstr "이 플러그인이 마음에 들면 평가하는 것을 잊지 마세요"
+
+#: includes/w/W_RafflePlayWoo_MainPage.php:298
+msgid "Ignore Orders at Checkout"
+msgstr "결제 시 주문 무시"
+
+#: includes/docs/RafflePlayWoo_Docs_DefaultRaffle.php:97
+msgid "In the email can be positioned in different places"
+msgstr "이메일에서 다른 위치에 배치할 수 있습니다"
+
+#: includes/w/W_RafflePlayWoo_MainPage.php:859
+msgid ""
+"In the product settings. Hide Terminated Raffles from the raffles list. This "
+"is convenient when you have a long list of raffles. Beaware that the product "
+"might be linked to the any of the hidden terminated raffle."
+msgstr ""
+"제품 설정에서. 추첨 목록에서 종료된 추첨을 숨깁니다. 추첨 목록이 많을 때 유용합니다. 제품이 숨겨진 종료된 추첨에 연결될 수 있다는 "
+"점에 유의하세요."
+
+#: includes/w/W_RafflePlayWoo_MainPage.php:690
+msgid "Include Billing Info"
+msgstr "결제 정보 포함"
+
+#: includes/w/W_RafflePlayWoo_MainPage.php:679
+msgid "Include Product Name & Quantity"
+msgstr "제품 이름 및 수량 포함"
+
+#: includes/w/W_RafflePlayWoo_MainPage.php:366
+msgid "Include Raffle Name"
+msgstr "추첨 이름 포함"
+
+#: includes/RafflePlayWoo_Plugin.php:214
+msgid "Info"
+msgstr "정보"
+
+#: includes/docs/RafflePlayWoo_Docs_DefaultRaffle.php:75
+msgid "Info about the raffle"
+msgstr "추첨에 관한 정보"
+
+#: includes/docs/RafflePlayWoo_Docs_DefaultRaffle.php:60
+msgid ""
+"Informational - Might be the case when 2 raffle tickets to have the same "
+"number (should not happen)"
+msgstr "정보 제공 - 추첨 티켓 2장의 번호가 같은 경우(발생해서는 안 되는 경우)일 수 있습니다"
+
+#: includes/docs/RafflePlayWoo_Docs_DefaultRaffle.php:55
+msgid "Informational - Shows the raffle products linked to this raffle"
+msgstr "정보 제공 - 이 추첨에 연결된 추첨 제품을 표시합니다"
+
+#: includes/docs/RafflePlayWoo_Docs_DefaultRaffle.php:50
+msgid "Informational - what's the last ticket purchased"
+msgstr "정보 - 마지막으로 구매한 항공권은 무엇인가요?"
+
+#: includes/w/W_RafflePlayWoo_Raffles.php:247
+msgid "Inherit Email Format from Default Raffle"
+msgstr "기본 추첨에서 이메일 형식 상속하기"
+
+#: includes/w/W_RafflePlayWoo_Raffles.php:262
+msgid "Inherit Messages from Default Raffle"
+msgstr "기본 추첨에서 메시지 상속하기"
+
+#: includes/w/W_RafflePlayWoo_Reports.php:230
+msgid "Invalid chars (<,>,&,%,',\")"
+msgstr "잘못된 문자(<,>,&,%,',\")"
+
+#: includes/RafflePlayWoo_Plugin.php:222
+msgid "Invalid Limit Number"
+msgstr "잘못된 한도 번호"
+
+#: includes/RafflePlayWoo_Plugin.php:199
+msgid "Invalid Number"
+msgstr "유효하지 않은 번호"
+
+#: includes/RafflePlayWoo_Plugin.php:221
+msgid "Invalid Start Ticket Number"
+msgstr "잘못된 출발 티켓 번호"
+
+#: includes/RafflePlayWoo_Plugin.php:232
+msgid "Invalid Ticket Number"
+msgstr "유효하지 않은 항공권 번호"
+
+#: includes/docs/RafflePlayWoo_Docs_DefaultRaffle.php:14
+msgid ""
+"It can be of type test, used for testing purposes, with special raffle "
+"numbers, and live.\n"
+"             When finishing testing dont forget to switch to live."
+msgstr ""
+"테스트 목적으로 사용되는 유형 테스트와 특별 추첨 번호가 있는 라이브 테스트가 있습니다.\n"
+"             테스트가 끝나면 라이브 모드로 전환하는 것을 잊지 마세요."
+
+#: includes/docs/RafflePlayWoo_Docs_RafflesSetup.php:13
+msgid ""
+"It doesnt inherit the extra message from the email template as it can be "
+"custom set for the new raffle"
+msgstr "새 추첨에 맞게 사용자 지정 설정할 수 있으므로 이메일 템플릿의 추가 메시지를 상속하지 않습니다"
+
+#: includes/docs/RafflePlayWoo_Docs_RafflesSetup.php:9
+msgid ""
+"It inherits the other settings from the Default Raffle like (message, email "
+"temaplate)"
+msgstr "기본 추첨의 다른 설정(메시지, 이메일 템플릿)을 상속합니다"
+
+#: includes/w/W_RafflePlayWoo_MainPage.php:300
+msgid "It wont affect the order, raffle tickets won't be created"
+msgstr "주문에 영향을 미치지 않으며 추첨 티켓이 생성되지 않습니다"
+
+#: includes/d/D_RafflePlayWoo_Reports.php:417
+msgid "January"
+msgstr "1월"
+
+#: includes/d/D_RafflePlayWoo_Reports.php:423
+msgid "July"
+msgstr "7월"
+
+#: includes/d/D_RafflePlayWoo_Reports.php:422
+msgid "June"
+msgstr "6월"
+
+#: includes/docs/RafflePlayWoo_Docs_DefaultRaffle.php:69
+msgid ""
+"Labels and info that will show in the email confirmation, and thank you page"
+msgstr "이메일 확인 및 감사 페이지에 표시되는 레이블 및 정보"
+
+#: includes/w/W_RafflePlayWoo_MainPage.php:718
+msgid "Landscape"
+msgstr "랜드스케이프"
+
+#: includes/docs/RafflePlayWoo_Docs_DefaultRaffle.php:49
+msgid "Last Live Ticket"
+msgstr "마지막 라이브 티켓"
+
+#: includes/w/W_RafflePlayWoo_MainPage.php:223
+msgid "Last Live Used Ticket"
+msgstr "마지막 라이브 사용 티켓"
+
+#: includes/RafflePlayWoo_Plugin.php:194
+#: includes/d/D_RafflePlayWoo_Reports.php:814
+#: includes/w/W_RafflePlayWoo_Reports.php:264
+msgid "Last Name"
+msgstr "성"
+
+#: includes/w/W_RafflePlayWoo_MainPage.php:942
+msgid "Last Test Ticket"
+msgstr "마지막 테스트 티켓"
+
+#: includes/RafflePlayWoo_Plugin.php:227
+msgid "Last Ticket"
+msgstr "마지막 티켓"
+
+#: includes/w/W_RafflePlayWoo_Info.php:136
+msgid "Latest Version Available"
+msgstr "최신 버전 사용 가능"
+
+#: includes/w/W_RafflePlayWoo_MainPage.php:189
+msgid "Leave empty if no prefix wanted. (eg: Ticket-10024)"
+msgstr "원하는 접두사가 없는 경우 비워둡니다. (예: 티켓-10024)"
+
+#: includes/w/W_RafflePlayWoo_MainPage.php:732
+#: includes/w/W_RafflePlayWoo_MainPage.php:910
+#: includes/w/W_RafflePlayWoo_Raffles.php:314
+msgid "Library"
+msgstr "라이브러리"
+
+#: includes/w/W_RafflePlayWoo_Info.php:43
+msgid "License"
+msgstr "라이선스"
+
+#: includes/w/W_RafflePlayWoo_Info.php:105
+msgid "License Active"
+msgstr "라이선스 활성"
+
+#: includes/w/W_RafflePlayWoo_Info.php:155
+msgid "License Date last checked"
+msgstr "라이선스 마지막 확인 날짜"
+
+#: includes/w/W_RafflePlayWoo_Info.php:169
+msgid ""
+"License is valid. Thank you for using our product. We much appreciate it."
+msgstr "라이선스가 유효합니다. 제품을 이용해 주셔서 감사합니다. 대단히 감사합니다."
+
+#: includes/w/W_RafflePlayWoo_Info.php:95
+msgid "License Version"
+msgstr "라이선스 버전"
+
+#: includes/RafflePlayWoo_Plugin.php:213
+msgid "Limit No"
+msgstr "제한 없음"
+
+#: includes/docs/RafflePlayWoo_Docs_DefaultRaffle.php:29
+msgid "Limit number of tickets"
+msgstr "티켓 수 제한"
+
+#: includes/w/W_RafflePlayWoo_MainPage.php:154
+msgid "Limit Number or Raffle Tickets"
+msgstr "수량 제한 또는 추첨 티켓"
+
+#: includes/w/W_RafflePlayWoo_MainPage.php:551
+msgid ""
+"Limit order per raffle tickets. Avoid mixing raffle tickets per order. The "
+"check is made on add to cart event."
+msgstr "추첨 티켓당 주문 수량을 제한합니다. 주문당 추첨 티켓이 섞이지 않도록 하세요. 확인은 카트에 추가 이벤트에서 이루어집니다."
+
+#: includes/RafflePlayWoo_Plugin.php:212
+msgid "Limited"
+msgstr "제한적"
+
+#: includes/w/W_RafflePlayWoo_Raffles.php:121
+msgid "Limited Tickets"
+msgstr "한정 티켓"
+
+#: includes/RafflePlayWoo_Plugin.php:207
+#: includes/w/W_RafflePlayWoo_MainPage.php:111
+#: includes/w/W_RafflePlayWoo_Raffles.php:80
+#: includes/w/W_RafflePlayWoo_ViewPage.php:23
+msgid "Live"
+msgstr "라이브"
+
+#: includes/w/W_RafflePlayWoo_MainPage.php:234
+msgid "Live Raffle Tickets Purchased"
+msgstr "라이브 추첨 티켓 구매"
+
+#: includes/w/W_RafflePlayWoo_MainPage.php:137
+msgid "Live Ticket Starts At"
+msgstr "라이브 티켓 시작 가격"
+
+#: includes/docs/RafflePlayWoo_Docs_DefaultRaffle.php:24
+msgid "Live Tickets Start At"
+msgstr "라이브 티켓 시작 가격"
+
+#: includes/d/D_RafflePlayWoo_Reports.php:419
+msgid "March"
+msgstr "3월"
+
+#: includes/w/W_RafflePlayWoo_Winners.php:95
+msgid "Maximum 200 characters"
+msgstr "최대 200자"
+
+#: includes/d/D_RafflePlayWoo_Reports.php:421
+msgid "May"
+msgstr "5월"
+
+#: includes/docs/RafflePlayWoo_Docs_DefaultRaffle.php:108
+msgid ""
+"Messages are connected to general settings like terminated, start/end dates "
+"etc"
+msgstr "메시지는 종료, 시작/종료 날짜 등과 같은 일반 설정에 연결됩니다"
+
+#: includes/w/W_RafflePlayWoo_MainPage.php:446
+msgid "Messages Shortcode"
+msgstr "메시지 쇼트코드"
+
+#: raffle-play-woo.php:24
+msgid "Minimal version of PHP required: "
+msgstr "최소 PHP 버전이 필요합니다:"
+
+#: includes/d/D_RafflePlayWoo_Reports.php:404
+msgid "Month"
+msgstr "월"
+
+#: includes/d/D_RafflePlayWoo_Reports.php:134
+#: includes/w/W_RafflePlayWoo_Reports.php:80
+msgid "Monthly Sales"
+msgstr "월별 매출"
+
+#: includes/docs/RafflePlayWoo_Docs_DefaultRaffle.php:9
+msgid "Most of the settings found on this page are self explanatory."
+msgstr "이 페이지에 있는 대부분의 설정은 설명이 필요 없습니다."
+
+#: includes/docs/RafflePlayWoo_Docs_DefaultRaffle.php:156
+#: includes/w/W_RafflePlayWoo_MainPage.php:57
+msgid "Multiple Raffles"
+msgstr "다중 추첨"
+
+#: includes/RafflePlayWoo_Plugin.php:216
+msgid "New Raffle"
+msgstr "새로운 추첨"
+
+#: includes/RafflePlayWoo_Plugin.php:210 includes/w/W_RafflePlayWoo_Info.php:10
+#: includes/w/W_RafflePlayWoo_MainPage.php:128
+#: includes/w/W_RafflePlayWoo_MainPage.php:171
+#: includes/w/W_RafflePlayWoo_MainPage.php:180
+#: includes/w/W_RafflePlayWoo_MainPage.php:252
+#: includes/w/W_RafflePlayWoo_MainPage.php:371
+#: includes/w/W_RafflePlayWoo_MainPage.php:559
+#: includes/w/W_RafflePlayWoo_MainPage.php:612
+#: includes/w/W_RafflePlayWoo_MainPage.php:684
+#: includes/w/W_RafflePlayWoo_MainPage.php:695
+#: includes/w/W_RafflePlayWoo_MainPage.php:867
+#: includes/w/W_RafflePlayWoo_MainPage.php:883
+#: includes/w/W_RafflePlayWoo_Raffles.php:85
+#: includes/w/W_RafflePlayWoo_Raffles.php:100
+#: includes/w/W_RafflePlayWoo_Raffles.php:134
+#: includes/w/W_RafflePlayWoo_Raffles.php:142
+#: includes/w/W_RafflePlayWoo_Raffles.php:209
+#: includes/w/W_RafflePlayWoo_Raffles.php:252
+#: includes/w/W_RafflePlayWoo_Raffles.php:267
+#: includes/w/W_RafflePlayWoo_Raffles.php:285
+msgid "No"
+msgstr "아니요"
+
+#: includes/w/W_RafflePlayWoo_MainPage.php:338
+msgid "No issues found!"
+msgstr "문제가 발견되지 않았습니다!"
+
+#: includes/w/W_RafflePlayWoo_MainPage.php:120
+msgid "No raffle products will be available at checkout while disabled."
+msgstr "비활성화된 상태에서는 결제 시 추첨 상품을 사용할 수 없습니다."
+
+#: includes/RafflePlayWoo_Plugin.php:219
+msgid "No Raffle Selected"
+msgstr "추첨 선택 없음"
+
+#: includes/w/W_RafflePlayWoo_MainPage.php:630
+msgid "No Restrict"
+msgstr "제한 없음"
+
+#: includes/RafflePlayWoo_Plugin.php:218
+msgid "No Row Selected"
+msgstr "선택된 행 없음"
+
+#: includes/RafflePlayWoo_Plugin.php:190
+msgid "No Tickets"
+msgstr "티켓 없음"
+
+#: includes/d/D_RafflePlayWoo_Reports.php:416
+msgid "None"
+msgstr "없음"
+
+#: includes/d/D_RafflePlayWoo_Reports.php:427
+msgid "November"
+msgstr "11월"
+
+#: includes/d/D_RafflePlayWoo_Reports.php:426
+msgid "October"
+msgstr "10월"
+
+#: includes/docs/RafflePlayWoo_Docs_DefaultRaffle.php:166
+msgid "Off as Default"
+msgstr "기본값으로 꺼짐"
+
+#: includes/w/W_RafflePlayWoo_Reports.php:251
+msgid "OK"
+msgstr "확인"
+
+#: includes/w/W_RafflePlayWoo_MainPage.php:669
+msgid "One"
+msgstr "하나"
+
+#: includes/docs/RafflePlayWoo_Docs_DefaultRaffle.php:161
+msgid "One Raffle Tickets at checkout"
+msgstr "결제 시 추첨 티켓 1매"
+
+#: includes/w/W_RafflePlayWoo_MainPage.php:549
+msgid "One Raffle tickets at checkout."
+msgstr "결제 시 추첨 티켓 1매."
+
+#: includes/w/W_RafflePlayWoo_MainPage.php:899
+#: includes/w/W_RafflePlayWoo_Raffles.php:303
+msgid "Orange"
+msgstr "오렌지"
+
+#: includes/w/W_RafflePlayWoo_Reports.php:184
+msgid "Order"
+msgstr "주문"
+
+#: includes/w/W_RafflePlayWoo_Reports.php:210
+msgid "Order can be changed by dragging to desired position number"
+msgstr "원하는 위치 번호로 드래그하여 순서를 변경할 수 있습니다"
+
+#: includes/d/D_RafflePlayWoo_Reports.php:211
+#: includes/d/D_RafflePlayWoo_Reports.php:825
+#: includes/w/W_RafflePlayWoo_Reports.php:274
+msgid "Order Date"
+msgstr "주문 날짜"
+
+#: includes/RafflePlayWoo_Plugin.php:197
+msgid "Order Date/Time"
+msgstr "주문 날짜/시간"
+
+#: includes/w/W_RafflePlayWoo_Reports.php:181
+msgid "Order has mixed raffle products"
+msgstr "주문에 추첨 제품이 혼합되어 있습니다"
+
+#: includes/RafflePlayWoo_Plugin.php:186
+msgid "Order Id"
+msgstr "주문 ID"
+
+#: includes/w/W_RafflePlayWoo_MainPage.php:654
+msgid ""
+"Order Id + Customer First Name + Customer Last Name (eg: 5_John_Silva.pdf)"
+msgstr "주문 ID + 고객 이름 + 고객 성(예: 5_John_Silva.pdf)"
+
+#: includes/w/W_RafflePlayWoo_MainPage.php:646
+msgid ""
+"Order Id + GUID (eg: 5_ADFE2345ADEFEF-42ADFG-34TERE.pdf) ***RECOMMENDED***"
+msgstr "주문 ID + GUID(예: 5_ADFE2345ADEFEF-42ADFG-34TERE.pdf) ***RECOMMENDED***"
+
+#: includes/w/W_RafflePlayWoo_ViewPage.php:40
+msgid "Order in Modal"
+msgstr "모달 주문"
+
+#: includes/d/D_RafflePlayWoo_Reports.php:812
+#: includes/w/W_RafflePlayWoo_Reports.php:261
+msgid "Order No"
+msgstr "주문 번호"
+
+#: includes/RafflePlayWoo_Plugin.php:192
+msgid "Order Sale"
+msgstr "주문 판매"
+
+#: includes/RafflePlayWoo_Plugin.php:242
+#: includes/d/D_RafflePlayWoo_Reports.php:824
+#: includes/w/W_RafflePlayWoo_Reports.php:273
+msgid "Order Status"
+msgstr "주문 상태"
+
+#: includes/w/W_RafflePlayWoo_Reports.php:164
+#: includes/w/W_RafflePlayWoo_ViewPage.php:58
+msgid "Order Status "
+msgstr "주문 상태"
+
+#: includes/d/D_RafflePlayWoo_Reports.php:823
+#: includes/w/W_RafflePlayWoo_Reports.php:262
+msgid "Order Total"
+msgstr "주문 합계"
+
+#: includes/w/W_RafflePlayWoo_MainPage.php:702
+msgid "Page Orientation"
+msgstr "페이지 방향"
+
+#: includes/w/W_RafflePlayWoo_MainPage.php:306
+msgid "Payment failed or was declined (unpaid)"
+msgstr "결제 실패 또는 거부(미결제)"
+
+#: includes/docs/RafflePlayWoo_Docs_Pdf_Attachment.php:3
+#: includes/w/W_RafflePlayWoo_MainPage.php:61
+msgid "PDF Email Attachment"
+msgstr "PDF 이메일 첨부 파일"
+
+#: includes/w/W_RafflePlayWoo_MainPage.php:638
+msgid "PDF Filename"
+msgstr "PDF 파일 이름"
+
+#: includes/w/W_RafflePlayWoo_MainPage.php:663
+msgid "PDF Template"
+msgstr "PDF 템플릿"
+
+#: includes/RafflePlayWoo_Plugin.php:203
+#: includes/d/D_RafflePlayWoo_Reports.php:822
+#: includes/w/W_RafflePlayWoo_Reports.php:272
+msgid "Phone"
+msgstr "전화"
+
+#: includes/w/W_RafflePlayWoo_MainPage.php:710
+msgid "Portrait"
+msgstr "인물 사진"
+
+#: includes/d/D_RafflePlayWoo_Reports.php:818
+#: includes/w/W_RafflePlayWoo_Reports.php:268
+msgid "Post Code"
+msgstr "우편 번호"
+
+#: includes/RafflePlayWoo_Plugin.php:225
+msgid "Prefix"
+msgstr "접두사"
+
+#: includes/RafflePlayWoo_Plugin.php:233
+#: includes/w/W_RafflePlayWoo_Winners.php:57
+msgid "Prize"
+msgstr "상품"
+
+#: includes/w/W_RafflePlayWoo_Winners.php:60
+msgid "Prize Name"
+msgstr "상품 이름"
+
+#: includes/w/W_RafflePlayWoo_Reports.php:184
+msgid "Product"
+msgstr "제품"
+
+#: includes/d/D_RafflePlayWoo_Reports.php:715
+msgid "Product Name"
+msgstr "제품 이름"
+
+#: includes/RafflePlayWoo_Plugin.php:211
+msgid "Products"
+msgstr "제품"
+
+#: includes/w/W_RafflePlayWoo_MainPage.php:900
+#: includes/w/W_RafflePlayWoo_Raffles.php:304
+msgid "Purple"
+msgstr "보라색"
+
+#: includes/RafflePlayWoo_Plugin.php:236
+#: includes/w/W_RafflePlayWoo_MainPage.php:629
+#: includes/w/W_RafflePlayWoo_Reports.php:38
+#: includes/w/W_RafflePlayWoo_ViewPage.php:46
+#: includes/w/W_RafflePlayWoo_Winners.php:68
+msgid "Raffle"
+msgstr "추첨"
+
+#: includes/w/W_RafflePlayWoo_Raffles.php:47
+msgid "Raffle Action"
+msgstr "추첨 이벤트"
+
+#: includes/docs/RafflePlayWoo_Docs_DefaultRaffle.php:59
+#: includes/w/W_RafflePlayWoo_MainPage.php:326
+msgid "Raffle Duplicate Tickets"
+msgstr "중복 티켓 추첨"
+
+#: includes/w/W_RafflePlayWoo_MainPage.php:212
+msgid "Raffle End Date Time"
+msgstr "추첨 종료일 시간"
+
+#: includes/docs/RafflePlayWoo_Docs_DefaultRaffle.php:131
+#, php-format
+msgid "Raffle has an ending date - notify user - %s as end date"
+msgstr "추첨 종료 날짜가 있습니다 - 사용자에게 알림 - 종료 날짜는 %s입니다"
+
+#: includes/docs/RafflePlayWoo_Docs_DefaultRaffle.php:125
+msgid "Raffle has ended"
+msgstr "추첨이 종료되었습니다"
+
+#: includes/w/W_RafflePlayWoo_MainPage.php:481
+#, php-format
+msgid "Raffle has ended (end date - %s)"
+msgstr "추첨이 종료되었습니다(종료 날짜 - %s)"
+
+#: includes/w/W_RafflePlayWoo_MainPage.php:469
+#, php-format
+msgid "Raffle hasn't started (start date - %s)"
+msgstr "추첨이 시작되지 않았습니다(시작 날짜 - %s)"
+
+#: includes/docs/RafflePlayWoo_Docs_DefaultRaffle.php:120
+msgid "Raffle hasn't started yet"
+msgstr "추첨이 아직 시작되지 않았습니다"
+
+#: includes/w/W_RafflePlayWoo_MainPage.php:875
+#: includes/w/W_RafflePlayWoo_Raffles.php:277
+msgid ""
+"Raffle image will be placed in the background of the ticket number. Custom "
+"images can be used, or customized in the template"
+msgstr "추첨 이미지는 티켓 번호의 배경에 배치됩니다. 사용자 지정 이미지를 사용하거나 템플릿에서 사용자 지정할 수 있습니다"
+
+#: includes/w/W_RafflePlayWoo_MainPage.php:26
+#: includes/w/W_RafflePlayWoo_MainPage.php:457
+msgid "Raffle is Terminated"
+msgstr "추첨이 종료되었습니다"
+
+#: includes/docs/RafflePlayWoo_Docs_DefaultRaffle.php:115
+msgid "Raffle is Termindated"
+msgstr "추첨이 종료되었습니다"
+
+#: includes/RafflePlayWoo_Plugin.php:206
+#: includes/docs/RafflePlayWoo_Docs_DefaultRaffle.php:79
+#: includes/w/W_RafflePlayWoo_MainPage.php:96
+#: includes/w/W_RafflePlayWoo_Raffles.php:58
+msgid "Raffle Name"
+msgstr "추첨 이름"
+
+#: includes/RafflePlayWoo_Plugin.php:220
+msgid "Raffle Name Required"
+msgstr "추첨 이름 필수"
+
+#: includes/docs/RafflePlayWoo_Docs_Installation.php:21
+msgid "Raffle Number or Tickets"
+msgstr "추첨 번호 또는 티켓"
+
+#: includes/docs/RafflePlayWoo_Docs_Installation.php:19
+msgid "Raffle Play Product"
+msgstr "추첨 플레이 제품"
+
+#. Name of the plugin
+#: raffle-play-woo.php:31 raffle-play-woo.php:37 raffle-play-woo.php:43
+msgid "Raffle Play Woo"
+msgstr "래플 플레이 우"
+
+#. Description of the plugin
+msgid "Raffle Play Woo - Premium"
+msgstr "래플 플레이 우 - 프리미엄"
+
+#: includes/docs/RafflePlayWoo_Docs_DefaultRaffle.php:54
+#: includes/w/W_RafflePlayWoo_MainPage.php:281
+msgid "Raffle Products"
+msgstr "추첨 제품"
+
+#: includes/docs/RafflePlayWoo_Docs_DefaultRaffle.php:39
+#: includes/docs/RafflePlayWoo_Docs_DefaultRaffle.php:44
+#: includes/w/W_RafflePlayWoo_MainPage.php:201
+msgid "Raffle Start Date Time"
+msgstr "추첨 시작 날짜 시간"
+
+#: includes/docs/RafflePlayWoo_Docs_DefaultRaffle.php:13
+#: includes/w/W_RafflePlayWoo_MainPage.php:106
+msgid "Raffle Status"
+msgstr "추첨 상태"
+
+#: includes/RafflePlayWoo_Plugin.php:198
+msgid "Raffle Ticket"
+msgstr "추첨 티켓"
+
+#: includes/d/D_RafflePlayWoo_Reports.php:811
+#: includes/w/W_RafflePlayWoo_Reports.php:260
+msgid "Raffle Ticket No"
+msgstr "추첨 티켓 번호"
+
+#: includes/w/W_RafflePlayWoo_MainPage.php:890
+#: includes/w/W_RafflePlayWoo_Raffles.php:293
+msgid "Raffle Tickets Images"
+msgstr "추첨 티켓 이미지"
+
+#: includes/w/W_RafflePlayWoo_MainPage.php:359
+msgid "Raffle Tickets Info"
+msgstr "추첨 티켓 정보"
+
+#: includes/docs/RafflePlayWoo_Docs_DefaultRaffle.php:130
+msgid "Raffle will end"
+msgstr "추첨이 종료됩니다"
+
+#: includes/w/W_RafflePlayWoo_MainPage.php:493
+#, php-format
+msgid "Raffle will end (end date - %s)"
+msgstr "추첨이 종료됩니다(종료 날짜 - %s)"
+
+#: includes/docs/RafflePlayWoo_Docs_RafflesSetup.php:3
+msgid "Raffles Setup"
+msgstr "추첨 설정"
+
+#: includes/RafflePlayWoo_Plugin.php:238
+msgid "Records Deleted"
+msgstr "삭제된 레코드"
+
+#: includes/w/W_RafflePlayWoo_MainPage.php:901
+#: includes/w/W_RafflePlayWoo_Raffles.php:305
+msgid "Red"
+msgstr "빨간색"
+
+#: includes/w/W_RafflePlayWoo_Reports.php:213
+msgid "Report Columns"
+msgstr "보고서 열"
+
+#: includes/w/W_RafflePlayWoo_Reports.php:152
+msgid "Report Settings"
+msgstr "보고서 설정"
+
+#: includes/docs/RafflePlayWoo_Docs_Reports.php:3
+#: includes/w/W_RafflePlayWoo_Reports.php:29
+msgid "Reports"
+msgstr "보고서"
+
+#: includes/w/W_RafflePlayWoo_MainPage.php:621
+msgid ""
+"Restrict attachement only for Order with raffle products, or let all orders "
+"to have pdf attachment"
+msgstr "추첨 제품이 포함된 주문에 대해서만 첨부 파일을 제한하거나 모든 주문에 PDF 첨부 파일을 허용합니다"
+
+#: includes/w/W_RafflePlayWoo_MainPage.php:619
+msgid "Restrict attachment only for Orders with: "
+msgstr "다음이 포함된 주문에 대해서만 첨부 파일을 제한합니다:"
+
+#: includes/docs/RafflePlayWoo_Docs_DefaultRaffle.php:162
+msgid ""
+"Restrict the user of adding mixed raffle tickets at checkout. Some customers "
+"want only one raffle tickets at checkout"
+msgstr "결제 시 사용자가 혼합 추첨 티켓을 추가할 수 없도록 제한합니다. 일부 고객은 결제 시 하나의 추첨 티켓만 원합니다"
+
+#: includes/w/W_RafflePlayWoo_MainPage.php:88
+msgid "Run Fix"
+msgstr "실행 수정"
+
+#: includes/w/W_RafflePlayWoo_Reports.php:179
+msgid "Running Multiple Raffles at the same time"
+msgstr "여러 개의 추첨을 동시에 실행하기"
+
+#: includes/d/D_RafflePlayWoo_Reports.php:140
+#: includes/w/W_RafflePlayWoo_Reports.php:92
+msgid "Sales by Country&County"
+msgstr "국가 및 카운티별 판매"
+
+#: includes/d/D_RafflePlayWoo_Reports.php:143
+#: includes/w/W_RafflePlayWoo_Reports.php:122
+msgid "Sales by Product"
+msgstr "제품별 판매"
+
+#: includes/d/D_RafflePlayWoo_Reports.php:137
+#: includes/w/W_RafflePlayWoo_Reports.php:86
+msgid "Sales by Region/County"
+msgstr "지역별/카운티별 판매"
+
+#: includes/docs/RafflePlayWoo_Docs_DefaultRaffle.php:147
+msgid "Same as the above one. The check is done on update cart"
+msgstr "위와 동일합니다. 업데이트 카트에서 확인이 완료됩니다"
+
+#: includes/w/W_RafflePlayWoo_MainPage.php:37
+#: includes/w/W_RafflePlayWoo_MainPage.php:968
+#: includes/w/W_RafflePlayWoo_Raffles.php:333
+#: includes/w/W_RafflePlayWoo_Winners.php:105
+msgid "Save"
+msgstr "저장"
+
+#: includes/RafflePlayWoo_Plugin.php:184
+msgid "Saved"
+msgstr "저장됨"
+
+#: includes/d/D_RafflePlayWoo_Reports.php:425
+msgid "September"
+msgstr "9월"
+
+#: includes/docs/RafflePlayWoo_Docs_DefaultRaffle.php:158
+msgid "Setting when running multiple raffless at the same time"
+msgstr "여러 래프리스를 동시에 실행하는 경우 설정"
+
+#: includes/RafflePlayWoo_Plugin.php:229
+msgid "Shortcode"
+msgstr "쇼트코드"
+
+#: includes/RafflePlayWoo_Plugin.php:200
+msgid "Should be greater than zero"
+msgstr "0보다 커야 합니다"
+
+#: includes/docs/RafflePlayWoo_Docs_DefaultRaffle.php:80
+msgid "Show raffle name"
+msgstr "추첨 이름 표시"
+
+#: includes/w/W_RafflePlayWoo_MainPage.php:873
+#: includes/w/W_RafflePlayWoo_Raffles.php:275
+msgid ""
+"Show Tickets Number with Raffle image in background (Thank you Page / Email )"
+msgstr "추첨 이미지가 배경에 있는 티켓 번호 표시(감사 페이지/이메일)"
+
+#: includes/RafflePlayWoo_Plugin.php:228
+msgid "Sold Tickets"
+msgstr "티켓 판매"
+
+#: includes/RafflePlayWoo_Plugin.php:223
+#: includes/w/W_RafflePlayWoo_Raffles.php:150
+msgid "Start Date"
+msgstr "시작 날짜"
+
+#: includes/docs/RafflePlayWoo_Docs_DefaultRaffle.php:121
+#, php-format
+msgid "Start date is later than today - notify user - %s as start date"
+msgstr "시작 날짜가 오늘보다 늦음 - 사용자에게 알림 - %s를 시작 날짜로 알림"
+
+#: includes/RafflePlayWoo_Plugin.php:215
+#: includes/w/W_RafflePlayWoo_Raffles.php:69
+msgid "Start Ticket"
+msgstr "티켓 시작"
+
+#: includes/docs/RafflePlayWoo_Docs_Installation.php:3
+msgid "Step One - Install the Plugin"
+msgstr "1단계 - 플러그인 설치"
+
+#: includes/docs/RafflePlayWoo_Docs_Installation.php:33
+msgid "Step Three - Configure Email Raffle Labels"
+msgstr "3단계 - 이메일 추첨 레이블 구성하기"
+
+#: includes/docs/RafflePlayWoo_Docs_Installation.php:12
+msgid "Step Two - Create Raffle Product"
+msgstr "2단계 - 추첨 제품 생성"
+
+#: includes/w/W_RafflePlayWoo_Info.php:125
+msgid "Support & Updates End Date"
+msgstr "지원 및 업데이트 종료일"
+
+#: includes/docs/RafflePlayWoo_Docs_DefaultRaffle.php:19
+msgid "Terminate Raffle"
+msgstr "추첨 종료"
+
+#: includes/w/W_RafflePlayWoo_MainPage.php:118
+msgid "Terminate Raffle Now"
+msgstr "지금 추첨 종료"
+
+#: includes/w/W_RafflePlayWoo_MainPage.php:244
+#: includes/w/W_RafflePlayWoo_Raffles.php:200
+msgid "Terminate Raffle on Buy Out Product"
+msgstr "제품 구매 시 추첨 종료"
+
+#: includes/RafflePlayWoo_Plugin.php:208
+#: includes/w/W_RafflePlayWoo_Raffles.php:95
+msgid "Terminated"
+msgstr "종료됨"
+
+#: includes/RafflePlayWoo_Plugin.php:226
+#: includes/w/W_RafflePlayWoo_MainPage.php:111
+#: includes/w/W_RafflePlayWoo_ViewPage.php:24
+msgid "Test"
+msgstr "테스트"
+
+#: includes/docs/RafflePlayWoo_Docs_DefaultRaffle.php:173
+#: includes/w/W_RafflePlayWoo_MainPage.php:69
+msgid "Test Info"
+msgstr "테스트 정보"
+
+#: includes/w/W_RafflePlayWoo_MainPage.php:952
+msgid "Test Raffle Tickets Purchased"
+msgstr "테스트 추첨 티켓 구매"
+
+#: includes/w/W_RafflePlayWoo_MainPage.php:932
+msgid "Test Ticket Starts At"
+msgstr "테스트 티켓 시작 가격"
+
+#: includes/docs/RafflePlayWoo_Docs_DefaultRaffle.php:25
+msgid "That's the starting point of the raffle tickets."
+msgstr "이것이 추첨 티켓의 시작점입니다."
+
+#: includes/docs/RafflePlayWoo_Docs_DefaultRaffle.php:5
+msgid ""
+"The Default Raffle is the main raffle, and all other raffles created inherit "
+"some of the settings from it"
+msgstr "기본 추첨은 기본 추첨이며, 생성된 다른 모든 추첨은 기본 추첨에서 일부 설정을 상속받습니다"
+
+#: raffle-play-woo.php:32
+msgid "The plugin is not licensed"
+msgstr "플러그인에 라이선스가 없습니다"
+
+#: includes/docs/RafflePlayWoo_Docs_Installation.php:5
+msgid ""
+"The Plugin requires no special installation, just as any regular plugin "
+"proceed with instalation, and activation."
+msgstr "플러그인은 일반 플러그인과 마찬가지로 설치 및 활성화를 진행하기 때문에 특별한 설치가 필요하지 않습니다."
+
+#: includes/docs/RafflePlayWoo_Docs_DefaultRaffle.php:142
+msgid ""
+"The raffle has limited tickets - notify user - eg: 3 tickets left, user "
+"wants to buy 5, exceeds with 2 - show message"
+msgstr ""
+"추첨에 티켓이 제한되어 있습니다 - 사용자에게 알림 - 예: 티켓 3장 남음, 사용자가 5장 구매 원함, 2장으로 초과 - 메시지 표시"
+
+#: includes/docs/RafflePlayWoo_Docs_DefaultRaffle.php:136
+msgid ""
+"The raffle has limited tickets - Upon adding to cart, the system checks if "
+"any tickets left, if not show message "
+msgstr "추첨에는 한정된 티켓이 있습니다 - 장바구니에 추가하면 시스템에서 남은 티켓이 있는지 확인하고 메시지를 표시하지 않습니다"
+
+#: includes/docs/RafflePlayWoo_Docs_DefaultRaffle.php:116
+msgid "The raffle is set as terminated"
+msgstr "추첨이 종료된 것으로 설정됩니다"
+
+#: includes/w/W_RafflePlayWoo_Raffles.php:202
+msgid ""
+"The raffle will be set to terminated if the \"Buyout Product\" is out of "
+"stock."
+msgstr "'바이아웃 제품'의 재고가 없는 경우 추첨이 종료되도록 설정됩니다."
+
+#: includes/w/W_RafflePlayWoo_MainPage.php:246
+msgid ""
+"The raffle will be set to terminated if the \"Buyout Product\" is sold (out "
+"of stock). Terminate Raffle by selling a single not raffle product."
+msgstr "'바이아웃 제품'이 판매(품절)되면 추첨이 종료되도록 설정됩니다. 추첨 제품이 아닌 단일 제품을 판매하여 추첨을 종료합니다."
+
+#: includes/docs/RafflePlayWoo_Docs_DefaultRaffle.php:20
+msgid ""
+"The raffle will be terminated. No raffle tickets will be available for sale."
+msgstr "추첨이 종료됩니다. 추첨 티켓은 더 이상 판매되지 않습니다."
+
+#: includes/docs/RafflePlayWoo_Docs_DefaultRaffle.php:30
+msgid "The raffle will have a limited number of tickets"
+msgstr "추첨은 한정된 수의 티켓으로 진행됩니다"
+
+#: includes/w/W_RafflePlayWoo_MainPage.php:84
+msgid "There are issues with the DB Tables"
+msgstr "DB 테이블에 문제가 있습니다"
+
+#: includes/docs/RafflePlayWoo_Docs_Installation.php:37
+msgid ""
+"These labels will show in the 'Thank you page' and the 'Confirmation Email' "
+msgstr "이러한 레이블은 '감사 페이지'와 '확인 이메일'에 표시됩니다"
+
+#: includes/docs/RafflePlayWoo_Docs_Installation.php:50
+msgid "This is the minimal setup to have a raffle running"
+msgstr "추첨을 진행하기 위한 최소한의 설정입니다"
+
+#: includes/docs/RafflePlayWoo_Docs_Winners.php:9
+msgid ""
+"This page is set only to keep track of the winning tickets, and the "
+"customers associated"
+msgstr "이 페이지는 당첨 티켓 및 관련 고객을 추적하기 위해서만 설정됩니다"
+
+#: includes/RafflePlayWoo_Plugin.php:187
+#: includes/w/W_RafflePlayWoo_Winners.php:81
+msgid "Ticket"
+msgstr "티켓"
+
+#: includes/RafflePlayWoo_Plugin.php:188
+msgid "Ticket From"
+msgstr "발권 출발지"
+
+#: includes/docs/RafflePlayWoo_Docs_DefaultRaffle.php:96
+#: includes/w/W_RafflePlayWoo_MainPage.php:405
+msgid "Ticket Info Position"
+msgstr "티켓 정보 위치"
+
+#: includes/w/W_RafflePlayWoo_Winners.php:84
+msgid "Ticket Number"
+msgstr "티켓 번호"
+
+#: includes/docs/RafflePlayWoo_Docs_DefaultRaffle.php:34
+#: includes/w/W_RafflePlayWoo_MainPage.php:187
+#: includes/w/W_RafflePlayWoo_Raffles.php:110
+msgid "Ticket Prefix"
+msgstr "티켓 접두사"
+
+#: includes/RafflePlayWoo_Plugin.php:189
+msgid "Ticket To"
+msgstr "티켓 발권"
+
+#: includes/w/W_RafflePlayWoo_MainPage.php:194
+msgid "Ticket-"
+msgstr "티켓-"
+
+#: includes/docs/RafflePlayWoo_Docs_DefaultRaffle.php:85
+msgid "Tickets Info"
+msgstr "티켓 정보"
+
+#: includes/w/W_RafflePlayWoo_MainPage.php:384
+msgid "Tickets Purchased"
+msgstr "구매한 티켓"
+
+#: includes/w/W_RafflePlayWoo_Reports.php:52
+#: includes/w/W_RafflePlayWoo_ViewPage.php:135
+msgid "To"
+msgstr "To"
+
+#: includes/RafflePlayWoo_Plugin.php:235
+msgid "To display the raffle name add show_raffle_name in the shortcode"
+msgstr "추첨 이름을 표시하려면 쇼트코드에 show_raffle_name을 추가합니다"
+
+#: includes/w/W_RafflePlayWoo_MainPage.php:451
+msgid "To show raffle name add (show_raffle_name='1') in the shortcode"
+msgstr "추첨 이름을 표시하려면 쇼트코드에 (show_raffle_name='1')을 추가합니다"
+
+#: includes/d/D_RafflePlayWoo_Reports.php:212
+#: includes/d/D_RafflePlayWoo_Reports.php:305
+#: includes/d/D_RafflePlayWoo_Reports.php:405
+#: includes/d/D_RafflePlayWoo_Reports.php:471
+#: includes/d/D_RafflePlayWoo_Reports.php:572
+#: includes/d/D_RafflePlayWoo_Reports.php:716
+msgid "Total"
+msgstr "합계"
+
+#: includes/RafflePlayWoo_Plugin.php:191
+msgid "Total Tickets"
+msgstr "총 티켓 수"
+
+#: includes/w/W_RafflePlayWoo_MainPage.php:670
+msgid "Two"
+msgstr "Two"
+
+#: includes/w/W_RafflePlayWoo_MainPage.php:328
+msgid ""
+"Two customers buying raffle products at the same time, might cause the db to "
+"overlap the orders, and create duplicate tickets. Chances are minimal. But "
+"the system will spot any malfunctions "
+msgstr ""
+"두 명의 고객이 동시에 추첨 제품을 구매하면 DB에 주문이 겹쳐 중복 티켓이 생성될 수 있습니다. 가능성은 미미합니다. 하지만 시스템에서 "
+"오작동을 발견할 수 있습니다"
+
+#: includes/docs/RafflePlayWoo_Docs_Installation.php:17
+msgid ""
+"Under 'Product' page go to 'General' tab and you should see two extra "
+"options "
+msgstr "'제품' 페이지에서 '일반' 탭으로 이동하면 두 가지 추가 옵션이 표시됩니다"
+
+#: includes/docs/RafflePlayWoo_Docs_DefaultRaffle.php:146
+#, php-format
+msgid "Update Cart (exceeding tickets %d)"
+msgstr "장바구니 업데이트(티켓 %d 초과)"
+
+#: includes/w/W_RafflePlayWoo_MainPage.php:529
+#, php-format
+msgid "Update Cart (limit on - exceeding tickets - %d)"
+msgstr "카트 업데이트(티켓 한도 초과 - %d)"
+
+#: includes/docs/RafflePlayWoo_Docs_DefaultRaffle.php:175
+msgid "Used with 'Test' option in the settings"
+msgstr "설정에서 '테스트' 옵션과 함께 사용"
+
+#: includes/docs/RafflePlayWoo_Docs_DefaultRaffle.php:35
+msgid ""
+"Used with ticket number as Tkt-1001, Tkt-1002, etc. Instead of display a "
+"dull number as 1001, 1002"
+msgstr "티켓 번호를 Tkt-1001, Tkt-1002 등으로 사용합니다. 1001, 1002와 같이 흐릿한 번호 표시 대신"
+
+#: includes/docs/RafflePlayWoo_Docs_DefaultRaffle.php:106
+msgid ""
+"User Message are very effective on showing the tickets status to the users"
+msgstr "사용자 메시지는 사용자에게 티켓 상태를 보여주는 데 매우 효과적입니다"
+
+#: includes/docs/RafflePlayWoo_Docs_DefaultRaffle.php:104
+#: includes/w/W_RafflePlayWoo_MainPage.php:53
+msgid "User Messages"
+msgstr "사용자 메시지"
+
+#: includes/w/W_RafflePlayWoo_Info.php:180
+msgid "Validate License"
+msgstr "라이선스 유효성 검사"
+
+#: includes/w/W_RafflePlayWoo_Info.php:144
+msgid "View"
+msgstr "보기"
+
+#: includes/w/W_RafflePlayWoo_ViewPage.php:13
+msgid "View Tickets"
+msgstr "티켓 보기"
+
+#: includes/docs/RafflePlayWoo_Docs_Reports.php:5
+msgid "View your sale by raffle"
+msgstr "추첨을 통한 판매 보기"
+
+#: includes/w/W_RafflePlayWoo_ViewPage.php:61
+msgid "wait to load after changing status"
+msgstr "상태 변경 후 로드 대기"
+
+#: includes/RafflePlayWoo_Plugin.php:239
+msgid "Warning. There is another column with same DB Meta Name"
+msgstr "경고. 동일한 DB 메타 이름을 가진 다른 열이 있습니다"
+
+#: includes/d/D_RafflePlayWoo_Reports.php:304
+msgid "Week"
+msgstr "주"
+
+#: includes/d/D_RafflePlayWoo_Reports.php:131
+#: includes/w/W_RafflePlayWoo_Reports.php:72
+msgid "Weekly Sales"
+msgstr "주간 판매"
+
+#: includes/w/W_RafflePlayWoo_Winners.php:46
+msgid "Winner"
+msgstr "우승자"
+
+#: includes/docs/RafflePlayWoo_Docs_Winners.php:3
+msgid "Winners"
+msgstr "수상자"
+
+#: includes/w/W_RafflePlayWoo_MainPage.php:577
+msgid "Works only with PHP version 7.1, and above"
+msgstr "PHP 버전 7.1 이상에서만 작동합니다"
+
+#: includes/RafflePlayWoo_Plugin.php:209 includes/w/W_RafflePlayWoo_Info.php:17
+#: includes/w/W_RafflePlayWoo_MainPage.php:128
+#: includes/w/W_RafflePlayWoo_MainPage.php:160
+#: includes/w/W_RafflePlayWoo_MainPage.php:171
+#: includes/w/W_RafflePlayWoo_MainPage.php:252
+#: includes/w/W_RafflePlayWoo_MainPage.php:371
+#: includes/w/W_RafflePlayWoo_MainPage.php:558
+#: includes/w/W_RafflePlayWoo_MainPage.php:611
+#: includes/w/W_RafflePlayWoo_MainPage.php:683
+#: includes/w/W_RafflePlayWoo_MainPage.php:694
+#: includes/w/W_RafflePlayWoo_MainPage.php:866
+#: includes/w/W_RafflePlayWoo_MainPage.php:882
+#: includes/w/W_RafflePlayWoo_Raffles.php:84
+#: includes/w/W_RafflePlayWoo_Raffles.php:99
+#: includes/w/W_RafflePlayWoo_Raffles.php:124
+#: includes/w/W_RafflePlayWoo_Raffles.php:133
+#: includes/w/W_RafflePlayWoo_Raffles.php:208
+#: includes/w/W_RafflePlayWoo_Raffles.php:251
+#: includes/w/W_RafflePlayWoo_Raffles.php:266
+#: includes/w/W_RafflePlayWoo_Raffles.php:284
+msgid "Yes"
+msgstr "예"
+
+#: raffle-play-woo.php:44
+msgid "Your license is not valid"
+msgstr "라이선스가 유효하지 않습니다"
+
+#: includes/w/W_RafflePlayWoo_MainPage.php:582
+msgid "Your PHP version is less than 7.1, therefore this feature wont work"
+msgstr "PHP 버전이 7.1 미만이므로 이 기능은 작동하지 않습니다"
+
+#: raffle-play-woo.php:25
+msgid "Your server's PHP version: "
+msgstr "서버의 PHP 버전입니다:"

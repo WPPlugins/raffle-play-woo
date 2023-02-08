@@ -1,0 +1,1853 @@
+msgid ""
+msgstr ""
+"Project-Id-Version: Raffle Play Woo\n"
+"Report-Msgid-Bugs-To: \n"
+"POT-Creation-Date: 2023-02-08 09:54+0000\n"
+"PO-Revision-Date: 2023-02-08 10:06+0000\n"
+"Last-Translator: \n"
+"Language-Team: Romanian\n"
+"Language: ro_RO\n"
+"Plural-Forms: nplurals=3; plural=(n==1 ? 0 :(((n%100>19)||(( n%100==0)&&(n!"
+"=0)))? 2 : 1));\n"
+"MIME-Version: 1.0\n"
+"Content-Type: text/plain; charset=UTF-8\n"
+"Content-Transfer-Encoding: 8bit\n"
+"X-Generator: Loco https://localise.biz/\n"
+"X-Loco-Version: 2.6.3; wp-6.1.1\n"
+"X-Domain: raffle-play-woo"
+
+#: includes/w/W_RafflePlayWoo_Reports.php:112
+msgid " Include the rest of the Countries "
+msgstr " Includeți restul țărilor"
+
+#: raffle-play-woo.php:38
+msgid " WooCommerce is not installed/active"
+msgstr " WooCommerce nu este instalat/activ"
+
+#: includes/docs/RafflePlayWoo_Docs_Installation.php:21
+msgid "(Add Number of thickets for this raffle product)"
+msgstr "(Adăugați numărul de tufișuri pentru acest produs de tombolă)"
+
+#: includes/w/W_RafflePlayWoo_MainPage.php:673
+msgid ""
+"(can be found and edited (styled) under plugin folder /includes/templates )"
+msgstr ""
+"(poate fi găsit și editat (stilizat) în folderul plugin /includes/templates )"
+
+#: includes/d/D_RafflePlayWoo_Main.php:702
+msgid "(D)"
+msgstr "(D)"
+
+#: includes/d/D_RafflePlayWoo_Main.php:675
+msgid "(Deleted)"
+msgstr "(Șters)"
+
+#: includes/docs/RafflePlayWoo_Docs_Installation.php:19
+msgid "(Enable the option)"
+msgstr "(Activați opțiunea)"
+
+#: includes/w/W_RafflePlayWoo_Reports.php:252
+msgid "(In order to save the column changes, run this report)"
+msgstr "(Pentru a salva modificările coloanelor, rulați acest raport)"
+
+#: includes/w/W_RafflePlayWoo_Raffles.php:113
+msgid "(limited to 15 characters)"
+msgstr "(limitat la 15 caractere)"
+
+#: includes/w/W_RafflePlayWoo_Reports.php:30
+msgid "(live data)"
+msgstr "(date în direct)"
+
+#: includes/w/W_RafflePlayWoo_Reports.php:74
+msgid "(Monday to Sunday)"
+msgstr "(de luni până duminică)"
+
+#: includes/w/W_RafflePlayWoo_MainPage.php:613
+msgid "(PDFs are only generated for processing, invoice, and completed orders)"
+msgstr ""
+"(PDF-urile sunt generate doar pentru procesare, factură și comenzi "
+"finalizate)"
+
+#: includes/d/D_RafflePlayWoo_Main.php:701
+msgid "(T)"
+msgstr "(T)"
+
+#: includes/d/D_RafflePlayWoo_Main.php:674
+msgid "(Terminated)"
+msgstr "(Încheiat)"
+
+#: includes/w/W_RafflePlayWoo_MainPage.php:510
+msgid "(Your Message) All raffle tickets have been sold"
+msgstr "(Mesajul dvs.) Toate biletele de tombolă au fost vândute"
+
+#: includes/w/W_RafflePlayWoo_MainPage.php:462
+msgid "(Your Message) The raffle has finished"
+msgstr "(Mesajul dumneavoastră) Tombola s-a încheiat"
+
+#: includes/w/W_RafflePlayWoo_MainPage.php:486
+#, php-format
+msgid "(Your Message) The raffle has finished on %s"
+msgstr "(Mesajul dumneavoastră) Tombola s-a încheiat pe %s"
+
+#: includes/w/W_RafflePlayWoo_MainPage.php:498
+#, php-format
+msgid "(Your Message) The raffle will end on %s"
+msgstr "(Mesajul dvs.) Tombola se va încheia pe %s"
+
+#: includes/w/W_RafflePlayWoo_MainPage.php:474
+#, php-format
+msgid "(Your Message) The raffle will start on %s"
+msgstr "(Mesajul dvs.) Tombola va începe pe %s"
+
+#: includes/w/W_RafflePlayWoo_MainPage.php:522
+#: includes/w/W_RafflePlayWoo_MainPage.php:534
+#, php-format
+msgid "(Your Message) There are only %d tickets left"
+msgstr "(Mesajul dumneavoastră) Au mai rămas doar %d bilete"
+
+#: includes/docs/RafflePlayWoo_Docs_DefaultRaffle.php:109
+msgid "*** Leave empty not to display ***"
+msgstr "*** Lăsați gol pentru a nu fi afișat ***"
+
+#: includes/docs/RafflePlayWoo_Docs_DefaultRaffle.php:110
+msgid "*** To display copy the short code and paste it into the post/page ***"
+msgstr "*** Pentru a afișa copiați codul scurt și lipiți-l în post/pagină ***"
+
+#: includes/docs/RafflePlayWoo_Docs_DefaultRaffle.php:92
+msgid "***Or it can be left empty***"
+msgstr "***Sau poate fi lăsată goală***"
+
+#: includes/w/W_RafflePlayWoo_Reports.php:239
+msgid "Add"
+msgstr "Adăugați"
+
+#: includes/docs/RafflePlayWoo_Docs_DefaultRaffle.php:141
+#, php-format
+msgid "Add to Cart (exceeding tickets %d)"
+msgstr "Adăugați în coș (depășind numărul de bilete %d)"
+
+#: includes/w/W_RafflePlayWoo_MainPage.php:517
+#, php-format
+msgid "Add To Cart (limit on - exceeding tickets - %d)"
+msgstr "Adăugați în coș (limită la - depășirea numărului de bilete - %d)"
+
+#: includes/w/W_RafflePlayWoo_MainPage.php:505
+msgid "Add To Cart (limit on - no tickets left)"
+msgstr "Adaugă în coș (limită - nu mai sunt bilete)"
+
+#: includes/docs/RafflePlayWoo_Docs_DefaultRaffle.php:135
+msgid "Add to Cart (no tickets left)"
+msgstr "Adaugă în coș (nu mai sunt bilete)"
+
+#: includes/RafflePlayWoo_Plugin.php:230
+msgid "Address"
+msgstr "Adresa"
+
+#: includes/d/D_RafflePlayWoo_Reports.php:815
+#: includes/w/W_RafflePlayWoo_Reports.php:265
+msgid "Address One"
+msgstr "Prima adresă"
+
+#: includes/d/D_RafflePlayWoo_Reports.php:816
+#: includes/w/W_RafflePlayWoo_Reports.php:266
+msgid "Address Two"
+msgstr "Adresa doi"
+
+#: includes/w/W_RafflePlayWoo_MainPage.php:421
+msgid "After Billing Address"
+msgstr "După adresa de facturare"
+
+#: includes/w/W_RafflePlayWoo_Reports.php:95
+msgid "All"
+msgstr "Toate"
+
+#: includes/docs/RafflePlayWoo_Docs_RafflesSetup.php:17
+msgid "All new raffles cannot be deleted, but can be edited."
+msgstr "Toate tombolele noi nu pot fi șterse, dar pot fi modificate."
+
+#: includes/docs/RafflePlayWoo_Docs_Reports.php:9
+msgid "All the report are self explanatory"
+msgstr "Toate rapoartele sunt autoexplicative"
+
+#: includes/docs/RafflePlayWoo_Docs_Reports.php:14
+msgid "Allows to export any order field"
+msgstr "Permite exportarea oricărui câmp al comenzii"
+
+#: includes/docs/RafflePlayWoo_Docs_DefaultRaffle.php:71
+msgid "Any fields left empty will not be displayed"
+msgstr "Toate câmpurile lăsate goale nu vor fi afișate"
+
+#: includes/d/D_RafflePlayWoo_Reports.php:420
+msgid "April"
+msgstr "Aprilie"
+
+#: includes/RafflePlayWoo_Plugin.php:234
+msgid "Are you sure you want to delete it?"
+msgstr "Ești sigur că vrei să o ștergi?"
+
+#: includes/RafflePlayWoo_Plugin.php:237
+msgid "Are you sure you want to PERMANENTLY delete this raffle's tickets?"
+msgstr ""
+"Sunteți sigur că doriți să ștergeți PERMANENT biletele acestei tombole?"
+
+#: includes/w/W_RafflePlayWoo_MainPage.php:317
+msgid "At Checkout, do not assign raffle tickets to following orders"
+msgstr "La Checkout, nu atribuiți bilete de tombolă următoarelor comenzi"
+
+#: includes/w/W_RafflePlayWoo_AuditPage.php:11
+msgid "Audit Info"
+msgstr "Informații de audit"
+
+#: includes/d/D_RafflePlayWoo_Reports.php:424
+msgid "August"
+msgstr "August"
+
+#: includes/w/W_RafflePlayWoo_Reports.php:220
+msgid "Available Columns"
+msgstr "Coloane disponibile"
+
+#: includes/w/W_RafflePlayWoo_ViewPage.php:27
+msgid "Backup"
+msgstr "Backup"
+
+#: includes/w/W_RafflePlayWoo_ViewPage.php:194
+msgid "Backup Actions"
+msgstr "Acțiuni de backup"
+
+#: includes/w/W_RafflePlayWoo_ViewPage.php:218
+msgid "Backup All Live Data"
+msgstr "Copie de rezervă a tuturor datelor live"
+
+#: includes/w/W_RafflePlayWoo_ViewPage.php:222
+msgid "Backup Data from Table View"
+msgstr "Copie de rezervă a datelor din Vizualizare tabel"
+
+#: includes/w/W_RafflePlayWoo_ViewPage.php:204
+msgid "Backup Name (max 10 characters)*"
+msgstr "Nume copie de rezervă (max. 10 caractere)*"
+
+#: includes/docs/RafflePlayWoo_Docs_DefaultRaffle.php:179
+msgid ""
+"Before going live with the raffle as a good practice is good to do a few "
+"tests, this will give you an idea how the system works"
+msgstr ""
+"Înainte de a intra în direct cu tombola ca o bună practică este bine să "
+"faceți câteva teste, acest lucru vă va da o idee despre cum funcționează "
+"sistemul"
+
+#: includes/w/W_RafflePlayWoo_MainPage.php:411
+msgid "Before Order Info"
+msgstr "Înainte de a comanda Informații"
+
+#: includes/w/W_RafflePlayWoo_MainPage.php:416
+msgid "Between Order Info and Billing Address"
+msgstr "Între informații despre comandă și adresa de facturare"
+
+#: includes/w/W_RafflePlayWoo_MainPage.php:895
+#: includes/w/W_RafflePlayWoo_Raffles.php:299
+msgid "Blue"
+msgstr "Albastru"
+
+#: includes/docs/RafflePlayWoo_Docs_DefaultRaffle.php:84
+#: includes/w/W_RafflePlayWoo_MainPage.php:378
+msgid "Body Tickets"
+msgstr "Bilete Body"
+
+#: includes/w/W_RafflePlayWoo_MainPage.php:801
+msgid "Business Info Header (html)"
+msgstr "Informații de afaceri Header (html)"
+
+#: includes/w/W_RafflePlayWoo_MainPage.php:255
+#: includes/w/W_RafflePlayWoo_Raffles.php:212
+msgid "Buy Out Product "
+msgstr "Cumpărați produsul"
+
+#: includes/RafflePlayWoo_Plugin.php:240
+msgid "Buyout"
+msgstr "Răscumpărare"
+
+#: includes/RafflePlayWoo_Plugin.php:241
+msgid "Buyout Product"
+msgstr "Produs de răscumpărare"
+
+#: includes/d/D_RafflePlayWoo_Reports.php:146
+msgid "By Raffle Ticket"
+msgstr "Prin bilet de tombolă"
+
+#: includes/docs/RafflePlayWoo_Docs_Reports.php:13
+msgid "By Raffle Tickets"
+msgstr "Prin bilete de tombolă"
+
+#: includes/w/W_RafflePlayWoo_Raffles.php:332
+#: includes/w/W_RafflePlayWoo_Reports.php:238
+#: includes/w/W_RafflePlayWoo_ViewPage.php:155
+#: includes/w/W_RafflePlayWoo_ViewPage.php:230
+#: includes/w/W_RafflePlayWoo_Winners.php:104
+msgid "Cancel"
+msgstr "Anulează"
+
+#: includes/w/W_RafflePlayWoo_MainPage.php:312
+msgid "Cancelled"
+msgstr "Anulat"
+
+#: includes/w/W_RafflePlayWoo_MainPage.php:311
+msgid "Cancelled by an admin or the customer – no further action required"
+msgstr ""
+"Anulat de către un administrator sau de către client - nu este necesară "
+"nicio acțiune suplimentară"
+
+#: includes/RafflePlayWoo_Plugin.php:204
+#: includes/d/D_RafflePlayWoo_Reports.php:817
+#: includes/w/W_RafflePlayWoo_Reports.php:267
+msgid "City"
+msgstr "Orașul"
+
+#: includes/w/W_RafflePlayWoo_ViewPage.php:156
+msgid "Clear"
+msgstr "Clar"
+
+#: includes/w/W_RafflePlayWoo_Reports.php:57
+msgid "Clear Dates"
+msgstr "Date clare"
+
+#: includes/w/W_RafflePlayWoo_ViewPage.php:31
+msgid "Clear Filter"
+msgstr "Curățați filtrul"
+
+#: includes/w/W_RafflePlayWoo_ViewPage.php:181
+msgid "Close"
+msgstr "Închideți"
+
+#: includes/w/W_RafflePlayWoo_Reports.php:225
+msgid "Col Text"
+msgstr "Col Text"
+
+#: includes/RafflePlayWoo_Plugin.php:201
+#: includes/d/D_RafflePlayWoo_Reports.php:469
+#: includes/d/D_RafflePlayWoo_Reports.php:570
+#: includes/d/D_RafflePlayWoo_Reports.php:819
+#: includes/w/W_RafflePlayWoo_Reports.php:269
+msgid "Country"
+msgstr "Țara"
+
+#: includes/RafflePlayWoo_Plugin.php:202
+#: includes/d/D_RafflePlayWoo_Reports.php:470
+#: includes/d/D_RafflePlayWoo_Reports.php:571
+#: includes/d/D_RafflePlayWoo_Reports.php:820
+#: includes/w/W_RafflePlayWoo_Reports.php:270
+msgid "County"
+msgstr "Județul"
+
+#: includes/w/W_RafflePlayWoo_MainPage.php:601
+msgid "Create a pdf attachment with the raffle info. Attached to the email"
+msgstr ""
+"Creați un atașament în format pdf cu informațiile despre tombolă. Atașat la "
+"e-mail"
+
+#: includes/w/W_RafflePlayWoo_MainPage.php:902
+#: includes/w/W_RafflePlayWoo_Raffles.php:306
+msgid "Custom"
+msgstr "Personalizat"
+
+#: includes/w/W_RafflePlayWoo_Reports.php:158
+msgid "Custom Currency Symbol"
+msgstr "Simbol valutar personalizat"
+
+#: includes/docs/RafflePlayWoo_Docs_Reports.php:15
+msgid ""
+"Custom data captured at checkout. Click on the plus button, add the field "
+"META name in the db, and the column name"
+msgstr ""
+"Date personalizate capturate la finalizarea comenzii. Faceți clic pe butonul "
+"plus, adăugați numele câmpului META în baza de date și numele coloanei"
+
+#: includes/RafflePlayWoo_Plugin.php:196
+msgid "Customer Id"
+msgstr "ID client"
+
+#: includes/d/D_RafflePlayWoo_Reports.php:127
+#: includes/w/W_RafflePlayWoo_Reports.php:66
+msgid "Daily Sales"
+msgstr "Vânzări zilnice"
+
+#. Author of the plugin
+msgid "dan009"
+msgstr "dan009"
+
+#: includes/docs/RafflePlayWoo_Docs_DefaultRaffle.php:40
+msgid "Date and time when the raffle tickets are available for purchase"
+msgstr ""
+"Data și ora la care biletele de tombolă sunt disponibile pentru cumpărare"
+
+#: includes/docs/RafflePlayWoo_Docs_DefaultRaffle.php:45
+msgid "Date and time when the raffle will end"
+msgstr "Data și ora la care se va încheia tombola"
+
+#: includes/w/W_RafflePlayWoo_Reports.php:229
+msgid ""
+"DB  Name  is going to be extracted from the order metadata. ( E.g Data "
+"captured at checkout)"
+msgstr ""
+"DB Name va fi extras din metadatele comenzii. (de exemplu, datele capturate "
+"la finalizarea comenzii)"
+
+#: includes/w/W_RafflePlayWoo_Reports.php:226
+msgid "DB Meta Name"
+msgstr "DB Meta Name"
+
+#: includes/d/D_RafflePlayWoo_Reports.php:428
+msgid "December"
+msgstr "Decembrie"
+
+#: includes/w/W_RafflePlayWoo_MainPage.php:39
+msgid "Default Raffle"
+msgstr "Tombola implicită"
+
+#: includes/w/W_RafflePlayWoo_MainPage.php:287
+msgid "Default Raffle has no products"
+msgstr "Default Raffle nu are produse"
+
+#: includes/w/W_RafflePlayWoo_ViewPage.php:33
+msgid "Delete Raffle Tickets"
+msgstr "Ștergeți bilete de tombolă"
+
+#: includes/w/W_RafflePlayWoo_Info.php:51
+msgid "Doc - Default Raffle Setup"
+msgstr "Doc - Configurarea implicită a tombola"
+
+#: includes/w/W_RafflePlayWoo_Info.php:67
+msgid "Doc - Email PDF Attachment"
+msgstr "Doc - Atașament PDF prin e-mail"
+
+#: includes/w/W_RafflePlayWoo_Info.php:47
+msgid "Doc - Installation"
+msgstr "Doc - Instalare"
+
+#: includes/w/W_RafflePlayWoo_Info.php:55
+msgid "Doc - Raffles Setup"
+msgstr "Doc - Configurarea tombolelor"
+
+#: includes/w/W_RafflePlayWoo_Info.php:63
+msgid "Doc - Reports Page"
+msgstr "Doc - Rapoarte Pagina de rapoarte"
+
+#: includes/w/W_RafflePlayWoo_Info.php:59
+msgid "Doc - Winners Page"
+msgstr "Doc - Pagina câștigătorilor"
+
+#: includes/w/W_RafflePlayWoo_Info.php:115
+msgid "Domain License"
+msgstr "Licență de domeniu"
+
+#: includes/w/W_RafflePlayWoo_Reports.php:209
+msgid "Drag & drop to remove from Report Columns"
+msgstr "Trageți și fixați pentru a elimina din coloanele raportului"
+
+#: includes/docs/RafflePlayWoo_Docs_Winners.php:5
+msgid "Due to lack of transparency, we do not provide random winner generator"
+msgstr ""
+"Datorită lipsei de transparență, nu oferim un generator aleatoriu de "
+"câștigători"
+
+#: includes/RafflePlayWoo_Plugin.php:217
+msgid "Edit Raffle"
+msgstr "Editați Raffle"
+
+#: includes/w/W_RafflePlayWoo_MainPage.php:398
+msgid "Eg: Raffle draw is on 25th of June 2021"
+msgstr "De exemplu: Extragerea pentru tombolă are loc pe 25 iunie 2021"
+
+#: includes/w/W_RafflePlayWoo_Raffles.php:238
+msgid "Eg: Raffle takes place on 10th of January 2021"
+msgstr "Ex: Tombola are loc pe 10 ianuarie 2021"
+
+#: includes/RafflePlayWoo_Plugin.php:195
+#: includes/d/D_RafflePlayWoo_Reports.php:821
+#: includes/w/W_RafflePlayWoo_Reports.php:271
+msgid "Email"
+msgstr "Email"
+
+#: includes/w/W_RafflePlayWoo_Raffles.php:235
+msgid "Email Extra Line Text"
+msgstr "Email Extra Line Text"
+
+#: includes/docs/RafflePlayWoo_Docs_DefaultRaffle.php:67
+#: includes/w/W_RafflePlayWoo_MainPage.php:49
+msgid "Email Template"
+msgstr "Șablon de e-mail"
+
+#: includes/w/W_RafflePlayWoo_MainPage.php:599
+msgid "Enable PDF Email Attachment"
+msgstr "Activați atașarea de e-mailuri PDF"
+
+#: includes/RafflePlayWoo_Plugin.php:224
+#: includes/w/W_RafflePlayWoo_Raffles.php:174
+msgid "End Date"
+msgstr "Data de încheiere"
+
+#: includes/docs/RafflePlayWoo_Docs_DefaultRaffle.php:126
+#, php-format
+msgid "End date is set as early than today - notify user - %s as end date"
+msgstr ""
+"Data de încheiere este stabilită mai devreme de astăzi - notificați "
+"utilizatorul - %s ca dată de încheiere"
+
+#: includes/w/W_RafflePlayWoo_Info.php:84
+msgid "Enter the license number"
+msgstr "Introduceți numărul de licență"
+
+#: includes/RafflePlayWoo_Plugin.php:185
+msgid "Error Parsing Data"
+msgstr "Eroare de analiză a datelor"
+
+#: raffle-play-woo.php:23
+msgid ""
+"Error: plugin \"Raffle Play\" requires a higher version of PHP to be running."
+msgstr ""
+"Eroare: Plugin-ul \"Raffle Play\" necesită o versiune mai mare de PHP pentru "
+"a fi rulat."
+
+#: includes/w/W_RafflePlayWoo_ViewPage.php:229
+msgid "Execute"
+msgstr "Executați"
+
+#: includes/w/W_RafflePlayWoo_Reports.php:129
+msgid "Export Columns"
+msgstr "Coloane de export"
+
+#: includes/RafflePlayWoo_Plugin.php:231
+#: includes/w/W_RafflePlayWoo_Winners.php:92
+msgid "Extra Info"
+msgstr "Informații suplimentare"
+
+#: includes/w/W_RafflePlayWoo_MainPage.php:393
+msgid ""
+"Extra info about raffle displayed on next table row. Leave empty to skip. Eg:"
+" Raffle draw is on 25th of June 2021. Good Luck!"
+msgstr ""
+"Informații suplimentare despre tombolă afișate pe următorul rând de masă. "
+"Lăsați gol pentru a trece peste. De ex: Tragerea la sorți a tombolei are loc "
+"pe 25 iunie 2021. Mult noroc!"
+
+#: includes/w/W_RafflePlayWoo_MainPage.php:815
+msgid "Extra Info Footer (html)"
+msgstr "Informații suplimentare Footer (html)"
+
+#: includes/docs/RafflePlayWoo_Docs_DefaultRaffle.php:89
+msgid "Extra Info Line"
+msgstr "Linia de informații suplimentare"
+
+#: includes/docs/RafflePlayWoo_Docs_DefaultRaffle.php:90
+msgid ""
+"Extra information about the raffle (like when/where the draw is taking place)"
+msgstr ""
+"Informații suplimentare despre tombolă (cum ar fi când/unde va avea loc "
+"extragerea)"
+
+#: includes/w/W_RafflePlayWoo_MainPage.php:391
+msgid "Extra Line Info"
+msgstr "Informații suplimentare de linie"
+
+#: includes/w/W_RafflePlayWoo_MainPage.php:65
+msgid "Extra Settings"
+msgstr "Setări suplimentare"
+
+#: includes/w/W_RafflePlayWoo_MainPage.php:838
+msgid "Extra Style (CSS)"
+msgstr "Stil suplimentar (CSS)"
+
+#: includes/w/W_RafflePlayWoo_MainPage.php:307
+msgid "Failed"
+msgstr "A eșuat"
+
+#: includes/d/D_RafflePlayWoo_Reports.php:418
+msgid "February"
+msgstr "Februarie"
+
+#: includes/w/W_RafflePlayWoo_ViewPage.php:28
+#: includes/w/W_RafflePlayWoo_ViewPage.php:105
+#: includes/w/W_RafflePlayWoo_ViewPage.php:154
+#: includes/w/W_RafflePlayWoo_ViewPage.php:170
+msgid "Filter"
+msgstr "Filtru"
+
+#: includes/docs/RafflePlayWoo_Docs_Installation.php:49
+msgid "Finish"
+msgstr "Finisaj"
+
+#: includes/RafflePlayWoo_Plugin.php:193
+#: includes/d/D_RafflePlayWoo_Reports.php:813
+#: includes/w/W_RafflePlayWoo_Reports.php:263
+msgid "First Name"
+msgstr "Primul nume"
+
+#: includes/w/W_RafflePlayWoo_MainPage.php:828
+msgid "Footer Height (px)"
+msgstr "Înălțimea piciorului de pagină (px)"
+
+#: includes/docs/RafflePlayWoo_Docs_Installation.php:27
+msgid "For now your product is under the Default raffle "
+msgstr "Deocamdată, produsul tău se află sub tombola Default"
+
+#: includes/docs/RafflePlayWoo_Docs_Installation.php:56
+msgid "For suggestions email me at developer@tuskcode.com"
+msgstr "Pentru sugestii, trimiteți-mi un e-mail la developer@tuskcode.com"
+
+#: includes/w/W_RafflePlayWoo_ViewPage.php:115
+msgid "From"
+msgstr "De la"
+
+#: includes/w/W_RafflePlayWoo_Reports.php:47
+msgid "From Date"
+msgstr "De la Data"
+
+#: includes/w/W_RafflePlayWoo_MainPage.php:45
+msgid "General"
+msgstr "General"
+
+#: includes/docs/RafflePlayWoo_Docs_DefaultRaffle.php:3
+msgid "General Settings"
+msgstr "Setări generale"
+
+#: includes/w/W_RafflePlayWoo_MainPage.php:175
+#: includes/w/W_RafflePlayWoo_Raffles.php:138
+msgid "Generate Random Tickets "
+msgstr "Generarea de bilete aleatorii"
+
+#: includes/w/W_RafflePlayWoo_MainPage.php:166
+#: includes/w/W_RafflePlayWoo_Raffles.php:128
+msgid ""
+"Generate Random Tickets within the range created by start ticket plus number "
+"of tickets. ***IMPORTANT*** Do not change the raffle ticket system from "
+"random to inline after tickets have been purchased***"
+msgstr ""
+"Generarea de bilete aleatorii în intervalul creat de biletul inițial plus "
+"numărul de bilete. ***IMPORTANT*** Nu schimbați sistemul de bilete de "
+"tombolă din aleatoriu în inline după ce biletele au fost cumpărate***"
+
+#: includes/w/W_RafflePlayWoo_Reports.php:185
+msgid "Get Sale By Product"
+msgstr "Obțineți vânzare prin produs"
+
+#: includes/w/W_RafflePlayWoo_Reports.php:136
+msgid "Go"
+msgstr "Du-te"
+
+#: includes/docs/RafflePlayWoo_Docs_Installation.php:14
+msgid ""
+"Go to 'Products' page and create a new product. But don't leave the page yet."
+msgstr ""
+"Accesați pagina \"Produse\" și creați un nou produs. Dar nu părăsiți încă "
+"pagina."
+
+#: includes/docs/RafflePlayWoo_Docs_Installation.php:35
+msgid ""
+"Go to General Setting (Default Raffle)  and edit the 'Email Template' "
+"section."
+msgstr ""
+"Mergeți la General Setting (Default Raffle) și editați secțiunea \"Email "
+"Template\" (Șablon de e-mail)."
+
+#: includes/w/W_RafflePlayWoo_MainPage.php:896
+#: includes/w/W_RafflePlayWoo_Raffles.php:300
+msgid "Gold"
+msgstr "Aur"
+
+#: includes/w/W_RafflePlayWoo_MainPage.php:897
+#: includes/w/W_RafflePlayWoo_Raffles.php:301
+msgid "Gold Lines"
+msgstr "Linii de aur"
+
+#: includes/docs/RafflePlayWoo_Docs_Installation.php:51
+msgid "Good luck, and stay updated for new plugin changes on "
+msgstr ""
+"Mult noroc și rămâneți la curent cu noile modificări ale plugin-ului pe"
+
+#: includes/w/W_RafflePlayWoo_MainPage.php:898
+#: includes/w/W_RafflePlayWoo_Raffles.php:302
+msgid "Gray"
+msgstr "Gri"
+
+#: includes/w/W_RafflePlayWoo_MainPage.php:728
+msgid "Header Logo Image (only .jpeg)"
+msgstr "Imaginea logo-ului de antet (doar .jpeg)"
+
+#: includes/docs/RafflePlayWoo_Docs_DefaultRaffle.php:74
+#: includes/w/W_RafflePlayWoo_MainPage.php:353
+msgid "Header Text"
+msgstr "Textul antetului"
+
+#: includes/w/W_RafflePlayWoo_MainPage.php:857
+msgid "Hide Terminated Raffles in the Product->Raffles List"
+msgstr "Ascundeți tombolele terminate în lista Produs->Tombole"
+
+#. URI of the plugin
+msgid "https://tuskcode.com"
+msgstr "https://tuskcode.com"
+
+#: includes/RafflePlayWoo_Plugin.php:205
+msgid "Id"
+msgstr "Id"
+
+#: includes/w/W_RafflePlayWoo_MainPage.php:144
+msgid ""
+"If changing the ticket no while raffle is running, make sure is above the "
+"last used ticket."
+msgstr ""
+"Dacă schimbați numărul biletului în timpul desfășurării tombolei, asigurați-"
+"vă că este deasupra ultimului bilet folosit."
+
+#: includes/w/W_RafflePlayWoo_Reports.php:160
+msgid "If empty, use woocommerce currency"
+msgstr "Dacă este gol, utilizați moneda woocommerce"
+
+#: includes/docs/RafflePlayWoo_Docs_RafflesSetup.php:5
+msgid ""
+"If you are planning to run multiple raffles, on this page you can create a "
+"new one"
+msgstr ""
+"Dacă intenționați să organizați mai multe tombole, pe această pagină puteți "
+"crea una nouă"
+
+#: includes/docs/RafflePlayWoo_Docs_Installation.php:55
+msgid "If you like this plugin don't forget to rate it"
+msgstr "Dacă vă place acest plugin nu uitați să îl evaluați"
+
+#: includes/w/W_RafflePlayWoo_MainPage.php:298
+msgid "Ignore Orders at Checkout"
+msgstr "Ignorați comenzile la checkout"
+
+#: includes/docs/RafflePlayWoo_Docs_DefaultRaffle.php:97
+msgid "In the email can be positioned in different places"
+msgstr "În e-mail pot fi poziționate în diferite locuri"
+
+#: includes/w/W_RafflePlayWoo_MainPage.php:859
+msgid ""
+"In the product settings. Hide Terminated Raffles from the raffles list. This "
+"is convenient when you have a long list of raffles. Beaware that the product "
+"might be linked to the any of the hidden terminated raffle."
+msgstr ""
+"În setările produsului. Ascundeți Tombola terminată din lista de tombole. "
+"Acest lucru este convenabil atunci când aveți o listă lungă de tombole. "
+"Atenție la faptul că produsul ar putea fi legat de oricare dintre tombolele "
+"terminate ascunse."
+
+#: includes/w/W_RafflePlayWoo_MainPage.php:690
+msgid "Include Billing Info"
+msgstr "Includeți informații de facturare"
+
+#: includes/w/W_RafflePlayWoo_MainPage.php:679
+msgid "Include Product Name & Quantity"
+msgstr "Includeți numele produsului și cantitatea"
+
+#: includes/w/W_RafflePlayWoo_MainPage.php:366
+msgid "Include Raffle Name"
+msgstr "Includeți numele tombola"
+
+#: includes/RafflePlayWoo_Plugin.php:214
+msgid "Info"
+msgstr "Informații"
+
+#: includes/docs/RafflePlayWoo_Docs_DefaultRaffle.php:75
+msgid "Info about the raffle"
+msgstr "Informații despre tombolă"
+
+#: includes/docs/RafflePlayWoo_Docs_DefaultRaffle.php:60
+msgid ""
+"Informational - Might be the case when 2 raffle tickets to have the same "
+"number (should not happen)"
+msgstr ""
+"Informativ - Ar putea fi cazul în care 2 bilete de tombolă să aibă același "
+"număr (nu ar trebui să se întâmple)"
+
+#: includes/docs/RafflePlayWoo_Docs_DefaultRaffle.php:55
+msgid "Informational - Shows the raffle products linked to this raffle"
+msgstr "Informativ - Afișează produsele de tombolă legate de această tombolă"
+
+#: includes/docs/RafflePlayWoo_Docs_DefaultRaffle.php:50
+msgid "Informational - what's the last ticket purchased"
+msgstr "Informativ - care este ultimul bilet cumpărat"
+
+#: includes/w/W_RafflePlayWoo_Raffles.php:247
+msgid "Inherit Email Format from Default Raffle"
+msgstr "Moștenirea formatului de e-mail de la Raffle implicit"
+
+#: includes/w/W_RafflePlayWoo_Raffles.php:262
+msgid "Inherit Messages from Default Raffle"
+msgstr "Moștenirea mesajelor din Raffle implicit"
+
+#: includes/w/W_RafflePlayWoo_Reports.php:230
+msgid "Invalid chars (<,>,&,%,',\")"
+msgstr "Caractere nevalabile (<,>,&,%,',\")"
+
+#: includes/RafflePlayWoo_Plugin.php:222
+msgid "Invalid Limit Number"
+msgstr "Număr limită invalid"
+
+#: includes/RafflePlayWoo_Plugin.php:199
+msgid "Invalid Number"
+msgstr "Număr invalid"
+
+#: includes/RafflePlayWoo_Plugin.php:221
+msgid "Invalid Start Ticket Number"
+msgstr "Număr de tichet de pornire invalid"
+
+#: includes/RafflePlayWoo_Plugin.php:232
+msgid "Invalid Ticket Number"
+msgstr "Număr de bilet invalid"
+
+#: includes/docs/RafflePlayWoo_Docs_DefaultRaffle.php:14
+msgid ""
+"It can be of type test, used for testing purposes, with special raffle "
+"numbers, and live.\n"
+"             When finishing testing dont forget to switch to live."
+msgstr ""
+"Acesta poate fi de tip test, utilizat în scopuri de testare, cu numere "
+"speciale de tombolă și în direct.\n"
+"             Când terminați testarea, nu uitați să treceți la live."
+
+#: includes/docs/RafflePlayWoo_Docs_RafflesSetup.php:13
+msgid ""
+"It doesnt inherit the extra message from the email template as it can be "
+"custom set for the new raffle"
+msgstr ""
+"Nu moștenește mesajul suplimentar din șablonul de e-mail, deoarece acesta "
+"poate fi setat personalizat pentru noua tombolă"
+
+#: includes/docs/RafflePlayWoo_Docs_RafflesSetup.php:9
+msgid ""
+"It inherits the other settings from the Default Raffle like (message, email "
+"temaplate)"
+msgstr ""
+"Moștenește celelalte setări de la Tombola implicită, cum ar fi (mesaj, "
+"temaplate de e-mail)"
+
+#: includes/w/W_RafflePlayWoo_MainPage.php:300
+msgid "It wont affect the order, raffle tickets won't be created"
+msgstr "Nu va afecta comanda, biletele de tombolă nu vor fi create"
+
+#: includes/d/D_RafflePlayWoo_Reports.php:417
+msgid "January"
+msgstr "Ianuarie"
+
+#: includes/d/D_RafflePlayWoo_Reports.php:423
+msgid "July"
+msgstr "Iulie"
+
+#: includes/d/D_RafflePlayWoo_Reports.php:422
+msgid "June"
+msgstr "Iunie"
+
+#: includes/docs/RafflePlayWoo_Docs_DefaultRaffle.php:69
+msgid ""
+"Labels and info that will show in the email confirmation, and thank you page"
+msgstr ""
+"Etichete și informații care vor fi afișate în confirmarea prin e-mail și în "
+"pagina de mulțumire"
+
+#: includes/w/W_RafflePlayWoo_MainPage.php:718
+msgid "Landscape"
+msgstr "Peisaj"
+
+#: includes/docs/RafflePlayWoo_Docs_DefaultRaffle.php:49
+msgid "Last Live Ticket"
+msgstr "Ultimul bilet live"
+
+#: includes/w/W_RafflePlayWoo_MainPage.php:223
+msgid "Last Live Used Ticket"
+msgstr "Ultimul bilet live folosit"
+
+#: includes/RafflePlayWoo_Plugin.php:194
+#: includes/d/D_RafflePlayWoo_Reports.php:814
+#: includes/w/W_RafflePlayWoo_Reports.php:264
+msgid "Last Name"
+msgstr "Numele de familie"
+
+#: includes/w/W_RafflePlayWoo_MainPage.php:942
+msgid "Last Test Ticket"
+msgstr "Ultimul bilet de test"
+
+#: includes/RafflePlayWoo_Plugin.php:227
+msgid "Last Ticket"
+msgstr "Ultimul bilet"
+
+#: includes/w/W_RafflePlayWoo_Info.php:136
+msgid "Latest Version Available"
+msgstr "Cea mai recentă versiune disponibilă"
+
+#: includes/w/W_RafflePlayWoo_MainPage.php:189
+msgid "Leave empty if no prefix wanted. (eg: Ticket-10024)"
+msgstr "Se lasă gol dacă nu se dorește un prefix. (de exemplu: Ticket-10024)"
+
+#: includes/w/W_RafflePlayWoo_MainPage.php:732
+#: includes/w/W_RafflePlayWoo_MainPage.php:910
+#: includes/w/W_RafflePlayWoo_Raffles.php:314
+msgid "Library"
+msgstr "Biblioteca"
+
+#: includes/w/W_RafflePlayWoo_Info.php:43
+msgid "License"
+msgstr "Licență"
+
+#: includes/w/W_RafflePlayWoo_Info.php:105
+msgid "License Active"
+msgstr "Licență activă"
+
+#: includes/w/W_RafflePlayWoo_Info.php:155
+msgid "License Date last checked"
+msgstr "Licență Data ultimei verificări"
+
+#: includes/w/W_RafflePlayWoo_Info.php:169
+msgid ""
+"License is valid. Thank you for using our product. We much appreciate it."
+msgstr ""
+"Licența este valabilă. Vă mulțumim pentru utilizarea produsului nostru. "
+"Apreciem foarte mult acest lucru."
+
+#: includes/w/W_RafflePlayWoo_Info.php:95
+msgid "License Version"
+msgstr "Versiunea de licență"
+
+#: includes/RafflePlayWoo_Plugin.php:213
+msgid "Limit No"
+msgstr "Limită Nu"
+
+#: includes/docs/RafflePlayWoo_Docs_DefaultRaffle.php:29
+msgid "Limit number of tickets"
+msgstr "Limitarea numărului de bilete"
+
+#: includes/w/W_RafflePlayWoo_MainPage.php:154
+msgid "Limit Number or Raffle Tickets"
+msgstr "Număr limită sau bilete de tombolă"
+
+#: includes/w/W_RafflePlayWoo_MainPage.php:551
+msgid ""
+"Limit order per raffle tickets. Avoid mixing raffle tickets per order. The "
+"check is made on add to cart event."
+msgstr ""
+"Limitați comanda pentru fiecare bilet de tombolă. Evitați să amestecați "
+"bilete de tombolă pe comandă. Verificarea se face la evenimentul de adăugare "
+"în coș."
+
+#: includes/RafflePlayWoo_Plugin.php:212
+msgid "Limited"
+msgstr "Limitat"
+
+#: includes/w/W_RafflePlayWoo_Raffles.php:121
+msgid "Limited Tickets"
+msgstr "Bilete limitate"
+
+#: includes/RafflePlayWoo_Plugin.php:207
+#: includes/w/W_RafflePlayWoo_MainPage.php:111
+#: includes/w/W_RafflePlayWoo_Raffles.php:80
+#: includes/w/W_RafflePlayWoo_ViewPage.php:23
+msgid "Live"
+msgstr "Live"
+
+#: includes/w/W_RafflePlayWoo_MainPage.php:234
+msgid "Live Raffle Tickets Purchased"
+msgstr "Bilete de tombolă live achiziționate"
+
+#: includes/w/W_RafflePlayWoo_MainPage.php:137
+msgid "Live Ticket Starts At"
+msgstr "Bilet live începe de la"
+
+#: includes/docs/RafflePlayWoo_Docs_DefaultRaffle.php:24
+msgid "Live Tickets Start At"
+msgstr "Biletele live încep de la"
+
+#: includes/d/D_RafflePlayWoo_Reports.php:419
+msgid "March"
+msgstr "Martie"
+
+#: includes/w/W_RafflePlayWoo_Winners.php:95
+msgid "Maximum 200 characters"
+msgstr "Maxim 200 de caractere"
+
+#: includes/d/D_RafflePlayWoo_Reports.php:421
+msgid "May"
+msgstr "Mai"
+
+#: includes/docs/RafflePlayWoo_Docs_DefaultRaffle.php:108
+msgid ""
+"Messages are connected to general settings like terminated, start/end dates "
+"etc"
+msgstr ""
+"Mesajele sunt conectate la setări generale, cum ar fi datele de terminare, "
+"de început și de sfârșit etc"
+
+#: includes/w/W_RafflePlayWoo_MainPage.php:446
+msgid "Messages Shortcode"
+msgstr "Mesaje Shortcode"
+
+#: raffle-play-woo.php:24
+msgid "Minimal version of PHP required: "
+msgstr "Este necesară o versiune minimă de PHP:"
+
+#: includes/d/D_RafflePlayWoo_Reports.php:404
+msgid "Month"
+msgstr "Luna"
+
+#: includes/d/D_RafflePlayWoo_Reports.php:134
+#: includes/w/W_RafflePlayWoo_Reports.php:80
+msgid "Monthly Sales"
+msgstr "Vânzări lunare"
+
+#: includes/docs/RafflePlayWoo_Docs_DefaultRaffle.php:9
+msgid "Most of the settings found on this page are self explanatory."
+msgstr ""
+"Cele mai multe dintre setările de pe această pagină sunt de la sine înțelese."
+
+#: includes/docs/RafflePlayWoo_Docs_DefaultRaffle.php:156
+#: includes/w/W_RafflePlayWoo_MainPage.php:57
+msgid "Multiple Raffles"
+msgstr "Tombolă multiplă"
+
+#: includes/RafflePlayWoo_Plugin.php:216
+msgid "New Raffle"
+msgstr "Noua tombolă"
+
+#: includes/RafflePlayWoo_Plugin.php:210 includes/w/W_RafflePlayWoo_Info.php:10
+#: includes/w/W_RafflePlayWoo_MainPage.php:128
+#: includes/w/W_RafflePlayWoo_MainPage.php:171
+#: includes/w/W_RafflePlayWoo_MainPage.php:180
+#: includes/w/W_RafflePlayWoo_MainPage.php:252
+#: includes/w/W_RafflePlayWoo_MainPage.php:371
+#: includes/w/W_RafflePlayWoo_MainPage.php:559
+#: includes/w/W_RafflePlayWoo_MainPage.php:612
+#: includes/w/W_RafflePlayWoo_MainPage.php:684
+#: includes/w/W_RafflePlayWoo_MainPage.php:695
+#: includes/w/W_RafflePlayWoo_MainPage.php:867
+#: includes/w/W_RafflePlayWoo_MainPage.php:883
+#: includes/w/W_RafflePlayWoo_Raffles.php:85
+#: includes/w/W_RafflePlayWoo_Raffles.php:100
+#: includes/w/W_RafflePlayWoo_Raffles.php:134
+#: includes/w/W_RafflePlayWoo_Raffles.php:142
+#: includes/w/W_RafflePlayWoo_Raffles.php:209
+#: includes/w/W_RafflePlayWoo_Raffles.php:252
+#: includes/w/W_RafflePlayWoo_Raffles.php:267
+#: includes/w/W_RafflePlayWoo_Raffles.php:285
+msgid "No"
+msgstr "Nu"
+
+#: includes/w/W_RafflePlayWoo_MainPage.php:338
+msgid "No issues found!"
+msgstr "Nu s-au găsit probleme!"
+
+#: includes/w/W_RafflePlayWoo_MainPage.php:120
+msgid "No raffle products will be available at checkout while disabled."
+msgstr ""
+"Niciun produs de tombolă nu va fi disponibil la casa de marcat cât timp este "
+"dezactivat."
+
+#: includes/RafflePlayWoo_Plugin.php:219
+msgid "No Raffle Selected"
+msgstr "Nici o tombolă selectată"
+
+#: includes/w/W_RafflePlayWoo_MainPage.php:630
+msgid "No Restrict"
+msgstr "Fără restricții"
+
+#: includes/RafflePlayWoo_Plugin.php:218
+msgid "No Row Selected"
+msgstr "Nici un rând selectat"
+
+#: includes/RafflePlayWoo_Plugin.php:190
+msgid "No Tickets"
+msgstr "Fără bilete"
+
+#: includes/d/D_RafflePlayWoo_Reports.php:416
+msgid "None"
+msgstr "Nici unul"
+
+#: includes/d/D_RafflePlayWoo_Reports.php:427
+msgid "November"
+msgstr "Noiembrie"
+
+#: includes/d/D_RafflePlayWoo_Reports.php:426
+msgid "October"
+msgstr "Octombrie"
+
+#: includes/docs/RafflePlayWoo_Docs_DefaultRaffle.php:166
+msgid "Off as Default"
+msgstr "Dezactivat ca implicit"
+
+#: includes/w/W_RafflePlayWoo_Reports.php:251
+msgid "OK"
+msgstr "OK"
+
+#: includes/w/W_RafflePlayWoo_MainPage.php:669
+msgid "One"
+msgstr "Unu"
+
+#: includes/docs/RafflePlayWoo_Docs_DefaultRaffle.php:161
+msgid "One Raffle Tickets at checkout"
+msgstr "Un bilet de tombolă la checkout"
+
+#: includes/w/W_RafflePlayWoo_MainPage.php:549
+msgid "One Raffle tickets at checkout."
+msgstr "Un bilet de tombolă la checkout."
+
+#: includes/w/W_RafflePlayWoo_MainPage.php:899
+#: includes/w/W_RafflePlayWoo_Raffles.php:303
+msgid "Orange"
+msgstr "Portocaliu"
+
+#: includes/w/W_RafflePlayWoo_Reports.php:184
+msgid "Order"
+msgstr "Comandă"
+
+#: includes/w/W_RafflePlayWoo_Reports.php:210
+msgid "Order can be changed by dragging to desired position number"
+msgstr "Ordinea poate fi schimbată prin glisarea la numărul de poziție dorit"
+
+#: includes/d/D_RafflePlayWoo_Reports.php:211
+#: includes/d/D_RafflePlayWoo_Reports.php:825
+#: includes/w/W_RafflePlayWoo_Reports.php:274
+msgid "Order Date"
+msgstr "Data comenzii"
+
+#: includes/RafflePlayWoo_Plugin.php:197
+msgid "Order Date/Time"
+msgstr "Data/ora comenzii"
+
+#: includes/w/W_RafflePlayWoo_Reports.php:181
+msgid "Order has mixed raffle products"
+msgstr "Comanda are produse de tombolă mixte"
+
+#: includes/RafflePlayWoo_Plugin.php:186
+msgid "Order Id"
+msgstr "ID-ul comenzii"
+
+#: includes/w/W_RafflePlayWoo_MainPage.php:654
+msgid ""
+"Order Id + Customer First Name + Customer Last Name (eg: 5_John_Silva.pdf)"
+msgstr ""
+"ID-ul comenzii + Prenumele clientului + Numele și prenumele clientului (de "
+"exemplu: 5_John_Silva.pdf)"
+
+#: includes/w/W_RafflePlayWoo_MainPage.php:646
+msgid ""
+"Order Id + GUID (eg: 5_ADFE2345ADEFEF-42ADFG-34TERE.pdf) ***RECOMMENDED***"
+msgstr ""
+"ID-ul comenzii + GUID (de exemplu: 5_ADFE2345ADEFEF-42ADFG-34TERE.pdf) "
+"***RECOMANDAT***"
+
+#: includes/w/W_RafflePlayWoo_ViewPage.php:40
+msgid "Order in Modal"
+msgstr "Comandă în modal"
+
+#: includes/d/D_RafflePlayWoo_Reports.php:812
+#: includes/w/W_RafflePlayWoo_Reports.php:261
+msgid "Order No"
+msgstr "Nr. de ordine"
+
+#: includes/RafflePlayWoo_Plugin.php:192
+msgid "Order Sale"
+msgstr "Comandă de vânzare"
+
+#: includes/RafflePlayWoo_Plugin.php:242
+#: includes/d/D_RafflePlayWoo_Reports.php:824
+#: includes/w/W_RafflePlayWoo_Reports.php:273
+msgid "Order Status"
+msgstr "Starea comenzii"
+
+#: includes/w/W_RafflePlayWoo_Reports.php:164
+#: includes/w/W_RafflePlayWoo_ViewPage.php:58
+msgid "Order Status "
+msgstr "Starea comenzii"
+
+#: includes/d/D_RafflePlayWoo_Reports.php:823
+#: includes/w/W_RafflePlayWoo_Reports.php:262
+msgid "Order Total"
+msgstr "Comanda Total"
+
+#: includes/w/W_RafflePlayWoo_MainPage.php:702
+msgid "Page Orientation"
+msgstr "Orientarea paginii"
+
+#: includes/w/W_RafflePlayWoo_MainPage.php:306
+msgid "Payment failed or was declined (unpaid)"
+msgstr "Plata a eșuat sau a fost refuzată (neplătită)"
+
+#: includes/docs/RafflePlayWoo_Docs_Pdf_Attachment.php:3
+#: includes/w/W_RafflePlayWoo_MainPage.php:61
+msgid "PDF Email Attachment"
+msgstr "PDF Atașament e-mail"
+
+#: includes/w/W_RafflePlayWoo_MainPage.php:638
+msgid "PDF Filename"
+msgstr "Numele fișierului PDF"
+
+#: includes/w/W_RafflePlayWoo_MainPage.php:663
+msgid "PDF Template"
+msgstr "Șablon PDF"
+
+#: includes/RafflePlayWoo_Plugin.php:203
+#: includes/d/D_RafflePlayWoo_Reports.php:822
+#: includes/w/W_RafflePlayWoo_Reports.php:272
+msgid "Phone"
+msgstr "Telefon"
+
+#: includes/w/W_RafflePlayWoo_MainPage.php:710
+msgid "Portrait"
+msgstr "Portret"
+
+#: includes/d/D_RafflePlayWoo_Reports.php:818
+#: includes/w/W_RafflePlayWoo_Reports.php:268
+msgid "Post Code"
+msgstr "Cod poștal"
+
+#: includes/RafflePlayWoo_Plugin.php:225
+msgid "Prefix"
+msgstr "Prefix"
+
+#: includes/RafflePlayWoo_Plugin.php:233
+#: includes/w/W_RafflePlayWoo_Winners.php:57
+msgid "Prize"
+msgstr "Premiul"
+
+#: includes/w/W_RafflePlayWoo_Winners.php:60
+msgid "Prize Name"
+msgstr "Numele premiului"
+
+#: includes/w/W_RafflePlayWoo_Reports.php:184
+msgid "Product"
+msgstr "Produs"
+
+#: includes/d/D_RafflePlayWoo_Reports.php:715
+msgid "Product Name"
+msgstr "Denumirea produsului"
+
+#: includes/RafflePlayWoo_Plugin.php:211
+msgid "Products"
+msgstr "Produse"
+
+#: includes/w/W_RafflePlayWoo_MainPage.php:900
+#: includes/w/W_RafflePlayWoo_Raffles.php:304
+msgid "Purple"
+msgstr "Violet"
+
+#: includes/RafflePlayWoo_Plugin.php:236
+#: includes/w/W_RafflePlayWoo_MainPage.php:629
+#: includes/w/W_RafflePlayWoo_Reports.php:38
+#: includes/w/W_RafflePlayWoo_ViewPage.php:46
+#: includes/w/W_RafflePlayWoo_Winners.php:68
+msgid "Raffle"
+msgstr "Tombolă"
+
+#: includes/w/W_RafflePlayWoo_Raffles.php:47
+msgid "Raffle Action"
+msgstr "Acțiune de tombolă"
+
+#: includes/docs/RafflePlayWoo_Docs_DefaultRaffle.php:59
+#: includes/w/W_RafflePlayWoo_MainPage.php:326
+msgid "Raffle Duplicate Tickets"
+msgstr "Bilete duplicat pentru tombolă"
+
+#: includes/w/W_RafflePlayWoo_MainPage.php:212
+msgid "Raffle End Date Time"
+msgstr "Data de încheiere a tombola Ora"
+
+#: includes/docs/RafflePlayWoo_Docs_DefaultRaffle.php:131
+#, php-format
+msgid "Raffle has an ending date - notify user - %s as end date"
+msgstr ""
+"Tombola are o dată de încheiere - notificați utilizatorul - %s ca dată de "
+"încheiere"
+
+#: includes/docs/RafflePlayWoo_Docs_DefaultRaffle.php:125
+msgid "Raffle has ended"
+msgstr "Tombola s-a încheiat"
+
+#: includes/w/W_RafflePlayWoo_MainPage.php:481
+#, php-format
+msgid "Raffle has ended (end date - %s)"
+msgstr "Tombola s-a încheiat (data de încheiere - %s)"
+
+#: includes/w/W_RafflePlayWoo_MainPage.php:469
+#, php-format
+msgid "Raffle hasn't started (start date - %s)"
+msgstr "Tombola nu a început (data de începere - %s)"
+
+#: includes/docs/RafflePlayWoo_Docs_DefaultRaffle.php:120
+msgid "Raffle hasn't started yet"
+msgstr "Tombola nu a început încă"
+
+#: includes/w/W_RafflePlayWoo_MainPage.php:875
+#: includes/w/W_RafflePlayWoo_Raffles.php:277
+msgid ""
+"Raffle image will be placed in the background of the ticket number. Custom "
+"images can be used, or customized in the template"
+msgstr ""
+"Imaginea de tombolă va fi plasată pe fundalul numărului de bilet. Se pot "
+"folosi imagini personalizate sau pot fi personalizate în șablon"
+
+#: includes/w/W_RafflePlayWoo_MainPage.php:26
+#: includes/w/W_RafflePlayWoo_MainPage.php:457
+msgid "Raffle is Terminated"
+msgstr "Tombola este încheiată"
+
+#: includes/docs/RafflePlayWoo_Docs_DefaultRaffle.php:115
+msgid "Raffle is Termindated"
+msgstr "Tombola este terminată"
+
+#: includes/RafflePlayWoo_Plugin.php:206
+#: includes/docs/RafflePlayWoo_Docs_DefaultRaffle.php:79
+#: includes/w/W_RafflePlayWoo_MainPage.php:96
+#: includes/w/W_RafflePlayWoo_Raffles.php:58
+msgid "Raffle Name"
+msgstr "Nume tombolă"
+
+#: includes/RafflePlayWoo_Plugin.php:220
+msgid "Raffle Name Required"
+msgstr "Nume de tombolă Necesar"
+
+#: includes/docs/RafflePlayWoo_Docs_Installation.php:21
+msgid "Raffle Number or Tickets"
+msgstr "Număr de bilete de tombolă sau bilete"
+
+#: includes/docs/RafflePlayWoo_Docs_Installation.php:19
+msgid "Raffle Play Product"
+msgstr "Produsul Raffle Play"
+
+#. Name of the plugin
+#: raffle-play-woo.php:31 raffle-play-woo.php:37 raffle-play-woo.php:43
+msgid "Raffle Play Woo"
+msgstr "Tombolă Joacă Woo"
+
+#. Description of the plugin
+msgid "Raffle Play Woo - Premium"
+msgstr "Raffle Play Woo - Premium"
+
+#: includes/docs/RafflePlayWoo_Docs_DefaultRaffle.php:54
+#: includes/w/W_RafflePlayWoo_MainPage.php:281
+msgid "Raffle Products"
+msgstr "Produse pentru tombolă"
+
+#: includes/docs/RafflePlayWoo_Docs_DefaultRaffle.php:39
+#: includes/docs/RafflePlayWoo_Docs_DefaultRaffle.php:44
+#: includes/w/W_RafflePlayWoo_MainPage.php:201
+msgid "Raffle Start Date Time"
+msgstr "Data de începere a tombola Ora"
+
+#: includes/docs/RafflePlayWoo_Docs_DefaultRaffle.php:13
+#: includes/w/W_RafflePlayWoo_MainPage.php:106
+msgid "Raffle Status"
+msgstr "Stare de tombolă"
+
+#: includes/RafflePlayWoo_Plugin.php:198
+msgid "Raffle Ticket"
+msgstr "Bilet de tombolă"
+
+#: includes/d/D_RafflePlayWoo_Reports.php:811
+#: includes/w/W_RafflePlayWoo_Reports.php:260
+msgid "Raffle Ticket No"
+msgstr "Bilet de tombolă nr"
+
+#: includes/w/W_RafflePlayWoo_MainPage.php:890
+#: includes/w/W_RafflePlayWoo_Raffles.php:293
+msgid "Raffle Tickets Images"
+msgstr "Bilete de tombolă Images"
+
+#: includes/w/W_RafflePlayWoo_MainPage.php:359
+msgid "Raffle Tickets Info"
+msgstr "Bilete de tombolă Info"
+
+#: includes/docs/RafflePlayWoo_Docs_DefaultRaffle.php:130
+msgid "Raffle will end"
+msgstr "Tombola se va încheia"
+
+#: includes/w/W_RafflePlayWoo_MainPage.php:493
+#, php-format
+msgid "Raffle will end (end date - %s)"
+msgstr "Tombola se va încheia (data de încheiere - %s)"
+
+#: includes/docs/RafflePlayWoo_Docs_RafflesSetup.php:3
+msgid "Raffles Setup"
+msgstr "Configurarea tombolelor"
+
+#: includes/RafflePlayWoo_Plugin.php:238
+msgid "Records Deleted"
+msgstr "Înregistrări șterse"
+
+#: includes/w/W_RafflePlayWoo_MainPage.php:901
+#: includes/w/W_RafflePlayWoo_Raffles.php:305
+msgid "Red"
+msgstr "Roșu"
+
+#: includes/w/W_RafflePlayWoo_Reports.php:213
+msgid "Report Columns"
+msgstr "Coloane de raport"
+
+#: includes/w/W_RafflePlayWoo_Reports.php:152
+msgid "Report Settings"
+msgstr "Setări raport"
+
+#: includes/docs/RafflePlayWoo_Docs_Reports.php:3
+#: includes/w/W_RafflePlayWoo_Reports.php:29
+msgid "Reports"
+msgstr "Rapoarte"
+
+#: includes/w/W_RafflePlayWoo_MainPage.php:621
+msgid ""
+"Restrict attachement only for Order with raffle products, or let all orders "
+"to have pdf attachment"
+msgstr ""
+"Restricționați atașamentul doar pentru comenzile cu produse de tombolă sau "
+"permiteți tuturor comenzilor să aibă atașament pdf"
+
+#: includes/w/W_RafflePlayWoo_MainPage.php:619
+msgid "Restrict attachment only for Orders with: "
+msgstr "Restricționați atașamentul numai pentru comenzile cu:"
+
+#: includes/docs/RafflePlayWoo_Docs_DefaultRaffle.php:162
+msgid ""
+"Restrict the user of adding mixed raffle tickets at checkout. Some customers "
+"want only one raffle tickets at checkout"
+msgstr ""
+"Restricționarea utilizatorului de a adăuga bilete de tombolă mixte la "
+"finalizarea comenzii. Unii clienți doresc doar un singur bilet de tombolă la "
+"finalizarea comenzii"
+
+#: includes/w/W_RafflePlayWoo_MainPage.php:88
+msgid "Run Fix"
+msgstr "Run Fix"
+
+#: includes/w/W_RafflePlayWoo_Reports.php:179
+msgid "Running Multiple Raffles at the same time"
+msgstr "Desfășurarea mai multor tombole în același timp"
+
+#: includes/d/D_RafflePlayWoo_Reports.php:140
+#: includes/w/W_RafflePlayWoo_Reports.php:92
+msgid "Sales by Country&County"
+msgstr "Vânzări în funcție de țară și județ"
+
+#: includes/d/D_RafflePlayWoo_Reports.php:143
+#: includes/w/W_RafflePlayWoo_Reports.php:122
+msgid "Sales by Product"
+msgstr "Vânzări pe produse"
+
+#: includes/d/D_RafflePlayWoo_Reports.php:137
+#: includes/w/W_RafflePlayWoo_Reports.php:86
+msgid "Sales by Region/County"
+msgstr "Vânzări în funcție de regiune/țară"
+
+#: includes/docs/RafflePlayWoo_Docs_DefaultRaffle.php:147
+msgid "Same as the above one. The check is done on update cart"
+msgstr "La fel ca cel de mai sus. Verificarea se face la actualizarea coșului"
+
+#: includes/w/W_RafflePlayWoo_MainPage.php:37
+#: includes/w/W_RafflePlayWoo_MainPage.php:968
+#: includes/w/W_RafflePlayWoo_Raffles.php:333
+#: includes/w/W_RafflePlayWoo_Winners.php:105
+msgid "Save"
+msgstr "Salvați"
+
+#: includes/RafflePlayWoo_Plugin.php:184
+msgid "Saved"
+msgstr "Salvat"
+
+#: includes/d/D_RafflePlayWoo_Reports.php:425
+msgid "September"
+msgstr "Septembrie"
+
+#: includes/docs/RafflePlayWoo_Docs_DefaultRaffle.php:158
+msgid "Setting when running multiple raffless at the same time"
+msgstr "Setare în cazul funcționării simultane a mai multor rafale"
+
+#: includes/RafflePlayWoo_Plugin.php:229
+msgid "Shortcode"
+msgstr "Codul scurt"
+
+#: includes/RafflePlayWoo_Plugin.php:200
+msgid "Should be greater than zero"
+msgstr "Ar trebui să fie mai mare decât zero"
+
+#: includes/docs/RafflePlayWoo_Docs_DefaultRaffle.php:80
+msgid "Show raffle name"
+msgstr "Afișați numele tombolei"
+
+#: includes/w/W_RafflePlayWoo_MainPage.php:873
+#: includes/w/W_RafflePlayWoo_Raffles.php:275
+msgid ""
+"Show Tickets Number with Raffle image in background (Thank you Page / Email )"
+msgstr ""
+"Afișați numărul de bilete cu imaginea tombola în fundal (Pagina de mulțumire "
+"/ Email)"
+
+#: includes/RafflePlayWoo_Plugin.php:228
+msgid "Sold Tickets"
+msgstr "Bilete vândute"
+
+#: includes/RafflePlayWoo_Plugin.php:223
+#: includes/w/W_RafflePlayWoo_Raffles.php:150
+msgid "Start Date"
+msgstr "Data de începere"
+
+#: includes/docs/RafflePlayWoo_Docs_DefaultRaffle.php:121
+#, php-format
+msgid "Start date is later than today - notify user - %s as start date"
+msgstr ""
+"Data de începere este mai târziu de astăzi - notificați utilizatorul - %s ca "
+"dată de începere"
+
+#: includes/RafflePlayWoo_Plugin.php:215
+#: includes/w/W_RafflePlayWoo_Raffles.php:69
+msgid "Start Ticket"
+msgstr "Bilet de pornire"
+
+#: includes/docs/RafflePlayWoo_Docs_Installation.php:3
+msgid "Step One - Install the Plugin"
+msgstr "Pasul unu - Instalați Plugin-ul"
+
+#: includes/docs/RafflePlayWoo_Docs_Installation.php:33
+msgid "Step Three - Configure Email Raffle Labels"
+msgstr "Pasul trei - Configurați etichetele pentru tombolă prin e-mail"
+
+#: includes/docs/RafflePlayWoo_Docs_Installation.php:12
+msgid "Step Two - Create Raffle Product"
+msgstr "Pasul doi - Creați produsul de tombolă"
+
+#: includes/w/W_RafflePlayWoo_Info.php:125
+msgid "Support & Updates End Date"
+msgstr "Data de încheiere a suportului și a actualizărilor"
+
+#: includes/docs/RafflePlayWoo_Docs_DefaultRaffle.php:19
+msgid "Terminate Raffle"
+msgstr "Încetează tombola"
+
+#: includes/w/W_RafflePlayWoo_MainPage.php:118
+msgid "Terminate Raffle Now"
+msgstr "Încetează tombola acum"
+
+#: includes/w/W_RafflePlayWoo_MainPage.php:244
+#: includes/w/W_RafflePlayWoo_Raffles.php:200
+msgid "Terminate Raffle on Buy Out Product"
+msgstr "Încetați tombola pe produsul Buy Out"
+
+#: includes/RafflePlayWoo_Plugin.php:208
+#: includes/w/W_RafflePlayWoo_Raffles.php:95
+msgid "Terminated"
+msgstr "Terminat"
+
+#: includes/RafflePlayWoo_Plugin.php:226
+#: includes/w/W_RafflePlayWoo_MainPage.php:111
+#: includes/w/W_RafflePlayWoo_ViewPage.php:24
+msgid "Test"
+msgstr "Test"
+
+#: includes/docs/RafflePlayWoo_Docs_DefaultRaffle.php:173
+#: includes/w/W_RafflePlayWoo_MainPage.php:69
+msgid "Test Info"
+msgstr "Informații despre test"
+
+#: includes/w/W_RafflePlayWoo_MainPage.php:952
+msgid "Test Raffle Tickets Purchased"
+msgstr "Bilete de tombolă de testare achiziționate"
+
+#: includes/w/W_RafflePlayWoo_MainPage.php:932
+msgid "Test Ticket Starts At"
+msgstr "Bilet de test începe de la"
+
+#: includes/docs/RafflePlayWoo_Docs_DefaultRaffle.php:25
+msgid "That's the starting point of the raffle tickets."
+msgstr "Acesta este punctul de plecare al biletelor de tombolă."
+
+#: includes/docs/RafflePlayWoo_Docs_DefaultRaffle.php:5
+msgid ""
+"The Default Raffle is the main raffle, and all other raffles created inherit "
+"some of the settings from it"
+msgstr ""
+"Tombola implicită este tombola principală, iar toate celelalte tombole "
+"create moștenesc unele dintre setările acesteia"
+
+#: raffle-play-woo.php:32
+msgid "The plugin is not licensed"
+msgstr "Plugin-ul nu este licențiat"
+
+#: includes/docs/RafflePlayWoo_Docs_Installation.php:5
+msgid ""
+"The Plugin requires no special installation, just as any regular plugin "
+"proceed with instalation, and activation."
+msgstr ""
+"Plugin-ul nu necesită o instalare specială, la fel ca orice alt plugin "
+"obișnuit, cu instalare și activare."
+
+#: includes/docs/RafflePlayWoo_Docs_DefaultRaffle.php:142
+msgid ""
+"The raffle has limited tickets - notify user - eg: 3 tickets left, user "
+"wants to buy 5, exceeds with 2 - show message"
+msgstr ""
+"Tombola are un număr limitat de bilete - anunțați utilizatorul - ex: au mai "
+"rămas 3 bilete, utilizatorul vrea să cumpere 5, depășește cu 2 - afișați "
+"mesajul"
+
+#: includes/docs/RafflePlayWoo_Docs_DefaultRaffle.php:136
+msgid ""
+"The raffle has limited tickets - Upon adding to cart, the system checks if "
+"any tickets left, if not show message "
+msgstr ""
+"Tombola are un număr limitat de bilete - La adăugarea în coș, sistemul "
+"verifică dacă au mai rămas bilete, dacă nu, afișează un mesaj"
+
+#: includes/docs/RafflePlayWoo_Docs_DefaultRaffle.php:116
+msgid "The raffle is set as terminated"
+msgstr "Tombola este stabilită ca fiind terminată"
+
+#: includes/w/W_RafflePlayWoo_Raffles.php:202
+msgid ""
+"The raffle will be set to terminated if the \"Buyout Product\" is out of "
+"stock."
+msgstr ""
+"Tombola va fi oprită în cazul în care \"Produsul de achiziție\" nu mai este "
+"în stoc."
+
+#: includes/w/W_RafflePlayWoo_MainPage.php:246
+msgid ""
+"The raffle will be set to terminated if the \"Buyout Product\" is sold (out "
+"of stock). Terminate Raffle by selling a single not raffle product."
+msgstr ""
+"Tombola va fi setată pentru a se încheia dacă \"Produsul de cumpărare\" este "
+"vândut (epuizat). Încheiați tombola prin vânzarea unui singur produs care nu "
+"face parte din tombolă."
+
+#: includes/docs/RafflePlayWoo_Docs_DefaultRaffle.php:20
+msgid ""
+"The raffle will be terminated. No raffle tickets will be available for sale."
+msgstr "Tombola va fi încheiată. Nu vor fi puse în vânzare bilete de tombolă."
+
+#: includes/docs/RafflePlayWoo_Docs_DefaultRaffle.php:30
+msgid "The raffle will have a limited number of tickets"
+msgstr "Tombola va avea un număr limitat de bilete"
+
+#: includes/w/W_RafflePlayWoo_MainPage.php:84
+msgid "There are issues with the DB Tables"
+msgstr "Există probleme cu tabelele DB"
+
+#: includes/docs/RafflePlayWoo_Docs_Installation.php:37
+msgid ""
+"These labels will show in the 'Thank you page' and the 'Confirmation Email' "
+msgstr ""
+"Aceste etichete vor fi afișate în \"Pagina de mulțumire\" și în \"E-mailul "
+"de confirmare\""
+
+#: includes/docs/RafflePlayWoo_Docs_Installation.php:50
+msgid "This is the minimal setup to have a raffle running"
+msgstr ""
+"Aceasta este configurația minimă pentru a avea o tombolă în desfășurare"
+
+#: includes/docs/RafflePlayWoo_Docs_Winners.php:9
+msgid ""
+"This page is set only to keep track of the winning tickets, and the "
+"customers associated"
+msgstr ""
+"Această pagină este setată doar pentru a ține evidența biletelor "
+"câștigătoare și a clienților asociați"
+
+#: includes/RafflePlayWoo_Plugin.php:187
+#: includes/w/W_RafflePlayWoo_Winners.php:81
+msgid "Ticket"
+msgstr "Bilet"
+
+#: includes/RafflePlayWoo_Plugin.php:188
+msgid "Ticket From"
+msgstr "Bilet de la"
+
+#: includes/docs/RafflePlayWoo_Docs_DefaultRaffle.php:96
+#: includes/w/W_RafflePlayWoo_MainPage.php:405
+msgid "Ticket Info Position"
+msgstr "Bilet Info Poziția"
+
+#: includes/w/W_RafflePlayWoo_Winners.php:84
+msgid "Ticket Number"
+msgstr "Număr de bilet"
+
+#: includes/docs/RafflePlayWoo_Docs_DefaultRaffle.php:34
+#: includes/w/W_RafflePlayWoo_MainPage.php:187
+#: includes/w/W_RafflePlayWoo_Raffles.php:110
+msgid "Ticket Prefix"
+msgstr "Prefixul biletului"
+
+#: includes/RafflePlayWoo_Plugin.php:189
+msgid "Ticket To"
+msgstr "Bilet pentru"
+
+#: includes/w/W_RafflePlayWoo_MainPage.php:194
+msgid "Ticket-"
+msgstr "Bilet-"
+
+#: includes/docs/RafflePlayWoo_Docs_DefaultRaffle.php:85
+msgid "Tickets Info"
+msgstr "Bilete Info"
+
+#: includes/w/W_RafflePlayWoo_MainPage.php:384
+msgid "Tickets Purchased"
+msgstr "Bilete achiziționate"
+
+#: includes/w/W_RafflePlayWoo_Reports.php:52
+#: includes/w/W_RafflePlayWoo_ViewPage.php:135
+msgid "To"
+msgstr "La"
+
+#: includes/RafflePlayWoo_Plugin.php:235
+msgid "To display the raffle name add show_raffle_name in the shortcode"
+msgstr "Pentru a afișa numele tombolei adăugați show_raffle_name în shortcode"
+
+#: includes/w/W_RafflePlayWoo_MainPage.php:451
+msgid "To show raffle name add (show_raffle_name='1') in the shortcode"
+msgstr ""
+"Pentru a afișa numele tombolei adăugați (show_raffle_name='1') în shortcode"
+
+#: includes/d/D_RafflePlayWoo_Reports.php:212
+#: includes/d/D_RafflePlayWoo_Reports.php:305
+#: includes/d/D_RafflePlayWoo_Reports.php:405
+#: includes/d/D_RafflePlayWoo_Reports.php:471
+#: includes/d/D_RafflePlayWoo_Reports.php:572
+#: includes/d/D_RafflePlayWoo_Reports.php:716
+msgid "Total"
+msgstr "Total"
+
+#: includes/RafflePlayWoo_Plugin.php:191
+msgid "Total Tickets"
+msgstr "Total bilete"
+
+#: includes/w/W_RafflePlayWoo_MainPage.php:670
+msgid "Two"
+msgstr "Două"
+
+#: includes/w/W_RafflePlayWoo_MainPage.php:328
+msgid ""
+"Two customers buying raffle products at the same time, might cause the db to "
+"overlap the orders, and create duplicate tickets. Chances are minimal. But "
+"the system will spot any malfunctions "
+msgstr ""
+"Doi clienți care cumpără produse pentru tombolă în același timp ar putea "
+"face ca db să suprapună comenzile și să creeze bilete duble. Șansele sunt "
+"minime. Dar sistemul va detecta orice defecțiune"
+
+#: includes/docs/RafflePlayWoo_Docs_Installation.php:17
+msgid ""
+"Under 'Product' page go to 'General' tab and you should see two extra "
+"options "
+msgstr ""
+"În pagina \"Produs\", accesați fila \"General\" și ar trebui să vedeți două "
+"opțiuni suplimentare"
+
+#: includes/docs/RafflePlayWoo_Docs_DefaultRaffle.php:146
+#, php-format
+msgid "Update Cart (exceeding tickets %d)"
+msgstr "Actualizarea coșului (depășirea numărului de bilete %d)"
+
+#: includes/w/W_RafflePlayWoo_MainPage.php:529
+#, php-format
+msgid "Update Cart (limit on - exceeding tickets - %d)"
+msgstr ""
+"Actualizați coșul de cumpărături (limită la - depășirea numărului de bilete -"
+" %d)"
+
+#: includes/docs/RafflePlayWoo_Docs_DefaultRaffle.php:175
+msgid "Used with 'Test' option in the settings"
+msgstr "Utilizat cu opțiunea \"Test\" din setări"
+
+#: includes/docs/RafflePlayWoo_Docs_DefaultRaffle.php:35
+msgid ""
+"Used with ticket number as Tkt-1001, Tkt-1002, etc. Instead of display a "
+"dull number as 1001, 1002"
+msgstr ""
+"Se utilizează cu numărul de bilet Tkt-1001, Tkt-1002 etc. În loc să se "
+"afișeze un număr plictisitor ca 1001, 1002"
+
+#: includes/docs/RafflePlayWoo_Docs_DefaultRaffle.php:106
+msgid ""
+"User Message are very effective on showing the tickets status to the users"
+msgstr ""
+"Mesajele de utilizator sunt foarte eficiente pentru a arăta utilizatorilor "
+"starea biletelor"
+
+#: includes/docs/RafflePlayWoo_Docs_DefaultRaffle.php:104
+#: includes/w/W_RafflePlayWoo_MainPage.php:53
+msgid "User Messages"
+msgstr "Mesaje de utilizator"
+
+#: includes/w/W_RafflePlayWoo_Info.php:180
+msgid "Validate License"
+msgstr "Validarea licenței"
+
+#: includes/w/W_RafflePlayWoo_Info.php:144
+msgid "View"
+msgstr "Vezi"
+
+#: includes/w/W_RafflePlayWoo_ViewPage.php:13
+msgid "View Tickets"
+msgstr "Vezi bilete"
+
+#: includes/docs/RafflePlayWoo_Docs_Reports.php:5
+msgid "View your sale by raffle"
+msgstr "Vezi vânzarea ta prin tombolă"
+
+#: includes/w/W_RafflePlayWoo_ViewPage.php:61
+msgid "wait to load after changing status"
+msgstr "așteaptă să se încarce după schimbarea stării"
+
+#: includes/RafflePlayWoo_Plugin.php:239
+msgid "Warning. There is another column with same DB Meta Name"
+msgstr "Avertisment. Există o altă coloană cu același nume meta DB"
+
+#: includes/d/D_RafflePlayWoo_Reports.php:304
+msgid "Week"
+msgstr "Săptămâna"
+
+#: includes/d/D_RafflePlayWoo_Reports.php:131
+#: includes/w/W_RafflePlayWoo_Reports.php:72
+msgid "Weekly Sales"
+msgstr "Vânzări săptămânale"
+
+#: includes/w/W_RafflePlayWoo_Winners.php:46
+msgid "Winner"
+msgstr "Câștigător"
+
+#: includes/docs/RafflePlayWoo_Docs_Winners.php:3
+msgid "Winners"
+msgstr "Câștigătorii"
+
+#: includes/w/W_RafflePlayWoo_MainPage.php:577
+msgid "Works only with PHP version 7.1, and above"
+msgstr "Funcționează numai cu PHP versiunea 7.1 și mai sus"
+
+#: includes/RafflePlayWoo_Plugin.php:209 includes/w/W_RafflePlayWoo_Info.php:17
+#: includes/w/W_RafflePlayWoo_MainPage.php:128
+#: includes/w/W_RafflePlayWoo_MainPage.php:160
+#: includes/w/W_RafflePlayWoo_MainPage.php:171
+#: includes/w/W_RafflePlayWoo_MainPage.php:252
+#: includes/w/W_RafflePlayWoo_MainPage.php:371
+#: includes/w/W_RafflePlayWoo_MainPage.php:558
+#: includes/w/W_RafflePlayWoo_MainPage.php:611
+#: includes/w/W_RafflePlayWoo_MainPage.php:683
+#: includes/w/W_RafflePlayWoo_MainPage.php:694
+#: includes/w/W_RafflePlayWoo_MainPage.php:866
+#: includes/w/W_RafflePlayWoo_MainPage.php:882
+#: includes/w/W_RafflePlayWoo_Raffles.php:84
+#: includes/w/W_RafflePlayWoo_Raffles.php:99
+#: includes/w/W_RafflePlayWoo_Raffles.php:124
+#: includes/w/W_RafflePlayWoo_Raffles.php:133
+#: includes/w/W_RafflePlayWoo_Raffles.php:208
+#: includes/w/W_RafflePlayWoo_Raffles.php:251
+#: includes/w/W_RafflePlayWoo_Raffles.php:266
+#: includes/w/W_RafflePlayWoo_Raffles.php:284
+msgid "Yes"
+msgstr "Da"
+
+#: raffle-play-woo.php:44
+msgid "Your license is not valid"
+msgstr "Licența dumneavoastră nu este valabilă"
+
+#: includes/w/W_RafflePlayWoo_MainPage.php:582
+msgid "Your PHP version is less than 7.1, therefore this feature wont work"
+msgstr ""
+"Versiunea PHP este mai mică de 7.1, prin urmare această funcție nu va "
+"funcționa"
+
+#: raffle-play-woo.php:25
+msgid "Your server's PHP version: "
+msgstr "Versiunea PHP a serverului dumneavoastră:"

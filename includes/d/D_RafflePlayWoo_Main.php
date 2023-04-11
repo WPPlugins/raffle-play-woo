@@ -69,6 +69,16 @@ class RafflePlayWoo_MainTbl{
         return $result;                                                                   
     }
 
+    public function getOrdersForUser( $user_id ){
+        $user_id = (int) $user_id;
+
+        $result = $this->db->get_results( $this->db->prepare(   "SELECT order_id FROM {$this->main_tbl}
+                                                                WHERE customer_id = %d
+                                                                GROUP BY order_id;", $user_id ), ARRAY_A);
+
+        return $result;    
+    }
+
     public function getTicketsFromOrder( $order_id ){
         $order_id = intval( $order_id );
 

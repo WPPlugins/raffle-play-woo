@@ -40,6 +40,7 @@ class RafflePlayWoo_OptionsManager {
     const TICKET_IMAGE_URL           = 'ticket_image_url';
 
     const TICKET_IMAGE_RAFFLES       = 'ticket_image_raffles';
+    const ACC_TAB_RAFFLE             = 'acc_tab_raffle';
 
     //-------------- show ticket image -----------------------------
     protected function get_ticketImageRaffles(){
@@ -50,6 +51,16 @@ class RafflePlayWoo_OptionsManager {
         $value = json_encode( $value );
         if( ! $this->updateOption( self::TICKET_IMAGE_RAFFLES, $value ) )
             $this->addOption( self::TICKET_IMAGE_RAFFLES, $value );
+    }
+
+    //-------------- show Acc Tab Raffle -----------------------------
+    protected function get_showAccTabRaffle(){
+        return $this->getOption( self::ACC_TAB_RAFFLE, 'no' );
+    }
+
+    protected function set_showAccTabRaffle( $value ){    
+        if( ! $this->updateOption( self::ACC_TAB_RAFFLE, $value ) )
+            $this->addOption( self::ACC_TAB_RAFFLE, $value );
     }
 
 

@@ -45,6 +45,8 @@ $rpwoo_options->deleteOption('custom_cols_ava');
 
 $rpwoo_options->deleteOption('ticket_image_raffles');
 
+$rpwoo_options->deleteOption('acc_tab_raffle');
+
 $rpwoo_main_tbl     = $wpdb->prefix . 'RafflePlayWoo_main';
 $rpwoo_main_tbl_bk  = $wpdb->prefix . 'RafflePlayWoo_main_bk';
 $rpwoo_audit_tbl    = $wpdb->prefix . 'RafflePlayWoo_audit';

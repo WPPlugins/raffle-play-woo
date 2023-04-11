@@ -55,12 +55,19 @@ include_once( RAFFLE_PLAY_WOO_DIR_PATH . '/includes/RafflePlayWoo_Includes.php')
                                 <?php esc_html_e('User Messages',  'raffle-play-woo' ); ?>
                             </a>
 
-                            <a class="nav-link" id="v-pills-multiple-tab" data-toggle="pill" href="#v-pills-multiple" role="tab" aria-controls="v-pills-multiple" aria-selected="false">
+                            <a class="nav-link" id="v-pills-multiple-tab" data-toggle="pill" href="#v-pills-multiple" 
+                                role="tab" aria-controls="v-pills-multiple" aria-selected="false">
                                 <?php esc_html_e('Multiple Raffles',  'raffle-play-woo' ); ?>
                             </a>
 
-                            <a class="nav-link" id="v-pills-pdf-tab" data-toggle="pill" href="#v-pills-pdf" role="tab" aria-controls="v-pills-pdf" aria-selected="false">
+                            <a class="nav-link" id="v-pills-pdf-tab" data-toggle="pill" href="#v-pills-pdf" 
+                                role="tab" aria-controls="v-pills-pdf" aria-selected="false">
                                 <?php esc_html_e('PDF Email Attachment',  'raffle-play-woo' ); ?>
+                            </a>
+
+                            <a class="nav-link" id="v-pills-acc-tab" data-toggle="pill" href="#v-pills-acc"
+                                 role="tab" aria-controls="v-pills-acc" aria-selected="false">
+                                <?php esc_html_e('Woocommerce Account',  'raffle-play-woo' ); ?>
                             </a>
 
                             <a class="nav-link" id="v-pills-test-tab" data-toggle="pill" href="#v-pills-test" role="tab" aria-controls="v-pills-test" aria-selected="false">
@@ -334,8 +341,13 @@ include_once( RAFFLE_PLAY_WOO_DIR_PATH . '/includes/RafflePlayWoo_Includes.php')
                                         </div>
                                                                          
                                         <div class="col-sm-7" >                               
-                                            <input type="checkbox" id="show_ticket_image" data-toggle='toggle' data-on="<?php esc_html_e('Yes', 'raffle-play-woo');?>" 
-                                            data-off="<?php esc_html_e('No', 'raffle-play-woo');?>" <?php if( $settings['ticket_image_raffles']['0']->show === 'yes' ) echo 'checked'; ?> data-size='small'/>
+                                            <input type="checkbox" id="show_ticket_image" 
+                                            data-toggle='toggle' 
+                                            data-on="<?php esc_html_e('Yes', 'raffle-play-woo');?>" 
+                                            data-off="<?php esc_html_e('No', 'raffle-play-woo');?>" 
+                                            <?php if( $settings['ticket_image_raffles']['0']->show === 'yes' )
+                                             echo 'checked'; ?> 
+                                             data-size='small'/>
 
                                             <?php esc_html_e('This feature is FREE. In the PREMIUM version is located in "Extra Settings Tab"', 'raffle-play-woo' );?> 
                                         </div>
@@ -694,7 +706,7 @@ include_once( RAFFLE_PLAY_WOO_DIR_PATH . '/includes/RafflePlayWoo_Includes.php')
 
                                 <div class='row bmp-set-row' >
                                     <div class="col-sm-5 " > 
-                                        <?php esc_html_e('Enable PDF Email Attachment', 'raffle-play-woo' );?> 
+                                        <b><?php esc_html_e('Enable PDF Email Attachment', 'raffle-play-woo' );?> </b>
                                         <span data-toggle='tooltip' 
                                             title="<?php esc_html_e('Create a pdf attachment with the raffle info. Attached to the email', 'raffle-play-woo' ); ?>" > 
                                             <i class="fa fa-info-circle text-info"></i> 
@@ -959,6 +971,103 @@ include_once( RAFFLE_PLAY_WOO_DIR_PATH . '/includes/RafflePlayWoo_Includes.php')
                                                             
                                 </div>
                                 <!-- end of pdf attachment settings -->
+
+                                 <!--  woocommerce account -->
+                                <div class="tab-pane fade" id="v-pills-acc" role="tabpanel" 
+                                    aria-labelledby="v-pills-acc-tab">   
+
+                                    <div class='row bmp-set-row' >
+                                        <div class="col-sm-5 " > 
+                                            <b><?php esc_html_e('Enable Raffle Tab in Woocommerce Account', 'raffle-play-woo' );?> </b>
+                                            <br />
+                                            <i style='font-size: 0.9rem'>
+                                                <?php esc_html_e('If Enabled go to Settings ->
+                                                     Permalinks and click on Save Changes for the Tab to show up in the Woocommerce Account - Do it once ', 'raffle-play-woo' );?> 
+                                            </i>
+                                            
+                                        </div>
+
+                                        <div class="col-sm-7" >                               
+                                            <input type="checkbox" id="show_acc_tab" data-toggle='toggle' 
+                                            data-on="<?php esc_html_e('Yes', 'raffle-play-woo');?>" 
+                                            data-off="<?php esc_html_e('No', 'raffle-play-woo');?>" 
+                                            <?php 
+                                                if( $settings['show_acc_tab'] === 'yes' )
+                                                    echo 'checked'; 
+                                            ?> 
+                                            data-size='small'/>
+                                        </div>
+                                    </div>
+
+                                    <hr/>
+
+                                    <div class='row bmp-set-row' >
+                                        <div class="col-sm-5 " > 
+                                            <?php esc_html_e('Tab Name', 'raffle-play-woo' );?> 
+                                        </div>
+                                    
+                                        <div class="col-sm-7" >                               
+                                            <input type="text" id="" readonly 
+                                                value="<?php _e('Raffle', 'raffle-play-woo');?>" />
+                                            <?php RafflePlayWoo_Includes::rpwoo_premium_image(); ?>
+                                        </div>
+                                    </div>
+
+                                    <div class='row bmp-set-row' >
+                                        <div class="col-sm-5 " > 
+                                            <?php esc_html_e('Tab Location', 'raffle-play-woo' );?> 
+                                        </div>
+                                    
+                                        <div class="col-sm-7" >                                                                          
+
+                                            <select>
+                                            <?php 
+                                                $tab_raffle_location = array(
+                                                    __('Before Dashboard', 'raffle-play-woo'),
+                                                    __('Before Order', 'raffle-play-woo'),
+                                                    __('Before Downloads', 'raffle-play-woo'),
+                                                    __('Before Addresses', 'raffle-play-woo'),
+                                                    __('Before Payments Methods', 'raffle-play-woo'),
+                                                    __('Before Account Details', 'raffle-play-woo'),
+                                                    __('Before Logout', 'raffle-play-woo'),
+                                                );
+                                                foreach( $tab_raffle_location as $key=>$loc ){
+                                                    if( $key == 6 )
+                                                        echo "<option selected value='$key'> $loc </option>";
+                                                    else
+                                                        echo "<option value='$key'> $loc </option>";
+                                                }
+                                            ?>
+                                            </select>
+                                            <?php RafflePlayWoo_Includes::rpwoo_premium_image(); ?>
+                                        </div>
+                                    </div>
+
+                                    <div class='row bmp-set-row' >
+                                        <div class="col-sm-5 " > 
+                                            <?php esc_html_e('Content Display - Raffle Tickets', 'raffle-play-woo' );?> 
+                                        </div>
+                                    
+                                        <div class="col-sm-7" >                                                                          
+                                            <?php _e('Show Tickets Grouped by:', 'raffle-play-woo'); ?> <br/>
+                                            <select>
+                                            <?php 
+                                                $tab_raffle_location = array(
+                                                    __('Order', 'raffle-play-woo'),
+                                                    __('Raffle', 'raffle-play-woo'),
+ 
+                                                );
+                                                foreach( $tab_raffle_location as $key=>$loc ){
+                                                    echo "<option value='$key'> $loc </option>";
+                                                }
+                                            ?>
+                                            </select>
+                                            <?php RafflePlayWoo_Includes::rpwoo_premium_image(); ?>
+                                        </div>
+                                    </div>
+
+                                </div>
+                                <!-- end of test -->
 
                                 
                                 <!-- test-->

@@ -281,7 +281,16 @@ class RafflePlayWoo_Plugin extends RafflePlayWoo_LifeCycle{
 
         add_action('wp_ajax_drp_save_settings', array( &$this, 'drp_save_settings') );
         add_action('wp_ajax_drp_get_data', array(&$this, 'drp_get_data') );
-        add_action('wp_ajax_drp_fix_db', array(&$this, 'drp_fix_db') );         
+        add_action('wp_ajax_drp_fix_db', array(&$this, 'drp_fix_db') );       
+        
+        if( $this->get_showAccTabRaffle() == 'yes'){
+            add_action( 'init', array( &$this, 'raffle_woo_item_endpoint') );
+            add_filter( 'query_vars', array( &$this, 'raffle_woo_item_query_vars' ) );
+            add_filter( 'woocommerce_account_menu_items', array( &$this, 'raffle_woo_new_item_tab' ) );
+            add_action( 'woocommerce_account_raffle_endpoint', array( &$this, 'raffle_woo_item_content' ) );
+            add_filter ( 'woocommerce_account_menu_items', array( &$this, 'raffle_woo_edit_account_tab' ) );
+            add_filter ( 'woocommerce_account_menu_items', array( &$this, 'raffle_woo_reorder_account_menu' ) );
+        }
                
     }
 

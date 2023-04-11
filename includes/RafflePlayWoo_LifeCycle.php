@@ -24,6 +24,7 @@ class RafflePlayWoo_LifeCycle extends RafflePlayWoo_InstallIndicator{
     const DEFAULT_RAFFLE_ID   = 0;
     const DEFAULT_RAFFLE_SHORT = "[raffle name='msg' id='0']";
     const PRODUCTION_PLUGIN   = true;
+    const RAFFLE_ITEM_ENDPOINT = 'raffle';
 
     public function __construct(){
         $this->db_obj    = new RafflePlayWoo_MainTbl();
@@ -506,6 +507,72 @@ class RafflePlayWoo_LifeCycle extends RafflePlayWoo_InstallIndicator{
         }   
     }
 
+    //==============================================
+
+    public function raffle_woo_item_endpoint(){
+        add_rewrite_endpoint( self::RAFFLE_ITEM_ENDPOINT, EP_ROOT | EP_PAGES );
+    }
+
+    public function raffle_woo_item_query_vars( $vars ){
+        $vars[] = self::RAFFLE_ITEM_ENDPOINT;
+        return $vars;
+    }
+
+    public function raffle_woo_new_item_tab( $items ){
+        $items[ self::RAFFLE_ITEM_ENDPOINT ] = 'Raffle';
+        return $items;
+    }
+
+    public function raffle_woo_item_content(){
+        $user = wp_get_current_user();
+        $user_id = $user->ID;
+        $orders_for_user = $this->db_obj->getOrdersForUser( $user_id );  
+       
+        
+        if( $orders_for_user !== null ){
+            echo "<div class='raffle-woo-acc-tab'>";
+            foreach( $orders_for_user as $obj ){
+
+                $order_id = (int) $obj['order_id'];
+                echo __('Order', 'woocommerce')  . ' #' . $order_id;
+                $this->drp_show_ticket_sq( $order_id, 'thank' );
+            }
+
+            echo "</div>";
+            
+        }
+
+    }
+
+    public function raffle_woo_edit_account_tab( $items ){
+        //unset( $items[ self::RAFFLE_ITEM_ENDPOINT ] );
+        return $items;
+    }
+
+    public function raffle_woo_reorder_account_menu( $items ){
+
+        if( isset( $items[ self::RAFFLE_ITEM_ENDPOINT ] )){
+            $new_array = array();
+            unset( $items[ self::RAFFLE_ITEM_ENDPOINT ]);
+            foreach( $items as $key=>$item ){
+                if( $key == 'customer-logout'){
+                    $new_array[ self::RAFFLE_ITEM_ENDPOINT ] = __('Raffle', 'raffle-play-woo');                    
+                }
+                $new_array[ $key ] = $item;
+            }
+            $items = $new_array;
+        }
+
+        return $items;
+    }
+
+    private function moveElement(&$array, $a, $b) {
+        $out = array_splice($array, $a, 1);
+        array_splice($array, $b, 0, $out);
+    }
+
+
+    //-----------------------------------------------
 
     public function drp_woo_mark_deleted_order( $order_id ){       
 
@@ -759,7 +826,8 @@ class RafflePlayWoo_LifeCycle extends RafflePlayWoo_InstallIndicator{
             'limit_order_per_raffle'    => false,
             'limit_order_per_raffle_txt'=> '',
             'msg_will_enddate'          => '',
-            'ticket_image_raffles'      => $this->get_ticketImageRaffles()
+            'ticket_image_raffles'      => $this->get_ticketImageRaffles(),
+            'show_acc_tab'              => $this->get_showAccTabRaffle(),
 
         ];
 
@@ -911,11 +979,15 @@ class RafflePlayWoo_LifeCycle extends RafflePlayWoo_InstallIndicator{
                 $ticket_image               = isset( $_POST['data'][ self::TICKET_IMAGE ] ) ? sanitize_text_field( $_POST['data'][ self::TICKET_IMAGE ]  ) : 'blue';
                 $ticket_image_url           = '';
 
+                $show_acc_tab       = isset( $_POST['data'][ self::ACC_TAB_RAFFLE ] ) ? sanitize_text_field( $_POST['data'][ self::ACC_TAB_RAFFLE ]  ) : 'no';
+
+                $this->set_showAccTabRaffle( $show_acc_tab );                                
+
                 $ticket_image_raffle = array(
                     'show' => $show_ticket_image,
                     'ticket_image' => $ticket_image,
                     'ticket_image_url' => $ticket_image_url
-                );
+                );  
 
                 $saved_ticket_image_raffles = $this->get_ticketImageRaffles();
              

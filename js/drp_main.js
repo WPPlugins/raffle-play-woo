@@ -41,6 +41,7 @@
 
             data.show_ticket_image      = $('#show_ticket_image').prop('checked') ? 'yes' : 'no';
             data.ticket_image           = $('#select_ticket_image option:selected').val();
+            data.acc_tab_raffle         = $('#show_acc_tab').prop('checked') ? 'yes' : 'no';
         
             if ( isNaN( data.limit_tickets_no ))
                data.limit_tickets_no = 0;

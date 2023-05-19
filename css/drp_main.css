@@ -45,6 +45,47 @@ color: red;
 font-size: 13px;
 }
 
+.bmp-set-row{
+  margin-bottom: 8px !important;
+  box-shadow: inset 2px 2px 2px 0px rgb(255 255 255 / 50%), 7px 7px 20px 0px rgb(0 0 0 / 10%), 4px 4px 5px 0px rgb(0 0 0 / 10%);
+  border-radius: 10px;
+  background: #f3f6fc;
+  padding: 7px;
+}
+
+#modalSaveEdit 
+.bmp-set-row{
+  margin-right: .8rem !important;
+  margin-left: .8rem !important;
+}
+
+.div-container-right{
+  border-left: 1px solid blueviolet;
+  padding-left: 22px !important;
+}
+
+.default-header-text{
+  text-align: center;
+  position: inherit;
+  border-bottom: 1px solid blueviolet;
+  width: fit-content;
+  margin: auto;
+  margin-top: -45px;
+  margin-bottom: 13px;
+}
+
+.nav-pills .nav-link{
+  border-bottom: 1px solid blueviolet;
+  border-bottom-left-radius: 0 !important;
+  border-bottom-right-radius: 0 !important;
+}
+
+#modalSaveEdit 
+.modal-body{
+  height: 550px;
+  overflow-y: scroll;
+}
+
 .modal-headline{
 height: 5px;
 background-color: orange;   

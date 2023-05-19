@@ -6,7 +6,7 @@
      
     ?>     
         <div class='wrap'>
-            <div class="container-fluid">
+            <div class="container-fluid bmp-set-row">
                 <div>                 
                     <div>
                         <nav class="navbar navbar-expand-lg navbar-light bg-light">
@@ -49,7 +49,7 @@
 
                 <div class="modal-body">
 
-                    <div class="row">
+                    <div class="row bmp-set-row">
                         <div class="col-sm-5">
                             <b> <?php esc_html_e('Prize', 'raffle-play-woo' );?> </b>
                         </div>
@@ -61,7 +61,7 @@
 
                     <p></p>
 
-                    <div class="row">
+                    <div class="row bmp-set-row">
                         <div class="col-sm-5">
                             <b> <?php esc_html_e('Ticket', 'raffle-play-woo' );?> </b>
                         </div>
@@ -72,7 +72,7 @@
 
                     <p></p>
 
-                    <div class="row">
+                    <div class="row bmp-set-row">
                         <div class="col-sm-5">
                             <b> <?php esc_html_e('Extra Info', 'raffle-play-woo' );?> </b>
                         </div>

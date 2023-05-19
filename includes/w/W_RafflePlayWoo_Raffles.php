@@ -4,7 +4,7 @@
         RafflePlayWoo_Includes::rpwoo_loading_screen();        
     ?>     
         <div class='wrap'>
-            <div class="container-fluid">
+            <div class="container-fluid bmp-set-row">
                 <div>                  
                     <div>                    
                         <nav class="navbar navbar-expand-lg navbar-light bg-light">
@@ -54,7 +54,7 @@
 
                 <div class="modal-body">
 
-                    <div class="row">
+                    <div class="row bmp-set-row">
                         <div class="col-sm-5">
                             <b> <?php esc_html_e('Raffle Name', 'raffle-play-woo' );?> </b>
                         </div>
@@ -65,7 +65,7 @@
 
                     <p></p>
 
-                    <div class="row">
+                    <div class="row bmp-set-row">
                         <div class="col-sm-5">
                             <b> <?php esc_html_e('Start Ticket', 'raffle-play-woo' );?> </b>
                         </div>
@@ -76,7 +76,7 @@
 
                     <p></p>
 
-                    <div class="row">
+                    <div class="row bmp-set-row">
                         <div class="col-sm-5">
                             <b> <?php esc_html_e('Live', 'raffle-play-woo' );?> </b>
                         </div>
@@ -89,7 +89,7 @@
 
                     <p></p>
 
-                    <div class="row">
+                    <div class="row bmp-set-row">
                         <div class="col-sm-5">
                             <b> <?php esc_html_e('Terminated', 'raffle-play-woo' );?> </b>
                         </div>
@@ -102,7 +102,7 @@
 
                     <p></p>
 
-                    <div class="row">
+                    <div class="row bmp-set-row">
                         <div class="col-sm-5">
                             <b> <?php esc_html_e('Ticket Prefix', 'raffle-play-woo' );?> </b>
                         </div>
@@ -113,7 +113,7 @@
 
                     <p></p>
 
-                    <div class="row">
+                    <div class="row bmp-set-row">
                         <div class="col-sm-5">
                             <b> <?php esc_html_e('Limited Tickets', 'raffle-play-woo' );?> </b>
                         </div>
@@ -127,7 +127,7 @@
                     
                     <p></p>
 
-                    <div class="row">
+                    <div class="row bmp-set-row">
                         <div class="col-sm-5">
                             <b> <?php esc_html_e('Start Date', 'raffle-play-woo' );?> </b>
                         </div>
@@ -151,7 +151,7 @@
 
                     <p></p>
 
-                    <div class="row">
+                    <div class="row bmp-set-row">
                         <div class="col-sm-5">
                             <b> <?php esc_html_e('End Date', 'raffle-play-woo' );?> </b>
                         </div>
@@ -177,7 +177,7 @@
 
                     <p></p>
                 
-                    <div class="row">
+                    <div class="row bmp-set-row">
                         <div class="col-sm-5">
                             <b> <?php  esc_html_e('Email Extra Line Text', 'raffle-play-woo' );?> </b>
                         </div>
@@ -189,7 +189,7 @@
                     <p></p>
                  
 
-                    <div class="row">
+                    <div class="row bmp-set-row">
                         <div class="col-sm-5">
                             <b> <?php esc_html_e('Inherit Email Format from Default Raffle', 'raffle-play-woo' );?> </b>
                         </div>
@@ -202,7 +202,7 @@
 
                     <p></p>
 
-                    <div class="row">
+                    <div class="row bmp-set-row">
                         <div class="col-sm-5">
                             <b> <?php esc_html_e('Inherit Messages from Default Raffle', 'raffle-play-woo' );?> </b>
                         </div>
@@ -213,7 +213,7 @@
                         </div>
                     </div>
 
-                    <div class='row' >
+                    <div class='row bmp-set-row' >
                         <div class="col-sm-5 " > 
                             <b>  <?php esc_html_e('Show Tickets Number with Raffle image in background (Thank you Page / Email )', 'raffle-play-woo' );?>  </b>
                             <span data-toggle='tooltip' 
@@ -230,7 +230,7 @@
 
                     </div>
 
-                    <div class='row' >
+                    <div class='row bmp-set-row' >
                         <div class="col-sm-5 " style='display: inline-block'> 
                             <b>
                                 <?php esc_html_e('Raffle Tickets Images', 'raffle-play-woo' );?> 

@@ -35,7 +35,7 @@ class RafflePlayWoo_Front{
                             <div class="panel-body">
                                 <div class='bmp-set-row' >
 
-                                        <div id="div_order_raffles" >
+                                        <div id="div_order_raffles" class='bmp-set-row' >
                                             <h5> <b> <?php esc_html_e('Raffle', 'raffle-play-woo');?> </b> 
                                                 <?php
                                                     echo RafflePlayWoo_Includes::rpwoo_create_dropdown( $settings['raffles'], 'raffles_list' );                                                                                      
@@ -45,7 +45,7 @@ class RafflePlayWoo_Front{
                                            
                                         </div>
 
-                                        <div >
+                                        <div  class='bmp-set-row'>
                                             <div style='display: inline-block;' >
                                                 <label for="drp_date_from" >  <?php esc_html_e('From Date', 'raffle-play-woo'); ?></label>
                                                 <input type='text' disabled name="drp_date_from" class='input-dates' id="drp_date_from" />
@@ -65,14 +65,14 @@ class RafflePlayWoo_Front{
 
                                         <p></p>
                                          
-                                        <label for="drp_radio_sales_day">
+                                        <label for="drp_radio_sales_day" class='bmp-set-row'>
                                             <input type='radio' checked name="drp_radio_report" disabled value='1' id="drp_radio_sales_day" />
                                             <?php esc_html_e('Daily Sales', 'raffle-play-woo'); ?>
                                             <?php RafflePlayWoo_Includes:: rpwoo_premium_image(); ?>
                                         </label>
                                         <p></p>  
 
-                                        <label for="drp_radio_sales_weekly">
+                                        <label for="drp_radio_sales_weekly" class='bmp-set-row'>
                                             <input type='radio'  name="drp_radio_report" value='2' disabled id="drp_radio_sales_weekly" />
                                             <?php esc_html_e('Weekly Sales', 'raffle-play-woo'); ?>                                        
                                             <?php echo '<i> '; esc_html_e('(Monday to Sunday)', 'raffle-play-woo'); echo '</i>' ?>
@@ -80,21 +80,21 @@ class RafflePlayWoo_Front{
                                         </label>
                                         <p></p>  
 
-                                        <label for="drp_radio_sales_monthly">
+                                        <label for="drp_radio_sales_monthly" class='bmp-set-row'>
                                             <input type='radio'  name="drp_radio_report" value='3' disabled id="drp_radio_sales_monthly" />
                                             <?php esc_html_e('Monthly Sales', 'raffle-play-woo'); ?>
                                             <?php RafflePlayWoo_Includes:: rpwoo_premium_image(); ?>
                                         </label>
                                         <p></p>     
 
-                                        <label for="drp_radio_sales_region">
+                                        <label for="drp_radio_sales_region" class='bmp-set-row'>
                                             <input type='radio' name="drp_radio_report" disabled value='4' id="drp_radio_sales_region"/>
                                             <?php esc_html_e('Sales by Region/County', 'raffle-play-woo'); ?>
                                             <?php RafflePlayWoo_Includes:: rpwoo_premium_image(); ?>
                                         </label>                                    
                                         <p></p>
 
-                                        <label for="drp_radio_sales_country">
+                                        <label for="drp_radio_sales_country" class='bmp-set-row'>
                                             <input type='radio' name="drp_radio_report" disabled value='5' id="drp_radio_sales_country"/>
                                             <?php esc_html_e('Sales by Country&County', 'raffle-play-woo'); 
                                                 echo "<span class='spacer'></span>";
@@ -115,7 +115,7 @@ class RafflePlayWoo_Front{
                                              <?php RafflePlayWoo_Includes:: rpwoo_premium_image(); ?>
                                         </label>   
                                         <br/>              
-                                        <label style="margin-left: 75px; margin-top: 10px;" for="other_countries">
+                                        <label style="margin-left: 75px; margin-top: 10px;" class='bmp-set-row' for="other_countries">
                                                 <?php 
                                                     esc_html_e( ' Include the rest of the Countries ', 'raffle-play-woo' );
                                                 ?>
@@ -125,14 +125,14 @@ class RafflePlayWoo_Front{
                                         </label>                   
                                         <p></p>
 
-                                        <label for="drp_radio_sales_ticket">
+                                        <label for="drp_radio_sales_ticket" class='bmp-set-row'>
                                             <input type='radio' disabled name="drp_radio_report" value='6' id="drp_radio_sales_ticket" /> 
                                             <?php esc_html_e('Sales by Product', 'raffle-play-woo'); ?> 
                                             <?php RafflePlayWoo_Includes:: rpwoo_premium_image(); ?>
                                         </label>
                                         <p></p>   
 
-                                        <label for="drp_radio_raffle_ticket">
+                                        <label for="drp_radio_raffle_ticket" class='bmp-set-row'>
                                             <input type='radio' disabled name="drp_radio_report" value='7' id="drp_radio_raffle_ticket" /> 
                                             <?php esc_html_e('By Raffle Ticket '); ?> 
                                             <button onclick='return false;' class='button button-primary' id='btn_modal_fields'> <?php esc_html_e('Export Columns', 'raffle-play-woo'); ?> </button>
@@ -149,9 +149,6 @@ class RafflePlayWoo_Front{
                                 
                                 </div>
 
-                                <div class='row bmp-set-row' >
-                
-                                </div>
                             
                             </div> 
 
@@ -162,8 +159,8 @@ class RafflePlayWoo_Front{
                             <h4> <?php esc_html_e('Report Settings', 'raffle-play-woo');?></h4>  
                             </div>
 
-                            <div class="panel-body">
-                                <div id='div_custom_currency'>
+                            <div class="panel-body bmp-set-row">
+                                <div id='div_custom_currency' class='bmp-set-row'>
                                     <label for="input_custom_currency">
                                         <?php esc_html_e('Custom Currency Symbol', 'raffle-play-woo');?>
                                         <input type='text' style="width: 50px;" max='5' disabled name='input_custom_currency' id='input_custom_currency'  value="<?php echo htmlspecialchars_decode( $settings['custom_currency']);?>" /> 
@@ -171,7 +168,7 @@ class RafflePlayWoo_Front{
                                         <?php RafflePlayWoo_Includes:: rpwoo_premium_image(); ?>
                                     </label>
                                 </div>
-                                <div id="div_order_status" >
+                                <div id="div_order_status" class='bmp-set-row' >
                                     <h5> <b> <?php esc_html_e('Order Status ', 'raffle-play-woo');?> </b> </h5>
                                     <?php
 
@@ -187,7 +184,7 @@ class RafflePlayWoo_Front{
                                 </div>
 
 
-                                <div id="div_order_filter" >
+                                <div id="div_order_filter" class='bmp-set-row' >
                                     <h5> <b> <?php esc_html_e('Running Multiple Raffles at the same time', 'raffle-play-woo');?> </b>                                         
                                     </h5>
                                     <h6> (<?php esc_html_e('Order has mixed raffle products', 'raffle-play-woo');?> )</h6>

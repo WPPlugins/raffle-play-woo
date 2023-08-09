@@ -3,8 +3,8 @@ Contributors: dan009
 Donate link: https://www.paypal.com/cgi-bin/webscr?cmd=_s-xclick&hosted_button_id=HH7J3U2U9YYQ2
 Tags: raffle, raffle tickets, tickets, woocommerce, woocommerce raffle, ticket raffle,
 Requires at least: 5.0.1
-Tested up to: 6.2
-Stable tag: 2.1.0
+Tested up to: 6.3
+Stable tag: 2.1.1
 Requires PHP: 5.2.4
 License: GPLv2 or later
 License URI: https://www.gnu.org/licenses/gpl-2.0.html
@@ -36,6 +36,11 @@ Raffle Play Woo integrates a raffle ticket system on your woocommerce websites, 
 == Screenshots ==
 
 == Changelog ==
+
+= 2023-08-09
+* Fixed Filter raffle product list
+* Fixed Raffle column width product list
+* Compatible with 6.3 
 
 = 2023-05-19 
 * Added Leading Ticket Zero 

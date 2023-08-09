@@ -2,7 +2,7 @@
 /*
 * Plugin Name: Raffle Play Woo
 * Plugin URI: https://tuskcode.com
-* Version: 2.1.0
+* Version: 2.1.1
 * Author: dan009
 * Description: Raffle Play Woo is the next raffle plugin for your website. Adds raffle tickets to your woocommerce products. Embeds the raffle ticket numbers in the order email and admin view. It offers a complete workflow of managing raffle tickets from the admin view to the user experience.  
 * Text Domain: raffle-play-woo
@@ -10,8 +10,8 @@
 */
 
 $RafflePlayWoo_MinimalRequiredPhpVersion = '5.2';
-if( ! defined('RAFFLE_PLAY_WOO_VERSION')) define('RAFFLE_PLAY_WOO_VERSION', '2.1.0');
-if( ! defined('RAFFLE_PLAY_WOO_WP_TESTED')) define('RAFFLE_PLAY_WOO_WP_TESTED', '6.1');
+if( ! defined('RAFFLE_PLAY_WOO_VERSION')) define('RAFFLE_PLAY_WOO_VERSION', '2.1.1');
+if( ! defined('RAFFLE_PLAY_WOO_WP_TESTED')) define('RAFFLE_PLAY_WOO_WP_TESTED', '6.3');
 if( ! defined('RAFFLE_PLAY_WOO_URL')) define( 'RAFFLE_PLAY_WOO_URL', plugins_url( '', __FILE__ ) );
 if( ! defined('RAFFLE_PLAY_WOO_DIR_PATH') ) define('RAFFLE_PLAY_WOO_DIR_PATH', plugin_dir_path( __FILE__ ));
 

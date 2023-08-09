@@ -304,6 +304,11 @@ class RafflePlayWoo_Plugin extends RafflePlayWoo_LifeCycle{
         global $rpwoo_product_page;
         global $rpwoo_winners_page;
 
+        if( $hook === 'edit.php'){
+            //raffle_column with, wrap issue
+            wp_enqueue_style('rpwoo-style-product-column', RAFFLE_PLAY_WOO_URL.'/css/product-column.css' . '?v='.$this->getVersion() );
+        }
+
         if( ($rpwoo_main_page != $hook) && ($rpwoo_view_page != $hook ) && 
             ($rpwoo_audit_page != $hook) && ( $rpwoo_reports_page != $hook ) &&
             ($rpwoo_info_page != $hook) && ( $rpwoo_product_page != $hook ) &&

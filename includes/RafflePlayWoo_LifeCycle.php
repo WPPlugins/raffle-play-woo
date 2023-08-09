@@ -588,13 +588,7 @@ class RafflePlayWoo_LifeCycle extends RafflePlayWoo_InstallIndicator{
 
     public function drp_add_product_column( $columns ) {
 
-        try {
-            $raffle_column = array( 'raffle_column' => __( 'Raffle', 'raffle-play-woo' ) ); 
-            array_splice( $columns, 2, 0, $raffle_column );   
-        } catch (\Throwable $th) {
-            //throw $th;
-        }
-  
+        $columns['raffle_column'] = __( 'Raffle', 'raffle-play-woo' );   
         return $columns;
     }
 

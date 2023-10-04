@@ -1,4 +1,9 @@
 <?php
+namespace RafflePlayWoo_MainTbl;
+
+if( ! defined('ABSPATH') )
+    die('No Access to this page');
+
 class RafflePlayWoo_MainTbl{
     private $main_tbl;
     private $audit_tbl;
@@ -88,8 +93,27 @@ class RafflePlayWoo_MainTbl{
                                                                 ticket_tbl.catid_one = raffle_tbl.raffle_id
                                                                 WHERE ((order_id = %d) AND ( ticket_tbl.deleted = 0) )
                                                                 GROUP BY ticket
-                                                                ORDER BY raffle ASC;", $order_id ));
+                                                                ORDER BY ticket ASC;", $order_id ));
         return $result;   
+    }
+
+    public function getDuplicatesForRaffle( $raffle_id ){
+        return $this->db->get_results( $this->db->prepare(
+            "SELECT COUNT(ticket) as cnt, ticket FROM {$this->main_tbl}
+             WHERE catid_one = %d 
+             GROUP BY ticket, catid_one 
+             HAVING COUNT(ticket) > 1;", $raffle_id 
+        ));
+
+    }
+
+    public function changeTicket( $order_id, $raffle_id, $old_ticket, $new_ticket ){
+        return $this->db->query( $this->db->prepare(" 
+                    UPDATE {$this->main_tbl}
+                    SET ticket = %d
+                    WHERE (catid_one = %d AND order_id = %d AND ticket = %d)", 
+                    $new_ticket, $raffle_id, $order_id, $old_ticket
+                ));        
     }
 
     public function orderExists( $order_id ){
@@ -497,12 +521,6 @@ class RafflePlayWoo_RaffleTbl{
         return $query; 
     }
 
-    public function deleteAllTickets( $raffle_id ){
-        $query = $this->db->query( $this->db->prepare( "DELETE FROM {$this->main_tbl}
-                                                        WHERE (catid_one = %d)
-                                                        ", $raffle_id ));
-        return $query;                                                        
-    }
 
     public function saveNewRaffle( $raffle ){           
         $query = $this->db->query( $this->db->prepare( "INSERT INTO {$this->raffle_tbl}
@@ -534,7 +552,7 @@ class RafflePlayWoo_RaffleTbl{
         $live_raffle = 1;
         $query = $this->db->get_results( $this->db->prepare("SELECT ticket FROM {$this->main_tbl} 
                                                             WHERE ((live_order = %d) AND ( catid_one = %d ) )
-                                                            ORDER BY id DESC
+                                                            ORDER BY ticket DESC
                                                             LIMIT 1;", $live_raffle, $raffle_id ));
 
         $result = 0;
@@ -583,7 +601,7 @@ class RafflePlayWoo_RaffleTbl{
     public function deleteProductRaffle( $product_id ){
 
         $product_id = intval( $product_id );
-        $query = $this->db->query( $this->db->prepare( "DELETE FROM {$this->product_tbl}
+        return $this->db->query( $this->db->prepare( "DELETE FROM {$this->product_tbl}
                                                         WHERE product_id = %d", $product_id ));  
 
     }

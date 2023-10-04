@@ -1,0 +1,1786 @@
+msgid ""
+msgstr ""
+"Project-Id-Version: Raffle Play Woo\n"
+"Report-Msgid-Bugs-To: \n"
+"POT-Creation-Date: 2023-10-04 14:58+0000\n"
+"PO-Revision-Date: 2023-10-04 15:10+0000\n"
+"Last-Translator: \n"
+"Language-Team: Greek\n"
+"Language: el\n"
+"Plural-Forms: nplurals=2; plural=n != 1;\n"
+"MIME-Version: 1.0\n"
+"Content-Type: text/plain; charset=UTF-8\n"
+"Content-Transfer-Encoding: 8bit\n"
+"X-Generator: Loco https://localise.biz/\n"
+"X-Loco-Version: 2.6.6; wp-6.3.1\n"
+"X-Domain: raffle-play-woo"
+
+#: includes/w/W_RafflePlayWoo_Reports.php:127
+msgid " Include the rest of the Countries "
+msgstr " Συμπεριλάβετε τις υπόλοιπες χώρες"
+
+#: raffle-play-woo.php:41
+msgid " WooCommerce is not installed/active"
+msgstr " Το WooCommerce δεν είναι εγκατεστημένο/ενεργό"
+
+#: includes/docs/RafflePlayWoo_Docs_Installation.php:24
+msgid "(Add Number of thickets for this raffle product)"
+msgstr "(Προσθέστε τον αριθμό των θάμνων για αυτό το προϊόν κλήρωσης)"
+
+#: includes/w/W_RafflePlayWoo_MainPage.php:814
+msgid ""
+"(can be found and edited (styled) under plugin folder /includes/templates )"
+msgstr ""
+"(μπορεί να βρεθεί και να επεξεργαστεί (styled) κάτω από το φάκελο του plugin "
+"/includes/templates )"
+
+#: includes/d/D_RafflePlayWoo_Main.php:634
+msgid "(D)"
+msgstr "(D)"
+
+#: includes/d/D_RafflePlayWoo_Main.php:612
+msgid "(Deleted)"
+msgstr "(Διαγράφεται)"
+
+#: includes/docs/RafflePlayWoo_Docs_Installation.php:22
+msgid "(Enable the option)"
+msgstr "(Ενεργοποιήστε την επιλογή)"
+
+#: includes/w/W_RafflePlayWoo_Reports.php:261
+msgid "(In order to save the column changes, run this report)"
+msgstr ""
+"(Για να αποθηκεύσετε τις αλλαγές στις στήλες, εκτελέστε αυτή την αναφορά)"
+
+#: includes/w/W_RafflePlayWoo_Raffles.php:119
+msgid "(limited to 15 characters)"
+msgstr "(περιορίζεται σε 15 χαρακτήρες)"
+
+#: includes/w/W_RafflePlayWoo_Reports.php:37
+msgid "(live data)"
+msgstr "(ζωντανά δεδομένα)"
+
+#: includes/w/W_RafflePlayWoo_Reports.php:85
+msgid "(Monday to Sunday)"
+msgstr "(Δευτέρα έως Κυριακή)"
+
+#: includes/w/W_RafflePlayWoo_MainPage.php:753
+msgid "(PDFs are only generated for processing, invoice, and completed orders)"
+msgstr ""
+"(PDF δημιουργούνται μόνο για την επεξεργασία, το τιμολόγιο και τις "
+"ολοκληρωμένες παραγγελίες)"
+
+#: includes/d/D_RafflePlayWoo_Main.php:633
+msgid "(T)"
+msgstr "(T)"
+
+#: includes/d/D_RafflePlayWoo_Main.php:611
+msgid "(Terminated)"
+msgstr "(Τερματισμός)"
+
+#: includes/w/W_RafflePlayWoo_MainPage.php:646
+msgid "(Your Message) All raffle tickets have been sold"
+msgstr "(Το μήνυμά σας) Όλοι οι λαχνοί έχουν πουληθεί"
+
+#: includes/w/W_RafflePlayWoo_MainPage.php:591
+msgid "(Your Message) The raffle has finished"
+msgstr "(Το μήνυμά σας) Η κλήρωση ολοκληρώθηκε"
+
+#: includes/w/W_RafflePlayWoo_MainPage.php:619
+#, php-format
+msgid "(Your Message) The raffle has finished on %s"
+msgstr "(Το μήνυμά σας) Η κλήρωση ολοκληρώθηκε στις %s"
+
+#: includes/w/W_RafflePlayWoo_MainPage.php:633
+#, php-format
+msgid "(Your Message) The raffle will end on %s"
+msgstr "(Το μήνυμά σας) Η κλήρωση θα ολοκληρωθεί στις %s"
+
+#: includes/w/W_RafflePlayWoo_MainPage.php:605
+#, php-format
+msgid "(Your Message) The raffle will start on %s"
+msgstr "(Το μήνυμά σας) Η κλήρωση θα ξεκινήσει στις %s"
+
+#: includes/w/W_RafflePlayWoo_MainPage.php:659
+#: includes/w/W_RafflePlayWoo_MainPage.php:672
+msgid "(Your Message) There are only %d tickets left"
+msgstr "(Το μήνυμά σας) Έχουν απομείνει μόνο %d εισιτήρια"
+
+#: includes/docs/RafflePlayWoo_Docs_DefaultRaffle.php:112
+msgid "*** Leave empty not to display ***"
+msgstr "*** Αφήστε το κενό για να μην εμφανιστεί ***"
+
+#: includes/docs/RafflePlayWoo_Docs_DefaultRaffle.php:113
+msgid "*** To display copy the short code and paste it into the post/page ***"
+msgstr ""
+"*** Για να εμφανιστεί αντιγράψτε τον σύντομο κωδικό και επικολλήστε τον στη "
+"δημοσίευση/σελίδα ***"
+
+#: includes/docs/RafflePlayWoo_Docs_DefaultRaffle.php:95
+msgid "***Or it can be left empty***"
+msgstr "***Ή μπορεί να μείνει κενό***"
+
+#: includes/w/W_RafflePlayWoo_Reports.php:248
+msgid "Add"
+msgstr "Προσθέστε"
+
+#: includes/docs/RafflePlayWoo_Docs_DefaultRaffle.php:144
+msgid "Add to Cart (exceeding tickets %d)"
+msgstr "Προσθήκη στο καλάθι (υπερβαίνοντας τα εισιτήρια %d)"
+
+#: includes/w/W_RafflePlayWoo_MainPage.php:654
+msgid "Add To Cart (limit on - exceeding tickets - %d)"
+msgstr "Προσθήκη στο καλάθι (όριο για - υπέρβαση εισιτηρίων - %d)"
+
+#: includes/w/W_RafflePlayWoo_MainPage.php:641
+msgid "Add To Cart (limit on - no tickets left)"
+msgstr "Προσθήκη στο Καλάθι (περιορισμός - δεν έχουν μείνει εισιτήρια)"
+
+#: includes/docs/RafflePlayWoo_Docs_DefaultRaffle.php:138
+msgid "Add to Cart (no tickets left)"
+msgstr "Προσθήκη στο Καλάθι (δεν έχουν μείνει εισιτήρια)"
+
+#: includes/RafflePlayWoo_Plugin.php:238
+msgid "Address"
+msgstr "Διεύθυνση"
+
+#: includes/w/W_RafflePlayWoo_Reports.php:274
+msgid "Address One"
+msgstr "Διεύθυνση Ένα"
+
+#: includes/w/W_RafflePlayWoo_Reports.php:275
+msgid "Address Two"
+msgstr "Διεύθυνση Δύο"
+
+#: includes/w/W_RafflePlayWoo_MainPage.php:546
+msgid "After Billing Address"
+msgstr "Μετά τη διεύθυνση χρέωσης"
+
+#: includes/w/W_RafflePlayWoo_Reports.php:109
+msgid "All"
+msgstr "Όλα"
+
+#: includes/docs/RafflePlayWoo_Docs_RafflesSetup.php:20
+msgid "All new raffles cannot be deleted, but can be edited."
+msgstr ""
+"Όλες οι νέες κληρώσεις δεν μπορούν να διαγραφούν, αλλά μπορούν να "
+"επεξεργαστούν."
+
+#: includes/docs/RafflePlayWoo_Docs_Reports.php:12
+msgid "All the report are self explanatory"
+msgstr "Όλες οι εκθέσεις είναι αυτονόητες"
+
+#: includes/docs/RafflePlayWoo_Docs_Reports.php:17
+msgid "Allows to export any order field"
+msgstr "Επιτρέπει την εξαγωγή οποιουδήποτε πεδίου παραγγελίας"
+
+#: includes/docs/RafflePlayWoo_Docs_DefaultRaffle.php:74
+msgid "Any fields left empty will not be displayed"
+msgstr "Οποιαδήποτε πεδία μείνουν κενά δεν θα εμφανιστούν"
+
+#: includes/w/W_RafflePlayWoo_MainPage.php:389
+msgid ""
+"Are you getting duplicated tickets? Enable this option, and the system will "
+"check for duplicates, and fix them after the order is created"
+msgstr ""
+"Λαμβάνετε διπλά εισιτήρια Ενεργοποιήστε αυτή την επιλογή, και το σύστημα θα "
+"ελέγχει για διπλότυπα και θα τα διορθώνει μετά τη δημιουργία της παραγγελίας"
+
+#: includes/RafflePlayWoo_Plugin.php:242
+msgid "Are you sure you want to delete it?"
+msgstr "Είστε σίγουρος ότι θέλετε να το διαγράψετε"
+
+#: includes/RafflePlayWoo_Plugin.php:245
+msgid "Are you sure you want to delete this raffle's tickets?"
+msgstr ""
+"Είστε σίγουροι ότι θέλετε να διαγράψετε τους λαχνούς αυτής της κλήρωσης"
+
+#: includes/w/W_RafflePlayWoo_MainPage.php:355
+msgid "At Checkout, do not assign raffle tickets to following orders"
+msgstr ""
+"Στο Ταμείο, μην αντιστοιχίζετε λαχνούς κλήρωσης στις ακόλουθες παραγγελίες"
+
+#: includes/RafflePlayWoo_LifeCycle.php:239
+msgid "Audit"
+msgstr "Έλεγχος"
+
+#: includes/w/W_RafflePlayWoo_AuditPage.php:19
+msgid "Audit Info"
+msgstr "Πληροφορίες ελέγχου"
+
+#: includes/w/W_RafflePlayWoo_Reports.php:229
+msgid "Available Columns"
+msgstr "Διαθέσιμες στήλες"
+
+#: includes/w/W_RafflePlayWoo_ViewPage.php:36
+msgid "Backup"
+msgstr "Δημιουργία αντιγράφων ασφαλείας"
+
+#: includes/w/W_RafflePlayWoo_ViewPage.php:190
+msgid "Backup Actions"
+msgstr "Ενέργειες δημιουργίας αντιγράφων ασφαλείας"
+
+#: includes/w/W_RafflePlayWoo_ViewPage.php:214
+msgid "Backup All Live Data"
+msgstr "Δημιουργία αντιγράφων ασφαλείας όλων των ζωντανών δεδομένων"
+
+#: includes/w/W_RafflePlayWoo_ViewPage.php:218
+msgid "Backup Data from Table View"
+msgstr "Δημιουργία αντιγράφων ασφαλείας δεδομένων από την προβολή πίνακα"
+
+#: includes/w/W_RafflePlayWoo_ViewPage.php:200
+msgid "Backup Name (max 10 characters)*"
+msgstr "Όνομα αντιγράφου ασφαλείας (έως 10 χαρακτήρες)*"
+
+#: includes/w/W_RafflePlayWoo_MainPage.php:1064
+msgid "Before Account Details"
+msgstr "Πριν Λεπτομέρειες λογαριασμού"
+
+#: includes/w/W_RafflePlayWoo_MainPage.php:1062
+msgid "Before Addresses"
+msgstr "Πριν από τις διευθύνσεις"
+
+#: includes/w/W_RafflePlayWoo_MainPage.php:1059
+msgid "Before Dashboard"
+msgstr "Πριν το ταμπλό"
+
+#: includes/w/W_RafflePlayWoo_MainPage.php:1061
+msgid "Before Downloads"
+msgstr "Πριν από τις λήψεις"
+
+#: includes/docs/RafflePlayWoo_Docs_DefaultRaffle.php:182
+msgid ""
+"Before going live with the raffle as a good practice is good to do a few "
+"tests, this will give you an idea how the system works"
+msgstr ""
+"Πριν ξεκινήσετε τη λοταρία ως καλή πρακτική είναι καλό να κάνετε μερικές "
+"δοκιμές, αυτό θα σας δώσει μια ιδέα για το πώς λειτουργεί το σύστημα"
+
+#: includes/w/W_RafflePlayWoo_MainPage.php:1065
+msgid "Before Logout"
+msgstr "Πριν από την αποσύνδεση"
+
+#: includes/w/W_RafflePlayWoo_MainPage.php:1060
+msgid "Before Order"
+msgstr "Πριν από την παραγγελία"
+
+#: includes/w/W_RafflePlayWoo_MainPage.php:535
+msgid "Before Order Info"
+msgstr "Πριν από την παραγγελία Πληροφορίες"
+
+#: includes/w/W_RafflePlayWoo_MainPage.php:1063
+msgid "Before Payments Methods"
+msgstr "Πριν από τις μεθόδους πληρωμών"
+
+#: includes/w/W_RafflePlayWoo_MainPage.php:541
+msgid "Between Order Info and Billing Address"
+msgstr "Μεταξύ πληροφοριών παραγγελίας και διεύθυνσης χρέωσης"
+
+#: includes/w/W_RafflePlayWoo_MainPage.php:440
+#: includes/w/W_RafflePlayWoo_Raffles.php:251
+msgid "Blue"
+msgstr "Μπλε"
+
+#: includes/docs/RafflePlayWoo_Docs_DefaultRaffle.php:87
+#: includes/w/W_RafflePlayWoo_MainPage.php:500
+msgid "Body Tickets"
+msgstr "Εισιτήρια σώματος"
+
+#: includes/w/W_RafflePlayWoo_MainPage.php:950
+msgid "Business Info Header (html)"
+msgstr "Επικεφαλίδα επιχειρηματικών πληροφοριών (html)"
+
+#: includes/w/W_RafflePlayWoo_MainPage.php:305
+msgid "Buy Out Product "
+msgstr "Εξαγορά προϊόντος"
+
+#: includes/docs/RafflePlayWoo_Docs_Reports.php:16
+msgid "By Raffle Tickets"
+msgstr "Με εισιτήρια κλήρωσης"
+
+#: includes/w/W_RafflePlayWoo_Raffles.php:284
+#: includes/w/W_RafflePlayWoo_Reports.php:247
+#: includes/w/W_RafflePlayWoo_ViewPage.php:151
+#: includes/w/W_RafflePlayWoo_ViewPage.php:226
+#: includes/w/W_RafflePlayWoo_Winners.php:98
+msgid "Cancel"
+msgstr "Ακύρωση"
+
+#: includes/w/W_RafflePlayWoo_MainPage.php:350
+msgid "Cancelled"
+msgstr "Ακυρωμένο"
+
+#: includes/w/W_RafflePlayWoo_MainPage.php:348
+msgid "Cancelled by an admin or the customer – no further action required"
+msgstr ""
+"Ακυρώθηκε από έναν διαχειριστή ή τον πελάτη - δεν απαιτείται περαιτέρω "
+"ενέργεια"
+
+#: includes/RafflePlayWoo_Plugin.php:211
+#: includes/w/W_RafflePlayWoo_Reports.php:276
+msgid "City"
+msgstr "Πόλη"
+
+#: includes/w/W_RafflePlayWoo_ViewPage.php:152
+msgid "Clear"
+msgstr "Σαφής"
+
+#: includes/w/W_RafflePlayWoo_Reports.php:68
+msgid "Clear Dates"
+msgstr "Καθαρές ημερομηνίες"
+
+#: includes/w/W_RafflePlayWoo_ViewPage.php:40
+msgid "Clear Filter"
+msgstr "Εκκαθάριση φίλτρου"
+
+#: includes/w/W_RafflePlayWoo_ViewPage.php:177
+msgid "Close"
+msgstr "Κλείστε το"
+
+#: includes/w/W_RafflePlayWoo_Reports.php:234
+msgid "Col Text"
+msgstr "Κείμενο Col"
+
+#: includes/w/W_RafflePlayWoo_MainPage.php:1081
+msgid "Content Display - Raffle Tickets"
+msgstr "Εμφάνιση περιεχομένου - Εισιτήρια κλήρωσης"
+
+#: includes/RafflePlayWoo_Plugin.php:208
+#: includes/w/W_RafflePlayWoo_Reports.php:278
+msgid "Country"
+msgstr "Χώρα"
+
+#: includes/RafflePlayWoo_Plugin.php:209
+#: includes/w/W_RafflePlayWoo_Reports.php:279
+msgid "County"
+msgstr "Κομητεία"
+
+#: includes/w/W_RafflePlayWoo_MainPage.php:741
+msgid "Create a pdf attachment with the raffle info. Attached to the email"
+msgstr ""
+"Δημιουργήστε ένα συνημμένο αρχείο pdf με τις πληροφορίες της κλήρωσης. "
+"Επισυνάπτεται στο email"
+
+#: includes/w/W_RafflePlayWoo_Raffles.php:258
+msgid "Custom"
+msgstr "Προσαρμοσμένο"
+
+#: includes/w/W_RafflePlayWoo_Reports.php:172
+msgid "Custom Currency Symbol"
+msgstr "Προσαρμοσμένο σύμβολο νομίσματος"
+
+#: includes/docs/RafflePlayWoo_Docs_Reports.php:18
+msgid ""
+"Custom data captured at checkout. Click on the plus button, add the field "
+"META name in the db, and the column name"
+msgstr ""
+"Προσαρμοσμένα δεδομένα που καταγράφονται στο ταμείο. Κάντε κλικ στο κουμπί "
+"συν, προσθέστε το όνομα του πεδίου META στην db και το όνομα της στήλης"
+
+#: includes/RafflePlayWoo_Plugin.php:203
+msgid "Customer Id"
+msgstr "Ταυτότητα πελάτη"
+
+#: includes/w/W_RafflePlayWoo_Reports.php:77
+msgid "Daily Sales"
+msgstr "Καθημερινές πωλήσεις"
+
+#. Author of the plugin
+msgid "dan009"
+msgstr "dan009"
+
+#: includes/docs/RafflePlayWoo_Docs_DefaultRaffle.php:43
+msgid "Date and time when the raffle tickets are available for purchase"
+msgstr "Ημερομηνία και ώρα που οι λαχνοί είναι διαθέσιμοι για αγορά"
+
+#: includes/docs/RafflePlayWoo_Docs_DefaultRaffle.php:48
+msgid "Date and time when the raffle will end"
+msgstr "Ημερομηνία και ώρα λήξης της κλήρωσης"
+
+#: includes/w/W_RafflePlayWoo_Reports.php:238
+msgid ""
+"DB  Name  is going to be extracted from the order metadata. (E.g. Data "
+"captured at checkout)"
+msgstr ""
+"Το DB Name θα εξαχθεί από τα μεταδεδομένα της παραγγελίας. (π.χ. δεδομένα "
+"που συλλέγονται κατά την ολοκλήρωση της παραγγελίας)"
+
+#: includes/w/W_RafflePlayWoo_Reports.php:235
+msgid "DB Meta Name"
+msgstr "Όνομα DB Meta"
+
+#: includes/w/W_RafflePlayWoo_MainPage.php:53
+msgid "Default Raffle"
+msgstr "Προεπιλεγμένη κλήρωση"
+
+#: includes/w/W_RafflePlayWoo_MainPage.php:323
+msgid "Default Raffle has no products"
+msgstr "Default Raffle δεν έχει προϊόντα"
+
+#: includes/w/W_RafflePlayWoo_ViewPage.php:43
+msgid "Delete Raffle Tickets"
+msgstr "Διαγραφή εισιτηρίων κλήρωσης"
+
+#: includes/w/W_RafflePlayWoo_Info.php:23
+msgid "Doc - Default Raffle Setup"
+msgstr "Έγγραφο - Προεπιλεγμένη ρύθμιση κλήρωσης"
+
+#: includes/w/W_RafflePlayWoo_Info.php:39
+msgid "Doc - Email PDF Attachment"
+msgstr "Έγγραφο - Συνημμένο PDF μέσω email"
+
+#: includes/w/W_RafflePlayWoo_Info.php:19
+msgid "Doc - Installation"
+msgstr "Έγγραφο - Εγκατάσταση"
+
+#: includes/w/W_RafflePlayWoo_Info.php:27
+msgid "Doc - Raffles Setup"
+msgstr "Doc - Ρύθμιση κληρώσεων"
+
+#: includes/w/W_RafflePlayWoo_Info.php:35
+msgid "Doc - Reports Page"
+msgstr "Έγγραφο - Εκθέσεις Σελίδα"
+
+#: includes/w/W_RafflePlayWoo_Info.php:31
+msgid "Doc - Winners Page"
+msgstr "Doc - Σελίδα νικητών"
+
+#: includes/RafflePlayWoo_LifeCycle.php:224
+msgid "Documentation"
+msgstr "Τεκμηρίωση"
+
+#: includes/w/W_RafflePlayWoo_Reports.php:218
+msgid "Drag & drop to remove from Report Columns"
+msgstr "Drag & drop για να αφαιρέσετε από τις στήλες της έκθεσης"
+
+#: includes/docs/RafflePlayWoo_Docs_Winners.php:8
+msgid "Due to lack of transparency, we do not provide random winner generator"
+msgstr "Λόγω έλλειψης διαφάνειας, δεν παρέχουμε γεννήτρια τυχαίων νικητών"
+
+#: includes/w/W_RafflePlayWoo_MainPage.php:307
+msgid "Dummy - Non Raffle Product"
+msgstr "Dummy - Μη προϊόν κλήρωσης"
+
+#: includes/RafflePlayWoo_Plugin.php:225
+msgid "Edit Raffle"
+msgstr "Επεξεργασία κλήρωσης"
+
+#: includes/w/W_RafflePlayWoo_MainPage.php:220
+msgid "Eg: Leading zero set to 5, prefix T-, ticket is 12 => result: T-00012"
+msgstr ""
+"Π.χ.: Το ηγετικό μηδέν τίθεται σε 5, το πρόθεμα T-, το εισιτήριο είναι 12 => "
+"αποτέλεσμα: T-00012"
+
+#: includes/w/W_RafflePlayWoo_MainPage.php:521
+msgid "Eg: Raffle draw is on 25th of June 2021"
+msgstr "Π.χ.: Η κλήρωση της κλήρωσης είναι στις 25 Ιουνίου 2021"
+
+#: includes/w/W_RafflePlayWoo_Raffles.php:194
+msgid "Eg: Raffle takes place on 10th of January 2021"
+msgstr "Π.χ.: Η κλήρωση πραγματοποιείται στις 10 Ιανουαρίου 2021"
+
+#: includes/RafflePlayWoo_Plugin.php:202
+#: includes/w/W_RafflePlayWoo_Reports.php:280
+msgid "Email"
+msgstr "Ηλεκτρονικό ταχυδρομείο"
+
+#: includes/w/W_RafflePlayWoo_Raffles.php:191
+msgid "Email Extra Line Text"
+msgstr "Κείμενο πρόσθετης γραμμής email"
+
+#: includes/docs/RafflePlayWoo_Docs_DefaultRaffle.php:70
+#: includes/w/W_RafflePlayWoo_MainPage.php:64
+msgid "Email Template"
+msgstr "Πρότυπο email"
+
+#: includes/w/W_RafflePlayWoo_MainPage.php:387
+msgid "Enable Duplicates Fixing after Order Created"
+msgstr "Ενεργοποίηση διόρθωσης διπλών μετά τη δημιουργία παραγγελίας"
+
+#: includes/w/W_RafflePlayWoo_MainPage.php:739
+msgid "Enable PDF Email Attachment"
+msgstr "Ενεργοποίηση συνημμένου PDF Email"
+
+#: includes/w/W_RafflePlayWoo_MainPage.php:1014
+msgid "Enable Raffle Tab in Woocommerce Account"
+msgstr "Ενεργοποίηση της καρτέλας Raffle στο λογαριασμό Woocommerce"
+
+#: includes/RafflePlayWoo_Plugin.php:232
+#: includes/w/W_RafflePlayWoo_Raffles.php:165
+msgid "End Date"
+msgstr "Ημερομηνία λήξης"
+
+#: includes/docs/RafflePlayWoo_Docs_DefaultRaffle.php:129
+#, php-format
+msgid "End date is set as early than today - notify user - %s as end date"
+msgstr ""
+"Η ημερομηνία λήξης έχει οριστεί νωρίτερα από σήμερα - ειδοποιήστε τον χρήστη "
+"- %s ως ημερομηνία λήξης"
+
+#: includes/RafflePlayWoo_Plugin.php:192
+msgid "Error Parsing Data"
+msgstr "Σφάλμα ανάλυσης δεδομένων"
+
+#: raffle-play-woo.php:26
+msgid ""
+"Error: plugin \"Raffle Play\" requires a higher version of PHP to be running."
+msgstr ""
+"Σφάλμα: Το πρόσθετο \"Raffle Play\" απαιτεί την εκτέλεση μιας υψηλότερης "
+"έκδοσης της PHP."
+
+#: includes/w/W_RafflePlayWoo_ViewPage.php:225
+msgid "Execute"
+msgstr "Εκτέλεση"
+
+#: includes/w/W_RafflePlayWoo_Reports.php:145
+msgid "Export Columns"
+msgstr "Εξαγωγή στηλών"
+
+#: includes/RafflePlayWoo_Plugin.php:239
+#: includes/w/W_RafflePlayWoo_Winners.php:86
+msgid "Extra Info"
+msgstr "Επιπλέον πληροφορίες"
+
+#: includes/w/W_RafflePlayWoo_MainPage.php:515
+msgid ""
+"Extra info about raffle displayed on next table row. Leave empty to skip. Eg:"
+" Raffle draw is on 25th of June 2021. Good Luck!"
+msgstr ""
+"Πρόσθετες πληροφορίες σχετικά με την κλήρωση εμφανίζονται στην επόμενη σειρά "
+"τραπεζιού. Αφήστε κενό για να παραλείψετε. Π.χ: Η κλήρωση θα πραγματοποιηθεί "
+"στις 25 Ιουνίου 2021. Καλή τύχη!"
+
+#: includes/w/W_RafflePlayWoo_MainPage.php:967
+msgid "Extra Info Footer (html)"
+msgstr "Υποσέλιδο πρόσθετων πληροφοριών (html)"
+
+#: includes/docs/RafflePlayWoo_Docs_DefaultRaffle.php:92
+msgid "Extra Info Line"
+msgstr "Γραμμή πρόσθετων πληροφοριών"
+
+#: includes/docs/RafflePlayWoo_Docs_DefaultRaffle.php:93
+msgid ""
+"Extra information about the raffle (like when/where the draw is taking place)"
+msgstr ""
+"Πρόσθετες πληροφορίες σχετικά με την κλήρωση (όπως πότε/όπου "
+"πραγματοποιείται η κλήρωση)"
+
+#: includes/w/W_RafflePlayWoo_MainPage.php:513
+msgid "Extra Line Info"
+msgstr "Πληροφορίες επιπλέον γραμμής"
+
+#: includes/w/W_RafflePlayWoo_MainPage.php:993
+msgid "Extra Style (CSS)"
+msgstr "Επιπλέον στυλ (CSS)"
+
+#: includes/w/W_RafflePlayWoo_MainPage.php:344
+msgid "Failed"
+msgstr "Αποτυχημένο"
+
+#: includes/w/W_RafflePlayWoo_ViewPage.php:37
+#: includes/w/W_RafflePlayWoo_ViewPage.php:116
+#: includes/w/W_RafflePlayWoo_ViewPage.php:150
+#: includes/w/W_RafflePlayWoo_ViewPage.php:166
+msgid "Filter"
+msgstr "Φίλτρο"
+
+#: includes/docs/RafflePlayWoo_Docs_Installation.php:52
+msgid "Finish"
+msgstr "Τέλος"
+
+#: includes/RafflePlayWoo_Plugin.php:200
+#: includes/w/W_RafflePlayWoo_Reports.php:272
+msgid "First Name"
+msgstr "Όνομα"
+
+#: includes/w/W_RafflePlayWoo_MainPage.php:982
+msgid "Footer Height (px)"
+msgstr "Ύψος υποσέλιδου (px)"
+
+#: includes/docs/RafflePlayWoo_Docs_Installation.php:30
+msgid "For now your product is under the Default raffle "
+msgstr "Προς το παρόν το προϊόν σας είναι κάτω από το Default raffle"
+
+#: includes/docs/RafflePlayWoo_Docs_Installation.php:59
+msgid "For suggestions email me at developer@tuskcode.com"
+msgstr "Για προτάσεις στείλτε μου email στο developer@tuskcode.com"
+
+#: includes/w/W_RafflePlayWoo_ViewPage.php:126
+msgid "From"
+msgstr "Από το"
+
+#: includes/w/W_RafflePlayWoo_Reports.php:57
+msgid "From Date"
+msgstr "Από Ημερομηνία"
+
+#: includes/w/W_RafflePlayWoo_MainPage.php:60
+msgid "General"
+msgstr "Γενικά"
+
+#: includes/docs/RafflePlayWoo_Docs_DefaultRaffle.php:6
+msgid "General Settings"
+msgstr "Γενικές ρυθμίσεις"
+
+#: includes/RafflePlayWoo_Includes.php:36
+msgid "Get Premium License"
+msgstr "Αποκτήστε άδεια Premium"
+
+#: includes/w/W_RafflePlayWoo_Reports.php:201
+msgid "Get Sale By Product"
+msgstr "Λήψη πωλήσεων ανά προϊόν"
+
+#: includes/w/W_RafflePlayWoo_Reports.php:153
+msgid "Go"
+msgstr "Go"
+
+#: includes/docs/RafflePlayWoo_Docs_Installation.php:17
+msgid ""
+"Go to 'Products' page and create a new product. But don't leave the page yet."
+msgstr ""
+"Μεταβείτε στη σελίδα \"Προϊόντα\" και δημιουργήστε ένα νέο προϊόν. Αλλά μην "
+"φύγετε ακόμα από τη σελίδα."
+
+#: includes/docs/RafflePlayWoo_Docs_Installation.php:38
+msgid ""
+"Go to General Setting (Default Raffle)  and edit the 'Email Template' "
+"section."
+msgstr ""
+"Μεταβείτε στις Γενικές ρυθμίσεις (Προεπιλεγμένη κλήρωση) και επεξεργαστείτε "
+"την ενότητα 'Πρότυπο email'."
+
+#: includes/w/W_RafflePlayWoo_MainPage.php:441
+#: includes/w/W_RafflePlayWoo_Raffles.php:252
+msgid "Gold"
+msgstr "Χρυσό"
+
+#: includes/w/W_RafflePlayWoo_Raffles.php:253
+msgid "Gold Lines"
+msgstr "Χρυσές γραμμές"
+
+#: includes/docs/RafflePlayWoo_Docs_Installation.php:54
+msgid "Good luck, and stay updated for new plugin changes on "
+msgstr "Καλή τύχη, και μείνετε ενημερωμένοι για νέες αλλαγές στα πρόσθετα στο"
+
+#: includes/w/W_RafflePlayWoo_Raffles.php:254
+msgid "Gray"
+msgstr "Γκρι"
+
+#: includes/w/W_RafflePlayWoo_MainPage.php:872
+msgid "Header Logo Image (only .jpeg)"
+msgstr "Εικόνα λογότυπου κεφαλίδας (μόνο .jpeg)"
+
+#: includes/docs/RafflePlayWoo_Docs_DefaultRaffle.php:77
+#: includes/w/W_RafflePlayWoo_MainPage.php:474
+msgid "Header Text"
+msgstr "Κείμενο επικεφαλίδας"
+
+#. URI of the plugin
+msgid "https://tuskcode.com"
+msgstr "https://tuskcode.com"
+
+#: includes/RafflePlayWoo_Plugin.php:212
+msgid "Id"
+msgstr "Id"
+
+#: includes/w/W_RafflePlayWoo_MainPage.php:170
+msgid ""
+"If changing the ticket no while raffle is running, make sure is above the "
+"last used ticket."
+msgstr ""
+"Αν αλλάξετε το νούμερο του λαχνού ενώ η κλήρωση τρέχει, βεβαιωθείτε ότι "
+"είναι πάνω από τον τελευταίο λαχνό που χρησιμοποιήθηκε."
+
+#: includes/w/W_RafflePlayWoo_Reports.php:174
+msgid "If empty, use woocommerce currency"
+msgstr "Εάν είναι κενό, χρησιμοποιήστε το νόμισμα του woocommerce"
+
+#: includes/w/W_RafflePlayWoo_MainPage.php:1017
+msgid ""
+"If Enabled go to Settings ->\n"
+"                                                     Permalinks and click on "
+"Save Changes for the Tab to show up in the Woocommerce Account - Do it once "
+msgstr ""
+"Εάν είναι ενεργοποιημένο, μεταβείτε στις Ρυθμίσεις ->\n"
+"                                                     Permalinks και κάντε "
+"κλικ στο Save Changes για να εμφανιστεί η καρτέλα στον λογαριασμό "
+"Woocommerce - Κάντε το μία φορά"
+
+#: includes/docs/RafflePlayWoo_Docs_RafflesSetup.php:8
+msgid ""
+"If you are planning to run multiple raffles, on this page you can create a "
+"new one"
+msgstr ""
+"Αν σκοπεύετε να διεξάγετε πολλαπλές κληρώσεις, σε αυτή τη σελίδα μπορείτε να "
+"δημιουργήσετε μια νέα κλήρωση"
+
+#: includes/docs/RafflePlayWoo_Docs_Installation.php:58
+msgid "If you like this plugin don't forget to rate it"
+msgstr "Αν σας αρέσει αυτό το πρόσθετο μην ξεχάσετε να το αξιολογήσετε"
+
+#: includes/w/W_RafflePlayWoo_MainPage.php:334
+msgid "Ignore Orders at Checkout"
+msgstr "Αγνοήστε τις παραγγελίες στο Ταμείο"
+
+#: includes/docs/RafflePlayWoo_Docs_DefaultRaffle.php:100
+msgid "In the email can be positioned in different places"
+msgstr "Στο email μπορεί να τοποθετηθεί σε διάφορα σημεία"
+
+#: includes/w/W_RafflePlayWoo_MainPage.php:832
+msgid "Include Billing Info"
+msgstr "Συμπεριλάβετε πληροφορίες χρέωσης"
+
+#: includes/w/W_RafflePlayWoo_MainPage.php:820
+msgid "Include Product Name & Quantity"
+msgstr "Συμπεριλάβετε το όνομα και την ποσότητα του προϊόντος"
+
+#: includes/w/W_RafflePlayWoo_MainPage.php:488
+msgid "Include Raffle Name"
+msgstr "Συμπεριλάβετε το όνομα της κλήρωσης"
+
+#: includes/RafflePlayWoo_Plugin.php:222
+msgid "Info"
+msgstr "Πληροφορίες"
+
+#: includes/docs/RafflePlayWoo_Docs_DefaultRaffle.php:78
+msgid "Info about the raffle"
+msgstr "Πληροφορίες για την κλήρωση"
+
+#: includes/docs/RafflePlayWoo_Docs_DefaultRaffle.php:63
+msgid ""
+"Informational - Might be the case when 2 raffle tickets to have the same "
+"number (should not happen)"
+msgstr ""
+"Ενημερωτικό - Μπορεί να συμβεί όταν 2 λαχνοί έχουν τον ίδιο αριθμό (δεν "
+"πρέπει να συμβεί)"
+
+#: includes/docs/RafflePlayWoo_Docs_DefaultRaffle.php:58
+msgid "Informational - Shows the raffle products linked to this raffle"
+msgstr ""
+"Ενημερωτικό - Εμφανίζει τα προϊόντα κλήρωσης που συνδέονται με αυτήν την "
+"κλήρωση"
+
+#: includes/docs/RafflePlayWoo_Docs_DefaultRaffle.php:53
+msgid "Informational - what's the last ticket purchased"
+msgstr "Ενημερωτικό - ποιο είναι το τελευταίο εισιτήριο που αγοράστηκε"
+
+#: includes/w/W_RafflePlayWoo_Raffles.php:203
+msgid "Inherit Email Format from Default Raffle"
+msgstr "Κληρονόμησε τη μορφή email από την προεπιλεγμένη κλήρωση"
+
+#: includes/w/W_RafflePlayWoo_Raffles.php:216
+msgid "Inherit Messages from Default Raffle"
+msgstr "Κληρονομήσει μηνύματα από Default Raffle"
+
+#: includes/RafflePlayWoo_LifeCycle.php:262
+msgid "Installation Info"
+msgstr "Πληροφορίες εγκατάστασης"
+
+#: includes/w/W_RafflePlayWoo_Reports.php:239
+msgid "Invalid chars (<,>,&,%,',\")"
+msgstr "Μη έγκυρα σύμβολα (<,>,&,%,',\")"
+
+#: includes/RafflePlayWoo_Plugin.php:230
+msgid "Invalid Limit Number"
+msgstr "Μη έγκυρος αριθμός ορίου"
+
+#: includes/RafflePlayWoo_Plugin.php:206
+msgid "Invalid Number"
+msgstr "Μη έγκυρος αριθμός"
+
+#: includes/RafflePlayWoo_Plugin.php:229
+msgid "Invalid Start Ticket Number"
+msgstr "Μη έγκυρος αριθμός εισιτηρίου έναρξης"
+
+#: includes/RafflePlayWoo_Plugin.php:240
+msgid "Invalid Ticket Number"
+msgstr "Μη έγκυρος αριθμός εισιτηρίου"
+
+#: includes/docs/RafflePlayWoo_Docs_DefaultRaffle.php:17
+msgid ""
+"It can be of type test, used for testing purposes, with special raffle "
+"numbers, and live.\n"
+"             When finishing testing dont forget to switch to live."
+msgstr ""
+"Μπορεί να είναι τύπου δοκιμής, που χρησιμοποιείται για δοκιμαστικούς σκοπούς,"
+" με ειδικούς αριθμούς κλήρωσης και ζωντανά.\n"
+"             Όταν ολοκληρώσετε τη δοκιμή, μην ξεχάσετε να μεταβείτε σε "
+"ζωντανή λειτουργία."
+
+#: includes/docs/RafflePlayWoo_Docs_RafflesSetup.php:16
+msgid ""
+"It doesnt inherit the extra message from the email template as it can be "
+"custom set for the new raffle"
+msgstr ""
+"Δεν κληρονομεί το επιπλέον μήνυμα από το πρότυπο email, καθώς μπορεί να "
+"οριστεί κατά παραγγελία για τη νέα κλήρωση"
+
+#: includes/docs/RafflePlayWoo_Docs_RafflesSetup.php:12
+msgid ""
+"It inherits the other settings from the Default Raffle like (message, email "
+"temaplate)"
+msgstr ""
+"Κληρονομεί τις άλλες ρυθμίσεις από την Προεπιλεγμένη κλήρωση όπως (μήνυμα, "
+"email temaplate)"
+
+#: includes/w/W_RafflePlayWoo_MainPage.php:336
+msgid "It wont affect the order, raffle tickets won't be created"
+msgstr "Δεν θα επηρεάσει την παραγγελία, δεν θα δημιουργηθούν λαχνοί"
+
+#: includes/docs/RafflePlayWoo_Docs_DefaultRaffle.php:72
+msgid ""
+"Labels and info that will show in the email confirmation, and thank you page"
+msgstr ""
+"Ετικέτες και πληροφορίες που θα εμφανίζονται στην επιβεβαίωση ηλεκτρονικού "
+"ταχυδρομείου και στη σελίδα ευχαριστιών"
+
+#: includes/w/W_RafflePlayWoo_MainPage.php:862
+msgid "Landscape"
+msgstr "Τοπίο"
+
+#: includes/docs/RafflePlayWoo_Docs_DefaultRaffle.php:52
+msgid "Last Live Ticket"
+msgstr "Τελευταίο ζωντανό εισιτήριο"
+
+#: includes/w/W_RafflePlayWoo_MainPage.php:271
+msgid "Last Live Used Ticket"
+msgstr "Τελευταίο ζωντανό χρησιμοποιημένο εισιτήριο"
+
+#: includes/RafflePlayWoo_Plugin.php:201
+#: includes/w/W_RafflePlayWoo_Reports.php:273
+msgid "Last Name"
+msgstr "Επώνυμο"
+
+#: includes/w/W_RafflePlayWoo_MainPage.php:1123
+msgid "Last Test Ticket"
+msgstr "Τελευταίο εισιτήριο δοκιμής"
+
+#: includes/RafflePlayWoo_Plugin.php:235
+msgid "Last Ticket"
+msgstr "Τελευταίο εισιτήριο"
+
+#: includes/w/W_RafflePlayWoo_MainPage.php:231
+msgid "Leave empty if no prefix wanted. (eg: Ticket-10024)"
+msgstr "Αφήστε το κενό εάν δεν επιθυμείτε πρόθεμα. (π.χ.: Ticket-10024)"
+
+#: includes/w/W_RafflePlayWoo_MainPage.php:451
+#: includes/w/W_RafflePlayWoo_MainPage.php:877
+#: includes/w/W_RafflePlayWoo_Raffles.php:267
+msgid "Library"
+msgstr "Βιβλιοθήκη"
+
+#: includes/RafflePlayWoo_Plugin.php:221
+msgid "Limit No"
+msgstr "Όριο Όχι"
+
+#: includes/docs/RafflePlayWoo_Docs_DefaultRaffle.php:32
+msgid "Limit number of tickets"
+msgstr "Περιορισμός του αριθμού των εισιτηρίων"
+
+#: includes/w/W_RafflePlayWoo_MainPage.php:180
+msgid "Limit Number or Raffle Tickets"
+msgstr "Περιορισμός αριθμού ή λαχνών κλήρωσης"
+
+#: includes/w/W_RafflePlayWoo_MainPage.php:689
+msgid ""
+"Limit order per raffle tickets. Avoid mixing raffle tickets per order. The "
+"check is made on add to cart event."
+msgstr ""
+"Όριο παραγγελίας ανά λαχνούς. Αποφύγετε την ανάμειξη λαχνών ανά παραγγελία. "
+"Ο έλεγχος γίνεται κατά την προσθήκη στο καλάθι."
+
+#: includes/RafflePlayWoo_Plugin.php:220
+msgid "Limited"
+msgstr "Περιορισμένη"
+
+#: includes/w/W_RafflePlayWoo_Raffles.php:127
+msgid "Limited Tickets"
+msgstr "Περιορισμένα εισιτήρια"
+
+#: includes/RafflePlayWoo_Plugin.php:214
+#: includes/w/W_RafflePlayWoo_MainPage.php:129
+#: includes/w/W_RafflePlayWoo_Raffles.php:90
+#: includes/w/W_RafflePlayWoo_ViewPage.php:32
+msgid "Live"
+msgstr "Ζωντανό"
+
+#: includes/w/W_RafflePlayWoo_MainPage.php:283
+msgid "Live Raffle Tickets Purchased"
+msgstr "Αγορασμένα εισιτήρια ζωντανής κλήρωσης"
+
+#: includes/w/W_RafflePlayWoo_MainPage.php:156
+msgid "Live Ticket Starts At"
+msgstr "Το ζωντανό εισιτήριο ξεκινά σε"
+
+#: includes/docs/RafflePlayWoo_Docs_DefaultRaffle.php:27
+msgid "Live Tickets Start At"
+msgstr "Τα ζωντανά εισιτήρια ξεκινούν από"
+
+#: includes/w/W_RafflePlayWoo_MainPage.php:236
+msgid "Max 15 alpha-numeric"
+msgstr "Μέγιστο 15 αλφαριθμητικά"
+
+#: includes/w/W_RafflePlayWoo_Winners.php:89
+msgid "Maximum 200 characters"
+msgstr "Μέγιστο 200 χαρακτήρες"
+
+#: includes/docs/RafflePlayWoo_Docs_DefaultRaffle.php:111
+msgid ""
+"Messages are connected to general settings like terminated, start/end dates "
+"etc"
+msgstr ""
+"Τα μηνύματα συνδέονται με γενικές ρυθμίσεις όπως τερματισμός, ημερομηνίες "
+"έναρξης/λήξης κ.λπ"
+
+#: includes/w/W_RafflePlayWoo_MainPage.php:572
+msgid "Messages Shortcode"
+msgstr "Σύντομος κώδικας μηνυμάτων"
+
+#: raffle-play-woo.php:27
+msgid "Minimal version of PHP required: "
+msgstr "Απαιτείται ελάχιστη έκδοση της PHP:"
+
+#: includes/w/W_RafflePlayWoo_Reports.php:92
+msgid "Monthly Sales"
+msgstr "Μηνιαίες πωλήσεις"
+
+#: includes/docs/RafflePlayWoo_Docs_DefaultRaffle.php:12
+msgid "Most of the settings found on this page are self explanatory."
+msgstr ""
+"Οι περισσότερες ρυθμίσεις που βρίσκονται σε αυτή τη σελίδα είναι αυτονόητες."
+
+#: includes/docs/RafflePlayWoo_Docs_DefaultRaffle.php:159
+#: includes/w/W_RafflePlayWoo_MainPage.php:73
+msgid "Multiple Raffles"
+msgstr "Πολλαπλές κληρώσεις"
+
+#: includes/RafflePlayWoo_Plugin.php:224
+msgid "New Raffle"
+msgstr "Νέα κλήρωση"
+
+#: includes/RafflePlayWoo_Plugin.php:217
+#: includes/w/W_RafflePlayWoo_MainPage.php:146
+#: includes/w/W_RafflePlayWoo_MainPage.php:193
+#: includes/w/W_RafflePlayWoo_MainPage.php:303
+#: includes/w/W_RafflePlayWoo_MainPage.php:401
+#: includes/w/W_RafflePlayWoo_MainPage.php:423
+#: includes/w/W_RafflePlayWoo_MainPage.php:493
+#: includes/w/W_RafflePlayWoo_MainPage.php:752
+#: includes/w/W_RafflePlayWoo_MainPage.php:826
+#: includes/w/W_RafflePlayWoo_MainPage.php:838
+#: includes/w/W_RafflePlayWoo_MainPage.php:1026
+#: includes/w/W_RafflePlayWoo_Raffles.php:95
+#: includes/w/W_RafflePlayWoo_Raffles.php:108
+#: includes/w/W_RafflePlayWoo_Raffles.php:133
+#: includes/w/W_RafflePlayWoo_Raffles.php:208
+#: includes/w/W_RafflePlayWoo_Raffles.php:221
+#: includes/w/W_RafflePlayWoo_Raffles.php:237
+msgid "No"
+msgstr "Όχι"
+
+#: includes/w/W_RafflePlayWoo_MainPage.php:376
+msgid "No issues found!"
+msgstr "Δεν βρέθηκαν προβλήματα!"
+
+#: includes/w/W_RafflePlayWoo_MainPage.php:138
+msgid "No raffle products will be available at checkout while disabled."
+msgstr ""
+"Κανένα προϊόν κλήρωσης δεν θα είναι διαθέσιμο στο ταμείο όσο είναι "
+"απενεργοποιημένο."
+
+#: includes/RafflePlayWoo_Plugin.php:227
+msgid "No Raffle Selected"
+msgstr "Δεν έχει επιλεγεί κλήρωση"
+
+#: includes/w/W_RafflePlayWoo_MainPage.php:770
+msgid "No Restrict"
+msgstr "Όχι Περιορισμός"
+
+#: includes/RafflePlayWoo_Plugin.php:226
+msgid "No Row Selected"
+msgstr "Δεν έχει επιλεγεί σειρά"
+
+#: includes/RafflePlayWoo_Plugin.php:197
+msgid "No Tickets"
+msgstr "Δεν υπάρχουν εισιτήρια"
+
+#: includes/docs/RafflePlayWoo_Docs_DefaultRaffle.php:169
+msgid "Off as Default"
+msgstr "Απενεργοποίηση ως προεπιλογή"
+
+#: includes/w/W_RafflePlayWoo_Reports.php:260
+msgid "OK"
+msgstr "OK"
+
+#: includes/w/W_RafflePlayWoo_MainPage.php:810
+msgid "One"
+msgstr "Ένα"
+
+#: includes/docs/RafflePlayWoo_Docs_DefaultRaffle.php:164
+msgid "One Raffle Tickets at checkout"
+msgstr "Ένα εισιτήριο κλήρωσης στο ταμείο"
+
+#: includes/w/W_RafflePlayWoo_MainPage.php:687
+msgid "One Raffle tickets at checkout."
+msgstr "Ένας λαχνός κλήρωσης στο ταμείο."
+
+#: includes/w/W_RafflePlayWoo_MainPage.php:442
+#: includes/w/W_RafflePlayWoo_Raffles.php:255
+msgid "Orange"
+msgstr "Πορτοκαλί"
+
+#: includes/w/W_RafflePlayWoo_MainPage.php:1089
+#: includes/w/W_RafflePlayWoo_Reports.php:200
+msgid "Order"
+msgstr "Παραγγελία"
+
+#: includes/w/W_RafflePlayWoo_Reports.php:219
+msgid "Order can be changed by dragging to desired position number"
+msgstr "Η σειρά μπορεί να αλλάξει με σύρσιμο στον επιθυμητό αριθμό θέσης"
+
+#: includes/w/W_RafflePlayWoo_Reports.php:283
+msgid "Order Date"
+msgstr "Ημερομηνία παραγγελίας"
+
+#: includes/RafflePlayWoo_Plugin.php:204
+msgid "Order Date/Time"
+msgstr "Ημερομηνία/ώρα παραγγελίας"
+
+#: includes/w/W_RafflePlayWoo_Reports.php:197
+msgid "Order has mixed raffle products"
+msgstr "Η παραγγελία έχει μικτά προϊόντα κλήρωσης"
+
+#: includes/RafflePlayWoo_Plugin.php:193
+msgid "Order Id"
+msgstr "Id παραγγελίας"
+
+#: includes/w/W_RafflePlayWoo_MainPage.php:795
+msgid ""
+"Order Id + Customer First Name + Customer Last Name (eg: 5_John_Silva.pdf)"
+msgstr ""
+"Αριθμός παραγγελίας + Όνομα πελάτη + Επώνυμο πελάτη (π.χ.: 5_John_Silva.pdf)"
+
+#: includes/w/W_RafflePlayWoo_MainPage.php:787
+msgid ""
+"Order Id + GUID (eg: 5_ADFE2345ADEFEF-42ADFG-34TERE.pdf) ***RECOMMENDED***"
+msgstr ""
+"Order Id + GUID (π.χ.: 5_ADFE2345ADEFEF-42ADFG-34TERE.pdf) ***ΣΥΝΙΣΤΑΤΑΙ***"
+
+#: includes/w/W_RafflePlayWoo_ViewPage.php:53
+msgid "Order in Modal"
+msgstr "Παραγγελία σε Modal"
+
+#: includes/w/W_RafflePlayWoo_Reports.php:270
+msgid "Order No"
+msgstr "Αριθμός παραγγελίας"
+
+#: includes/RafflePlayWoo_Plugin.php:199
+msgid "Order Sale"
+msgstr "Παραγγελία Πώληση"
+
+#: includes/w/W_RafflePlayWoo_Reports.php:282
+msgid "Order Status"
+msgstr "Κατάσταση παραγγελίας"
+
+#: includes/w/W_RafflePlayWoo_Reports.php:179
+#: includes/w/W_RafflePlayWoo_ViewPage.php:71
+msgid "Order Status "
+msgstr "Κατάσταση παραγγελίας"
+
+#: includes/w/W_RafflePlayWoo_Reports.php:271
+msgid "Order Total"
+msgstr "Σύνολο παραγγελίας"
+
+#: includes/w/W_RafflePlayWoo_MainPage.php:845
+msgid "Page Orientation"
+msgstr "Προσανατολισμός σελίδας"
+
+#: includes/w/W_RafflePlayWoo_MainPage.php:342
+msgid "Payment failed or was declined (unpaid)"
+msgstr "Η πληρωμή απέτυχε ή απορρίφθηκε (απλήρωτη)"
+
+#: includes/docs/RafflePlayWoo_Docs_Pdf_Attachment.php:7
+#: includes/w/W_RafflePlayWoo_MainPage.php:78
+msgid "PDF Email Attachment"
+msgstr "Συνημμένο PDF Email"
+
+#: includes/w/W_RafflePlayWoo_MainPage.php:778
+msgid "PDF Filename"
+msgstr "Όνομα αρχείου PDF"
+
+#: includes/w/W_RafflePlayWoo_MainPage.php:804
+msgid "PDF Template"
+msgstr "Πρότυπο PDF"
+
+#: includes/RafflePlayWoo_Plugin.php:210
+#: includes/w/W_RafflePlayWoo_Reports.php:281
+msgid "Phone"
+msgstr "Τηλέφωνο"
+
+#: includes/w/W_RafflePlayWoo_MainPage.php:854
+msgid "Portrait"
+msgstr "Πορτρέτο"
+
+#: includes/w/W_RafflePlayWoo_Reports.php:277
+msgid "Post Code"
+msgstr "Ταχυδρομικός κώδικας"
+
+#: includes/RafflePlayWoo_Plugin.php:233
+msgid "Prefix"
+msgstr "Πρόθεμα"
+
+#: includes/RafflePlayWoo_Includes.php:31
+msgid "Premium Feature"
+msgstr "Χαρακτηριστικό Premium"
+
+#: includes/RafflePlayWoo_Plugin.php:241
+#: includes/w/W_RafflePlayWoo_Winners.php:63
+msgid "Prize"
+msgstr "Βραβείο"
+
+#: includes/w/W_RafflePlayWoo_Winners.php:66
+msgid "Prize Name"
+msgstr "Όνομα βραβείου"
+
+#: includes/RafflePlayWoo_Plugin.php:219
+#: includes/w/W_RafflePlayWoo_Reports.php:200
+msgid "Product"
+msgstr "Προϊόν"
+
+#: includes/RafflePlayWoo_Plugin.php:218
+msgid "Products"
+msgstr "Προϊόντα"
+
+#: includes/w/W_RafflePlayWoo_Raffles.php:256
+msgid "Purple"
+msgstr "Μωβ"
+
+#: includes/w/W_RafflePlayWoo_MainPage.php:203
+msgid "Put leading zeros to the number, the prefix will be included"
+msgstr "Βάλτε πρώτα μηδενικά στον αριθμό, το πρόθεμα θα συμπεριληφθεί"
+
+#: includes/RafflePlayWoo_LifeCycle.php:576
+#: includes/RafflePlayWoo_LifeCycle.php:608
+#: includes/RafflePlayWoo_LifeCycle.php:938
+#: includes/RafflePlayWoo_Plugin.php:244
+#: includes/w/W_RafflePlayWoo_MainPage.php:769
+#: includes/w/W_RafflePlayWoo_MainPage.php:1044
+#: includes/w/W_RafflePlayWoo_MainPage.php:1090
+#: includes/w/W_RafflePlayWoo_Reports.php:46
+#: includes/w/W_RafflePlayWoo_ViewPage.php:59
+msgid "Raffle"
+msgstr "Κλήρωση"
+
+#: includes/w/W_RafflePlayWoo_Raffles.php:55
+msgid "Raffle Action"
+msgstr "Δράση κλήρωσης"
+
+#: includes/docs/RafflePlayWoo_Docs_DefaultRaffle.php:62
+#: includes/w/W_RafflePlayWoo_MainPage.php:364
+msgid "Raffle Duplicate Tickets"
+msgstr "Διπλά εισιτήρια κλήρωσης"
+
+#: includes/w/W_RafflePlayWoo_MainPage.php:257
+msgid "Raffle End Date Time"
+msgstr "Ημερομηνία λήξης κλήρωσης Ώρα"
+
+#: includes/docs/RafflePlayWoo_Docs_DefaultRaffle.php:134
+#, php-format
+msgid "Raffle has an ending date - notify user - %s as end date"
+msgstr ""
+"Η κλήρωση έχει ημερομηνία λήξης - ενημερώστε τον χρήστη - %s ως ημερομηνία "
+"λήξης"
+
+#: includes/docs/RafflePlayWoo_Docs_DefaultRaffle.php:128
+msgid "Raffle has ended"
+msgstr "Η κλήρωση τελείωσε"
+
+#: includes/w/W_RafflePlayWoo_MainPage.php:613
+#, php-format
+msgid "Raffle has ended (end date - %s)"
+msgstr "Η κλήρωση έληξε (ημερομηνία λήξης - %s)"
+
+#: includes/w/W_RafflePlayWoo_MainPage.php:599
+#, php-format
+msgid "Raffle hasn't started (start date - %s)"
+msgstr "Η κλήρωση δεν έχει ξεκινήσει (ημερομηνία έναρξης - %s)"
+
+#: includes/docs/RafflePlayWoo_Docs_DefaultRaffle.php:123
+msgid "Raffle hasn't started yet"
+msgstr "Η κλήρωση δεν έχει ξεκινήσει ακόμα"
+
+#: includes/w/W_RafflePlayWoo_MainPage.php:413
+#: includes/w/W_RafflePlayWoo_Raffles.php:229
+msgid ""
+"Raffle image will be placed in the background of the ticket number. Custom "
+"images can be used, or customized in the template"
+msgstr ""
+"Η εικόνα της κλήρωσης θα τοποθετηθεί στο φόντο του αριθμού του λαχνού. "
+"Μπορούν να χρησιμοποιηθούν προσαρμοσμένες εικόνες ή να προσαρμοστούν στο "
+"πρότυπο"
+
+#: includes/w/W_RafflePlayWoo_MainPage.php:39
+#: includes/w/W_RafflePlayWoo_MainPage.php:585
+msgid "Raffle is Terminated"
+msgstr "Η κλήρωση τερματίζεται"
+
+#: includes/docs/RafflePlayWoo_Docs_DefaultRaffle.php:118
+msgid "Raffle is Termindated"
+msgstr "Η κλήρωση είναι τερματισμένη"
+
+#: includes/RafflePlayWoo_Plugin.php:213
+#: includes/docs/RafflePlayWoo_Docs_DefaultRaffle.php:82
+#: includes/w/W_RafflePlayWoo_MainPage.php:114
+#: includes/w/W_RafflePlayWoo_Raffles.php:68
+msgid "Raffle Name"
+msgstr "Όνομα κλήρωσης"
+
+#: includes/RafflePlayWoo_Plugin.php:228
+msgid "Raffle Name Required"
+msgstr "Όνομα κλήρωσης Απαιτείται"
+
+#: includes/RafflePlayWoo_LifeCycle.php:922
+msgid "Raffle Number of tickets"
+msgstr "Κλήρωση Αριθμός λαχνών"
+
+#: includes/docs/RafflePlayWoo_Docs_Installation.php:24
+msgid "Raffle Number or Tickets"
+msgstr "Αριθμός κλήρωσης ή εισιτήρια"
+
+#: includes/RafflePlayWoo_LifeCycle.php:908
+#: includes/docs/RafflePlayWoo_Docs_Installation.php:22
+msgid "Raffle Play Product"
+msgstr "Κλήρωση προϊόντος παιχνιδιού"
+
+#. Name of the plugin
+#: raffle-play-woo.php:34 raffle-play-woo.php:40 raffle-play-woo.php:46
+msgid "Raffle Play Woo"
+msgstr "Κλήρωση Play Woo"
+
+#. Description of the plugin
+msgid ""
+"Raffle Play Woo is the next raffle plugin for your website. Adds raffle "
+"tickets to your woocommerce products. Embeds the raffle ticket numbers in "
+"the order email and admin view. It offers a complete workflow of managing "
+"raffle tickets from the admin view to the user experience."
+msgstr ""
+"Το Raffle Play Woo είναι το επόμενο πρόσθετο κλήρωσης για την ιστοσελίδα σας."
+" Προσθέτει εισιτήρια λοταρίας στα προϊόντα του woocommerce σας. Ενσωματώνει "
+"τους αριθμούς των λαχνών της κλήρωσης στο email της παραγγελίας και στην "
+"προβολή του διαχειριστή. Προσφέρει μια πλήρη ροή εργασίας διαχείρισης των "
+"λαχνών κλήρωσης από την προβολή διαχειριστή έως την εμπειρία του χρήστη."
+
+#: includes/docs/RafflePlayWoo_Docs_DefaultRaffle.php:57
+#: includes/w/W_RafflePlayWoo_MainPage.php:315
+msgid "Raffle Products"
+msgstr "Προϊόντα κλήρωσης"
+
+#: includes/docs/RafflePlayWoo_Docs_DefaultRaffle.php:42
+#: includes/docs/RafflePlayWoo_Docs_DefaultRaffle.php:47
+#: includes/w/W_RafflePlayWoo_MainPage.php:243
+msgid "Raffle Start Date Time"
+msgstr "Κλήρωση Ημερομηνία έναρξης Ώρα"
+
+#: includes/docs/RafflePlayWoo_Docs_DefaultRaffle.php:16
+#: includes/w/W_RafflePlayWoo_MainPage.php:124
+msgid "Raffle Status"
+msgstr "Κατάσταση κλήρωσης"
+
+#: includes/RafflePlayWoo_Plugin.php:205
+msgid "Raffle Ticket"
+msgstr "Εισιτήριο κλήρωσης"
+
+#: includes/w/W_RafflePlayWoo_Reports.php:269
+msgid "Raffle Ticket No"
+msgstr "Εισιτήριο κλήρωσης Όχι"
+
+#: includes/w/W_RafflePlayWoo_MainPage.php:435
+#: includes/w/W_RafflePlayWoo_Raffles.php:245
+msgid "Raffle Tickets Images"
+msgstr "Εισιτήρια κλήρωσης Εικόνες"
+
+#: includes/w/W_RafflePlayWoo_MainPage.php:480
+msgid "Raffle Tickets Info"
+msgstr "Πληροφορίες εισιτηρίων κλήρωσης"
+
+#: includes/docs/RafflePlayWoo_Docs_DefaultRaffle.php:133
+msgid "Raffle will end"
+msgstr "Η κλήρωση θα τελειώσει"
+
+#: includes/w/W_RafflePlayWoo_MainPage.php:627
+#, php-format
+msgid "Raffle will end (end date - %s)"
+msgstr "Η κλήρωση θα λήξει (ημερομηνία λήξης - %s)"
+
+#: includes/RafflePlayWoo_LifeCycle.php:167
+msgid "Raffles"
+msgstr "Raffles"
+
+#: includes/docs/RafflePlayWoo_Docs_RafflesSetup.php:6
+msgid "Raffles Setup"
+msgstr "Ρύθμιση κληρώσεων"
+
+#: includes/RafflePlayWoo_Plugin.php:246
+msgid "Records Deleted"
+msgstr "Εγγραφές που διαγράφονται"
+
+#: includes/w/W_RafflePlayWoo_Raffles.php:257
+msgid "Red"
+msgstr "Κόκκινο"
+
+#: includes/w/W_RafflePlayWoo_Reports.php:222
+msgid "Report Columns"
+msgstr "Στήλες αναφοράς"
+
+#: includes/w/W_RafflePlayWoo_Reports.php:166
+msgid "Report Settings"
+msgstr "Ρυθμίσεις αναφοράς"
+
+#: includes/RafflePlayWoo_LifeCycle.php:209
+#: includes/docs/RafflePlayWoo_Docs_Reports.php:6
+#: includes/w/W_RafflePlayWoo_Reports.php:36
+msgid "Reports"
+msgstr "Αναφορές"
+
+#: includes/w/W_RafflePlayWoo_MainPage.php:761
+msgid ""
+"Restrict attachement only for Order with raffle products, or let all orders "
+"to have pdf attachment"
+msgstr ""
+"Περιορίστε το συνημμένο μόνο για παραγγελία με προϊόντα κλήρωσης ή αφήστε "
+"όλες τις παραγγελίες να έχουν συνημμένο pdf"
+
+#: includes/w/W_RafflePlayWoo_MainPage.php:759
+msgid "Restrict attachment only for Orders with: "
+msgstr "Περιορίστε την επισύναψη μόνο για Παραγγελίες με:"
+
+#: includes/docs/RafflePlayWoo_Docs_DefaultRaffle.php:165
+msgid ""
+"Restrict the user of adding mixed raffle tickets at checkout. Some customers "
+"want only one raffle tickets at checkout"
+msgstr ""
+"Περιορίστε τον χρήστη να προσθέτει μικτούς λαχνούς κατά την ολοκλήρωση της "
+"πληρωμής. Ορισμένοι πελάτες θέλουν μόνο ένα λαχείο εισιτηρίων στο ταμείο"
+
+#: includes/w/W_RafflePlayWoo_MainPage.php:106
+msgid "Run Fix"
+msgstr "Run Fix"
+
+#: includes/w/W_RafflePlayWoo_Reports.php:195
+msgid "Running Multiple Raffles at the same time"
+msgstr "Εκτέλεση πολλαπλών κληρώσεων ταυτόχρονα"
+
+#: includes/w/W_RafflePlayWoo_Reports.php:106
+msgid "Sales by Country&County"
+msgstr "Πωλήσεις ανά χώρα και κομητεία"
+
+#: includes/w/W_RafflePlayWoo_Reports.php:137
+msgid "Sales by Product"
+msgstr "Πωλήσεις ανά προϊόν"
+
+#: includes/w/W_RafflePlayWoo_Reports.php:99
+msgid "Sales by Region/County"
+msgstr "Πωλήσεις ανά περιφέρεια/κομητεία"
+
+#: includes/docs/RafflePlayWoo_Docs_DefaultRaffle.php:150
+msgid "Same as the above one. The check is done on update cart"
+msgstr ""
+"Το ίδιο με το παραπάνω. Ο έλεγχος γίνεται κατά την ενημέρωση του καλαθιού"
+
+#: includes/w/W_RafflePlayWoo_MainPage.php:51
+#: includes/w/W_RafflePlayWoo_MainPage.php:1153
+#: includes/w/W_RafflePlayWoo_Raffles.php:285
+#: includes/w/W_RafflePlayWoo_Winners.php:99
+msgid "Save"
+msgstr "Αποθήκευση"
+
+#: includes/RafflePlayWoo_Plugin.php:191
+msgid "Saved"
+msgstr "Αποθηκευμένο"
+
+#: includes/docs/RafflePlayWoo_Docs_DefaultRaffle.php:161
+msgid "Setting when running multiple raffless at the same time"
+msgstr "Ρύθμιση κατά την ταυτόχρονη λειτουργία πολλαπλών raffless"
+
+#: includes/RafflePlayWoo_Plugin.php:237
+msgid "Shortcode"
+msgstr "Shortcode"
+
+#: includes/RafflePlayWoo_Plugin.php:207
+msgid "Should be greater than zero"
+msgstr "Πρέπει να είναι μεγαλύτερο του μηδενός"
+
+#: includes/docs/RafflePlayWoo_Docs_DefaultRaffle.php:83
+msgid "Show raffle name"
+msgstr "Εμφάνιση ονόματος κλήρωσης"
+
+#: includes/w/W_RafflePlayWoo_MainPage.php:1085
+msgid "Show Tickets Grouped by:"
+msgstr "Εμφάνιση εισιτηρίων ομαδοποιημένα ανά:"
+
+#: includes/w/W_RafflePlayWoo_MainPage.php:411
+#: includes/w/W_RafflePlayWoo_Raffles.php:227
+msgid ""
+"Show Tickets Number with Raffle image in background (Thank you Page / Email )"
+msgstr ""
+"Εμφάνιση αριθμού εισιτηρίων με εικόνα κλήρωσης στο φόντο (Ευχαριστώ σελίδα / "
+"email)"
+
+#: includes/RafflePlayWoo_Plugin.php:236
+msgid "Sold Tickets"
+msgstr "Πωλημένα εισιτήρια"
+
+#: includes/RafflePlayWoo_Plugin.php:231
+#: includes/w/W_RafflePlayWoo_Raffles.php:141
+msgid "Start Date"
+msgstr "Ημερομηνία έναρξης"
+
+#: includes/docs/RafflePlayWoo_Docs_DefaultRaffle.php:124
+#, php-format
+msgid "Start date is later than today - notify user - %s as start date"
+msgstr ""
+"Η ημερομηνία έναρξης είναι μεταγενέστερη της σημερινής ημέρας - ειδοποιήστε "
+"τον χρήστη - %s ως ημερομηνία έναρξης"
+
+#: includes/RafflePlayWoo_Plugin.php:223
+#: includes/w/W_RafflePlayWoo_Raffles.php:79
+msgid "Start Ticket"
+msgstr "Εισιτήριο έναρξης"
+
+#: includes/docs/RafflePlayWoo_Docs_Installation.php:6
+msgid "Step One - Install the Plugin"
+msgstr "Βήμα πρώτο - Εγκαταστήστε το πρόσθετο"
+
+#: includes/docs/RafflePlayWoo_Docs_Installation.php:36
+msgid "Step Three - Configure Email Raffle Labels"
+msgstr "Βήμα τρίτο - Διαμόρφωση ετικετών κλήρωσης email"
+
+#: includes/docs/RafflePlayWoo_Docs_Installation.php:15
+msgid "Step Two - Create Raffle Product"
+msgstr "Βήμα δύο - Δημιουργία προϊόντος κλήρωσης"
+
+#: includes/w/W_RafflePlayWoo_MainPage.php:1051
+msgid "Tab Location"
+msgstr "Τοποθεσία καρτέλας"
+
+#: includes/w/W_RafflePlayWoo_MainPage.php:1039
+msgid "Tab Name"
+msgstr "Όνομα καρτέλας"
+
+#: includes/docs/RafflePlayWoo_Docs_DefaultRaffle.php:22
+msgid "Terminate Raffle"
+msgstr "Τερματισμός κλήρωσης"
+
+#: includes/w/W_RafflePlayWoo_MainPage.php:136
+msgid "Terminate Raffle Now"
+msgstr "Τερματισμός κλήρωσης τώρα"
+
+#: includes/w/W_RafflePlayWoo_MainPage.php:294
+msgid "Terminate Raffle on Buy Out Product"
+msgstr "Τερματισμός της κλήρωσης για το προϊόν Buy Out"
+
+#: includes/RafflePlayWoo_LifeCycle.php:1264
+#: includes/RafflePlayWoo_Plugin.php:215
+#: includes/w/W_RafflePlayWoo_Raffles.php:103
+msgid "Terminated"
+msgstr "Τερματισμός"
+
+#: includes/RafflePlayWoo_Plugin.php:234
+#: includes/w/W_RafflePlayWoo_MainPage.php:129
+#: includes/w/W_RafflePlayWoo_ViewPage.php:33
+msgid "Test"
+msgstr "Δοκιμή"
+
+#: includes/docs/RafflePlayWoo_Docs_DefaultRaffle.php:176
+#: includes/w/W_RafflePlayWoo_MainPage.php:87
+msgid "Test Info"
+msgstr "Πληροφορίες δοκιμής"
+
+#: includes/w/W_RafflePlayWoo_MainPage.php:1135
+msgid "Test Raffle Tickets Purchased"
+msgstr "Αγορασθέντα εισιτήρια κλήρωσης δοκιμής"
+
+#: includes/w/W_RafflePlayWoo_MainPage.php:1111
+msgid "Test Ticket Starts At"
+msgstr "Το εισιτήριο δοκιμής ξεκινά από"
+
+#: includes/docs/RafflePlayWoo_Docs_DefaultRaffle.php:28
+msgid "That's the starting point of the raffle tickets."
+msgstr "Αυτό είναι το σημείο εκκίνησης των λαχνών."
+
+#: includes/docs/RafflePlayWoo_Docs_DefaultRaffle.php:8
+msgid ""
+"The Default Raffle is the main raffle, and all other raffles created inherit "
+"some of the settings from it"
+msgstr ""
+"Η Default Raffle είναι η κύρια κλήρωση και όλες οι άλλες κληρώσεις που "
+"δημιουργούνται κληρονομούν κάποιες από τις ρυθμίσεις της"
+
+#: raffle-play-woo.php:35
+msgid "The plugin is not licensed"
+msgstr "Το πρόσθετο δεν έχει άδεια χρήσης"
+
+#: includes/docs/RafflePlayWoo_Docs_Installation.php:8
+msgid ""
+"The Plugin requires no special installation, just as any regular plugin "
+"proceed with instalation, and activation."
+msgstr ""
+"Το πρόσθετο δεν απαιτεί καμία ειδική εγκατάσταση, όπως ακριβώς και κάθε "
+"κανονικό πρόσθετο προχωρά με την εγκατάσταση και την ενεργοποίηση."
+
+#: includes/docs/RafflePlayWoo_Docs_DefaultRaffle.php:145
+msgid ""
+"The raffle has limited tickets - notify user - eg: 3 tickets left, user "
+"wants to buy 5, exceeds with 2 - show message"
+msgstr ""
+"Η κλήρωση έχει περιορισμένους λαχνούς - ειδοποιήστε τον χρήστη - π.χ.: 3 "
+"λαχνοί έμειναν, ο χρήστης θέλει να αγοράσει 5, υπερβαίνει τους 2 - εμφάνιση "
+"μηνύματος"
+
+#: includes/docs/RafflePlayWoo_Docs_DefaultRaffle.php:139
+msgid ""
+"The raffle has limited tickets - Upon adding to cart, the system checks if "
+"any tickets left, if not show message "
+msgstr ""
+"Η κλήρωση έχει περιορισμένους λαχνούς - Κατά την προσθήκη στο καλάθι, το "
+"σύστημα ελέγχει αν έχουν απομείνει λαχνοί, αν όχι, εμφανίζει μήνυμα"
+
+#: includes/docs/RafflePlayWoo_Docs_DefaultRaffle.php:119
+msgid "The raffle is set as terminated"
+msgstr "Η κλήρωση έχει οριστεί ως τερματισμένη"
+
+#: includes/w/W_RafflePlayWoo_MainPage.php:296
+msgid ""
+"The raffle will be set to terminated if the \"Buyout Product\" is sold (out "
+"of stock). Terminate raffle by selling one non raffle product"
+msgstr ""
+"Η κλήρωση θα τερματιστεί εάν το \"Προϊόν εξαγοράς\" έχει πωληθεί (εξαντληθεί)"
+". Τερματισμός της κλήρωσης με την πώληση ενός προϊόντος εκτός κλήρωσης"
+
+#: includes/docs/RafflePlayWoo_Docs_DefaultRaffle.php:23
+msgid ""
+"The raffle will be terminated. No raffle tickets will be available for sale."
+msgstr "Η κλήρωση θα τερματιστεί. Δεν θα διατίθενται προς πώληση λαχνοί."
+
+#: includes/docs/RafflePlayWoo_Docs_DefaultRaffle.php:33
+msgid "The raffle will have a limited number of tickets"
+msgstr "Η κλήρωση θα έχει περιορισμένο αριθμό λαχνών"
+
+#: includes/w/W_RafflePlayWoo_MainPage.php:102
+msgid "There are issues with the DB Tables"
+msgstr "Υπάρχουν προβλήματα με τους πίνακες της ΒΔ"
+
+#: includes/docs/RafflePlayWoo_Docs_Installation.php:40
+msgid ""
+"These labels will show in the 'Thank you page' and the 'Confirmation Email' "
+msgstr ""
+"Αυτές οι ετικέτες θα εμφανιστούν στη 'Σελίδα ευχαριστιών' και στο 'Email "
+"επιβεβαίωσης'"
+
+#: includes/w/W_RafflePlayWoo_MainPage.php:428
+msgid ""
+"This feature is FREE. In the PREMIUM version is located in \"Extra Settings "
+"Tab\""
+msgstr ""
+"Αυτή η λειτουργία είναι ΔΩΡΕΑΝ. Στην έκδοση PREMIUM βρίσκεται στην καρτέλα "
+"\"Extra Settings Tab\""
+
+#: includes/docs/RafflePlayWoo_Docs_Installation.php:53
+msgid "This is the minimal setup to have a raffle running"
+msgstr "Αυτή είναι η ελάχιστη ρύθμιση για να τρέξει μια κλήρωση"
+
+#: includes/docs/RafflePlayWoo_Docs_Winners.php:12
+msgid ""
+"This page is set only to keep track of the winning tickets, and the "
+"customers associated"
+msgstr ""
+"Αυτή η σελίδα έχει οριστεί μόνο για να παρακολουθεί τα νικητήρια λαχεία και "
+"τους πελάτες που σχετίζονται με αυτά"
+
+#: includes/RafflePlayWoo_Plugin.php:194
+#: includes/w/W_RafflePlayWoo_Winners.php:75
+msgid "Ticket"
+msgstr "Εισιτήριο"
+
+#: includes/RafflePlayWoo_Plugin.php:195
+msgid "Ticket From"
+msgstr "Εισιτήριο από"
+
+#: includes/docs/RafflePlayWoo_Docs_DefaultRaffle.php:99
+#: includes/w/W_RafflePlayWoo_MainPage.php:529
+msgid "Ticket Info Position"
+msgstr "Θέση πληροφοριών εισιτηρίων"
+
+#: includes/w/W_RafflePlayWoo_Winners.php:78
+msgid "Ticket Number"
+msgstr "Αριθμός εισιτηρίου"
+
+#: includes/w/W_RafflePlayWoo_MainPage.php:201
+msgid "Ticket Number Leading Zeros"
+msgstr "Αριθμός εισιτηρίου Επικεφαλής μηδενικά"
+
+#: includes/docs/RafflePlayWoo_Docs_DefaultRaffle.php:37
+#: includes/w/W_RafflePlayWoo_MainPage.php:229
+#: includes/w/W_RafflePlayWoo_Raffles.php:116
+msgid "Ticket Prefix"
+msgstr "Πρόθεμα εισιτηρίου"
+
+#: includes/RafflePlayWoo_Plugin.php:196
+msgid "Ticket To"
+msgstr "Εισιτήριο για"
+
+#: includes/docs/RafflePlayWoo_Docs_DefaultRaffle.php:88
+msgid "Tickets Info"
+msgstr "Πληροφορίες εισιτηρίων"
+
+#: includes/w/W_RafflePlayWoo_MainPage.php:506
+msgid "Tickets Purchased"
+msgstr "Αγορασμένα εισιτήρια"
+
+#: includes/w/W_RafflePlayWoo_Reports.php:63
+#: includes/w/W_RafflePlayWoo_ViewPage.php:139
+msgid "To"
+msgstr "Προς"
+
+#: includes/RafflePlayWoo_Plugin.php:243
+msgid "To display the raffle name add show_raffle_name in the shortcode"
+msgstr ""
+"Για να εμφανίσετε το όνομα της κλήρωσης προσθέστε το show_raffle_name στο "
+"shortcode"
+
+#: includes/w/W_RafflePlayWoo_MainPage.php:578
+msgid "To show raffle name add (show_raffle_name='1') in the shortcode"
+msgstr ""
+"Για να εμφανίσετε το όνομα της κλήρωσης προσθέστε (show_raffle_name='1') στο "
+"shortcode"
+
+#: includes/RafflePlayWoo_Plugin.php:198
+msgid "Total Tickets"
+msgstr "Σύνολο εισιτηρίων"
+
+#: includes/w/W_RafflePlayWoo_MainPage.php:811
+msgid "Two"
+msgstr "Δύο"
+
+#: includes/w/W_RafflePlayWoo_MainPage.php:366
+msgid ""
+"Two customers buying raffle products at the same time, might cause the db to "
+"overlap the orders, and create duplicate tickets. Chances are minimal. But "
+"the system will spot any malfunctions "
+msgstr ""
+"Δύο πελάτες που αγοράζουν προϊόντα κλήρωσης ταυτόχρονα, μπορεί να "
+"προκαλέσουν την επικάλυψη των παραγγελιών από την db και τη δημιουργία "
+"διπλών λαχνών. Οι πιθανότητες είναι ελάχιστες. Αλλά το σύστημα θα εντοπίσει "
+"τυχόν δυσλειτουργίες"
+
+#: includes/docs/RafflePlayWoo_Docs_Installation.php:20
+msgid ""
+"Under 'Product' page go to 'General' tab and you should see two extra "
+"options "
+msgstr ""
+"Στη σελίδα 'Προϊόν' μεταβείτε στην καρτέλα 'Γενικά' και θα πρέπει να δείτε "
+"δύο επιπλέον επιλογές"
+
+#: includes/docs/RafflePlayWoo_Docs_DefaultRaffle.php:149
+msgid "Update Cart (exceeding tickets %d)"
+msgstr "Ενημέρωση καλαθιού (υπερβαίνοντας τα εισιτήρια %d)"
+
+#: includes/w/W_RafflePlayWoo_MainPage.php:667
+msgid "Update Cart (limit on - exceeding tickets - %d)"
+msgstr "Ενημέρωση καλαθιού (όριο σε - υπερβαίνοντας τα εισιτήρια - %d)"
+
+#: includes/docs/RafflePlayWoo_Docs_DefaultRaffle.php:178
+msgid "Used with 'Test' option in the settings"
+msgstr "Χρησιμοποιείται με την επιλογή 'Test' στις ρυθμίσεις"
+
+#: includes/docs/RafflePlayWoo_Docs_DefaultRaffle.php:38
+msgid ""
+"Used with ticket number as Tkt-1001, Tkt-1002, etc. Instead of display a "
+"dull number as 1001, 1002"
+msgstr ""
+"Χρησιμοποιείται με τον αριθμό εισιτηρίου ως Tkt-1001, Tkt-1002 κ.λπ. Αντί να "
+"εμφανίζεται ένας θαμπός αριθμός όπως 1001, 1002"
+
+#: includes/docs/RafflePlayWoo_Docs_DefaultRaffle.php:109
+msgid ""
+"User Message are very effective on showing the tickets status to the users"
+msgstr ""
+"Τα μηνύματα χρηστών είναι πολύ αποτελεσματικά για την προβολή της κατάστασης "
+"των εισιτηρίων στους χρήστες"
+
+#: includes/docs/RafflePlayWoo_Docs_DefaultRaffle.php:107
+#: includes/w/W_RafflePlayWoo_MainPage.php:68
+msgid "User Messages"
+msgstr "Μηνύματα χρήστη"
+
+#: includes/RafflePlayWoo_LifeCycle.php:181
+#: includes/w/W_RafflePlayWoo_ViewPage.php:22
+msgid "View Tickets"
+msgstr "Προβολή εισιτηρίων"
+
+#: includes/docs/RafflePlayWoo_Docs_Reports.php:8
+msgid "View your sale by raffle"
+msgstr "Δείτε την πώλησή σας με κλήρωση"
+
+#: includes/w/W_RafflePlayWoo_ViewPage.php:74
+msgid "wait to load after changing status"
+msgstr "αναμονή για φόρτωση μετά την αλλαγή κατάστασης"
+
+#: includes/RafflePlayWoo_Plugin.php:247
+msgid "Warning. There is another column with same DB Meta Name"
+msgstr "Προειδοποίηση. Υπάρχει μια άλλη στήλη με το ίδιο όνομα DB Meta Name"
+
+#: includes/w/W_RafflePlayWoo_Reports.php:84
+msgid "Weekly Sales"
+msgstr "Εβδομαδιαίες πωλήσεις"
+
+#: includes/w/W_RafflePlayWoo_Winners.php:52
+msgid "Winner"
+msgstr "Νικητής"
+
+#: includes/RafflePlayWoo_LifeCycle.php:195
+#: includes/docs/RafflePlayWoo_Docs_Winners.php:6
+msgid "Winners"
+msgstr "Νικητές"
+
+#: includes/w/W_RafflePlayWoo_MainPage.php:83
+msgid "Woocommerce Account"
+msgstr "Λογαριασμός Woocommerce"
+
+#: includes/w/W_RafflePlayWoo_MainPage.php:717
+msgid "Works only with PHP version 7.1, and above"
+msgstr "Λειτουργεί μόνο με PHP έκδοση 7.1 και άνω"
+
+#: includes/RafflePlayWoo_Plugin.php:216
+#: includes/w/W_RafflePlayWoo_MainPage.php:146
+#: includes/w/W_RafflePlayWoo_MainPage.php:186
+#: includes/w/W_RafflePlayWoo_MainPage.php:302
+#: includes/w/W_RafflePlayWoo_MainPage.php:400
+#: includes/w/W_RafflePlayWoo_MainPage.php:422
+#: includes/w/W_RafflePlayWoo_MainPage.php:493
+#: includes/w/W_RafflePlayWoo_MainPage.php:696
+#: includes/w/W_RafflePlayWoo_MainPage.php:697
+#: includes/w/W_RafflePlayWoo_MainPage.php:751
+#: includes/w/W_RafflePlayWoo_MainPage.php:825
+#: includes/w/W_RafflePlayWoo_MainPage.php:837
+#: includes/w/W_RafflePlayWoo_MainPage.php:1025
+#: includes/w/W_RafflePlayWoo_Raffles.php:94
+#: includes/w/W_RafflePlayWoo_Raffles.php:107
+#: includes/w/W_RafflePlayWoo_Raffles.php:130
+#: includes/w/W_RafflePlayWoo_Raffles.php:207
+#: includes/w/W_RafflePlayWoo_Raffles.php:220
+#: includes/w/W_RafflePlayWoo_Raffles.php:236
+msgid "Yes"
+msgstr "Ναι"
+
+#: raffle-play-woo.php:47
+msgid "Your license is not valid"
+msgstr "Η άδειά σας δεν είναι έγκυρη"
+
+#: includes/w/W_RafflePlayWoo_MainPage.php:722
+msgid "Your PHP version is less than 7.1, therefore this feature wont work"
+msgstr ""
+"Η έκδοση της PHP σας είναι μικρότερη από 7.1, επομένως αυτή η λειτουργία δεν "
+"θα λειτουργήσει"
+
+#: raffle-play-woo.php:28
+msgid "Your server's PHP version: "
+msgstr "Η έκδοση PHP του διακομιστή σας:"

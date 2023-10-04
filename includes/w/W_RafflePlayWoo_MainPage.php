@@ -1,8 +1,19 @@
 <?php
+
+namespace W_RafflePlayWoo_MainPage;
+
 include_once( RAFFLE_PLAY_WOO_DIR_PATH . '/includes/RafflePlayWoo_Includes.php');
-    function drp_MainPage( $settings ){
-        RafflePlayWoo_Includes::rpwoo_loading_screen();
-        
+
+if( ! defined('ABSPATH') )
+    die('No Access to this page');
+
+use RafflePlayWoo_Includes\RafflePlayWoo_Includes as RafflePlayWoo_Includes;
+    
+class W_RafflePlayWoo_MainPage{
+
+    public static function drp_MainPage( $settings ){
+
+        RafflePlayWoo_Includes::rpwoo_loading_screen();        
 
         $date_format = array(
             'dd-mm-yyyy',
@@ -17,7 +28,9 @@ include_once( RAFFLE_PLAY_WOO_DIR_PATH . '/includes/RafflePlayWoo_Includes.php')
       ?>
         
         <div class='wrap'>
-            <div class="container-fluid">            
+            <div class="container-fluid"> 
+                
+            <?php wp_nonce_field( 'raffle_woo_nonce_action', 'raffle_woo_nonce_name' ); ?>
 
                     <div class='header-messages'>
                         <?php if( $settings['terminated'] ){ ?>
@@ -231,8 +244,10 @@ include_once( RAFFLE_PLAY_WOO_DIR_PATH . '/includes/RafflePlayWoo_Includes.php')
                                         </div>
                                     
                                         <div class="col-sm-7" style='display: inline-block'>                               
-                                            <input type="text" disabled placeholder='dd-mm-yyyy' id="rpwoo_start_date"  value="<?php echo $settings['start_date']; ?>" />   
-                                            <input type="text" disabled placeholder='hh:mm' class='clockpicker_main' id="rpwoo_start_time"  value="<?php echo $settings['start_time']; ?>" />                                  
+                                            <input type="text" disabled placeholder='dd-mm-yyyy'
+                                                 id="rpwoo_start_date"  value="<?php echo esc_html( $settings['start_date'] ); ?>" />   
+                                            <input type="text" disabled placeholder='hh:mm' class='clockpicker_main' 
+                                                id="rpwoo_start_time"  value="<?php echo esc_html( $settings['start_time'] ); ?>" />                                  
                                             <?php RafflePlayWoo_Includes::rpwoo_premium_image(); ?>  
                                         </div>
                                     </div>
@@ -243,8 +258,10 @@ include_once( RAFFLE_PLAY_WOO_DIR_PATH . '/includes/RafflePlayWoo_Includes.php')
                                         </div>
                                     
                                         <div class="col-sm-7" style='display: inline-block'>                               
-                                            <input type="text" disabled  placeholder='dd-mm-yyyy' id="rpwoo_end_date"  value="<?php echo $settings['end_date']; ?>" />    
-                                            <input type="text" disabled class='clockpicker_main'  placeholder='hh:mm' id="rpwoo_end_time"  value="<?php echo $settings['end_time']; ?>" />                                    
+                                            <input type="text" disabled  placeholder='dd-mm-yyyy' id="rpwoo_end_date" 
+                                                 value="<?php echo esc_html( $settings['end_date'] ); ?>" />    
+                                            <input type="text" disabled class='clockpicker_main'  placeholder='hh:mm' id="rpwoo_end_time"  
+                                                value="<?php echo esc_html( $settings['end_time'] ); ?>" />                                    
                                             <?php RafflePlayWoo_Includes::rpwoo_premium_image(); ?>  
                                         </div>
                                     </div>
@@ -255,7 +272,8 @@ include_once( RAFFLE_PLAY_WOO_DIR_PATH . '/includes/RafflePlayWoo_Includes.php')
                                         </div>
                                     
                                         <div class="col-sm-7" style='display: inline-block'>                               
-                                            <input type="number" id="liveLastTicketNo" readonly value="<?php echo $settings['live_last_ticket']; ?>" />
+                                            <input type="number" id="liveLastTicketNo" readonly
+                                                value="<?php echo esc_html( $settings['live_last_ticket'] ); ?>" />
                                         </div>
                                     </div>
 
@@ -266,7 +284,8 @@ include_once( RAFFLE_PLAY_WOO_DIR_PATH . '/includes/RafflePlayWoo_Includes.php')
                                         </div>
                                     
                                         <div class="col-sm-7" style='display: inline-block'>                               
-                                            <input type="number" id="liveTicketsPurchased" readonly value="<?php echo $settings['live_tickets_purchased']; ?>" />
+                                            <input type="number" id="liveTicketsPurchased" readonly
+                                                 value="<?php echo esc_html( $settings['live_tickets_purchased'] ); ?>" />
                                         </div>
                                     </div>
 
@@ -280,7 +299,8 @@ include_once( RAFFLE_PLAY_WOO_DIR_PATH . '/includes/RafflePlayWoo_Includes.php')
                                     
                                         <div class="col-sm-7" style=''>                               
                                             <input type="checkbox"  data-toggle="toggle" data-size='small' id='rdp_enable_buy_product'
-                                                data-on="<?php esc_html_e('Yes', 'raffle-play-woo');?>"  data-off="<?php esc_html_e('No', 'raffle-play-woo');?>"                                             
+                                                data-on="<?php esc_html_e('Yes', 'raffle-play-woo');?>" 
+                                                data-off="<?php esc_html_e('No', 'raffle-play-woo');?>"                                             
                                             /> 
                                             <?php esc_html_e('Buy Out Product ', 'raffle-play-woo' );?>  
                                             <select name="" id=""> 
@@ -296,11 +316,13 @@ include_once( RAFFLE_PLAY_WOO_DIR_PATH . '/includes/RafflePlayWoo_Includes.php')
                                         </div>
                                     
                                         <div class="col-sm-7" style='display: inline-block'>                               
-                                            <input type="text"  class="<?php echo $class_prod;?>"  style="width: 100%;" id="raffle_products" readonly value="<?php 
+                                            <input type="text"  class="<?php echo esc_attr( $class_prod );?>" 
+                                                 style="width: 100%;"
+                                                 id="raffle_products" readonly value="<?php 
                                                 if( $no_products == 0 )
                                                     esc_html_e('Default Raffle has no products', 'raffle-play-woo' );
                                                 else
-                                                    echo implode( ', ', $settings['products'] ); 
+                                                    esc_html_e( implode( ', ', $settings['products'] ) ); 
                                             
                                             ?>" />
                                         
@@ -318,12 +340,14 @@ include_once( RAFFLE_PLAY_WOO_DIR_PATH . '/includes/RafflePlayWoo_Includes.php')
                                         <div id='order_status_div' class="col-sm-7" style='display: inline-block'>   
                                             <label 
                                                     title="<?php esc_html_e('Payment failed or was declined (unpaid)', 'raffle-play-woo' ); ?>">                            
-                                                <input type="checkbox" checked  disabled id="rpwoo_checkout_order_failed"   /> <?php esc_html_e('Failed', 'raffle-play-woo' );?>                                                                        
+                                                <input type="checkbox" checked  disabled id="rpwoo_checkout_order_failed"   />
+                                                     <?php esc_html_e('Failed', 'raffle-play-woo' );?>                                                                        
                                             </label>
 
                                             <label 
-                                                    title="<?php esc_html_e('Cancelled by an admin or the customer – no further action required', 'raffle-play-woo' ); ?>"">                            
-                                                <input type="checkbox" checked disabled id="rpwoo_checkout_order_cancelled" /> <?php esc_html_e('Cancelled', 'raffle-play-woo' );?>                                                                        
+                                                title="<?php esc_html_e('Cancelled by an admin or the customer – no further action required', 'raffle-play-woo' ); ?>"">                            
+                                                <input type="checkbox" checked disabled id="rpwoo_checkout_order_cancelled" /> 
+                                                <?php esc_html_e('Cancelled', 'raffle-play-woo' );?>                                                                        
                                             </label>
                                            
                                             <span > 
@@ -352,6 +376,29 @@ include_once( RAFFLE_PLAY_WOO_DIR_PATH . '/includes/RafflePlayWoo_Includes.php')
                                                         }else  esc_html_e('No issues found!', 'raffle-play-woo' ); ?>
                                             </div>        
 
+                                        </div>
+                                    </div>
+
+                                    <p></p>
+
+                                    
+                                    <div class='row bmp-set-row' >
+                                        <div class="col-sm-5 " style='display: inline-block'> 
+                                            <?php esc_html_e('Enable Duplicates Fixing after Order Created', 'raffle-play-woo' ); ?> 
+                                            <span data-toggle='tooltip' 
+                                                    title='<?php esc_html_e('Are you getting duplicated tickets? Enable this option, and the system will check for duplicates, and fix them after the order is created', 'raffle-play-woo' ); ?>'> 
+                                                <i class="fa fa-info-circle text-info"></i> 
+                                            </span>
+                                            <br/>
+                                            <span style='font-size: .7rem'> <i><?php esc_html_e('Why do I get duplicated tickets? Slow server combined with lots of orders.') ?> </i> </span> 
+                                        </div>
+                                        
+                                        <div class="col-sm-7" >                                                                      
+                                            <input type="checkbox"  data-toggle="toggle" data-size='small' 
+                                                <?php if( $settings['check_duplicates'] == 'yes') echo "checked";?> 
+                                                    id='rdp_check_duplicates'
+                                                    data-on="<?php esc_html_e('Yes', 'raffle-play-woo');?>"  
+                                                    data-off="<?php esc_html_e('No', 'raffle-play-woo');?>" />       
                                         </div>
                                     </div>
 
@@ -526,7 +573,8 @@ include_once( RAFFLE_PLAY_WOO_DIR_PATH . '/includes/RafflePlayWoo_Includes.php')
                                         </div>
                                     
                                         <div class="col-sm-7" >                               
-                                            <input type="text" style='min-width: 205px;' readonly id="msg_shortcode"  value="<?php echo $settings['msg_shortcode']; ?>" />
+                                            <input type="text" style='min-width: 205px;' readonly id="msg_shortcode"  
+                                            value="<?php echo esc_html( $settings['msg_shortcode'] ); ?>" />
                                             <?php esc_html_e("To show raffle name add (show_raffle_name='1') in the shortcode", 'raffle-play-woo' );?> 
                                              <?php RafflePlayWoo_Includes::rpwoo_premium_image(); ?>    
                                         </div>
@@ -538,7 +586,8 @@ include_once( RAFFLE_PLAY_WOO_DIR_PATH . '/includes/RafflePlayWoo_Includes.php')
                                         </div>
                                     
                                         <div class="col-sm-7" >                               
-                                            <input type="text" disabled style='width: 95% !important;' id="msg_terminate"  value="<?php echo '';?>" 
+                                            <input type="text" disabled style='width: 95% !important;' id="msg_terminate" 
+                                                value="<?php echo '';?>" 
                                             placeholder="<?php esc_html_e('(Your Message) The raffle has finished', 'raffle-play-woo' );?>"
                                             />
                                             <?php RafflePlayWoo_Includes::rpwoo_premium_image(); ?>    
@@ -551,7 +600,8 @@ include_once( RAFFLE_PLAY_WOO_DIR_PATH . '/includes/RafflePlayWoo_Includes.php')
                                         </div>
                                     
                                         <div class="col-sm-7" >                               
-                                            <input type="text" disabled style='width: 95% !important;' id="msg_startdate"  value="<?php echo ''; ?>" 
+                                            <input type="text" disabled style='width: 95% !important;' id="msg_startdate" 
+                                                value="<?php echo ''; ?>" 
                                               placeholder="<?php esc_html_e('(Your Message) The raffle will start on %s', 'raffle-play-woo'); ?>"
                                             />
                                             <?php RafflePlayWoo_Includes::rpwoo_premium_image(); ?> 
@@ -564,7 +614,8 @@ include_once( RAFFLE_PLAY_WOO_DIR_PATH . '/includes/RafflePlayWoo_Includes.php')
                                         </div>
                                     
                                         <div class="col-sm-7" >                               
-                                            <input type="text" disabled style='width: 95% !important;' id="msg_enddate"  value="<?php echo ''; ?>" 
+                                            <input type="text" disabled style='width: 95% !important;' id="msg_enddate" 
+                                            value="<?php echo ''; ?>" 
                                             placeholder="<?php esc_html_e('(Your Message) The raffle has finished on %s', 'raffle-play-woo' ); ?>"
                                             />
                                             <?php RafflePlayWoo_Includes::rpwoo_premium_image(); ?> 
@@ -577,8 +628,9 @@ include_once( RAFFLE_PLAY_WOO_DIR_PATH . '/includes/RafflePlayWoo_Includes.php')
                                         </div>
                                     
                                         <div class="col-sm-7" >                               
-                                            <input type="text" disabled style='width: 95% !important;' id="msg_will_enddate"  value="<?php echo $settings['msg_will_enddate']; ?>" 
-                                            placeholder="<?php esc_html_e('(Your Message) The raffle will end on %s', 'raffle-play-woo' ); ?>"
+                                            <input type="text" disabled style='width: 95% !important;' id="msg_will_enddate" 
+                                                value="<?php esc_html_e( $settings['msg_will_enddate'] ); ?>" 
+                                                placeholder="<?php esc_html_e('(Your Message) The raffle will end on %s', 'raffle-play-woo' ); ?>"
                                             />
                                             <?php RafflePlayWoo_Includes::rpwoo_premium_image(); ?> 
                                         </div>
@@ -621,60 +673,7 @@ include_once( RAFFLE_PLAY_WOO_DIR_PATH . '/includes/RafflePlayWoo_Includes.php')
                                                  value="<?php echo ''; ?>" />
                                             <?php RafflePlayWoo_Includes::rpwoo_premium_image(); ?> 
                                         </div>
-                                    </div>
-
-                                    
-                                    <div class='row bmp-set-row' >
-                                        <div class="col-sm-5 " > 
-                                            <?php esc_html_e('Show Tickets Number with Raffle image in background (Thank you Page / Email )', 'raffle-play-woo' );?> 
-                                            <span data-toggle='tooltip' 
-                                                title="<?php esc_html_e('Raffle image will be placed in the background of the ticket number. Custom images can be used, or customized in the template', 'raffle-play-woo' ); ?>" > 
-                                                <i class="fa fa-info-circle text-info"></i> 
-
-                                            </span>
-                                        </div>
-                                                                         
-                                        <div class="col-sm-7" >                               
-                                            <input type="checkbox" id="show_ticket_image" data-toggle='toggle' data-on="<?php esc_html_e('Yes', 'raffle-play-woo');?>" 
-                                            data-off="<?php esc_html_e('No', 'raffle-play-woo');?>"  data-size='small'/>
-                                        </div>
-
-                                    </div>
-                                  
-                                    <div class='row bmp-set-row' >
-                                        <div class="col-sm-5 " style='display: inline-block'> 
-                                            <?php esc_html_e('Raffle Tickets Images', 'raffle-play-woo' );?> 
-                                        </div>                                    
-                                    
-                                        <div class="col-sm-7" style='display: inline-block; padding-left: 40px;'>  
-                                            <select name="select_ticket_image" id="select_ticket_image">
-                                                <option value="blue"  ><?php esc_html_e('Blue', 'raffle-play-woo' ); ?> </option>
-                                                <option value="gold-one"  ><?php esc_html_e('Gold', 'raffle-play-woo' ); ?> </option>
-                                                <option value="gold-two"  ><?php esc_html_e('Gold Lines', 'raffle-play-woo' ); ?> </option>
-                                                <option value="gray"  ><?php esc_html_e('Gray', 'raffle-play-woo' ); ?> </option>
-                                                <option value="orange" ><?php esc_html_e('Orange', 'raffle-play-woo' ); ?> </option>
-                                                <option value="purple"  ><?php esc_html_e('Purple', 'raffle-play-woo' ); ?> </option>
-                                                <option value="red"  ><?php esc_html_e('Red', 'raffle-play-woo' ); ?> </option>
-                                                <option value="custom"  ><?php esc_html_e('Custom', 'raffle-play-woo' ); ?> </option>                                                
-                                            </select>
-                                            <img id='ticket_img_show' src="" style='width: 80px;' alt="">
-
-                                            <div class='row bmp-set-row' style='margin-top: 12px' >
-                                            
-                                                <div class="col-sm-12 div-custom-ticket-img" style='display: none' >  
-                                                    <button class='button button-primary' id='load_ticket_img' style='display: inline; height: 34px;' >
-                                                    <?php esc_html_e('Library', 'raffle-play-woo' ); ?></button>                             
-                                                    <div style='display: inline;'>
-                                                        <input type="text" id="ticket_image_url"  style='width:80%' style='display: inline;'
-                                                        placeholder="https://yourdomain.com/images/raffle-ticket-image.png"
-                                                        value="" />
-                                                    </div>
-                                                </div>
-                                            </div>
-      
-                                        </div>
-                                    </div>
-
+                                    </div>                                                                         
 
 
                                 </div>
@@ -700,7 +699,7 @@ include_once( RAFFLE_PLAY_WOO_DIR_PATH . '/includes/RafflePlayWoo_Includes.php')
                                             <br/>
                                             <input disabled style='margin-top: 3px; width: 95%;' id='limit_order_per_raffle_txt' type="text" 
                                             placeholder="(Your Message) Only One raffle tickets allowed per order" id="" data-toggle='toggle'
-                                            value="<?php echo $settings['limit_order_per_raffle_txt'];?>" />
+                                            value="<?php echo esc_html( $settings['limit_order_per_raffle_txt'] );?>" />
                                             <?php RafflePlayWoo_Includes::rpwoo_premium_image(); ?>
                                         </div>
                                     </div>
@@ -906,7 +905,7 @@ include_once( RAFFLE_PLAY_WOO_DIR_PATH . '/includes/RafflePlayWoo_Includes.php')
 
                                         );    
 
-                                        $company_info = implode('br_nl', $company_data );
+                                        $company_info = esc_html( implode('br_nl', $company_data ) );
                                     }
 
                                     if( $footer_info == 'empty'){
@@ -916,7 +915,7 @@ include_once( RAFFLE_PLAY_WOO_DIR_PATH . '/includes/RafflePlayWoo_Includes.php')
                                             "</div>"
                                         );
 
-                                    $footer_info = implode('br_nl', $footer_data );
+                                    $footer_info = esc_html( implode('br_nl', $footer_data ) );
                                     }
 
                                     if( $pdf_extra_css == 'empty'){
@@ -937,7 +936,7 @@ include_once( RAFFLE_PLAY_WOO_DIR_PATH . '/includes/RafflePlayWoo_Includes.php')
                                                 "font-size: 12px;",
                                             "}"                                
                                         );
-                                        $pdf_extra_css = implode('br_nl', $pdf_extra_css_data );
+                                        $pdf_extra_css = esc_html( implode('br_nl', $pdf_extra_css_data ) );
                                     }
 
                                     $company_info = str_replace("br_nl", "\n", $company_info );
@@ -957,7 +956,9 @@ include_once( RAFFLE_PLAY_WOO_DIR_PATH . '/includes/RafflePlayWoo_Includes.php')
                                     
                                         <textarea 
                                             autocomplete='false' autocorrect='false' autocapitalize='false' spellcheck='false'
-                                            class="form-control" id="pdf_business_info" cols="30" rows="6"><?php echo( $company_info );?></textarea>
+                                            class="form-control" id="pdf_business_info" cols="30" rows="6">
+                                            <?php echo esc_html( $company_info );?>
+                                        </textarea>
                                     </div>
                                 </div>
 
@@ -971,7 +972,8 @@ include_once( RAFFLE_PLAY_WOO_DIR_PATH . '/includes/RafflePlayWoo_Includes.php')
                                     <div class="col-sm-7" >  
                                         <textarea 
                                             autocomplete='false' autocorrect='false' autocapitalize='false' spellcheck='false'
-                                            class="form-control" id="pdf_footer_info" cols="30" rows="6"><?php echo $footer_info;?> </textarea>
+                                            class="form-control" id="pdf_footer_info" cols="30" rows="6">
+                                            <?php echo esc_html( $footer_info );?> </textarea>
                                     </div>
                                 </div>
 
@@ -1110,7 +1112,8 @@ include_once( RAFFLE_PLAY_WOO_DIR_PATH . '/includes/RafflePlayWoo_Includes.php')
                                         </div>
                                     
                                         <div class="col-sm-7" >                               
-                                            <input type="number" id="" readonly value="<?php echo $settings['test_start_ticket']; ?>" />
+                                            <input type="number" id="" readonly 
+                                                value="<?php echo esc_html( $settings['test_start_ticket'] ); ?>" />
                                             <?php RafflePlayWoo_Includes::rpwoo_premium_image(); ?>
                                         </div>
                                     </div>
@@ -1121,7 +1124,8 @@ include_once( RAFFLE_PLAY_WOO_DIR_PATH . '/includes/RafflePlayWoo_Includes.php')
                                         </div>
                                     
                                         <div class="col-sm-7" >                               
-                                            <input type="number" id="" readonly value="<?php echo $settings['test_last_ticket']; ?>" />
+                                            <input type="number" id="" readonly 
+                                                value="<?php echo esc_html( $settings['test_last_ticket'] ); ?>" />
                                             <?php RafflePlayWoo_Includes::rpwoo_premium_image(); ?>
                                         </div>
                                     </div>
@@ -1132,7 +1136,8 @@ include_once( RAFFLE_PLAY_WOO_DIR_PATH . '/includes/RafflePlayWoo_Includes.php')
                                         </div>
                                     
                                         <div class="col-sm-7" >                               
-                                            <input type="number" id="test_tickets_purchased" readonly value="<?php echo $settings['test_tickets_purchased']; ?>" />
+                                            <input type="number" id="test_tickets_purchased" readonly 
+                                                value="<?php echo esc_html( $settings['test_tickets_purchased'] ); ?>" />
                                             <?php RafflePlayWoo_Includes::rpwoo_premium_image(); ?>
                                         </div>
                                     </div>
@@ -1153,3 +1158,4 @@ include_once( RAFFLE_PLAY_WOO_DIR_PATH . '/includes/RafflePlayWoo_Includes.php')
 
       <?php  
     }
+}

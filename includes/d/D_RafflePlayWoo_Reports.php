@@ -1,4 +1,8 @@
 <?php
+namespace RafflePlayWoo_Reports;
+
+if( ! defined('ABSPATH') )
+    die('No Access to this page');
 
 class RafflePlayWoo_Reports{
 

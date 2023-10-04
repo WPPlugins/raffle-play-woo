@@ -1,6 +1,15 @@
 <?php
-    include_once( RAFFLE_PLAY_WOO_DIR_PATH . '/includes/RafflePlayWoo_Includes.php');
-    function drp_ProductPage( $settings ){
+namespace W_RafflePlayWoo_Raffles;
+
+include_once( RAFFLE_PLAY_WOO_DIR_PATH . '/includes/RafflePlayWoo_Includes.php');
+
+if( ! defined('ABSPATH') )
+    die('No Access to this page');
+
+use RafflePlayWoo_Includes\RafflePlayWoo_Includes as RafflePlayWoo_Includes;
+
+class W_RafflePlayWoo_Raffles{
+    public static function drp_ProductPage( $settings ){
         RafflePlayWoo_Includes::rpwoo_loading_screen();        
     ?>     
         <div class='wrap'>
@@ -17,9 +26,9 @@
                                     <a class="nav-item nav-link active text-primary btn-add" href="#">  <i class="fa fa-plus-square"></i>   </a>
                                     <a class="nav-item nav-link text-primary btn-edit" href="#"> <i class="fa fa-edit"></i> </a>                                
                                 </div>
-                                <?php RafflePlayWoo_Includes:: rpwoo_premium_image(); ?>
+                                <?php RafflePlayWoo_Includes::rpwoo_premium_image(); ?>
                             </div>
-                            <?php RafflePlayWoo_Includes:: rpwoo_premium_link(); ?>
+                            <?php RafflePlayWoo_Includes::rpwoo_premium_link(); ?>
                         </nav>
                     </div>
                     <table class='table table-striped' 
@@ -248,7 +257,8 @@
                                 <option value="red"  ><?php esc_html_e('Red', 'raffle-play-woo' ); ?> </option>
                                 <option value="custom"  ><?php esc_html_e('Custom', 'raffle-play-woo' ); ?> </option>                                                
                             </select>
-                            <img id='ticket_img_show' data-src="<?php echo RAFFLE_PLAY_WOO_URL . '/';?>" src="" style='width: 80px;' alt="">
+                            <img id='ticket_img_show' data-src="<?php echo esc_url( RAFFLE_PLAY_WOO_URL . '/' );?>" 
+                                src="" style='width: 80px;' alt="">
 
                             <div class='row bmp-set-row' style='margin-top: 12px' >
                             
@@ -285,3 +295,4 @@
 
       <?php  
     }
+}

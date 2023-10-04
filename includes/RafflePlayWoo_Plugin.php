@@ -1,9 +1,17 @@
 <?php
 
+namespace RafflePlayWoo_Plugin;
+
 include_once( 'RafflePlayWoo_LifeCycle.php');
 include_once( 'd/D_RafflePlayWoo_Main.php');
 
-class RafflePlayWoo_Plugin extends RafflePlayWoo_LifeCycle{
+if( ! defined('ABSPATH') )
+    die('No Access to this page');
+
+use RafflePlayWoo_LifeCycle;
+use RafflePlayWoo_MainTbl;
+
+class RafflePlayWoo_Plugin extends RafflePlayWoo_LifeCycle\RafflePlayWoo_LifeCycle{
     
     public function getPluginDisplayName(){
         return 'Raffle Play Woo';
@@ -172,7 +180,7 @@ class RafflePlayWoo_Plugin extends RafflePlayWoo_LifeCycle{
         dbDelta( $sql_winners );
         
         //check if tables were installed
-        $db_obj = new RafflePlayWoo_MainTbl();
+        $db_obj = new RafflePlayWoo_MainTbl\RafflePlayWoo_MainTbl();
         $tables_created = $db_obj->checkDbHealth();
         $this->setTablesCreated( $tables_created );      
     }

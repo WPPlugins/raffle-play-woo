@@ -1,6 +1,12 @@
 <?php
 
+namespace RafflePlayWoo_Includes;
+
+if( ! defined('ABSPATH') )
+    die('No Access to this page');
+
 class RafflePlayWoo_Includes {
+    
     static function rpwoo_loading_screen(){
         ?>
         <div class="drp-loader-img" id="drpLoaderImg"></div>

@@ -1,6 +1,12 @@
 <?php
+namespace RafflePlayWoo_InstallIndicator;
+
+if( ! defined('ABSPATH') )
+    die('No Access to this page');
 
 include_once('RafflePlayWoo_OptionsManager.php');
+
+use RafflePlayWoo_OptionsManager\RafflePlayWoo_OptionsManager as RafflePlayWoo_OptionsManager;
 
 class RafflePlayWoo_InstallIndicator extends RafflePlayWoo_OptionsManager {
 

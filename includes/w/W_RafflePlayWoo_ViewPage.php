@@ -1,12 +1,21 @@
 <?php
-    include_once( RAFFLE_PLAY_WOO_DIR_PATH . '/includes/RafflePlayWoo_Includes.php');
-    function drp_ViewPage( $settings ){
-        RafflePlayWoo_Includes::rpwoo_loading_screen();  
-        
-     
+namespace W_RafflePlayWoo_ViewPage;
+
+include_once( RAFFLE_PLAY_WOO_DIR_PATH . '/includes/RafflePlayWoo_Includes.php');
+
+if( ! defined('ABSPATH') )
+    die('No Access to this page');
+
+use RafflePlayWoo_Includes\RafflePlayWoo_Includes as RafflePlayWoo_Includes;
+
+class W_RafflePlayWoo_ViewPage{
+    public static function drp_ViewPage( $settings ){
+        RafflePlayWoo_Includes::rpwoo_loading_screen();               
     ?>     
         <div class='wrap'>
             <div class="container-fluid">
+
+            <?php wp_nonce_field( 'raffle_woo_nonce_action', 'raffle_woo_nonce_name' ); ?>
            
                 <div class="panel panel-default bmp-pins-new-panel">
                     <div class="panel-heading">                  
@@ -223,3 +232,4 @@
 
       <?php  
     }
+}

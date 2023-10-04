@@ -1,4 +1,7 @@
-    
+<?php 
+    if( ! defined('ABSPATH') ) die();
+?>
+
     <div class="border border-info px-2">
         <p class='h4'><?php esc_html_e('Step One - Install the Plugin', 'raffle-play-woo'); ?></p>
         <p>
@@ -22,7 +25,7 @@
             <br />            
         </p>
 
-        <img src="<?php echo RAFFLE_PLAY_WOO_URL.'/images/icons/info/products_raffle_product.png'; ?>" alt="products raffle" />
+        <img src="<?php echo esc_url( RAFFLE_PLAY_WOO_URL.'/images/icons/info/products_raffle_product.png' ); ?>" alt="products raffle" />
 
         <p> <?php esc_html_e("For now your product is under the Default raffle ", 'raffle-play-woo'); ?>  </p>
     </div>
@@ -37,7 +40,7 @@
             <?php esc_html_e("These labels will show in the 'Thank you page' and the 'Confirmation Email' ", 'raffle-play-woo'); ?>
         
         </p>
-        <img src="<?php echo RAFFLE_PLAY_WOO_URL.'/images/icons/info/email_template_labels.png'; ?>"  alt="products raffle" />      
+        <img src="<?php echo esc_url( RAFFLE_PLAY_WOO_URL.'/images/icons/info/email_template_labels.png'); ?>"  alt="products raffle" />      
         
     </div>
 

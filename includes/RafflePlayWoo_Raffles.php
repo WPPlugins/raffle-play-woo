@@ -1,5 +1,12 @@
 <?php
+namespace RafflePlayWoo_Raffles;
+
 include_once( 'd/D_RafflePlayWoo_Main.php');
+
+if( ! defined('ABSPATH') )
+    die('No Access to this page');
+
+use RafflePlayWoo_MainTbl\RafflePlayWoo_RaffleTbl as RafflePlayWoo_RaffleTbl;
 
 class RafflePlayWoo_RaffleProduct{
     private $id;
@@ -113,7 +120,7 @@ class RafflePlayWoo_RaffleProduct{
 
         if( $start_date != '' ){
             $start_date = $start_date . ' ' . $time;
-            $date_b = DateTime::createFromFormat('d-m-Y H:i', $start_date )->format('Y-m-d H:i');   
+            $date_b = \DateTime::createFromFormat('d-m-Y H:i', $start_date )->format('Y-m-d H:i');   
             $start_date = strtotime( $start_date );        
         }else{
             $start_date = 0;
@@ -137,7 +144,7 @@ class RafflePlayWoo_RaffleProduct{
 
         if( $end_date != '' ){
             $end_date .= ' ' . $time;
-            $date_b = DateTime::createFromFormat('d-m-Y H:i', $end_date )->format('Y-m-d H:i');   
+            $date_b = \DateTime::createFromFormat('d-m-Y H:i', $end_date )->format('Y-m-d H:i');   
             $end_date = strtotime( $date_b );
         }else{
             $end_date = 0;
@@ -236,6 +243,5 @@ class RafflePlayWoo_RaffleProduct{
             $this->extra_info           = $extra;            
         }
     }
-
 
 }

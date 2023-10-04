@@ -1,6 +1,13 @@
 <?php
 
+namespace W_RafflePlayWoo_Reports;
+
 require_once( RAFFLE_PLAY_WOO_DIR_PATH . '/includes/RafflePlayWoo_Includes.php');
+
+if( ! defined('ABSPATH') )
+    die('No Access to this page');
+
+use RafflePlayWoo_Includes\RafflePlayWoo_Includes as RafflePlayWoo_Includes;
 
 class RafflePlayWoo_Front{
 

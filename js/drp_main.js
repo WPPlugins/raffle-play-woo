@@ -42,6 +42,9 @@
             data.show_ticket_image      = $('#show_ticket_image').prop('checked') ? 'yes' : 'no';
             data.ticket_image           = $('#select_ticket_image option:selected').val();
             data.acc_tab_raffle         = $('#show_acc_tab').prop('checked') ? 'yes' : 'no';
+            data.check_duplicates       = $('#rdp_check_duplicates').prop('checked') ? 'yes' : 'no';
+            data.raffle_woo_nonce_name  = $('#raffle_woo_nonce_name').val();
+
         
             if ( isNaN( data.limit_tickets_no ))
                data.limit_tickets_no = 0;
@@ -152,10 +155,15 @@
               }
             }, 
             success: function(data){
-                //should display a success/error message
+                //should display a success/error message;
             
                 try {
-                    data = JSON.parse( data );                  
+                    data = JSON.parse( data );  
+                    if( 'error' in data ){
+                        alert( data.error );
+                        return false;
+                    }
+                    
                     let lRec = false;
                     if( typeof data.live_raffle !== 'undefined'){
                         $('#rdp_life_raffle').prop('checked', data.live_raffle );
@@ -199,7 +207,8 @@
             type: 'POST',
             data: 'fix_db',
             dataType: 'json', 
-            contentType: 'application/json'
+            contentType: 'application/json',
+            raffle_woo_nonce_name  : $('#raffle_woo_nonce_name').val()
         }
 
         $.ajax({

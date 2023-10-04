@@ -1,5 +1,8 @@
 <?php
+namespace RafflePlayWoo_OptionsManager;
 
+if( ! defined('ABSPATH') )
+    die('No Access to this page');
 
 class RafflePlayWoo_OptionsManager {
     const COUNT_STARTS_AT       = 'ticket_count_starts_at';
@@ -42,6 +45,8 @@ class RafflePlayWoo_OptionsManager {
     const TICKET_IMAGE_RAFFLES       = 'ticket_image_raffles';
     const ACC_TAB_RAFFLE             = 'acc_tab_raffle';
 
+    const CHECK_DUPLICATES           = 'check_duplicates';
+
     //-------------- show ticket image -----------------------------
     protected function get_ticketImageRaffles(){
         return ( array )json_decode( $this->getOption( self::TICKET_IMAGE_RAFFLES, '{}' ) );
@@ -61,6 +66,16 @@ class RafflePlayWoo_OptionsManager {
     protected function set_showAccTabRaffle( $value ){    
         if( ! $this->updateOption( self::ACC_TAB_RAFFLE, $value ) )
             $this->addOption( self::ACC_TAB_RAFFLE, $value );
+    }
+
+    //-------------- check duplicates -----------------------------
+    protected function get_checkDuplicates(){
+        return  $this->getOption( self::CHECK_DUPLICATES, 'no' );
+    }
+
+    protected function set_checkDuplicates( $value ){
+        if( ! $this->updateOption( self::CHECK_DUPLICATES, $value ) )
+            $this->addOption( self::CHECK_DUPLICATES, $value );
     }
 
 
@@ -85,8 +100,6 @@ class RafflePlayWoo_OptionsManager {
         if( ! $this->updateOption( self::LAST_VERSION_CHECK, $value ) )
             $this->addOption( self::LAST_VERSION_CHECK, $value );
     }
-    
-
 
     //-------------- raffle_name -----------------------------
     protected function get_raffle_name(){

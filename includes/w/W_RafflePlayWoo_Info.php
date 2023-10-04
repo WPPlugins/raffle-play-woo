@@ -1,13 +1,16 @@
 <?php
+namespace W_RafflePlayWoo_Info;
+
+if( ! defined('ABSPATH') )
+    die('No Access to this page');
    
-    function drp_InfoPage( $settings ){
-             
-    ?>     
+class W_RafflePlayWoo_Info{
+
+    public static function drp_InfoPage( $settings ){             
+        ?>     
         <div class='wrap'>
             <div class="container-fluid">           
-
-              
-
+            
                 <div class="row bmp-set-row">
                     <div class="col-3">
                         <div class="nav flex-column nav-pills" id="v-pills-tab" role="tablist" aria-orientation="vertical">
@@ -97,3 +100,4 @@
         
       <?php  
     }
+}

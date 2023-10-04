@@ -252,6 +252,8 @@ const rpd_local_columns = 'rpd_local_columns';
             dataType: 'json', 
             contentType: 'application/json'
         }
+
+        $obj.raffle_woo_nonce_name = $('#raffle_woo_nonce_name').val();
         
         $.ajax({
             type: 'POST',
@@ -259,8 +261,19 @@ const rpd_local_columns = 'rpd_local_columns';
             data: data_ajax,
             success: function(data){
                 //should display a success/error message   
+
+                try {
+                    let result_ = JSON.parse( data );
+                    if( 'error' in result_ ){
+                        alert( result_.error );
+                        return false;
+                    }
+                } catch (error) {
+                    console.log( error );
+                }
          
                 try {
+
                     if( (typeof  $obj.action_delete !== 'undefined') && ($obj.action_delete == "drp_delete_tickets") ){
                         let message = rpwoo_local_lng.records_deleted + ' ' + data;
                     
@@ -331,7 +344,10 @@ const rpd_local_columns = 'rpd_local_columns';
                     title : rpwoo_local_lng.raffle_ticket,
                     field : 'raffle_ticket',
                     align : 'center',
-                    sortable : true
+                    sortable : true,
+                    formatter : function ( value, row ){
+                        return '<div><i class="fa fa-edit btn-edit-ticket" title="Edit - PREMIUM"></i>' + row.raffle_ticket + ' </div>';                          
+                    }
                 },
                 {
                     title : rpwoo_local_lng.total_tickets,

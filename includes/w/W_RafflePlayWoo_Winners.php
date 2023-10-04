@@ -1,9 +1,18 @@
 <?php
-    include_once( RAFFLE_PLAY_WOO_DIR_PATH . '/includes/RafflePlayWoo_Includes.php');
-    function drp_WinnersPage( $settings ){
-        RafflePlayWoo_Includes::rpwoo_loading_screen();
 
-     
+namespace W_RafflePlayWoo_Winners;
+
+include_once( RAFFLE_PLAY_WOO_DIR_PATH . '/includes/RafflePlayWoo_Includes.php');
+
+if( ! defined('ABSPATH') )
+    die('No Access to this page');
+
+use RafflePlayWoo_Includes\RafflePlayWoo_Includes as RafflePlayWoo_Includes;
+
+class W_RafflePlayWoo_Winners{
+    
+    public static function drp_WinnersPage( $settings ){
+        RafflePlayWoo_Includes::rpwoo_loading_screen();     
     ?>     
         <div class='wrap'>
             <div class="container-fluid bmp-set-row">
@@ -100,3 +109,4 @@
 
       <?php  
     }
+}

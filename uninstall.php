@@ -6,11 +6,11 @@ if ( ! defined('WP_UNINSTALL_PLUGIN')) {
     die;
 }
 
-use RafflePlayWoo_OptionsManager\RafflePlayWoo_OptionsManager as RafflePlayWoo_OptionsManager;
 //disable for the moment
 global $wpdb;
 
-$rpwoo_options = new RafflePlayWoo_OptionsManager();
+$rpwoo_options = new RafflePlayWoo_OptionsManager\RafflePlayWoo_OptionsManager();
+
 $rpwoo_options->deleteOption('ticket_count_starts_at');
 $rpwoo_options->deleteOption('last_ticket_no');
 $rpwoo_options->deleteOption('last_order_no');
@@ -50,33 +50,27 @@ $rpwoo_options->deleteOption('ticket_image_raffles');
 $rpwoo_options->deleteOption('acc_tab_raffle');
 $rpwoo_options->deleteOption('check_duplicates');
 
-$rpwoo_main_tbl     = $wpdb->prefix . 'RafflePlayWoo_main';
-$rpwoo_main_tbl_bk  = $wpdb->prefix . 'RafflePlayWoo_main_bk';
-$rpwoo_audit_tbl    = $wpdb->prefix . 'RafflePlayWoo_audit';
-$rpwoo_raffle_tbl   = $wpdb->prefix . 'RafflePlayWoo_raffle';
-$rpwoo_products_tbl = $wpdb->prefix . 'RafflePlayWoo_product';
-$rpwoo_winners_tbl  = $wpdb->prefix . 'RafflePlayWoo_winners';
+$rpwoo_main_tbl     = $wpdb->prefix . strtolower( $rpwoo_options->prefix( 'main' ) );
+$rpwoo_main_tbl_bk  = $wpdb->prefix . strtolower( $rpwoo_options->prefix( 'main_bk') );
+$rpwoo_audit_tbl    = $wpdb->prefix . strtolower( $rpwoo_options->prefix( 'audit' ) );
+$rpwoo_raffle_tbl   = $wpdb->prefix . strtolower( $rpwoo_options->prefix( 'raffle' ) );
+$rpwoo_products_tbl = $wpdb->prefix . strtolower( $rpwoo_options->prefix( 'product' ) );
+$rpwoo_winners_tbl  = $wpdb->prefix . strtolower( $rpwoo_options->prefix( 'winners' ) );
 
-$wpdb->query(
-    $wpdb->db->prepare("DROP TABLE IF EXISTS %s", $rpwoo_main_tbl )
-);
+try{	
+	
+	$wpdb->query("DROP TABLE IF EXISTS $rpwoo_main_tbl" );
 
-$wpdb->query(
-    $wpdb->db->prepare("DROP TABLE IF EXISTS %s", $rpwoo_main_tbl_bk )
-);
+	$wpdb->query("DROP TABLE IF EXISTS $rpwoo_main_tbl_bk" );
 
-$wpdb->query(
-    $wpdb->db->prepare("DROP TABLE IF EXISTS %s", $rpwoo_audit_tbl )
-);
+	$wpdb->query("DROP TABLE IF EXISTS $rpwoo_audit_tbl" );
 
-$wpdb->query(
-    $wpdb->db->prepare("DROP TABLE IF EXISTS %s", $rpwoo_raffle_tbl )
-);
+	$wpdb->query("DROP TABLE IF EXISTS $rpwoo_raffle_tbl" );
 
-$wpdb->query(
-    $wpdb->db->prepare("DROP TABLE IF EXISTS %s", $rpwoo_products_tbl )
-);
+	$wpdb->query("DROP TABLE IF EXISTS $rpwoo_products_tbl" );
 
-$wpdb->query(
-    $wpdb->db->prepare("DROP TABLE IF EXISTS %s", $rpwoo_winners_tbl )
-);
+	$wpdb->query("DROP TABLE IF EXISTS $rpwoo_winners_tbl" );
+
+}catch( Exception $d ){
+    error_log( $e->getMessage() );
+}

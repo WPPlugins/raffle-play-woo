@@ -4,6 +4,10 @@ namespace RafflePlayWoo_MainTbl;
 if( ! defined('ABSPATH') )
     die('No Access to this page');
 
+include_once( WP_PLUGIN_DIR .'/woocommerce/src/Utilities/OrderUtil.php');
+
+use Automattic\Woocommerce\Utilities\OrderUtil;
+
 class RafflePlayWoo_MainTbl{
     private $main_tbl;
     private $audit_tbl;
@@ -17,6 +21,8 @@ class RafflePlayWoo_MainTbl{
     private $raffle_tbl;
     private $product_tbl;
     private $winners_tbl;
+    private $wc_orders;
+    private $wc_order_addr;
 
 
     function __construct(){
@@ -31,7 +37,9 @@ class RafflePlayWoo_MainTbl{
         $this->back_tbl         = $wpdb->prefix . 'raffleplaywoo_main_bk';
         $this->raffle_tbl       = $wpdb->prefix . 'raffleplaywoo_raffle';
         $this->product_tbl      = $wpdb->prefix . 'raffleplaywoo_product';
-        $this->winners_tbl      = $wpdb->prefix . 'raffleplaywoo_winners';        
+        $this->winners_tbl      = $wpdb->prefix . 'raffleplaywoo_winners'; 
+        $this->wc_orders        = $wpdb->prefix . 'wc_orders';  
+        $this->wc_order_addr    = $wpdb->prefix . 'wc_order_addresses';   
 
         $this->db = $wpdb;
     }
@@ -184,92 +192,93 @@ class RafflePlayWoo_MainTbl{
         if( $status_text == '')
             $statuses = " ";
 
-        $query_drop_tmp = $this->db->query( "DROP TEMPORARY TABLE if EXISTS RPWOO_VIEW_TABLE;");
+        //get data from posts and post meta tables
+        //legacy way
+        if( ! OrderUtil::custom_orders_table_usage_is_enabled() ){
 
-        $query_create_tmp = $this->db->query( $this->db->prepare( " CREATE TEMPORARY TABLE RPWOO_VIEW_TABLE
-                                                SELECT tickets.tickets_purchased as ticket_no, tickets.ticket as raffle_ticket,
-                                                tickets.tickets_purchased  as tickets_total, tickets.ticket_from, tickets.ticket_to, tickets.catid_one as raffle_id,
-                                                posts.ID AS order_id, 
-                                                posts.post_status AS order_status,                                                
-                                                DATE_FORMAT( posts.post_date, '%%d-%%m-%%Y %%H:%%i' ) as created_at,
-                                                ( SELECT post_title FROM {$this->posts_table} where id = tickets.product_id ) as product_name,
-                                                MAX(CASE WHEN meta_key='_billing_first_name' THEN meta_value END)  AS first_name,
-                                                MAX(CASE WHEN meta_key='_billing_last_name' THEN meta_value END) AS last_name,
-                                                MAX(CASE WHEN meta_key='_billing_address_1' THEN meta_value END) AS address_one,
-                                                MAX(CASE WHEN meta_key='_billing_address_2' THEN meta_value END) AS address_two,
-                                                MAX(CASE WHEN meta_key='_billing_city' THEN meta_value END) AS city,
-                                                MAX(CASE WHEN meta_key='_billing_postcode' THEN meta_value END) AS post_code,
-                                                MAX(CASE WHEN meta_key='_billing_country' THEN meta_value END) AS country,
-                                                MAX(CASE WHEN meta_key='_billing_state' THEN meta_value END) AS county,
-                                                MAX(CASE WHEN meta_key='_billing_email' THEN meta_value END) AS email,
-                                                MAX(CASE WHEN meta_key='_billing_phone' THEN meta_value END) AS phone,                                               
-                                                MAX(CASE WHEN meta.meta_key='_order_total' THEN meta.meta_value END ) AS price
-                                                FROM {$this->main_tbl} as tickets
-                                                INNER JOIN  {$this->posts_table}  as posts                                               
-                                                ON tickets.order_id = posts.id
-                                                INNER join {$this->posts_meta_table} as meta
-                                                ON posts.id = meta.post_id
-                                                WHERE ( (posts.post_type = 'shop_order')  {$statuses}  AND 
-                                                ( Date( posts.post_date ) BETWEEN %s AND %s )  AND (tickets.live_order = %d) 
-                                                AND ( tickets.catid_one = %d ) )  
-                                                GROUP BY tickets.ticket, tickets.id ORDER BY tickets.id DESC;", $from_date, $to_date,  $live_order, $raffle_id ));
+            $result = $this->db->get_results(
+                  $this->db->prepare(   "SELECT tickets.tickets_purchased as ticket_no, tickets.ticket as raffle_ticket,
+                                        tickets.tickets_purchased  as tickets_total, tickets.ticket_from, tickets.ticket_to, tickets.catid_one as raffle_id,
+                                        posts.ID AS order_id, 
+                                        posts.post_status AS order_status,                                                
+                                        DATE_FORMAT( posts.post_date, '%%d-%%m-%%Y %%H:%%i' ) as created_at,
+                                        ( SELECT post_title FROM {$this->posts_table} where id = tickets.product_id ) as product_name,
+                                        MAX(CASE WHEN meta_key='_billing_first_name' THEN meta_value END)  AS first_name,
+                                        MAX(CASE WHEN meta_key='_billing_last_name' THEN meta_value END) AS last_name,
+                                        MAX(CASE WHEN meta_key='_billing_address_1' THEN meta_value END) AS address_one,
+                                        MAX(CASE WHEN meta_key='_billing_address_2' THEN meta_value END) AS address_two,
+                                        MAX(CASE WHEN meta_key='_billing_city' THEN meta_value END) AS city,
+                                        MAX(CASE WHEN meta_key='_billing_postcode' THEN meta_value END) AS post_code,
+                                        MAX(CASE WHEN meta_key='_billing_country' THEN meta_value END) AS country,
+                                        MAX(CASE WHEN meta_key='_billing_state' THEN meta_value END) AS county,
+                                        MAX(CASE WHEN meta_key='_billing_email' THEN meta_value END) AS email,
+                                        MAX(CASE WHEN meta_key='_billing_phone' THEN meta_value END) AS phone,                                               
+                                        MAX(CASE WHEN meta.meta_key='_order_total' THEN meta.meta_value END ) AS price
+                                        FROM {$this->main_tbl} as tickets
+                                        INNER JOIN  {$this->posts_table}  as posts                                               
+                                        ON tickets.order_id = posts.id
+                                        INNER join {$this->posts_meta_table} as meta
+                                        ON posts.id = meta.post_id
+                                        WHERE ( (posts.post_type = 'shop_order')  {$statuses}  AND 
+                                        ( Date( posts.post_date ) BETWEEN %s AND %s )  AND (tickets.live_order = %d) 
+                                        AND ( tickets.catid_one = %d ) )  
+                                        GROUP BY tickets.ticket, tickets.id ORDER BY tickets.id DESC;", 
+                                        $from_date, $to_date,  $live_order, $raffle_id ));
+                                    
+        }else{          
+            //fast loading pages woocommerce 
+            //get data from woocommerce tabels
+            $statuses = " AND ( orders.status IN ( {$status_text} )) ";
 
-        $result = $this->db->get_results( "SELECT * FROM RPWOO_VIEW_TABLE;");                                                     
+            if( $inc_deleted == 1  ){
+                $statuses = " ";
+            }   
+            
+            if( $status_text == '')
+                $statuses = " ";
+        
+            $result = $this->db->get_results( 
+                  $this->db->prepare( "SELECT tickets.tickets_purchased as ticket_no, 
+                                        tickets.ticket as raffle_ticket,
+                                        tickets.tickets_purchased  as tickets_total, 
+                                        tickets.ticket_from, 
+                                        tickets.ticket_to, 
+                                        tickets.catid_one as raffle_id,
+                                        tickets.order_id AS order_id, 
+                                        orders.status AS order_status,  
+                                        orders.billing_email as email,  
+                                        TRUNCATE( orders.total_amount, 3 ) as price,                                           
+                                        DATE_FORMAT( orders.date_created_gmt, '%%d-%%m-%%Y %%H:%%i' ) as created_at,
+                                        ( SELECT post_title FROM {$this->posts_table} where id = tickets.product_id ) as product_name,
+                                        order_addr.first_name as first_name,
+                                        order_addr.last_name as last_name,
+                                        order_addr.address_1 as address_one,
+                                        order_addr.address_2 as address_two,
+                                        order_addr.city as city,
+                                        order_addr.postcode as post_code,
+                                        order_addr.country as country,
+                                        order_addr.state as county,
+                                        order_addr.phone as phone                                              
+                                        FROM {$this->main_tbl} as tickets
+                                        INNER JOIN  {$this->wc_orders}  as orders                                               
+                                        ON tickets.order_id = orders.id
+                                        INNER join {$this->wc_order_addr} as order_addr
+                                        ON orders.id = order_addr.order_id
+                                        WHERE ( (orders.type = 'shop_order')  
+                                                {$statuses} AND 
+                                                ( Date( orders.date_created_gmt ) BETWEEN %s AND %s ) AND
+                                                ( tickets.live_order = %d ) AND
+                                                ( tickets.catid_one = %d ) 
+                                            )  
+                                        GROUP BY tickets.ticket, tickets.id ORDER BY tickets.id DESC;", 
+                                        $from_date, $to_date,  $live_order, $raffle_id ));
+
+        }
 
         return $result;                                                           
     }
 
-    public function getWinners(){
 
-        $query_drop_tmp = $this->db->query( "DROP TEMPORARY TABLE if EXISTS RPWOO_WINNERS_TABLE;");
-
-        $query_create_tmp = $this->db->query( " CREATE TEMPORARY TABLE RPWOO_WINNERS_TABLE
-                                                SELECT tickets.tickets_purchased as ticket_no, tickets.ticket as raffle_ticket,
-                                                tickets.tickets_purchased  as tickets_total, tickets.ticket_from, tickets.ticket_to, tickets.catid_one as raffle_id,
-                                                posts.ID AS order_id, 
-                                                posts.post_status AS order_status,   
-                                                winners.extra_text as extra_info, 
-                                                winners.prize as prize,  
-                                                winners.id as main_id,                                                                                        
-                                                ( SELECT post_title FROM {$this->posts_table} where id = tickets.product_id ) as product_name,
-                                                ( SELECT r_name FROM {$this->raffle_tbl} where tickets.catid_one = raffle_id ) as raffle_name,
-                                                MAX(CASE WHEN meta_key='_billing_first_name' THEN meta_value END)  AS first_name,
-                                                MAX(CASE WHEN meta_key='_billing_last_name' THEN meta_value END) AS last_name,
-                                                MAX(CASE WHEN meta_key='_billing_address_1' THEN meta_value END) AS address_one,
-                                                MAX(CASE WHEN meta_key='_billing_address_2' THEN meta_value END) AS address_two,
-                                                MAX(CASE WHEN meta_key='_billing_city' THEN meta_value END) AS city,
-                                                MAX(CASE WHEN meta_key='_billing_postcode' THEN meta_value END) AS post_code,
-                                                MAX(CASE WHEN meta_key='_billing_country' THEN meta_value END) AS country,
-                                                MAX(CASE WHEN meta_key='_billing_state' THEN meta_value END) AS county,
-                                                MAX(CASE WHEN meta_key='_billing_email' THEN meta_value END) AS email,
-                                                MAX(CASE WHEN meta_key='_billing_phone' THEN meta_value END) AS phone,                                               
-                                                MAX(CASE WHEN meta.meta_key='_order_total' THEN meta.meta_value END ) AS price
-                                                FROM {$this->main_tbl} as tickets
-                                                INNER JOIN  {$this->posts_table}  as posts                                               
-                                                ON tickets.order_id = posts.id
-                                                INNER join {$this->posts_meta_table} as meta
-                                                ON posts.id = meta.post_id 
-                                                INNER JOIN {$this->winners_tbl} as winners
-                                                ON tickets.ticket = winners.ticket                                                
-                                                GROUP BY winners.id ORDER BY tickets.ticket DESC;");
-
-        //WHERE ( ( tickets.deleted = 0 ) AND (tickets.live_order = 1 ) )  
-
-        $result = $this->db->get_results( "SELECT * FROM RPWOO_WINNERS_TABLE;");                                                     
-
-        try{    
-            $countries_obj   = new WC_Countries();
-            $countries       = $countries_obj->__get('countries');
-            $states          = $countries_obj->__get('states');
-            
-            foreach( $result as $line ){
-                $line->county  = isset($states[ $line->country ][ $line->county ] ) ? $states[ $line->country ][ $line->county ] : $line->county;  //translate code to string 
-                $line->country = isset($countries[ $line->country ] ) ? $countries[ $line->country ] : $line->country; //translate code                           
-            };    
-        }catch(Exception $e){ } 
-
-        return $result;   
-    }
 
     public function getCustomerId( $order_id ){
         $order_id = intval( $order_id );

@@ -25,6 +25,7 @@ class W_RafflePlayWoo_Raffles{
                                 <div class="navbar-nav" style="font-size: 1.2em;">
                                     <a class="nav-item nav-link active text-primary btn-add" href="#">  <i class="fa fa-plus-square"></i>   </a>
                                     <a class="nav-item nav-link text-primary btn-edit" href="#"> <i class="fa fa-edit"></i> </a>                                
+                                    <a class="nav-item nav-link text-primary btn-delete" href="#"> <i class="fa fa-trash"></i> </a>
                                 </div>
                                 <?php RafflePlayWoo_Includes::rpwoo_premium_image(); ?>
                             </div>
@@ -52,12 +53,15 @@ class W_RafflePlayWoo_Raffles{
 
                 <div class="modal-header">
                     <?php RafflePlayWoo_Includes:: rpwoo_premium_image(); ?>
-                    <h4 class="modal-title"><?php esc_html_e('Raffle Action', 'raffle-play-woo');?>
-                         </h4>
-                        <button type="button" class="close modal-close-btn" id='modal_close_btn' data-dismiss="modal" aria-label="Close">
-                            <span aria-hidden="true">&times;</span>
-                        </button>
-                      
+                    <h4 class="modal-title" style='text-align: center'>
+                        <?php esc_html_e('Raffle Action', 'raffle-play-woo');?>
+                       
+                    </h4>
+                   
+                    <button type="button" class="close modal-close-btn" id='modal_close_btn' data-dismiss="modal" aria-label="Close">
+                        <span aria-hidden="true">&times;</span>
+                    </button>
+                    
                 </div>
                
 
@@ -273,6 +277,35 @@ class W_RafflePlayWoo_Raffles{
                                 </div>
                             </div>
 
+                        </div>
+                    </div>
+
+
+                    <div class='row bmp-set-row' >
+                        <div class="col-sm-5 " style='display: inline-block'> 
+                            <b>
+                                <?php esc_html_e('Show Countdown on Product Page', 'raffle-play-woo' );?> 
+                            </b>
+
+                            <span data-toggle='tooltip' data-container="#modalSaveEdit"
+                                title='<?php esc_html_e('Show Countdown if Raffle has start date or end date set for the products linked to this raffle', 'raffle-play-woo' ); ?>'> 
+                                <i class="fa fa-info-circle text-info"></i> 
+                            </span>
+
+
+                        </div>
+                        
+                        <div class="col-sm-7" >                               
+                            <input type="checkbox"  data-toggle="toggle" data-size='small'                               
+                                    id='rdp_show_countdown'
+                                    data-on="<?php esc_html_e('Yes', 'raffle-play-woo');?>"  
+                                    data-off="<?php esc_html_e('No', 'raffle-play-woo');?>" />  
+                                    
+                            <span>
+                                <img width='200' style='max-width: 200px' 
+                                    src="<?php echo esc_url_raw( RAFFLE_PLAY_WOO_URL .'/images/countdown-image.png');?>" 
+                                    alt="<?php esc_html_e('Countdown Image', 'raffle-play-woo');?>" />
+                            </span>
                         </div>
                     </div>
 

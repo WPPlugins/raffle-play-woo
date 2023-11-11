@@ -10,8 +10,10 @@ include_once('w/W_RafflePlayWoo_Reports.php');
 include_once('w/W_RafflePlayWoo_Info.php');
 include_once('w/W_RafflePlayWoo_Raffles.php');
 include_once('w/W_RafflePlayWoo_Winners.php');
+include_once('w/W_RafflePlayWoo_Releases.php');
 include_once('d/D_RafflePlayWoo_Main.php');
 include_once('d/D_RafflePlayWoo_Reports.php');
+include_once('RafflePlayWoo_Includes.php');
 
 if( ! defined('ABSPATH') )
     die('No Access to this page');
@@ -21,12 +23,14 @@ use RafflePlayWoo_MainTbl;
 use RafflePlayWoo_Reports;
 use W_RafflePlayWoo_Reports;
 use RafflePlayWoo_Raffles;
+use RafflePlayWoo_Includes;
 use W_RafflePlayWoo_MainPage\W_RafflePlayWoo_MainPage as W_RafflePlayWoo_MainPage;
 use W_RafflePlayWoo_ViewPage\W_RafflePlayWoo_ViewPage as W_RafflePlayWoo_ViewPage;
 use W_RafflePlayWoo_Raffles\W_RafflePlayWoo_Raffles as W_RafflePlayWoo_Raffles;
 use W_RafflePlayWoo_Winners\W_RafflePlayWoo_Winners as W_RafflePlayWoo_Winners;
 use W_RafflePlayWoo_Info\W_RafflePlayWoo_Info as W_RafflePlayWoo_Info;
 use W_RafflePlayWoo_AuditPage\W_RafflePlayWoo_AuditPage as W_RafflePlayWoo_AuditPage;
+use W_RafflePlayWoo_Releases\W_RafflePlayWoo_Releases as Releases;
 
 class RafflePlayWoo_LifeCycle extends RafflePlayWoo_InstallIndicator{
     private $db_obj     = null; 
@@ -81,7 +85,65 @@ class RafflePlayWoo_LifeCycle extends RafflePlayWoo_InstallIndicator{
     public function activate() {
     }
 
-    public function deactivate(){        
+    public function deactivate(){      
+
+        if( isset( $_GET['action'] ) && ( $_GET['action'] == 'deactivate') && isset( $_GET['feedback'] ) ){            
+           
+            try{
+             
+                $plugin_name = sanitize_text_field( wp_unslash( $_GET['plugin'] ));
+                
+                if( strpos( $plugin_name , 'raffle-play-woo.php') !== false ){
+
+                    $bmp_option = sanitize_text_field( $_GET['option'] );
+                    $bmp_other  = sanitize_text_field( $_GET['other'] );
+                    $bmp_email  = sanitize_text_field( $_GET['email'] );  
+                    
+                    $user_email = '';
+
+                    if( $bmp_email == 'yes'){
+                        $current_user = wp_get_current_user();
+                        $user_email = $current_user->user_email;
+                    }
+                                       
+                    $bmp_to = 'developer@tuskcode.com';                
+
+                    $optionsToText = [
+                        esc_html("Lack of functionality"),
+                        esc_html("Too difficult to use"),
+                        esc_html("The plugin isn't working"),
+                        esc_html("The plugin isn't useful"),
+                        esc_html("Temporarily disabling or troubleshooting"),
+                        esc_html("Other", 'raffle-play-woo')
+                    ];
+                    
+                    if( strlen( $bmp_option ) > 0 ){
+                        $bmp_option = intval( $bmp_option );
+                        $bmp_option = $optionsToText[ $bmp_option ];
+                    }
+                
+                    $bmp_subject = 'Feedback - Raffle Play Woo';
+                    $bmp_message = "<h1>Raffle Play Woo Feedback</h1>";
+                    $bmp_message .= "<p>User Email: " . $user_email . "</p>";
+                    $bmp_message .= "<p> Option: ". $bmp_option."</p>";
+                    $bmp_message .= "<p> Other: ". $bmp_other . "</p>";
+                    $bmp_message .= "<p> Contact me: ". $bmp_email . "</p>";
+
+                    $bmp_header = "From:feedback@wordpress.com \r\n";          
+                    $bmp_header .= "MIME-Version: 1.0\r\n";
+                    $bmp_header .= "Content-type: text/html\r\n";
+                    
+                    $is_sent =  mail( $bmp_to, $bmp_subject, $bmp_message, $bmp_header );
+                   
+               }
+
+            }catch( \Exception $e ){
+                error_log( $e->getMessage() );
+            }
+        
+        }else{
+    
+        }
     }
 
     protected function initOptions() {
@@ -109,7 +171,8 @@ class RafflePlayWoo_LifeCycle extends RafflePlayWoo_InstallIndicator{
         $this->addRaffleProductPage();
         $this->addRaffleWinnersPage();   
         $this->addRaffleReportsPage(); 
-        $this->addRaffleInstructionsPage();                     
+        $this->addRaffleInstructionsPage();    
+        $this->addRaffleReleasesPage();                 
     }
     
     protected function requireExtraPluginFiles() { 
@@ -143,6 +206,10 @@ class RafflePlayWoo_LifeCycle extends RafflePlayWoo_InstallIndicator{
 
     protected function getPluginWinnersSlug(){
         return 'Raffle_raffle_play_winners';
+    }
+
+    protected function getPluginReleasesSlug(){
+        return  'Raffle_raffle_play_releases';
     }
 
 
@@ -234,6 +301,21 @@ class RafflePlayWoo_LifeCycle extends RafflePlayWoo_InstallIndicator{
                         );                  
     }
 
+    public function addRaffleReleasesPage() {
+        global $rpwoo_releases_page;   
+        $displayName = esc_html__('Releases', 'raffle-play-woo' );   
+
+        $rpwoo_releases_page = add_submenu_page( 
+                                            $this->getPluginSlug(),
+                                            $displayName,
+                                            $displayName,
+                                            'manage_options',
+                                            $this->getPluginReleasesSlug(),
+                                            array( &$this, 'drp_releases_page'),                                          
+                                            206
+                        );                  
+    }
+
     protected function addRaffleAuditPage(){
         global $rpwoo_audit_page;
         $displayName = esc_html__('Audit', 'raffle-play-woo' );  
@@ -259,7 +341,7 @@ class RafflePlayWoo_LifeCycle extends RafflePlayWoo_InstallIndicator{
 
         if( $plugin_basename == $file )
             return array_merge( $links,                
-                    array( '<a href="' . menu_page_url( $this->getPluginInfoSlug(), false ) .'">' . __('Installation Info', 'raffle-play-woo' ) . '</a>' )
+                    array( '<a href="' . menu_page_url( $this->getPluginInfoSlug(), false ) .'">' . esc_html__('Installation Info', 'raffle-play-woo' ) . '</a>' )
                 ); 
         else
             return $links;
@@ -312,6 +394,10 @@ class RafflePlayWoo_LifeCycle extends RafflePlayWoo_InstallIndicator{
         );
 
         return $result;
+    }
+
+    public function drp_feedback_uninstall(){
+        RafflePlayWoo_Includes\RafflePlayWoo_Includes::raffle_add_feedback_form();
     }
 
     private function drp_loadRaffleById( $raffle_id, $load_extra = 0 ){
@@ -1251,6 +1337,15 @@ class RafflePlayWoo_LifeCycle extends RafflePlayWoo_InstallIndicator{
 
             W_RafflePlayWoo_Raffles::drp_ProductPage( $settings );
 
+        }
+    }
+
+    public function drp_releases_page(){
+
+        if( is_user_logged_in() && current_user_can( 'manage_options' ) && is_admin() ){
+     
+            Releases::drp_ReleasesPage();
+           
         }
     }
 

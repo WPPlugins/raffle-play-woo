@@ -263,6 +263,12 @@ const rpd_local_columns = 'rpd_local_columns';
                 //should display a success/error message   
 
                 try {
+                    if( data == '' ){
+                        $('.panel-heading').bmp_message( 'Error processing request. Empty data received.' );
+                        $('#drpLoaderImg').hide(); 
+                        return;                    
+                    }
+                   
                     let result_ = JSON.parse( data );
                     if( 'error' in result_ ){
                         alert( result_.error );

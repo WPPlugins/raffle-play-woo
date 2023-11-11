@@ -3,8 +3,8 @@ Contributors: dan009
 Donate link: https://www.paypal.com/cgi-bin/webscr?cmd=_s-xclick&hosted_button_id=HH7J3U2U9YYQ2
 Tags: raffle, raffle tickets, tickets, woocommerce, woocommerce raffle, ticket raffle,
 Requires at least: 5.0.1
-Tested up to: 6.3
-Stable tag: 2.1.5
+Tested up to: 6.4
+Stable tag: 2.2
 Requires PHP: 5.2.4
 License: GPLv2 or later
 License URI: https://www.gnu.org/licenses/gpl-2.0.html
@@ -36,6 +36,12 @@ Raffle Play Woo integrates a raffle ticket system on your woocommerce websites, 
 == Screenshots ==
 
 == Changelog ==
+
+= 2023-11-10
+* Compatible and tested with Wordpress Version 6.4
+* Updated - Compatible with new HPOS, and legacy order storage
+* Added - Countdown view for the premium version.
+* Added - Feedback form when the plugin is uninstalled
 
 = 2023-10-15
 * Fixed uninstall.php, error occur, not deleting the plugin

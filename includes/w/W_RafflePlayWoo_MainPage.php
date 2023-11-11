@@ -56,36 +56,47 @@ class W_RafflePlayWoo_MainPage{
                         <div class="col-2">
                             <div class="nav flex-column nav-pills" id="v-pills-tab" role="tablist" aria-orientation="vertical">
 
-                            <a class="nav-link active" id="v-pills-general-tab" data-toggle="pill" href="#v-pills-general" role="tab" aria-controls="v-pills-general" aria-selected="true">
-                                <?php esc_html_e('General',  'raffle-play-woo' ); ?>
-                            </a>
+                                <a class="nav-link active" id="v-pills-general-tab" data-toggle="pill" href="#v-pills-general" role="tab" aria-controls="v-pills-general" aria-selected="true">
+                                    <?php esc_html_e('General',  'raffle-play-woo' ); ?>
+                                </a>
 
-                            <a class="nav-link" id="v-pills-email-tab" data-toggle="pill" href="#v-pills-email" role="tab" aria-controls="v-pills-email" aria-selected="false">
-                                <?php esc_html_e('Email Template',  'raffle-play-woo' ); ?>
-                            </a>
+                                <a class="nav-link" id="v-pills-email-tab" data-toggle="pill" href="#v-pills-email" role="tab" aria-controls="v-pills-email" aria-selected="false">
+                                    <?php esc_html_e('Email Template',  'raffle-play-woo' ); ?>
+                                </a>
 
-                            <a class="nav-link" id="v-pills-messages-tab" data-toggle="pill" href="#v-pills-messages" role="tab" aria-controls="v-pills-messages" aria-selected="false">
-                                <?php esc_html_e('User Messages',  'raffle-play-woo' ); ?>
-                            </a>
+                                <a class="nav-link" id="v-pills-messages-tab" data-toggle="pill" href="#v-pills-messages" role="tab" aria-controls="v-pills-messages" aria-selected="false">
+                                    <?php esc_html_e('User Messages',  'raffle-play-woo' ); ?>
+                                </a>
 
-                            <a class="nav-link" id="v-pills-multiple-tab" data-toggle="pill" href="#v-pills-multiple" 
-                                role="tab" aria-controls="v-pills-multiple" aria-selected="false">
-                                <?php esc_html_e('Multiple Raffles',  'raffle-play-woo' ); ?>
-                            </a>
+                                <a class="nav-link" id="v-pills-multiple-tab" data-toggle="pill" href="#v-pills-multiple" 
+                                    role="tab" aria-controls="v-pills-multiple" aria-selected="false">
+                                    <?php esc_html_e('Multiple Raffles',  'raffle-play-woo' ); ?>
+                                </a>
 
-                            <a class="nav-link" id="v-pills-pdf-tab" data-toggle="pill" href="#v-pills-pdf" 
-                                role="tab" aria-controls="v-pills-pdf" aria-selected="false">
-                                <?php esc_html_e('PDF Email Attachment',  'raffle-play-woo' ); ?>
-                            </a>
+                                <a class="nav-link" id="v-pills-pdf-tab" data-toggle="pill" href="#v-pills-pdf" 
+                                    role="tab" aria-controls="v-pills-pdf" aria-selected="false">
+                                    <?php esc_html_e('PDF Email Attachment',  'raffle-play-woo' ); ?>
+                                </a>
 
-                            <a class="nav-link" id="v-pills-acc-tab" data-toggle="pill" href="#v-pills-acc"
-                                 role="tab" aria-controls="v-pills-acc" aria-selected="false">
-                                <?php esc_html_e('Woocommerce Account',  'raffle-play-woo' ); ?>
-                            </a>
+                                <a class="nav-link" id="v-pills-acc-tab" data-toggle="pill" href="#v-pills-acc"
+                                    role="tab" aria-controls="v-pills-acc" aria-selected="false">
+                                    <?php esc_html_e('Woocommerce Account',  'raffle-play-woo' ); ?>
+                                </a>
 
-                            <a class="nav-link" id="v-pills-test-tab" data-toggle="pill" href="#v-pills-test" role="tab" aria-controls="v-pills-test" aria-selected="false">
-                                <?php esc_html_e('Test Info',  'raffle-play-woo' ); ?>
-                            </a>
+                                <a class="nav-link" id="v-pills-test-tab" data-toggle="pill" href="#v-pills-test" role="tab" aria-controls="v-pills-test" aria-selected="false">
+                                    <?php esc_html_e('Test Info',  'raffle-play-woo' ); ?>
+                                </a>
+
+                                <a class="nav-link" id="v-pills-shortinfo-tab" data-toggle="pill" href="#v-pills-shortinfo" 
+                                    role="tab" aria-controls="v-pills-shortinfo" aria-selected="false">
+                                    <?php esc_html_e('Shortcode Info Raffle',  'raffle-play-woo' ); ?>
+                                </a>
+
+                                <a class="nav-link" id="v-pills-countdown-tab" data-toggle="pill" href="#v-pills-countdown" 
+                                    role="tab" aria-controls="v-pills-countdown" aria-selected="false">
+                                    <?php esc_html_e('Countdown Settings',  'raffle-play-woo' ); ?>
+                                </a>
+
 
                             </div>
                         </div>
@@ -312,20 +323,19 @@ class W_RafflePlayWoo_MainPage{
 
                                     <div class='row bmp-set-row' >
                                         <div class="col-sm-5 " style='display: inline-block'> 
-                                            <?php esc_html_e('Raffle Products', 'raffle-play-woo' );?> 
+                                           <b>  <?php esc_html_e('Raffle Products', 'raffle-play-woo' );?>  </b>
                                         </div>
                                     
-                                        <div class="col-sm-7" style='display: inline-block'>                               
-                                            <input type="text"  class="<?php echo esc_attr( $class_prod );?>" 
-                                                 style="width: 100%;"
-                                                 id="raffle_products" readonly value="<?php 
-                                                if( $no_products == 0 )
-                                                    esc_html_e('Default Raffle has no products', 'raffle-play-woo' );
-                                                else
-                                                    esc_html_e( implode( ', ', $settings['products'] ) ); 
-                                            
-                                            ?>" />
-                                        
+                                        <div class="col-sm-7" style='display: inline-block'>   
+                                            <?php
+                                                $products_to_display = esc_html__('Default Raffle has no products', 'raffle-play-woo' );
+                                                if( $no_products > 0)
+                                                    $products_to_display = esc_html( implode( '&#13;&#10;', $settings['products'] ) );
+                                            ?>
+
+                                            <textarea name="" class="<?php echo $class_prod;?>" id="raffle_products" 
+                                            cols="30" rows="<?php echo $no_products + 1;?>" 
+                                            style="width: 100%;" readonly><?php echo $products_to_display; ?></textarea>                                        
                                         </div>
                                     </div>
 
@@ -405,7 +415,7 @@ class W_RafflePlayWoo_MainPage{
                                     <p></p>
                                     <hr />
 
-                                    <div class='bmp-set-row'>
+                                    <div class='row bmp-set-row'>
                                         <div class='row' >
                                             <div class="col-sm-5" > 
                                                 <?php esc_html_e('Show Tickets Number with Raffle image in background (Thank you Page / Email )', 'raffle-play-woo' );?> 
@@ -460,6 +470,31 @@ class W_RafflePlayWoo_MainPage{
                                             </div>
                                         </div>
                                         
+                                    </div>
+
+                                    <div class='row bmp-set-row' >
+                                        <div class="col-sm-5 " style='display: inline-block'> 
+                                            <?php esc_html_e('Show Countdown on Product Page', 'raffle-play-woo' );?> 
+                                            <span data-toggle='tooltip' 
+                                                title='<?php esc_html_e('Show Countdown if Raffle has start date or end date set for the products linked to this raffle.', 'raffle-play-woo' ); ?>'> 
+                                            <i class="fa fa-info-circle text-info"></i> </span>
+    
+                                        </div>
+                                        
+                                        <div class="col-sm-7" >                               
+                                            <input type="checkbox"  data-toggle="toggle" data-size='small'                                                 
+                                                    id='rdp_show_countdown'
+                                                    data-on="<?php esc_html_e('Yes', 'raffle-play-woo');?>"  
+                                                    data-off="<?php esc_html_e('No', 'raffle-play-woo');?>" />  
+
+                                            <?php RafflePlayWoo_Includes::rpwoo_premium_image(); ?>  
+                                                    
+                                            <span>
+                                                <img width='200' style='max-width: 200px' 
+                                                    src="<?php echo esc_url_raw( RAFFLE_PLAY_WOO_URL .'/images/countdown-image.png');?>" 
+                                                    alt="<?php esc_html_e('Countdown Image', 'raffle-play-woo');?>" />
+                                            </span>
+                                        </div>
                                     </div>
 
                                 </div>
@@ -1144,6 +1179,279 @@ class W_RafflePlayWoo_MainPage{
 
                                 </div>
                                 <!-- end of test -->
+
+                                 <!-- shortcode -->
+                                <div class="tab-pane fade" id="v-pills-shortinfo" role="tabpanel" aria-labelledby="v-pills-shortinfo-tab">  
+                                    <p>
+                                        <b>
+                                            <?php esc_html_e('Only in Premium version', 'raffle-play-woo');  RafflePlayWoo_Includes::rpwoo_premium_image(); ?> 
+                                        </b>
+                                    </p>
+                                            <div class='row bmp-set-row' >
+                                                <div class="col-sm-5 " > 
+                                                    <?php esc_html_e('Shortcode Info Raffle Data', 'raffle-play-woo' );?> 
+                                                </div>
+
+                                                <div class="col-sm-7" >                               
+                                                    <input type="text" id="" readonly style='width: 400px;'
+                                                        value="[raffle name='info' id='0' productid='' tags='']" />
+                                                </div>
+                                            </div>
+
+                                            <div class='row bmp-set-row' >
+                                                <div class="col-sm-12" > 
+                                                    <p><?php esc_html_e('With this shortcode you can retrieve the primary attributes of any raffle. 
+                                                                    It can be used to display raffle information or integrate it with other plugins. Check the link below to the youtube video.', 'raffle-play-woo' );?> </p>
+
+                                                    <p> productid="55" (product id = 55) <?php esc_html_e(' is optional, if productid is added, the raffle linked to that product will be retrieved.', 'raffle-play-woo' );?> </p>
+                                                    <p> tags="custom-code1, custom-code2" <?php esc_html_e(' is optional, used to filter the code, if the shortcode is present in multiple pages (Dedicated keyword. Do not use keyword ".', 'raffle-play-woo' );?>product") </p>
+                                                    <p> <?php echo( sprintf( __('Watch explanation %s and %s on this youtube videos I made', 'raffle-play-woo' ), 
+                                                                "<a href='https://youtu.be/o_8aZ4IV9XE' target='_blank'> HERE One </a>",
+                                                                "<a href='https://youtu.be/FW8LdN85ujc' target='_blank'> HERE Two </a>" )); ?> </p>
+                                                    <p> <?php echo( sprintf( __('The code with other plugin integration is found ', 'raffle-play-woo' ), "<a href='https://tuskcode.com/version-5-6-2/' target='_blank'> HERE </a>" )); ?> </p>
+                                                    <p><?php esc_html_e('1. Copy the shortcode and paste it in the page/post/etc', 'raffle-play-woo' );?> </p>
+                                                    <p><?php esc_html_e('2. In the functions.php of your child theme add following filter hook', 'raffle-play-woo' );?> </p>
+<pre> 
+<code> 
+add_filter('raffle_info_filter', 'funct_raffle_filter', 10, 2 );
+function funct_raffle_filter( $content, $raffle_obj ){
+// $raffle_obj is of type associative array and it has the following keys
+// $raffle_id           = $raffle_obj['raffle_id'];         //raffle id
+// $raffle_name         = $raffle_obj['raffle_name'];       //raffle name
+// $start_ticket        = $raffle_obj['start_ticket'];      //raffle starting number
+// $limit_tickets       = $raffle_obj['limit_tickets'];     //number of total tickets if not 'unlimited', else number
+// $sold_tickets        = $raffle_obj['sold_tickets'];      //number of sold tickets
+// $last_sold_ticket    = $raffle_obj['last_sold_ticket'];  //last sold ticket
+// $last_sold_prefixed  = $raffle_obj['last_sold_prefixed'];    //last sold with prefix
+// $prefix              = $raffle_obj['prefix'];            //prefix 
+// $start_datetime      = $raffle_obj['start_datetime'];    //1690911878, 0
+// $end_datetime        = $raffle_obj['end_datetime'];      //1690921878
+// $start_date_string   = $raffle_obj['start_date_string']; //Tue, 01 Aug 2023 17:44:36 GMT
+// $end_date_string     = $raffle_obj['end_date_string'];
+// $is_terminated       = $raffle_obj['is_terminated'];     // true/false
+// $is_raffle           = $raffle_obj['is_raffle']; 
+// productid            = $raffle_obj['productid'];
+// tags                 = $raffle_obj['tags'];
+
+$content = "Today is a great day.";
+
+return $content;
+}
+</code> 
+</pre>
+                                                
+                                                </div>
+
+
+                                            </div>
+
+                                </div>
+                                <!-- end of shortcode -->
+
+                            <!-- countdown -->
+                        <div class="tab-pane fade" id="v-pills-countdown" role="tabpanel" aria-labelledby="v-pills-countdown-tab">                                 
+                            
+                            <h5>                                        
+                                <?php
+                                    esc_html_e('Customize Countdown', 'raffle-play-woo');
+                                ?>                                  
+                            </h5>  
+                            
+                            <p>
+                                <b>
+                                    <?php esc_html_e('Only in Premium version', 'raffle-play-woo');  RafflePlayWoo_Includes::rpwoo_premium_image(); ?> 
+                                </b>
+                            </p>
+                            <div>
+                                <div class='row bmp-set-row' >
+                                    <div class="col-sm-5 " > 
+                                        <?php esc_html_e('Display Countdown on Product Page', 'raffle-play-woo' );?> 
+                                    </div>
+                                
+                                    <div class="col-sm-7" >      
+                                        <select name="countdown_pos" id="countdown_pos">                       
+                                            <?php
+
+                                                $options = array(
+                                                    'woocommerce_before_single_product' 		=> esc_html__('Before Single Product', 'raffle-play-woo'),
+                                                    'woocommerce_before_single_product_summary' => esc_html__('Before Single Product Summary', 'raffle-play-woo'),
+                                                    'woocommerce_single_product_summary' 		=> esc_html__('Top of Single Product Summary', 'raffle-play-woo'),
+                                                    'woocommerce_before_add_to_cart_form' 		=> esc_html__('Before Add to Cart Form', 'raffle-play-woo'),
+                                                    'woocommerce_before_variations_form'        => esc_html__('Before Variations Form', 'raffle-play-woo'),
+                                                    'woocommerce_before_add_to_cart_button'     => esc_html__('Before Add to Cart Button', 'raffle-play-woo'),
+                                                    'woocommerce_before_single_variation'     	=> esc_html__('Before Single Variation', 'raffle-play-woo'),
+                                                    'woocommerce_before_single_variation'    	=> esc_html__('Before Single Variation', 'raffle-play-woo'),
+                                                    'woocommerce_before_add_to_cart_quantity' 	=> esc_html__('Before Add to Cart Quanitity', 'raffle-play-woo'),
+                                                    'woocommerce_after_add_to_cart_quantity' 	=> esc_html__('After Add to Cart Quanitity', 'raffle-play-woo'),
+                                                    'woocommerce_after_add_to_cart_button'      => esc_html__('After Add to Cart Button', 'raffle-play-woo'),
+                                                    'woocommerce_after_add_to_cart_form'        => esc_html__('After Add to Cart Form', 'raffle-play-woo'),
+                                                    'woocommerce_after_single_product_summary'  => esc_html__('After Single Product Summary', 'raffle-play-woo')
+                                                );
+
+                                                foreach( $options as $key => $val ){  
+                                                    echo "<option value='$key'> $val </option>";                                               
+                                                }
+                                            ?>
+                                        </select>  
+                                        <span>
+                                            <?php echo sprintf( esc_html__('View Positions %s', 'raffle-play-woo'), '<a href="https://www.businessbloomer.com/woocommerce-visual-hook-guide-single-product-page" target="_blank">' . 
+                                                        esc_html__('Here', 'raffle-play-woo') . '</a>'); ?>
+                                        </span>
+                                        <p style='font-size:.8rem'>
+                                            <i>
+                                                <?php esc_html_e('The countdown does not show in the position you have selected? Some themes change the position of hooks with different style or html applied to the page.', 'raffle-play-woo' );?> 
+                                            </i>
+                                        </p>
+                                    </div>
+                                </div>
+
+                                <div class='row bmp-set-row' >
+                                        <div class="col-sm-5" style='display: inline-block'> 
+                                            <label for="countdown_hide_cart"> <?php esc_html_e('Hide "Add To Cart" Button', 'raffle-play-woo' );?> </label>
+                                            <br/>
+                                            <i><span style='font-size: .9rem;'> (<?php esc_html_e("If Raffle hasn't started, or it's finished", 'raffle-play-woo' );?>)</span></i>
+                                        </div>
+                                    
+                                        <div class="col-sm-7" style=''>       
+                                            <div class="checkbox disabled">                        
+                                                <input type="checkbox"  data-toggle="toggle" data-size='small' 
+                                                    id='countdown_hide_cart'
+                                                    data-on="<?php esc_html_e('Yes', 'raffle-play-woo');?>"  
+                                                    data-off="<?php esc_html_e('No', 'raffle-play-woo');?>" />       
+                                            </div>
+                                        </div>
+                                    </div>
+                                
+                                <div class='row bmp-set-row' >
+                                    <div class="col-sm-5 " > 
+                                        <?php esc_html_e('Background Color', 'raffle-play-woo' );?> 
+                                    </div>
+                                
+                                    <div class="col-sm-7" >                               
+                                        <input type="text" id="countdown_bg"  value="#fff" readonly />
+                                    </div>
+                                </div>
+
+                                <div class='row bmp-set-row' >
+                                    <div class="col-sm-5 " > 
+                                        <?php esc_html_e('Color', 'raffle-play-woo' );?> 
+                                    </div>
+                                
+                                    <div class="col-sm-7" >                               
+                                        <input type="text" id="countdown_color"  value="black" readonly />
+                                    </div>
+                                </div>
+
+                                <div class='row bmp-set-row' >
+                                    <div class="col-sm-5 " > 
+                                        <?php esc_html_e('Days Label', 'raffle-play-woo' );?> 
+                                    </div>
+                                
+                                    <div class="col-sm-7" >                               
+                                        <input type="text" id="countdown_days"  value="Days" readonly />
+                                    </div>
+                                </div>
+
+                                <div class='row bmp-set-row' >
+                                    <div class="col-sm-5 " > 
+                                        <?php esc_html_e('Hours Label', 'raffle-play-woo' );?> 
+                                    </div>
+                                
+                                    <div class="col-sm-7" >                               
+                                        <input type="text" id="countdown_hours"  value="Hours" readonly />
+                                    </div>
+                                </div>
+
+                                <div class='row bmp-set-row' >
+                                    <div class="col-sm-5 " > 
+                                        <?php esc_html_e('Minutes Label', 'raffle-play-woo' );?> 
+                                    </div>
+                                
+                                    <div class="col-sm-7" >                               
+                                        <input type="text" id="countdown_mins"  value="Minutes" readonly />
+                                    </div>
+                                </div>
+
+                                <div class='row bmp-set-row' >
+                                    <div class="col-sm-5 " > 
+                                        <?php esc_html_e('Seconds Label', 'raffle-play-woo' );?> 
+                                    </div>
+                                
+                                    <div class="col-sm-7" >                               
+                                        <input type="text" id="countdown_secs"  value="Seconds" readonly />
+                                    </div>
+                                </div>
+
+
+                                <div class='row bmp-set-row' >
+                                    <div class="col-sm-5 " > 
+                                        <?php esc_html_e('Starts In Label', 'raffle-play-woo' );?> 
+                                    </div>
+                                
+                                    <div class="col-sm-7" >                               
+                                        <input type="text" id="countdown_starts"  value="The Raffle Starts in" readonly />
+                                    </div>
+                                </div>
+
+                                <div class='row bmp-set-row' >
+                                    <div class="col-sm-5 " > 
+                                        <?php esc_html_e('Ends In Label', 'raffle-play-woo' );?> 
+                                    </div>
+                                
+                                    <div class="col-sm-7" >                               
+                                        <input type="text" id="countdown_ends"  value="The Raffle Ends in" readonly />
+                                    </div>
+                                </div>
+
+                                <hr />
+
+                                <p>
+                                    <?php esc_html_e('The above settings are used to display the raffle countdown in the product page', 'raffle-play-woo' );?> 
+                                </p>
+
+                                <p>
+                                    <?php esc_html_e('Do you want to display a countdown in the home page? or any other page?', 'raffle-play-woo' );?> 
+                                </p>
+
+                                <p>
+                                 <?php esc_html_e('Here is an example on how to display a custom counter on any page with tuskcode countdwon', 'raffle-play-woo' );?> 
+                                   <?php
+                                        echo 'TUSKCODE_RAFFLE_COUNTDOWN';
+                                   ?>
+                                </p>
+                        
+<code>
+<textarea rows='10' style='width: 100%;' editable='false' readonly>
+<?php echo "[TUSKCODE_RAFFLE_COUNTDOWN
+datetime='2025-12-25 00:00:00'
+Bgcolor='red' 
+'color='#fff' 
+days='DD'
+hours='HH'
+minutes='MM'
+seconds='SS'.
+header='Days left until Christmas 2025']";
+
+?>
+</textarea>
+</code>
+
+                                <p>
+                                    <?php esc_html_e('How it works.', 'raffle-play-woo' );?> 
+                                </p>
+
+                                <p>
+                                    <?php esc_html_e('Copy the shortcode on any page or post, and change the values. Datetime can be of timestamp or format yyyy-mm-dd hh:mm:ss. Color and bgcolor can be of hex or rgb. The rest are just labels.', 'raffle-play-woo' );?> 
+                                </p>
+                            
+
+                            </div>
+
+                        </div>
+                        <!-- end of countdown -->
+
+
+
 
                             </div>
                         </div>

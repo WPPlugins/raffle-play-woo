@@ -3,7 +3,7 @@ msgstr ""
 "Project-Id-Version: Raffle Play Woo\n"
 "Report-Msgid-Bugs-To: \n"
 "POT-Creation-Date: 2023-02-08 09:54+0000\n"
-"PO-Revision-Date: 2023-10-04 15:01+0000\n"
+"PO-Revision-Date: 2023-11-11 12:56+0000\n"
 "Last-Translator: \n"
 "Language-Team: Finnish\n"
 "Language: fi\n"
@@ -19,24 +19,49 @@ msgstr ""
 msgid " Include the rest of the Countries "
 msgstr " Sisällytä muut maat"
 
+#: includes/w/W_RafflePlayWoo_MainPage.php:1206
+msgid ""
+" is optional, if productid is added, the raffle linked to that product will "
+"be retrieved."
+msgstr ""
+" on valinnainen, jos productid lisätään, haetaan kyseiseen tuotteeseen "
+"liittyvät arvonnat."
+
+#: includes/w/W_RafflePlayWoo_MainPage.php:1207
+msgid ""
+" is optional, used to filter the code, if the shortcode is present in "
+"multiple pages (Dedicated keyword. Do not use keyword \"."
+msgstr ""
+" on valinnainen, ja sitä käytetään koodin suodattamiseen, jos lyhytkoodi "
+"esiintyy useilla sivuilla (Dedicated keyword. Älä käytä avainsanaa \"."
+
 #: raffle-play-woo.php:41
 msgid " WooCommerce is not installed/active"
 msgstr " WooCommerce ei ole asennettu/aktiivinen"
+
+#: includes/w/W_RafflePlayWoo_MainPage.php:601
+#, php-format
+msgid ""
+"%s - 2, 3 uses date replacer; %d - 5, 6 uses numeric replacer; If deleted "
+"won't replace the values"
+msgstr ""
+"%s - 2, 3 käyttää päivämäärän korvaajaa; %d - 5, 6 käyttää numeerista "
+"korvaajaa; Jos poistettu ei korvaa arvoja"
 
 #: includes/docs/RafflePlayWoo_Docs_Installation.php:24
 msgid "(Add Number of thickets for this raffle product)"
 msgstr "(Lisää tämän arpajaistuotteen tiheiköiden lukumäärä)"
 
-#: includes/w/W_RafflePlayWoo_MainPage.php:814
+#: includes/w/W_RafflePlayWoo_MainPage.php:849
 msgid ""
 "(can be found and edited (styled) under plugin folder /includes/templates )"
 msgstr "(löytyy ja muokataan (styled) plugin-kansiosta /includes/templates )"
 
-#: includes/d/D_RafflePlayWoo_Main.php:634
+#: includes/d/D_RafflePlayWoo_Main.php:643
 msgid "(D)"
 msgstr "(D)"
 
-#: includes/d/D_RafflePlayWoo_Main.php:612
+#: includes/d/D_RafflePlayWoo_Main.php:621
 msgid "(Deleted)"
 msgstr "(Poistettu)"
 
@@ -44,11 +69,15 @@ msgstr "(Poistettu)"
 msgid "(Enable the option)"
 msgstr "(Ota vaihtoehto käyttöön)"
 
+#: includes/w/W_RafflePlayWoo_Reports.php:131
+msgid "(grouped by country)"
+msgstr "(ryhmitelty maittain)"
+
 #: includes/w/W_RafflePlayWoo_Reports.php:261
 msgid "(In order to save the column changes, run this report)"
 msgstr "(Suorita tämä raportti, jotta voit tallentaa sarakemuutokset)"
 
-#: includes/w/W_RafflePlayWoo_Raffles.php:119
+#: includes/w/W_RafflePlayWoo_Raffles.php:123
 msgid "(limited to 15 characters)"
 msgstr "(enintään 15 merkkiä)"
 
@@ -60,44 +89,45 @@ msgstr "(suorat tiedot)"
 msgid "(Monday to Sunday)"
 msgstr "(maanantaista sunnuntaihin)"
 
-#: includes/w/W_RafflePlayWoo_MainPage.php:753
+#: includes/w/W_RafflePlayWoo_MainPage.php:788
 msgid "(PDFs are only generated for processing, invoice, and completed orders)"
 msgstr ""
 "(PDF-tiedostot luodaan vain käsittelystä, laskusta ja valmiista tilauksista)"
 
-#: includes/d/D_RafflePlayWoo_Main.php:633
+#: includes/d/D_RafflePlayWoo_Main.php:642
 msgid "(T)"
 msgstr "(T)"
 
-#: includes/d/D_RafflePlayWoo_Main.php:611
+#: includes/d/D_RafflePlayWoo_Main.php:620
 msgid "(Terminated)"
 msgstr "(Lopetettu)"
 
-#: includes/w/W_RafflePlayWoo_MainPage.php:646
+#: includes/w/W_RafflePlayWoo_MainPage.php:681
 msgid "(Your Message) All raffle tickets have been sold"
 msgstr "(Viestisi) Kaikki arpajaisliput on myyty"
 
-#: includes/w/W_RafflePlayWoo_MainPage.php:591
+#: includes/w/W_RafflePlayWoo_MainPage.php:626
 msgid "(Your Message) The raffle has finished"
 msgstr "(Viestisi) Arvonta on päättynyt"
 
-#: includes/w/W_RafflePlayWoo_MainPage.php:619
+#: includes/w/W_RafflePlayWoo_MainPage.php:654
 #, php-format
 msgid "(Your Message) The raffle has finished on %s"
 msgstr "(Viestisi) Arvonta on päättynyt %s:ssä"
 
-#: includes/w/W_RafflePlayWoo_MainPage.php:633
+#: includes/w/W_RafflePlayWoo_MainPage.php:668
 #, php-format
 msgid "(Your Message) The raffle will end on %s"
 msgstr "(Viestisi) Arvonta päättyy %s:nä"
 
-#: includes/w/W_RafflePlayWoo_MainPage.php:605
+#: includes/w/W_RafflePlayWoo_MainPage.php:640
 #, php-format
 msgid "(Your Message) The raffle will start on %s"
 msgstr "(Viestisi) Arpajaiset alkavat vuonna %s"
 
-#: includes/w/W_RafflePlayWoo_MainPage.php:659
-#: includes/w/W_RafflePlayWoo_MainPage.php:672
+#: includes/w/W_RafflePlayWoo_MainPage.php:694
+#: includes/w/W_RafflePlayWoo_MainPage.php:707
+#, php-format
 msgid "(Your Message) There are only %d tickets left"
 msgstr "(Viestisi) Vain %d lippua jäljellä"
 
@@ -114,25 +144,43 @@ msgstr ""
 msgid "***Or it can be left empty***"
 msgstr "***tai se voidaan jättää tyhjäksi***"
 
+#: includes/w/W_RafflePlayWoo_MainPage.php:1212
+msgid "1. Copy the shortcode and paste it in the page/post/etc"
+msgstr "1. Kopioi lyhytkoodi ja liitä se sivulle/postiin/jne"
+
+#: includes/w/W_RafflePlayWoo_MainPage.php:1213
+msgid "2. In the functions.php of your child theme add following filter hook"
+msgstr "2. Lapsiteemasi functions.php:ssa lisää seuraava suodatinkoukku"
+
 #: includes/w/W_RafflePlayWoo_Reports.php:248
 msgid "Add"
 msgstr "Lisää"
 
 #: includes/docs/RafflePlayWoo_Docs_DefaultRaffle.php:144
+#, php-format
 msgid "Add to Cart (exceeding tickets %d)"
 msgstr "Lisää ostoskoriin (lippujen määrä ylittää %d)"
 
-#: includes/w/W_RafflePlayWoo_MainPage.php:654
+#: includes/w/W_RafflePlayWoo_MainPage.php:689
+#, php-format
 msgid "Add To Cart (limit on - exceeding tickets - %d)"
 msgstr "Lisää ostoskoriin (lippujen enimmäismäärä - %d)"
 
-#: includes/w/W_RafflePlayWoo_MainPage.php:641
+#: includes/w/W_RafflePlayWoo_MainPage.php:676
 msgid "Add To Cart (limit on - no tickets left)"
 msgstr "Lisää ostoskoriin (rajoitus päällä - lippuja ei ole jäljellä)"
 
 #: includes/docs/RafflePlayWoo_Docs_DefaultRaffle.php:138
 msgid "Add to Cart (no tickets left)"
 msgstr "Lisää ostoskoriin (ei enää lippuja jäljellä)"
+
+#: includes/releases/RafflePlayWoo_Release_22.php:20
+msgid "Added - Countdown view for the premium version."
+msgstr "Lisätty - Countdown-näkymä premium-versioon."
+
+#: includes/releases/RafflePlayWoo_Release_22.php:25
+msgid "Added - Feedback form when the plugin is uninstalled"
+msgstr "Lisätty - Palautelomake, kun lisäosa on poistettu käytöstä"
 
 #: includes/RafflePlayWoo_Plugin.php:238
 msgid "Address"
@@ -146,9 +194,25 @@ msgstr "Osoite yksi"
 msgid "Address Two"
 msgstr "Osoite kaksi"
 
-#: includes/w/W_RafflePlayWoo_MainPage.php:546
+#: includes/w/W_RafflePlayWoo_MainPage.php:1286
+msgid "After Add to Cart Button"
+msgstr "Lisää ostoskoriin -painikkeen jälkeen"
+
+#: includes/w/W_RafflePlayWoo_MainPage.php:1287
+msgid "After Add to Cart Form"
+msgstr "Lisää ostoskoriin -lomakkeen jälkeen"
+
+#: includes/w/W_RafflePlayWoo_MainPage.php:1285
+msgid "After Add to Cart Quanitity"
+msgstr "Sen jälkeen Lisää ostoskoriin määrä"
+
+#: includes/w/W_RafflePlayWoo_MainPage.php:581
 msgid "After Billing Address"
 msgstr "Laskutusosoitteen jälkeen"
+
+#: includes/w/W_RafflePlayWoo_MainPage.php:1288
+msgid "After Single Product Summary"
+msgstr "Yhden tuotteen yhteenvedon jälkeen"
 
 #: includes/w/W_RafflePlayWoo_Reports.php:109
 msgid "All"
@@ -170,7 +234,7 @@ msgstr "Mahdollistaa minkä tahansa tilauskentän viennin"
 msgid "Any fields left empty will not be displayed"
 msgstr "Tyhjäksi jätettyjä kenttiä ei näytetä"
 
-#: includes/w/W_RafflePlayWoo_MainPage.php:389
+#: includes/w/W_RafflePlayWoo_MainPage.php:399
 msgid ""
 "Are you getting duplicated tickets? Enable this option, and the system will "
 "check for duplicates, and fix them after the order is created"
@@ -188,11 +252,11 @@ msgstr "Haluatko varmasti poistaa sen?"
 msgid "Are you sure you want to delete this raffle's tickets?"
 msgstr "Oletko varma, että haluat poistaa tämän arvonnan liput PYSYVÄSTI?"
 
-#: includes/w/W_RafflePlayWoo_MainPage.php:355
+#: includes/w/W_RafflePlayWoo_MainPage.php:365
 msgid "At Checkout, do not assign raffle tickets to following orders"
 msgstr "Älä kohdista arpalippuja kassalla seuraaviin tilauksiin"
 
-#: includes/RafflePlayWoo_LifeCycle.php:239
+#: includes/RafflePlayWoo_LifeCycle.php:321
 msgid "Audit"
 msgstr "Tilintarkastus"
 
@@ -203,6 +267,10 @@ msgstr "Tarkastustiedot"
 #: includes/w/W_RafflePlayWoo_Reports.php:229
 msgid "Available Columns"
 msgstr "Käytettävissä olevat sarakkeet"
+
+#: includes/w/W_RafflePlayWoo_MainPage.php:1327
+msgid "Background Color"
+msgstr "Taustan väri"
 
 #: includes/w/W_RafflePlayWoo_ViewPage.php:36
 msgid "Backup"
@@ -224,19 +292,40 @@ msgstr "Tietojen varmuuskopiointi taulukkonäkymästä"
 msgid "Backup Name (max 10 characters)*"
 msgstr "Varmuuskopion nimi (enintään 10 merkkiä)*"
 
-#: includes/w/W_RafflePlayWoo_MainPage.php:1064
+#: includes/w/W_RafflePlayWoo_MainPage.php:1029
+msgid "Be aware: inproper css manipulation will break the pdf file"
+msgstr "Huomaa: vääränlainen css-käsittely rikkoo pdf-tiedoston"
+
+#: includes/w/W_RafflePlayWoo_MainPage.php:986
+#: includes/w/W_RafflePlayWoo_MainPage.php:1003
+msgid "Be aware: inproper html manipulation will break the pdf file"
+msgstr "Huomaa: virheellinen html-käsittely rikkoo pdf-tiedoston"
+
+#: includes/w/W_RafflePlayWoo_MainPage.php:1099
 msgid "Before Account Details"
 msgstr "Ennen tilin tiedot"
 
-#: includes/w/W_RafflePlayWoo_MainPage.php:1062
+#: includes/w/W_RafflePlayWoo_MainPage.php:1281
+msgid "Before Add to Cart Button"
+msgstr "Ennen Lisää ostoskoriin -painiketta"
+
+#: includes/w/W_RafflePlayWoo_MainPage.php:1279
+msgid "Before Add to Cart Form"
+msgstr "Ennen Lisää ostoskoriin -lomaketta"
+
+#: includes/w/W_RafflePlayWoo_MainPage.php:1284
+msgid "Before Add to Cart Quanitity"
+msgstr "Ennen Lisää ostoskoriin Määrä"
+
+#: includes/w/W_RafflePlayWoo_MainPage.php:1097
 msgid "Before Addresses"
 msgstr "Ennen Osoitteet"
 
-#: includes/w/W_RafflePlayWoo_MainPage.php:1059
+#: includes/w/W_RafflePlayWoo_MainPage.php:1094
 msgid "Before Dashboard"
 msgstr "Ennen Dashboard"
 
-#: includes/w/W_RafflePlayWoo_MainPage.php:1061
+#: includes/w/W_RafflePlayWoo_MainPage.php:1096
 msgid "Before Downloads"
 msgstr "Ennen latauksia"
 
@@ -248,49 +337,70 @@ msgstr ""
 "Ennen kuin menee live arpajaiset kuin hyvä käytäntö on hyvä tehdä muutamia "
 "testejä, tämä antaa sinulle käsityksen siitä, miten järjestelmä toimii"
 
-#: includes/w/W_RafflePlayWoo_MainPage.php:1065
+#: includes/w/W_RafflePlayWoo_MainPage.php:1100
 msgid "Before Logout"
 msgstr "Ennen uloskirjautumista"
 
-#: includes/w/W_RafflePlayWoo_MainPage.php:1060
+#: includes/w/W_RafflePlayWoo_MainPage.php:1095
 msgid "Before Order"
 msgstr "Ennen tilausta"
 
-#: includes/w/W_RafflePlayWoo_MainPage.php:535
+#: includes/w/W_RafflePlayWoo_MainPage.php:570
 msgid "Before Order Info"
 msgstr "Ennen tilausta Info"
 
-#: includes/w/W_RafflePlayWoo_MainPage.php:1063
+#: includes/w/W_RafflePlayWoo_MainPage.php:1098
 msgid "Before Payments Methods"
 msgstr "Ennen maksutapoja"
 
-#: includes/w/W_RafflePlayWoo_MainPage.php:541
+#: includes/w/W_RafflePlayWoo_MainPage.php:1276
+msgid "Before Single Product"
+msgstr "Ennen yksittäistä tuotetta"
+
+#: includes/w/W_RafflePlayWoo_MainPage.php:1277
+msgid "Before Single Product Summary"
+msgstr "Ennen yhden tuotteen yhteenveto"
+
+#: includes/w/W_RafflePlayWoo_MainPage.php:1282
+#: includes/w/W_RafflePlayWoo_MainPage.php:1283
+msgid "Before Single Variation"
+msgstr "Ennen yksittäistä variaatiota"
+
+#: includes/w/W_RafflePlayWoo_MainPage.php:1280
+msgid "Before Variations Form"
+msgstr "Ennen muunnelmia -lomake"
+
+#: includes/w/W_RafflePlayWoo_MainPage.php:576
 msgid "Between Order Info and Billing Address"
 msgstr "Tilaustietojen ja laskutusosoitteen välillä"
 
-#: includes/w/W_RafflePlayWoo_MainPage.php:440
-#: includes/w/W_RafflePlayWoo_Raffles.php:251
+#: includes/w/W_RafflePlayWoo_MainPage.php:450
+#: includes/w/W_RafflePlayWoo_Raffles.php:255
 msgid "Blue"
 msgstr "Sininen"
 
 #: includes/docs/RafflePlayWoo_Docs_DefaultRaffle.php:87
-#: includes/w/W_RafflePlayWoo_MainPage.php:500
+#: includes/w/W_RafflePlayWoo_MainPage.php:535
 msgid "Body Tickets"
 msgstr "Ruumiin liput"
 
-#: includes/w/W_RafflePlayWoo_MainPage.php:950
+#: includes/w/W_RafflePlayWoo_MainPage.php:985
 msgid "Business Info Header (html)"
 msgstr "Yritystietojen otsikko (html)"
 
-#: includes/w/W_RafflePlayWoo_MainPage.php:305
+#: includes/w/W_RafflePlayWoo_MainPage.php:316
 msgid "Buy Out Product "
 msgstr "Osta ulos tuote"
+
+#: includes/w/W_RafflePlayWoo_Reports.php:144
+msgid "By Raffle Ticket "
+msgstr "By Arpajaislippu"
 
 #: includes/docs/RafflePlayWoo_Docs_Reports.php:16
 msgid "By Raffle Tickets"
 msgstr "By Arpajaiset Liput"
 
-#: includes/w/W_RafflePlayWoo_Raffles.php:284
+#: includes/w/W_RafflePlayWoo_Raffles.php:317
 #: includes/w/W_RafflePlayWoo_Reports.php:247
 #: includes/w/W_RafflePlayWoo_ViewPage.php:151
 #: includes/w/W_RafflePlayWoo_ViewPage.php:226
@@ -298,11 +408,11 @@ msgstr "By Arpajaiset Liput"
 msgid "Cancel"
 msgstr "Peruuta"
 
-#: includes/w/W_RafflePlayWoo_MainPage.php:350
+#: includes/w/W_RafflePlayWoo_MainPage.php:360
 msgid "Cancelled"
 msgstr "Peruutettu"
 
-#: includes/w/W_RafflePlayWoo_MainPage.php:348
+#: includes/w/W_RafflePlayWoo_MainPage.php:358
 msgid "Cancelled by an admin or the customer – no further action required"
 msgstr "Ylläpitäjä tai asiakas peruuttaa - ei vaadita lisätoimia"
 
@@ -331,9 +441,36 @@ msgstr "Sulje"
 msgid "Col Text"
 msgstr "Col teksti"
 
-#: includes/w/W_RafflePlayWoo_MainPage.php:1081
+#: includes/w/W_RafflePlayWoo_MainPage.php:1337
+msgid "Color"
+msgstr "Väri"
+
+#: includes/releases/RafflePlayWoo_Release_22.php:8
+msgid "Compatible and tested with Wordpress Version 6.4"
+msgstr "Yhteensopiva ja testattu Wordpress Version 6.4 kanssa"
+
+#: includes/w/W_RafflePlayWoo_MainPage.php:1116
 msgid "Content Display - Raffle Tickets"
 msgstr "Sisällön näyttö - Arpajaisliput"
+
+#: includes/w/W_RafflePlayWoo_MainPage.php:1444
+msgid ""
+"Copy the shortcode on any page or post, and change the values. Datetime can "
+"be of timestamp or format yyyy-mm-dd hh:mm:ss. Color and bgcolor can be of "
+"hex or rgb. The rest are just labels."
+msgstr ""
+"Kopioi lyhytkoodi mille tahansa sivulle tai viestiin ja muuta arvot. "
+"Datetime voi olla aikaleima tai muodossa yyyy-mm-dd hh:mm:ss. Väri ja "
+"bgcolor voivat olla hex tai rgb. Loput ovat vain merkintöjä."
+
+#: includes/w/W_RafflePlayWoo_MainPage.php:495
+#: includes/w/W_RafflePlayWoo_Raffles.php:307
+msgid "Countdown Image"
+msgstr "Lähtölaskenta Kuva"
+
+#: includes/w/W_RafflePlayWoo_MainPage.php:97
+msgid "Countdown Settings"
+msgstr "Lähtölaskenta-asetukset"
 
 #: includes/RafflePlayWoo_Plugin.php:208
 #: includes/w/W_RafflePlayWoo_Reports.php:278
@@ -345,11 +482,11 @@ msgstr "Maa"
 msgid "County"
 msgstr "Piirikunta"
 
-#: includes/w/W_RafflePlayWoo_MainPage.php:741
+#: includes/w/W_RafflePlayWoo_MainPage.php:776
 msgid "Create a pdf attachment with the raffle info. Attached to the email"
 msgstr "Luo pdf-liite, jossa on tiedot arvonnasta. Sähköpostin liitteenä"
 
-#: includes/w/W_RafflePlayWoo_Raffles.php:258
+#: includes/w/W_RafflePlayWoo_Raffles.php:262
 msgid "Custom"
 msgstr "Custom"
 
@@ -369,13 +506,13 @@ msgstr ""
 msgid "Customer Id"
 msgstr "Asiakastunnus"
 
+#: includes/w/W_RafflePlayWoo_MainPage.php:1256
+msgid "Customize Countdown"
+msgstr "Mukauta lähtölaskenta"
+
 #: includes/w/W_RafflePlayWoo_Reports.php:77
 msgid "Daily Sales"
 msgstr "Päivittäinen myynti"
-
-#. Author of the plugin
-msgid "dan009"
-msgstr "dan009"
 
 #: includes/docs/RafflePlayWoo_Docs_DefaultRaffle.php:43
 msgid "Date and time when the raffle tickets are available for purchase"
@@ -384,6 +521,10 @@ msgstr "Päivämäärä ja kellonaika, jolloin arpajaislippuja voi ostaa"
 #: includes/docs/RafflePlayWoo_Docs_DefaultRaffle.php:48
 msgid "Date and time when the raffle will end"
 msgstr "Arpajaisten päättymispäivä ja -aika"
+
+#: includes/w/W_RafflePlayWoo_MainPage.php:1347
+msgid "Days Label"
+msgstr "Päivien etiketti"
 
 #: includes/w/W_RafflePlayWoo_Reports.php:238
 #, fuzzy
@@ -404,13 +545,22 @@ msgstr "DB-metan nimi"
 msgid "Default Raffle"
 msgstr "Oletusarvoinen arpajaiset"
 
-#: includes/w/W_RafflePlayWoo_MainPage.php:323
+#: includes/w/W_RafflePlayWoo_MainPage.php:331
 msgid "Default Raffle has no products"
 msgstr "Default Raffle ei ole tuotteita"
 
 #: includes/w/W_RafflePlayWoo_ViewPage.php:43
 msgid "Delete Raffle Tickets"
 msgstr "Poista arpajaisliput"
+
+#: includes/w/W_RafflePlayWoo_MainPage.php:1268
+msgid "Display Countdown on Product Page"
+msgstr "Näytä lähtölaskenta tuotesivulla"
+
+#: includes/w/W_RafflePlayWoo_MainPage.php:1413
+msgid "Do you want to display a countdown in the home page? or any other page?"
+msgstr ""
+"Haluatko näyttää lähtölaskennan etusivulla? tai millä tahansa muulla sivulla?"
 
 #: includes/w/W_RafflePlayWoo_Info.php:23
 msgid "Doc - Default Raffle Setup"
@@ -436,9 +586,15 @@ msgstr "Doc - Raportit Sivu"
 msgid "Doc - Winners Page"
 msgstr "Doc - Voittajien sivu"
 
-#: includes/RafflePlayWoo_LifeCycle.php:224
+#: includes/RafflePlayWoo_LifeCycle.php:291
 msgid "Documentation"
 msgstr "Dokumentaatio"
+
+#: includes/docs/RafflePlayWoo_Docs_Pdf_Attachment.php:18
+#, php-format
+msgid "Documentation - How to add custom data to pdf. View %s "
+msgstr ""
+"Dokumentaatio - Mukautettujen tietojen lisääminen pdf-tiedostoon. Näytä %s"
 
 #: includes/w/W_RafflePlayWoo_Reports.php:218
 msgid "Drag & drop to remove from Report Columns"
@@ -449,23 +605,28 @@ msgid "Due to lack of transparency, we do not provide random winner generator"
 msgstr ""
 "Avoimuuden puutteen vuoksi emme tarjoa satunnaista voittajageneraattoria"
 
-#: includes/w/W_RafflePlayWoo_MainPage.php:307
+#: includes/w/W_RafflePlayWoo_MainPage.php:318
 msgid "Dummy - Non Raffle Product"
 msgstr "Dummy - Muu kuin arpajaistuote"
+
+#: includes/docs/RafflePlayWoo_Docs_Pdf_Attachment.php:11
+#, php-format
+msgid "Each Setting explained for PDF Attachment. View %s "
+msgstr "Jokainen asetus selitetään PDF-liitettä varten. Näytä %s"
 
 #: includes/RafflePlayWoo_Plugin.php:225
 msgid "Edit Raffle"
 msgstr "Muokkaa arvonta"
 
-#: includes/w/W_RafflePlayWoo_MainPage.php:220
+#: includes/w/W_RafflePlayWoo_MainPage.php:231
 msgid "Eg: Leading zero set to 5, prefix T-, ticket is 12 => result: T-00012"
 msgstr "Esim: Johtava nolla on 5, etuliite T-, lippu on 12 => tulos: T-00012"
 
-#: includes/w/W_RafflePlayWoo_MainPage.php:521
+#: includes/w/W_RafflePlayWoo_MainPage.php:556
 msgid "Eg: Raffle draw is on 25th of June 2021"
 msgstr "Esim: Arpajaiset arvotaan 25. kesäkuuta 2021"
 
-#: includes/w/W_RafflePlayWoo_Raffles.php:194
+#: includes/w/W_RafflePlayWoo_Raffles.php:198
 msgid "Eg: Raffle takes place on 10th of January 2021"
 msgstr "Esim: Arvonta suoritetaan 10. tammikuuta 2021"
 
@@ -474,7 +635,7 @@ msgstr "Esim: Arvonta suoritetaan 10. tammikuuta 2021"
 msgid "Email"
 msgstr "Sähköposti"
 
-#: includes/w/W_RafflePlayWoo_Raffles.php:191
+#: includes/w/W_RafflePlayWoo_Raffles.php:195
 msgid "Email Extra Line Text"
 msgstr "Sähköpostin lisärivin teksti"
 
@@ -483,20 +644,20 @@ msgstr "Sähköpostin lisärivin teksti"
 msgid "Email Template"
 msgstr "Sähköpostimalli"
 
-#: includes/w/W_RafflePlayWoo_MainPage.php:387
+#: includes/w/W_RafflePlayWoo_MainPage.php:397
 msgid "Enable Duplicates Fixing after Order Created"
 msgstr "Ota kaksoiskappaleiden korjaus käyttöön tilauksen luomisen jälkeen"
 
-#: includes/w/W_RafflePlayWoo_MainPage.php:739
+#: includes/w/W_RafflePlayWoo_MainPage.php:774
 msgid "Enable PDF Email Attachment"
 msgstr "Ota PDF-sähköpostiliite käyttöön"
 
-#: includes/w/W_RafflePlayWoo_MainPage.php:1014
+#: includes/w/W_RafflePlayWoo_MainPage.php:1049
 msgid "Enable Raffle Tab in Woocommerce Account"
 msgstr "Ota Arpajaiset-välilehti käyttöön Woocommerce-tilillä"
 
 #: includes/RafflePlayWoo_Plugin.php:232
-#: includes/w/W_RafflePlayWoo_Raffles.php:165
+#: includes/w/W_RafflePlayWoo_Raffles.php:169
 msgid "End Date"
 msgstr "Loppupäivä"
 
@@ -506,6 +667,10 @@ msgid "End date is set as early than today - notify user - %s as end date"
 msgstr ""
 "Päättymispäivä on asetettu aikaisemmaksi kuin tänään - ilmoita käyttäjälle - "
 "%s päättymispäiväksi"
+
+#: includes/w/W_RafflePlayWoo_MainPage.php:1398
+msgid "Ends In Label"
+msgstr "Päättyy merkillä"
 
 #: includes/RafflePlayWoo_Plugin.php:192
 msgid "Error Parsing Data"
@@ -524,12 +689,16 @@ msgstr "Suorita"
 msgid "Export Columns"
 msgstr "Vie sarakkeet"
 
+#: includes/RafflePlayWoo_Includes.php:194
+msgid "Extra Feedback..."
+msgstr "Lisäpalaute..."
+
 #: includes/RafflePlayWoo_Plugin.php:239
 #: includes/w/W_RafflePlayWoo_Winners.php:86
 msgid "Extra Info"
 msgstr "Lisätietoa"
 
-#: includes/w/W_RafflePlayWoo_MainPage.php:515
+#: includes/w/W_RafflePlayWoo_MainPage.php:550
 msgid ""
 "Extra info about raffle displayed on next table row. Leave empty to skip. Eg:"
 " Raffle draw is on 25th of June 2021. Good Luck!"
@@ -537,7 +706,7 @@ msgstr ""
 "Lisätietoa arvonnasta näkyy seuraavalla pöytärivillä. Jätä tyhjäksi, jos "
 "haluat ohittaa. Esim: Arvonta arvotaan 25. kesäkuuta 2021. Onnea!"
 
-#: includes/w/W_RafflePlayWoo_MainPage.php:967
+#: includes/w/W_RafflePlayWoo_MainPage.php:1002
 msgid "Extra Info Footer (html)"
 msgstr "Lisätiedot alatunniste (html)"
 
@@ -550,15 +719,15 @@ msgid ""
 "Extra information about the raffle (like when/where the draw is taking place)"
 msgstr "Lisätietoa arvonnasta (kuten milloin/missä arvonta suoritetaan)"
 
-#: includes/w/W_RafflePlayWoo_MainPage.php:513
+#: includes/w/W_RafflePlayWoo_MainPage.php:548
 msgid "Extra Line Info"
 msgstr "Lisärivin tiedot"
 
-#: includes/w/W_RafflePlayWoo_MainPage.php:993
+#: includes/w/W_RafflePlayWoo_MainPage.php:1028
 msgid "Extra Style (CSS)"
 msgstr "Lisätyyli (CSS)"
 
-#: includes/w/W_RafflePlayWoo_MainPage.php:344
+#: includes/w/W_RafflePlayWoo_MainPage.php:354
 msgid "Failed"
 msgstr "Epäonnistunut"
 
@@ -578,7 +747,7 @@ msgstr "Viimeistely"
 msgid "First Name"
 msgstr "Etunimi"
 
-#: includes/w/W_RafflePlayWoo_MainPage.php:982
+#: includes/w/W_RafflePlayWoo_MainPage.php:1017
 msgid "Footer Height (px)"
 msgstr "Alatunnisteen korkeus (px)"
 
@@ -634,12 +803,12 @@ msgstr ""
 "Siirry kohtaan Yleiset asetukset (oletusarvonta) ja muokkaa osiota "
 "'Sähköpostimalli'."
 
-#: includes/w/W_RafflePlayWoo_MainPage.php:441
-#: includes/w/W_RafflePlayWoo_Raffles.php:252
+#: includes/w/W_RafflePlayWoo_MainPage.php:451
+#: includes/w/W_RafflePlayWoo_Raffles.php:256
 msgid "Gold"
 msgstr "Kulta"
 
-#: includes/w/W_RafflePlayWoo_Raffles.php:253
+#: includes/w/W_RafflePlayWoo_Raffles.php:257
 msgid "Gold Lines"
 msgstr "Kultaiset linjat"
 
@@ -647,28 +816,48 @@ msgstr "Kultaiset linjat"
 msgid "Good luck, and stay updated for new plugin changes on "
 msgstr "Onnea, ja pysy ajan tasalla uusista lisäosan muutoksista osoitteessa"
 
-#: includes/w/W_RafflePlayWoo_Raffles.php:254
+#: includes/w/W_RafflePlayWoo_Raffles.php:258
 msgid "Gray"
 msgstr "Harmaa"
 
-#: includes/w/W_RafflePlayWoo_MainPage.php:872
+#: includes/w/W_RafflePlayWoo_MainPage.php:907
 msgid "Header Logo Image (only .jpeg)"
 msgstr "Otsikon logon kuva (vain .jpeg)"
 
 #: includes/docs/RafflePlayWoo_Docs_DefaultRaffle.php:77
-#: includes/w/W_RafflePlayWoo_MainPage.php:474
+#: includes/w/W_RafflePlayWoo_MainPage.php:509
 msgid "Header Text"
 msgstr "Otsikon teksti"
 
-#. URI of the plugin
-msgid "https://tuskcode.com"
-msgstr "https://tuskcode.com"
+#: includes/w/W_RafflePlayWoo_MainPage.php:1298
+msgid "Here"
+msgstr "Tässä"
+
+#: includes/w/W_RafflePlayWoo_MainPage.php:1417
+msgid ""
+"Here is an example on how to display a custom counter on any page with "
+"tuskcode countdwon"
+msgstr ""
+"Tässä on esimerkki siitä, miten voit näyttää mukautetun laskurin millä "
+"tahansa sivulla, jossa on tuskcode countdwon"
+
+#: includes/w/W_RafflePlayWoo_MainPage.php:1310
+msgid "Hide \"Add To Cart\" Button"
+msgstr "Piilota \"Lisää ostoskoriin\" -painike"
+
+#: includes/w/W_RafflePlayWoo_MainPage.php:1357
+msgid "Hours Label"
+msgstr "Tunnit Tarra"
+
+#: includes/w/W_RafflePlayWoo_MainPage.php:1440
+msgid "How it works."
+msgstr "Miten se toimii."
 
 #: includes/RafflePlayWoo_Plugin.php:212
 msgid "Id"
 msgstr "Id"
 
-#: includes/w/W_RafflePlayWoo_MainPage.php:170
+#: includes/w/W_RafflePlayWoo_MainPage.php:181
 msgid ""
 "If changing the ticket no while raffle is running, make sure is above the "
 "last used ticket."
@@ -680,7 +869,7 @@ msgstr ""
 msgid "If empty, use woocommerce currency"
 msgstr "Jos tyhjä, käytä woocommerce-valuuttaa"
 
-#: includes/w/W_RafflePlayWoo_MainPage.php:1017
+#: includes/w/W_RafflePlayWoo_MainPage.php:1052
 msgid ""
 "If Enabled go to Settings ->\n"
 "                                                     Permalinks and click on "
@@ -690,6 +879,10 @@ msgstr ""
 "                                                     Permalinks ja klikkaa "
 "Save Changes, jotta välilehti näkyy Woocommerce-tilillä - Tee se kerran"
 
+#: includes/w/W_RafflePlayWoo_MainPage.php:1312
+msgid "If Raffle hasn't started, or it's finished"
+msgstr "Jos arvonta ei ole alkanut tai se on päättynyt"
+
 #: includes/docs/RafflePlayWoo_Docs_RafflesSetup.php:8
 msgid ""
 "If you are planning to run multiple raffles, on this page you can create a "
@@ -697,11 +890,18 @@ msgid ""
 msgstr ""
 "Jos aiot järjestää useita arvontoja, voit luoda uuden arvonnan tällä sivulla"
 
+#: includes/RafflePlayWoo_Includes.php:158
+msgid ""
+"If you have a moment, please let us know why you're deactivating the plugin."
+msgstr ""
+"Jos sinulla on hetki aikaa, kerro meille, miksi poistat laajennuksen "
+"käytöstä."
+
 #: includes/docs/RafflePlayWoo_Docs_Installation.php:58
 msgid "If you like this plugin don't forget to rate it"
 msgstr "Jos pidät tästä lisäosasta, älä unohda arvostella sitä"
 
-#: includes/w/W_RafflePlayWoo_MainPage.php:334
+#: includes/w/W_RafflePlayWoo_MainPage.php:344
 msgid "Ignore Orders at Checkout"
 msgstr "Jätä tilaukset huomiotta kassalla"
 
@@ -709,15 +909,20 @@ msgstr "Jätä tilaukset huomiotta kassalla"
 msgid "In the email can be positioned in different places"
 msgstr "Sähköpostissa voidaan sijoittaa eri paikkoihin"
 
-#: includes/w/W_RafflePlayWoo_MainPage.php:832
+#: includes/w/W_RafflePlayWoo_MainPage.php:867
 msgid "Include Billing Info"
 msgstr "Sisällytä laskutustiedot"
 
-#: includes/w/W_RafflePlayWoo_MainPage.php:820
+#: includes/RafflePlayWoo_Includes.php:199
+msgid "Include my email. I want to be contacted by the developer."
+msgstr ""
+"Liitä mukaan sähköpostini. Haluan, että kehittäjä ottaa minuun yhteyttä."
+
+#: includes/w/W_RafflePlayWoo_MainPage.php:855
 msgid "Include Product Name & Quantity"
 msgstr "Sisällytä tuotteen nimi ja määrä"
 
-#: includes/w/W_RafflePlayWoo_MainPage.php:488
+#: includes/w/W_RafflePlayWoo_MainPage.php:523
 msgid "Include Raffle Name"
 msgstr "Sisällytä arvonnan nimi"
 
@@ -745,15 +950,15 @@ msgstr "Informational - Näyttää tähän arvontaan liittyvät arpajaistuotteet
 msgid "Informational - what's the last ticket purchased"
 msgstr "Tiedotus - mikä on viimeinen ostettu lippu?"
 
-#: includes/w/W_RafflePlayWoo_Raffles.php:203
+#: includes/w/W_RafflePlayWoo_Raffles.php:207
 msgid "Inherit Email Format from Default Raffle"
 msgstr "Periä sähköpostin muoto oletusarvonnasta"
 
-#: includes/w/W_RafflePlayWoo_Raffles.php:216
+#: includes/w/W_RafflePlayWoo_Raffles.php:220
 msgid "Inherit Messages from Default Raffle"
 msgstr "Periä viestit oletusarvonnasta"
 
-#: includes/RafflePlayWoo_LifeCycle.php:262
+#: includes/RafflePlayWoo_LifeCycle.php:344
 msgid "Installation Info"
 msgstr "Asennustiedot"
 
@@ -803,7 +1008,7 @@ msgstr ""
 "Se perii muut asetukset oletusarvonnasta, kuten (viesti, sähköpostin "
 "temaplate)"
 
-#: includes/w/W_RafflePlayWoo_MainPage.php:336
+#: includes/w/W_RafflePlayWoo_MainPage.php:346
 msgid "It wont affect the order, raffle tickets won't be created"
 msgstr "Se ei vaikuta tilaukseen, arpalippuja ei luoda.."
 
@@ -813,7 +1018,11 @@ msgid ""
 msgstr ""
 "Tarrat ja tiedot, jotka näkyvät sähköpostivahvistuksessa ja kiitos-sivulla"
 
-#: includes/w/W_RafflePlayWoo_MainPage.php:862
+#: includes/RafflePlayWoo_Includes.php:165
+msgid "Lack of functionality"
+msgstr "Toiminnallisuuden puute"
+
+#: includes/w/W_RafflePlayWoo_MainPage.php:897
 msgid "Landscape"
 msgstr "Maisema"
 
@@ -821,7 +1030,7 @@ msgstr "Maisema"
 msgid "Last Live Ticket"
 msgstr "Viimeinen lippu"
 
-#: includes/w/W_RafflePlayWoo_MainPage.php:271
+#: includes/w/W_RafflePlayWoo_MainPage.php:282
 msgid "Last Live Used Ticket"
 msgstr "Viimeinen käytetty lippu"
 
@@ -830,7 +1039,7 @@ msgstr "Viimeinen käytetty lippu"
 msgid "Last Name"
 msgstr "Sukunimi"
 
-#: includes/w/W_RafflePlayWoo_MainPage.php:1123
+#: includes/w/W_RafflePlayWoo_MainPage.php:1158
 msgid "Last Test Ticket"
 msgstr "Viimeinen testilippu"
 
@@ -838,13 +1047,13 @@ msgstr "Viimeinen testilippu"
 msgid "Last Ticket"
 msgstr "Viimeinen lippu"
 
-#: includes/w/W_RafflePlayWoo_MainPage.php:231
+#: includes/w/W_RafflePlayWoo_MainPage.php:242
 msgid "Leave empty if no prefix wanted. (eg: Ticket-10024)"
 msgstr "Jätä tyhjäksi, jos etuliitettä ei haluta. (esim.: Ticket-10024)"
 
-#: includes/w/W_RafflePlayWoo_MainPage.php:451
-#: includes/w/W_RafflePlayWoo_MainPage.php:877
-#: includes/w/W_RafflePlayWoo_Raffles.php:267
+#: includes/w/W_RafflePlayWoo_MainPage.php:461
+#: includes/w/W_RafflePlayWoo_MainPage.php:912
+#: includes/w/W_RafflePlayWoo_Raffles.php:271
 msgid "Library"
 msgstr "Kirjasto"
 
@@ -856,11 +1065,11 @@ msgstr "Raja Ei"
 msgid "Limit number of tickets"
 msgstr "Rajoita lippujen määrää"
 
-#: includes/w/W_RafflePlayWoo_MainPage.php:180
+#: includes/w/W_RafflePlayWoo_MainPage.php:191
 msgid "Limit Number or Raffle Tickets"
 msgstr "Rajausmäärä tai arvontaliput"
 
-#: includes/w/W_RafflePlayWoo_MainPage.php:689
+#: includes/w/W_RafflePlayWoo_MainPage.php:724
 msgid ""
 "Limit order per raffle tickets. Avoid mixing raffle tickets per order. The "
 "check is made on add to cart event."
@@ -872,22 +1081,22 @@ msgstr ""
 msgid "Limited"
 msgstr "Rajoitettu"
 
-#: includes/w/W_RafflePlayWoo_Raffles.php:127
+#: includes/w/W_RafflePlayWoo_Raffles.php:131
 msgid "Limited Tickets"
 msgstr "Rajoitetut liput"
 
 #: includes/RafflePlayWoo_Plugin.php:214
-#: includes/w/W_RafflePlayWoo_MainPage.php:129
-#: includes/w/W_RafflePlayWoo_Raffles.php:90
+#: includes/w/W_RafflePlayWoo_MainPage.php:140
+#: includes/w/W_RafflePlayWoo_Raffles.php:94
 #: includes/w/W_RafflePlayWoo_ViewPage.php:32
 msgid "Live"
 msgstr "Live"
 
-#: includes/w/W_RafflePlayWoo_MainPage.php:283
+#: includes/w/W_RafflePlayWoo_MainPage.php:294
 msgid "Live Raffle Tickets Purchased"
 msgstr "Ostetut live-arpajaisliput"
 
-#: includes/w/W_RafflePlayWoo_MainPage.php:156
+#: includes/w/W_RafflePlayWoo_MainPage.php:167
 msgid "Live Ticket Starts At"
 msgstr "Live-lippu alkaa"
 
@@ -895,7 +1104,7 @@ msgstr "Live-lippu alkaa"
 msgid "Live Tickets Start At"
 msgstr "Live-liput alkavat"
 
-#: includes/w/W_RafflePlayWoo_MainPage.php:236
+#: includes/w/W_RafflePlayWoo_MainPage.php:247
 msgid "Max 15 alpha-numeric"
 msgstr "Enintään 15 aakkosnumeerista"
 
@@ -911,13 +1120,17 @@ msgstr ""
 "Viestit on liitetty yleisiin asetuksiin, kuten lopetettuihin, alku- ja "
 "loppupäiviin jne"
 
-#: includes/w/W_RafflePlayWoo_MainPage.php:572
+#: includes/w/W_RafflePlayWoo_MainPage.php:607
 msgid "Messages Shortcode"
 msgstr "Viestit Shortcode"
 
 #: raffle-play-woo.php:27
 msgid "Minimal version of PHP required: "
 msgstr "Vähimmäisversio PHP:stä vaaditaan:"
+
+#: includes/w/W_RafflePlayWoo_MainPage.php:1367
+msgid "Minutes Label"
+msgstr "Pöytäkirja Etiketti"
 
 #: includes/w/W_RafflePlayWoo_Reports.php:92
 msgid "Monthly Sales"
@@ -937,30 +1150,33 @@ msgid "New Raffle"
 msgstr "Uusi arvonta"
 
 #: includes/RafflePlayWoo_Plugin.php:217
-#: includes/w/W_RafflePlayWoo_MainPage.php:146
-#: includes/w/W_RafflePlayWoo_MainPage.php:193
-#: includes/w/W_RafflePlayWoo_MainPage.php:303
-#: includes/w/W_RafflePlayWoo_MainPage.php:401
-#: includes/w/W_RafflePlayWoo_MainPage.php:423
-#: includes/w/W_RafflePlayWoo_MainPage.php:493
-#: includes/w/W_RafflePlayWoo_MainPage.php:752
-#: includes/w/W_RafflePlayWoo_MainPage.php:826
-#: includes/w/W_RafflePlayWoo_MainPage.php:838
-#: includes/w/W_RafflePlayWoo_MainPage.php:1026
-#: includes/w/W_RafflePlayWoo_Raffles.php:95
-#: includes/w/W_RafflePlayWoo_Raffles.php:108
-#: includes/w/W_RafflePlayWoo_Raffles.php:133
-#: includes/w/W_RafflePlayWoo_Raffles.php:208
-#: includes/w/W_RafflePlayWoo_Raffles.php:221
-#: includes/w/W_RafflePlayWoo_Raffles.php:237
+#: includes/w/W_RafflePlayWoo_MainPage.php:157
+#: includes/w/W_RafflePlayWoo_MainPage.php:204
+#: includes/w/W_RafflePlayWoo_MainPage.php:314
+#: includes/w/W_RafflePlayWoo_MainPage.php:411
+#: includes/w/W_RafflePlayWoo_MainPage.php:433
+#: includes/w/W_RafflePlayWoo_MainPage.php:488
+#: includes/w/W_RafflePlayWoo_MainPage.php:528
+#: includes/w/W_RafflePlayWoo_MainPage.php:787
+#: includes/w/W_RafflePlayWoo_MainPage.php:861
+#: includes/w/W_RafflePlayWoo_MainPage.php:873
+#: includes/w/W_RafflePlayWoo_MainPage.php:1061
+#: includes/w/W_RafflePlayWoo_MainPage.php:1320
+#: includes/w/W_RafflePlayWoo_Raffles.php:99
+#: includes/w/W_RafflePlayWoo_Raffles.php:112
+#: includes/w/W_RafflePlayWoo_Raffles.php:137
+#: includes/w/W_RafflePlayWoo_Raffles.php:212
+#: includes/w/W_RafflePlayWoo_Raffles.php:225
+#: includes/w/W_RafflePlayWoo_Raffles.php:241
+#: includes/w/W_RafflePlayWoo_Raffles.php:302
 msgid "No"
 msgstr "Ei"
 
-#: includes/w/W_RafflePlayWoo_MainPage.php:376
+#: includes/w/W_RafflePlayWoo_MainPage.php:386
 msgid "No issues found!"
 msgstr "Mitään ongelmia ei löytynyt!"
 
-#: includes/w/W_RafflePlayWoo_MainPage.php:138
+#: includes/w/W_RafflePlayWoo_MainPage.php:149
 msgid "No raffle products will be available at checkout while disabled."
 msgstr ""
 "Arpajaistuotteita ei ole saatavilla kassalla, kun ne ovat poissa käytöstä."
@@ -969,7 +1185,7 @@ msgstr ""
 msgid "No Raffle Selected"
 msgstr "Ei arpajaisia valittu"
 
-#: includes/w/W_RafflePlayWoo_MainPage.php:770
+#: includes/w/W_RafflePlayWoo_MainPage.php:805
 msgid "No Restrict"
 msgstr "Ei Rajoita"
 
@@ -989,7 +1205,7 @@ msgstr "Pois päältä oletuksena"
 msgid "OK"
 msgstr "OK"
 
-#: includes/w/W_RafflePlayWoo_MainPage.php:810
+#: includes/w/W_RafflePlayWoo_MainPage.php:845
 msgid "One"
 msgstr "Yksi"
 
@@ -997,16 +1213,22 @@ msgstr "Yksi"
 msgid "One Raffle Tickets at checkout"
 msgstr "Yksi arpajaislippu kassalla"
 
-#: includes/w/W_RafflePlayWoo_MainPage.php:687
+#: includes/w/W_RafflePlayWoo_MainPage.php:722
 msgid "One Raffle tickets at checkout."
 msgstr "Yksi arpajaislippu kassalla."
 
-#: includes/w/W_RafflePlayWoo_MainPage.php:442
-#: includes/w/W_RafflePlayWoo_Raffles.php:255
+#: includes/w/W_RafflePlayWoo_MainPage.php:1187
+#: includes/w/W_RafflePlayWoo_MainPage.php:1262
+msgid "Only in Premium version"
+msgstr "Vain Premium-versiossa"
+
+#: includes/w/W_RafflePlayWoo_MainPage.php:452
+#: includes/w/W_RafflePlayWoo_Raffles.php:259
 msgid "Orange"
 msgstr "Oranssi"
 
-#: includes/w/W_RafflePlayWoo_MainPage.php:1089
+#: includes/RafflePlayWoo_LifeCycle.php:640
+#: includes/w/W_RafflePlayWoo_MainPage.php:1124
 #: includes/w/W_RafflePlayWoo_Reports.php:200
 msgid "Order"
 msgstr "Tilaa"
@@ -1031,14 +1253,14 @@ msgstr "Tilauksessa on sekalaisia arpajaistuotteita"
 msgid "Order Id"
 msgstr "Tilaus Id"
 
-#: includes/w/W_RafflePlayWoo_MainPage.php:795
+#: includes/w/W_RafflePlayWoo_MainPage.php:830
 msgid ""
 "Order Id + Customer First Name + Customer Last Name (eg: 5_John_Silva.pdf)"
 msgstr ""
 "Tilausnumero + asiakkaan etunimi + asiakkaan sukunimi (esim.: 5_John_Silva."
 "pdf)"
 
-#: includes/w/W_RafflePlayWoo_MainPage.php:787
+#: includes/w/W_RafflePlayWoo_MainPage.php:822
 msgid ""
 "Order Id + GUID (eg: 5_ADFE2345ADEFEF-42ADFG-34TERE.pdf) ***RECOMMENDED***"
 msgstr ""
@@ -1070,11 +1292,15 @@ msgstr "Tilauksen tila"
 msgid "Order Total"
 msgstr "Tilaus Yhteensä"
 
-#: includes/w/W_RafflePlayWoo_MainPage.php:845
+#: includes/RafflePlayWoo_Includes.php:170
+msgid "Other"
+msgstr "Muut"
+
+#: includes/w/W_RafflePlayWoo_MainPage.php:880
 msgid "Page Orientation"
 msgstr "Sivun suuntaus"
 
-#: includes/w/W_RafflePlayWoo_MainPage.php:342
+#: includes/w/W_RafflePlayWoo_MainPage.php:352
 msgid "Payment failed or was declined (unpaid)"
 msgstr "Maksu epäonnistui tai hylättiin (maksamaton)"
 
@@ -1083,11 +1309,11 @@ msgstr "Maksu epäonnistui tai hylättiin (maksamaton)"
 msgid "PDF Email Attachment"
 msgstr "PDF-sähköpostiliite"
 
-#: includes/w/W_RafflePlayWoo_MainPage.php:778
+#: includes/w/W_RafflePlayWoo_MainPage.php:813
 msgid "PDF Filename"
 msgstr "PDF-tiedoston nimi"
 
-#: includes/w/W_RafflePlayWoo_MainPage.php:804
+#: includes/w/W_RafflePlayWoo_MainPage.php:839
 msgid "PDF Template"
 msgstr "PDF-malli"
 
@@ -1096,7 +1322,7 @@ msgstr "PDF-malli"
 msgid "Phone"
 msgstr "Puhelin"
 
-#: includes/w/W_RafflePlayWoo_MainPage.php:854
+#: includes/w/W_RafflePlayWoo_MainPage.php:889
 msgid "Portrait"
 msgstr "Muotokuva"
 
@@ -1130,36 +1356,36 @@ msgstr "Tuote"
 msgid "Products"
 msgstr "Tuotteet"
 
-#: includes/w/W_RafflePlayWoo_Raffles.php:256
+#: includes/w/W_RafflePlayWoo_Raffles.php:260
 msgid "Purple"
 msgstr "Violetti"
 
-#: includes/w/W_RafflePlayWoo_MainPage.php:203
+#: includes/w/W_RafflePlayWoo_MainPage.php:214
 msgid "Put leading zeros to the number, the prefix will be included"
 msgstr "Laita numeron eteen nollia, niin etuliite otetaan mukaan"
 
-#: includes/RafflePlayWoo_LifeCycle.php:576
-#: includes/RafflePlayWoo_LifeCycle.php:608
-#: includes/RafflePlayWoo_LifeCycle.php:938
+#: includes/RafflePlayWoo_LifeCycle.php:662
+#: includes/RafflePlayWoo_LifeCycle.php:694
+#: includes/RafflePlayWoo_LifeCycle.php:1024
 #: includes/RafflePlayWoo_Plugin.php:244
-#: includes/w/W_RafflePlayWoo_MainPage.php:769
-#: includes/w/W_RafflePlayWoo_MainPage.php:1044
-#: includes/w/W_RafflePlayWoo_MainPage.php:1090
+#: includes/w/W_RafflePlayWoo_MainPage.php:804
+#: includes/w/W_RafflePlayWoo_MainPage.php:1079
+#: includes/w/W_RafflePlayWoo_MainPage.php:1125
 #: includes/w/W_RafflePlayWoo_Reports.php:46
 #: includes/w/W_RafflePlayWoo_ViewPage.php:59
 msgid "Raffle"
 msgstr "Arpajaiset"
 
-#: includes/w/W_RafflePlayWoo_Raffles.php:55
+#: includes/w/W_RafflePlayWoo_Raffles.php:57
 msgid "Raffle Action"
 msgstr "Arpajaiset Toiminta"
 
 #: includes/docs/RafflePlayWoo_Docs_DefaultRaffle.php:62
-#: includes/w/W_RafflePlayWoo_MainPage.php:364
+#: includes/w/W_RafflePlayWoo_MainPage.php:374
 msgid "Raffle Duplicate Tickets"
 msgstr "Arpajaiset Kaksoiskappaleet"
 
-#: includes/w/W_RafflePlayWoo_MainPage.php:257
+#: includes/w/W_RafflePlayWoo_MainPage.php:268
 msgid "Raffle End Date Time"
 msgstr "Arpajaisten päättymispäivä Aika"
 
@@ -1172,12 +1398,12 @@ msgstr "Arpajaiset päättyvät - ilmoita käyttäjälle - %s päättymispäivä
 msgid "Raffle has ended"
 msgstr "Arvonta on päättynyt"
 
-#: includes/w/W_RafflePlayWoo_MainPage.php:613
+#: includes/w/W_RafflePlayWoo_MainPage.php:648
 #, php-format
 msgid "Raffle has ended (end date - %s)"
 msgstr "Arvonta on päättynyt (päättymispäivä - %s)"
 
-#: includes/w/W_RafflePlayWoo_MainPage.php:599
+#: includes/w/W_RafflePlayWoo_MainPage.php:634
 #, php-format
 msgid "Raffle hasn't started (start date - %s)"
 msgstr "Arpajaiset eivät ole alkaneet (aloituspäivä - %s)"
@@ -1186,8 +1412,8 @@ msgstr "Arpajaiset eivät ole alkaneet (aloituspäivä - %s)"
 msgid "Raffle hasn't started yet"
 msgstr "Arvonta ei ole vielä alkanut"
 
-#: includes/w/W_RafflePlayWoo_MainPage.php:413
-#: includes/w/W_RafflePlayWoo_Raffles.php:229
+#: includes/w/W_RafflePlayWoo_MainPage.php:423
+#: includes/w/W_RafflePlayWoo_Raffles.php:233
 msgid ""
 "Raffle image will be placed in the background of the ticket number. Custom "
 "images can be used, or customized in the template"
@@ -1196,7 +1422,7 @@ msgstr ""
 "käyttää tai muokata mallissa"
 
 #: includes/w/W_RafflePlayWoo_MainPage.php:39
-#: includes/w/W_RafflePlayWoo_MainPage.php:585
+#: includes/w/W_RafflePlayWoo_MainPage.php:620
 msgid "Raffle is Terminated"
 msgstr "Arvonta on päättynyt"
 
@@ -1206,8 +1432,8 @@ msgstr "Arvonta on päättynyt"
 
 #: includes/RafflePlayWoo_Plugin.php:213
 #: includes/docs/RafflePlayWoo_Docs_DefaultRaffle.php:82
-#: includes/w/W_RafflePlayWoo_MainPage.php:114
-#: includes/w/W_RafflePlayWoo_Raffles.php:68
+#: includes/w/W_RafflePlayWoo_MainPage.php:125
+#: includes/w/W_RafflePlayWoo_Raffles.php:72
 msgid "Raffle Name"
 msgstr "Arpajaiset Nimi"
 
@@ -1215,7 +1441,7 @@ msgstr "Arpajaiset Nimi"
 msgid "Raffle Name Required"
 msgstr "Arpajaisten nimi Tarvitaan"
 
-#: includes/RafflePlayWoo_LifeCycle.php:922
+#: includes/RafflePlayWoo_LifeCycle.php:1008
 msgid "Raffle Number of tickets"
 msgstr "Arpajaiset Lippujen lukumäärä"
 
@@ -1223,41 +1449,28 @@ msgstr "Arpajaiset Lippujen lukumäärä"
 msgid "Raffle Number or Tickets"
 msgstr "Arpajaisten numero tai liput"
 
-#: includes/RafflePlayWoo_LifeCycle.php:908
+#: includes/RafflePlayWoo_LifeCycle.php:994
 #: includes/docs/RafflePlayWoo_Docs_Installation.php:22
 msgid "Raffle Play Product"
 msgstr "Arpajaiset Play tuote"
 
-#. Name of the plugin
 #: raffle-play-woo.php:34 raffle-play-woo.php:40 raffle-play-woo.php:46
 msgid "Raffle Play Woo"
 msgstr "Arpajaiset Play Woo"
 
-#. Description of the plugin
-msgid ""
-"Raffle Play Woo is the next raffle plugin for your website. Adds raffle "
-"tickets to your woocommerce products. Embeds the raffle ticket numbers in "
-"the order email and admin view. It offers a complete workflow of managing "
-"raffle tickets from the admin view to the user experience."
-msgstr ""
-"Raffle Play Woo on seuraava arpajaislisäosa verkkosivustollesi. Lisää "
-"arpajaislippuja woocommerce-tuotteisiisi. Sisällyttää arpajaislippujen "
-"numerot tilaussähköpostiin ja admin-näkymään. Se tarjoaa täydellisen "
-"työnkulun arpajaislippujen hallintaan admin-näkymästä käyttäjäkokemukseen."
-
 #: includes/docs/RafflePlayWoo_Docs_DefaultRaffle.php:57
-#: includes/w/W_RafflePlayWoo_MainPage.php:315
+#: includes/w/W_RafflePlayWoo_MainPage.php:326
 msgid "Raffle Products"
 msgstr "Arpajaiset Tuotteet"
 
 #: includes/docs/RafflePlayWoo_Docs_DefaultRaffle.php:42
 #: includes/docs/RafflePlayWoo_Docs_DefaultRaffle.php:47
-#: includes/w/W_RafflePlayWoo_MainPage.php:243
+#: includes/w/W_RafflePlayWoo_MainPage.php:254
 msgid "Raffle Start Date Time"
 msgstr "Arpajaiset Aloituspäivä Aika"
 
 #: includes/docs/RafflePlayWoo_Docs_DefaultRaffle.php:16
-#: includes/w/W_RafflePlayWoo_MainPage.php:124
+#: includes/w/W_RafflePlayWoo_MainPage.php:135
 msgid "Raffle Status"
 msgstr "Arpajaisten tila"
 
@@ -1269,12 +1482,12 @@ msgstr "Arpajaislippu"
 msgid "Raffle Ticket No"
 msgstr "Arpajaislippu nro"
 
-#: includes/w/W_RafflePlayWoo_MainPage.php:435
-#: includes/w/W_RafflePlayWoo_Raffles.php:245
+#: includes/w/W_RafflePlayWoo_MainPage.php:445
+#: includes/w/W_RafflePlayWoo_Raffles.php:249
 msgid "Raffle Tickets Images"
 msgstr "Arpajaiset Kuvia"
 
-#: includes/w/W_RafflePlayWoo_MainPage.php:480
+#: includes/w/W_RafflePlayWoo_MainPage.php:515
 msgid "Raffle Tickets Info"
 msgstr "Arpajaisliput Info"
 
@@ -1282,12 +1495,12 @@ msgstr "Arpajaisliput Info"
 msgid "Raffle will end"
 msgstr "Arvonta päättyy"
 
-#: includes/w/W_RafflePlayWoo_MainPage.php:627
+#: includes/w/W_RafflePlayWoo_MainPage.php:662
 #, php-format
 msgid "Raffle will end (end date - %s)"
 msgstr "Arvonta päättyy (päättymispäivä - %s)"
 
-#: includes/RafflePlayWoo_LifeCycle.php:167
+#: includes/RafflePlayWoo_LifeCycle.php:234
 msgid "Raffles"
 msgstr "Raffles"
 
@@ -1299,9 +1512,25 @@ msgstr "Arpajaiset Setup"
 msgid "Records Deleted"
 msgstr "Poistetut tietueet"
 
-#: includes/w/W_RafflePlayWoo_Raffles.php:257
+#: includes/w/W_RafflePlayWoo_Raffles.php:261
 msgid "Red"
 msgstr "Punainen"
+
+#: includes/w/W_RafflePlayWoo_Releases.php:21
+msgid "Release 2.2"
+msgstr "Julkaisu 2.2"
+
+#: includes/releases/RafflePlayWoo_Release_22.php:6
+msgid "Release 2.2  - 2023-November-10"
+msgstr "Julkaisu 2.2 - 2023-marraskuu-10"
+
+#: includes/w/W_RafflePlayWoo_Releases.php:13
+msgid "Release Notes"
+msgstr "Julkaisutiedot"
+
+#: includes/RafflePlayWoo_LifeCycle.php:306
+msgid "Releases"
+msgstr "Tiedotteet"
 
 #: includes/w/W_RafflePlayWoo_Reports.php:222
 msgid "Report Columns"
@@ -1311,13 +1540,13 @@ msgstr "Raportin sarakkeet"
 msgid "Report Settings"
 msgstr "Raportin asetukset"
 
-#: includes/RafflePlayWoo_LifeCycle.php:209
+#: includes/RafflePlayWoo_LifeCycle.php:276
 #: includes/docs/RafflePlayWoo_Docs_Reports.php:6
 #: includes/w/W_RafflePlayWoo_Reports.php:36
 msgid "Reports"
 msgstr "Raportit"
 
-#: includes/w/W_RafflePlayWoo_MainPage.php:761
+#: includes/w/W_RafflePlayWoo_MainPage.php:796
 msgid ""
 "Restrict attachement only for Order with raffle products, or let all orders "
 "to have pdf attachment"
@@ -1325,7 +1554,7 @@ msgstr ""
 "Rajoita liitetiedosto vain tilauksiin, joissa on arpajaistuotteita, tai anna "
 "kaikkien tilausten olla pdf-liitetiedostoja"
 
-#: includes/w/W_RafflePlayWoo_MainPage.php:759
+#: includes/w/W_RafflePlayWoo_MainPage.php:794
 msgid "Restrict attachment only for Orders with: "
 msgstr "Rajoita liitetiedoston liittäminen vain tilauksiin, joissa on:"
 
@@ -1337,7 +1566,7 @@ msgstr ""
 "Rajoita käyttäjän mahdollisuutta lisätä sekalaisia arpajaislippuja kassalla. "
 "Jotkut asiakkaat haluavat vain yhden arpajaislipun kassalla"
 
-#: includes/w/W_RafflePlayWoo_MainPage.php:106
+#: includes/w/W_RafflePlayWoo_MainPage.php:117
 msgid "Run Fix"
 msgstr "Suorita korjaus"
 
@@ -1362,8 +1591,8 @@ msgid "Same as the above one. The check is done on update cart"
 msgstr "Sama kuin edellä. Tarkastus tehdään ostoskorin päivityksen yhteydessä"
 
 #: includes/w/W_RafflePlayWoo_MainPage.php:51
-#: includes/w/W_RafflePlayWoo_MainPage.php:1153
-#: includes/w/W_RafflePlayWoo_Raffles.php:285
+#: includes/w/W_RafflePlayWoo_MainPage.php:1461
+#: includes/w/W_RafflePlayWoo_Raffles.php:318
 #: includes/w/W_RafflePlayWoo_Winners.php:99
 msgid "Save"
 msgstr "Tallenna"
@@ -1371,6 +1600,10 @@ msgstr "Tallenna"
 #: includes/RafflePlayWoo_Plugin.php:191
 msgid "Saved"
 msgstr "Tallennettu"
+
+#: includes/w/W_RafflePlayWoo_MainPage.php:1377
+msgid "Seconds Label"
+msgstr "Sekuntia etiketti"
 
 #: includes/docs/RafflePlayWoo_Docs_DefaultRaffle.php:161
 msgid "Setting when running multiple raffless at the same time"
@@ -1380,32 +1613,65 @@ msgstr "Asetukset, kun useita raffless-järjestelmiä käytetään samaan aikaan
 msgid "Shortcode"
 msgstr "Shortcode"
 
+#: includes/w/W_RafflePlayWoo_MainPage.php:92
+msgid "Shortcode Info Raffle"
+msgstr "Lyhytkoodi Info Arpajaiset"
+
+#: includes/w/W_RafflePlayWoo_MainPage.php:1192
+msgid "Shortcode Info Raffle Data"
+msgstr "Shortcode Info Arpajaiset Tiedot"
+
 #: includes/RafflePlayWoo_Plugin.php:207
 msgid "Should be greater than zero"
 msgstr "Pitäisi olla suurempi kuin nolla"
+
+#: includes/w/W_RafflePlayWoo_Raffles.php:291
+msgid ""
+"Show Countdown if Raffle has start date or end date set for the products "
+"linked to this raffle"
+msgstr ""
+"Näytä lähtölaskenta, jos arvonnassa on asetettu alku- tai loppupäivä tähän "
+"arvontaan liittyville tuotteille"
+
+#: includes/w/W_RafflePlayWoo_MainPage.php:479
+msgid ""
+"Show Countdown if Raffle has start date or end date set for the products "
+"linked to this raffle."
+msgstr ""
+"Näytä lähtölaskenta, jos arvonnassa on asetettu alku- tai loppupäivä tähän "
+"arvontaan liittyville tuotteille."
+
+#: includes/w/W_RafflePlayWoo_MainPage.php:477
+#: includes/w/W_RafflePlayWoo_Raffles.php:287
+msgid "Show Countdown on Product Page"
+msgstr "Näytä lähtölaskenta tuotesivulla"
 
 #: includes/docs/RafflePlayWoo_Docs_DefaultRaffle.php:83
 msgid "Show raffle name"
 msgstr "Näytä arvonnan nimi"
 
-#: includes/w/W_RafflePlayWoo_MainPage.php:1085
+#: includes/w/W_RafflePlayWoo_MainPage.php:1120
 msgid "Show Tickets Grouped by:"
 msgstr "Näytä liput ryhmiteltynä:"
 
-#: includes/w/W_RafflePlayWoo_MainPage.php:411
-#: includes/w/W_RafflePlayWoo_Raffles.php:227
+#: includes/w/W_RafflePlayWoo_MainPage.php:421
+#: includes/w/W_RafflePlayWoo_Raffles.php:231
 msgid ""
 "Show Tickets Number with Raffle image in background (Thank you Page / Email )"
 msgstr ""
 "Näytä lippujen lukumäärä ja arpajaisten kuva taustalla (Kiitos Sivu / "
 "Sähköposti )"
 
+#: includes/RafflePlayWoo_Includes.php:218
+msgid "Skip & deactivate"
+msgstr "Ohita & poista käytöstä"
+
 #: includes/RafflePlayWoo_Plugin.php:236
 msgid "Sold Tickets"
 msgstr "Myydyt liput"
 
 #: includes/RafflePlayWoo_Plugin.php:231
-#: includes/w/W_RafflePlayWoo_Raffles.php:141
+#: includes/w/W_RafflePlayWoo_Raffles.php:145
 msgid "Start Date"
 msgstr "Aloituspäivä"
 
@@ -1417,9 +1683,13 @@ msgstr ""
 "aloituspäivämääräksi"
 
 #: includes/RafflePlayWoo_Plugin.php:223
-#: includes/w/W_RafflePlayWoo_Raffles.php:79
+#: includes/w/W_RafflePlayWoo_Raffles.php:83
 msgid "Start Ticket"
 msgstr "Aloita lippu"
+
+#: includes/w/W_RafflePlayWoo_MainPage.php:1388
+msgid "Starts In Label"
+msgstr "Alkaa tarrassa"
 
 #: includes/docs/RafflePlayWoo_Docs_Installation.php:6
 msgid "Step One - Install the Plugin"
@@ -1433,34 +1703,42 @@ msgstr "Vaihe kolme - Määritä sähköpostiarvonnan tarrat"
 msgid "Step Two - Create Raffle Product"
 msgstr "Vaihe kaksi - Luo arpajaistuote"
 
-#: includes/w/W_RafflePlayWoo_MainPage.php:1051
+#: includes/RafflePlayWoo_Includes.php:214
+msgid "Submit & deactivate"
+msgstr "Lähetä & poista käytöstä"
+
+#: includes/w/W_RafflePlayWoo_MainPage.php:1086
 msgid "Tab Location"
 msgstr "Välilehden sijainti"
 
-#: includes/w/W_RafflePlayWoo_MainPage.php:1039
+#: includes/w/W_RafflePlayWoo_MainPage.php:1074
 msgid "Tab Name"
 msgstr "Välilehden nimi"
+
+#: includes/RafflePlayWoo_Includes.php:169
+msgid "Temporarily disabling or troubleshooting"
+msgstr "Tilapäinen käytöstä poistaminen tai vianmääritys"
 
 #: includes/docs/RafflePlayWoo_Docs_DefaultRaffle.php:22
 msgid "Terminate Raffle"
 msgstr "Lopeta arpajaiset"
 
-#: includes/w/W_RafflePlayWoo_MainPage.php:136
+#: includes/w/W_RafflePlayWoo_MainPage.php:147
 msgid "Terminate Raffle Now"
 msgstr "Lopeta arvonta nyt"
 
-#: includes/w/W_RafflePlayWoo_MainPage.php:294
+#: includes/w/W_RafflePlayWoo_MainPage.php:305
 msgid "Terminate Raffle on Buy Out Product"
 msgstr "Ostotuotteen arvonnan lopettaminen"
 
-#: includes/RafflePlayWoo_LifeCycle.php:1264
+#: includes/RafflePlayWoo_LifeCycle.php:1359
 #: includes/RafflePlayWoo_Plugin.php:215
-#: includes/w/W_RafflePlayWoo_Raffles.php:103
+#: includes/w/W_RafflePlayWoo_Raffles.php:107
 msgid "Terminated"
 msgstr "Lopetettu"
 
 #: includes/RafflePlayWoo_Plugin.php:234
-#: includes/w/W_RafflePlayWoo_MainPage.php:129
+#: includes/w/W_RafflePlayWoo_MainPage.php:140
 #: includes/w/W_RafflePlayWoo_ViewPage.php:33
 msgid "Test"
 msgstr "Testi"
@@ -1470,17 +1748,42 @@ msgstr "Testi"
 msgid "Test Info"
 msgstr "Testitiedot"
 
-#: includes/w/W_RafflePlayWoo_MainPage.php:1135
+#: includes/w/W_RafflePlayWoo_MainPage.php:1170
 msgid "Test Raffle Tickets Purchased"
 msgstr "Ostetut testiliput"
 
-#: includes/w/W_RafflePlayWoo_MainPage.php:1111
+#: includes/w/W_RafflePlayWoo_MainPage.php:1146
 msgid "Test Ticket Starts At"
 msgstr "Testilippu alkaa osoitteesta"
+
+#: includes/RafflePlayWoo_Includes.php:207
+msgid "Thank you for your feedback. Much appreciated."
+msgstr "Kiitos palautteestanne. Arvostamme sitä suuresti."
 
 #: includes/docs/RafflePlayWoo_Docs_DefaultRaffle.php:28
 msgid "That's the starting point of the raffle tickets."
 msgstr "Se on arpalipukkeiden lähtökohta."
+
+#: includes/w/W_RafflePlayWoo_MainPage.php:1409
+msgid ""
+"The above settings are used to display the raffle countdown in the product "
+"page"
+msgstr ""
+"Yllä olevia asetuksia käytetään arvonnan lähtölaskennan näyttämiseen "
+"tuotesivulla"
+
+#: includes/w/W_RafflePlayWoo_MainPage.php:1211
+msgid "The code with other plugin integration is found "
+msgstr "Koodi, jossa on muita plugin-integraatioita, löytyy"
+
+#: includes/w/W_RafflePlayWoo_MainPage.php:1302
+msgid ""
+"The countdown does not show in the position you have selected? Some themes "
+"change the position of hooks with different style or html applied to the "
+"page."
+msgstr ""
+"Lähtölaskenta ei näy valitsemassasi asennossa? Jotkin teemat muuttavat "
+"koukkujen sijaintia eri tyylillä tai sivulla käytetyllä html-muodolla."
 
 #: includes/docs/RafflePlayWoo_Docs_DefaultRaffle.php:8
 msgid ""
@@ -1493,6 +1796,14 @@ msgstr ""
 #: raffle-play-woo.php:35
 msgid "The plugin is not licensed"
 msgstr "Lisäosaa ei ole lisensoitu"
+
+#: includes/RafflePlayWoo_Includes.php:168
+msgid "The plugin isn't useful"
+msgstr "Lisäosa ei ole hyödyllinen"
+
+#: includes/RafflePlayWoo_Includes.php:167
+msgid "The plugin isn't working"
+msgstr "Lisäosa ei toimi"
 
 #: includes/docs/RafflePlayWoo_Docs_Installation.php:8
 msgid ""
@@ -1522,7 +1833,7 @@ msgstr ""
 msgid "The raffle is set as terminated"
 msgstr "Arpajaiset on asetettu päättyneiksi"
 
-#: includes/w/W_RafflePlayWoo_MainPage.php:296
+#: includes/w/W_RafflePlayWoo_MainPage.php:307
 #, fuzzy
 #| msgid ""
 #| "The raffle will be set to terminated if the \"Buyout Product\" is sold "
@@ -1543,7 +1854,7 @@ msgstr "Arvonta lopetetaan. Arpajaislippuja ei ole myynnissä."
 msgid "The raffle will have a limited number of tickets"
 msgstr "Arpajaisissa on rajoitettu määrä lippuja"
 
-#: includes/w/W_RafflePlayWoo_MainPage.php:102
+#: includes/w/W_RafflePlayWoo_MainPage.php:113
 msgid "There are issues with the DB Tables"
 msgstr "DB-taulukoissa on ongelmia"
 
@@ -1552,7 +1863,7 @@ msgid ""
 "These labels will show in the 'Thank you page' and the 'Confirmation Email' "
 msgstr "Nämä merkinnät näkyvät 'Kiitos-sivulla' ja 'Vahvistussähköpostissa'"
 
-#: includes/w/W_RafflePlayWoo_MainPage.php:428
+#: includes/w/W_RafflePlayWoo_MainPage.php:438
 msgid ""
 "This feature is FREE. In the PREMIUM version is located in \"Extra Settings "
 "Tab\""
@@ -1582,7 +1893,7 @@ msgid "Ticket From"
 msgstr "Lippu alkaen"
 
 #: includes/docs/RafflePlayWoo_Docs_DefaultRaffle.php:99
-#: includes/w/W_RafflePlayWoo_MainPage.php:529
+#: includes/w/W_RafflePlayWoo_MainPage.php:564
 msgid "Ticket Info Position"
 msgstr "Lipputiedot Asema"
 
@@ -1590,13 +1901,13 @@ msgstr "Lipputiedot Asema"
 msgid "Ticket Number"
 msgstr "Lipun numero"
 
-#: includes/w/W_RafflePlayWoo_MainPage.php:201
+#: includes/w/W_RafflePlayWoo_MainPage.php:212
 msgid "Ticket Number Leading Zeros"
 msgstr "Lipun numero Johtavat nollat"
 
 #: includes/docs/RafflePlayWoo_Docs_DefaultRaffle.php:37
-#: includes/w/W_RafflePlayWoo_MainPage.php:229
-#: includes/w/W_RafflePlayWoo_Raffles.php:116
+#: includes/w/W_RafflePlayWoo_MainPage.php:240
+#: includes/w/W_RafflePlayWoo_Raffles.php:120
 msgid "Ticket Prefix"
 msgstr "Lipun etuliite"
 
@@ -1608,7 +1919,7 @@ msgstr "Ticket To"
 msgid "Tickets Info"
 msgstr "Liput Info"
 
-#: includes/w/W_RafflePlayWoo_MainPage.php:506
+#: includes/w/W_RafflePlayWoo_MainPage.php:541
 msgid "Tickets Purchased"
 msgstr "Ostetut liput"
 
@@ -1621,20 +1932,28 @@ msgstr "Osoitteeseen"
 msgid "To display the raffle name add show_raffle_name in the shortcode"
 msgstr "Näyttääksesi arvonnan nimen lisää show_raffle_name lyhytkoodiin"
 
-#: includes/w/W_RafflePlayWoo_MainPage.php:578
+#: includes/w/W_RafflePlayWoo_MainPage.php:613
 msgid "To show raffle name add (show_raffle_name='1') in the shortcode"
 msgstr ""
 "Näyttääksesi arpajaisten nimen lisää (show_raffle_name='1') lyhytkoodiin"
+
+#: includes/RafflePlayWoo_Includes.php:166
+msgid "Too difficult to use"
+msgstr "Liian vaikea käyttää"
+
+#: includes/w/W_RafflePlayWoo_MainPage.php:1278
+msgid "Top of Single Product Summary"
+msgstr "Yksittäisen tuotteen yhteenvedon alkuun"
 
 #: includes/RafflePlayWoo_Plugin.php:198
 msgid "Total Tickets"
 msgstr "Liput yhteensä"
 
-#: includes/w/W_RafflePlayWoo_MainPage.php:811
+#: includes/w/W_RafflePlayWoo_MainPage.php:846
 msgid "Two"
 msgstr "Kaksi"
 
-#: includes/w/W_RafflePlayWoo_MainPage.php:366
+#: includes/w/W_RafflePlayWoo_MainPage.php:376
 msgid ""
 "Two customers buying raffle products at the same time, might cause the db to "
 "overlap the orders, and create duplicate tickets. Chances are minimal. But "
@@ -1654,12 +1973,20 @@ msgstr ""
 "lisävaihtoehtoa"
 
 #: includes/docs/RafflePlayWoo_Docs_DefaultRaffle.php:149
+#, php-format
 msgid "Update Cart (exceeding tickets %d)"
 msgstr "Päivitä ostoskoria (lippujen ylitys %d)"
 
-#: includes/w/W_RafflePlayWoo_MainPage.php:667
+#: includes/w/W_RafflePlayWoo_MainPage.php:702
+#, php-format
 msgid "Update Cart (limit on - exceeding tickets - %d)"
 msgstr "Päivitä ostoskori (lippujen enimmäismäärä - %d)"
+
+#: includes/releases/RafflePlayWoo_Release_22.php:12
+msgid "Updated - Compatible with new HPOS, and legacy order storage "
+msgstr ""
+"Päivitetty - Yhteensopiva uuden HPOS:n ja vanhojen tilausten tallennuksen "
+"kanssa"
 
 #: includes/docs/RafflePlayWoo_Docs_DefaultRaffle.php:178
 msgid "Used with 'Test' option in the settings"
@@ -1685,7 +2012,17 @@ msgstr ""
 msgid "User Messages"
 msgstr "Käyttäjän viestit"
 
-#: includes/RafflePlayWoo_LifeCycle.php:181
+#: includes/w/W_RafflePlayWoo_MainPage.php:766
+#, php-format
+msgid "View PDF Attachment Documentation %s "
+msgstr "Näytä PDF-liitteen dokumentaatio %s"
+
+#: includes/w/W_RafflePlayWoo_MainPage.php:1297
+#, php-format
+msgid "View Positions %s"
+msgstr "Näytä työpaikat %s"
+
+#: includes/RafflePlayWoo_LifeCycle.php:248
 #: includes/w/W_RafflePlayWoo_ViewPage.php:22
 msgid "View Tickets"
 msgstr "Näytä liput"
@@ -1702,46 +2039,80 @@ msgstr "odota latausta tilan muuttamisen jälkeen"
 msgid "Warning. There is another column with same DB Meta Name"
 msgstr "Varoitus. On olemassa toinenkin sarake, jolla on sama DB Meta Name"
 
+#: includes/w/W_RafflePlayWoo_MainPage.php:1208
+#, php-format
+msgid "Watch explanation %s and %s on this youtube videos I made"
+msgstr "Katso selitys %s ja %s tällä tekemälläni youtube-videolla"
+
+#: includes/RafflePlayWoo_Includes.php:148
+msgid "We're sorry to see you go"
+msgstr "Olemme pahoillamme, että lähdet"
+
 #: includes/w/W_RafflePlayWoo_Reports.php:84
 msgid "Weekly Sales"
 msgstr "Viikoittainen myynti"
+
+#: includes/releases/RafflePlayWoo_Release_22.php:14
+msgid "What is HPOS? Read more about it here"
+msgstr "Mikä on HPOS? Lue lisää siitä täältä"
+
+#: includes/w/W_RafflePlayWoo_MainPage.php:403
+msgid ""
+"Why do I get duplicated tickets? Slow server combined with lots of orders."
+msgstr "Miksi saan päällekkäisiä lippuja? Hidas palvelin ja paljon tilauksia."
 
 #: includes/w/W_RafflePlayWoo_Winners.php:52
 msgid "Winner"
 msgstr "Voittaja"
 
-#: includes/RafflePlayWoo_LifeCycle.php:195
+#: includes/RafflePlayWoo_LifeCycle.php:262
 #: includes/docs/RafflePlayWoo_Docs_Winners.php:6
 msgid "Winners"
 msgstr "Voittajat"
+
+#: includes/w/W_RafflePlayWoo_MainPage.php:1203
+msgid ""
+"With this shortcode you can retrieve the primary attributes of any raffle. \n"
+"                                                                    It can "
+"be used to display raffle information or integrate it with other plugins. "
+"Check the link below to the youtube video."
+msgstr ""
+"Tämän lyhytkoodin avulla voit hakea minkä tahansa arvonnan ensisijaiset "
+"ominaisuudet.\n"
+"                                                                    Sitä "
+"voidaan käyttää arpajaistietojen näyttämiseen tai sen integroimiseen muihin "
+"lisäosiin. Katso alla olevasta linkistä youtube-video."
 
 #: includes/w/W_RafflePlayWoo_MainPage.php:83
 msgid "Woocommerce Account"
 msgstr "Woocommerce-tili"
 
-#: includes/w/W_RafflePlayWoo_MainPage.php:717
+#: includes/w/W_RafflePlayWoo_MainPage.php:752
 msgid "Works only with PHP version 7.1, and above"
 msgstr "Toimii vain PHP-versiolla 7.1 tai uudemmalla versiolla"
 
 #: includes/RafflePlayWoo_Plugin.php:216
-#: includes/w/W_RafflePlayWoo_MainPage.php:146
-#: includes/w/W_RafflePlayWoo_MainPage.php:186
-#: includes/w/W_RafflePlayWoo_MainPage.php:302
-#: includes/w/W_RafflePlayWoo_MainPage.php:400
-#: includes/w/W_RafflePlayWoo_MainPage.php:422
-#: includes/w/W_RafflePlayWoo_MainPage.php:493
-#: includes/w/W_RafflePlayWoo_MainPage.php:696
-#: includes/w/W_RafflePlayWoo_MainPage.php:697
-#: includes/w/W_RafflePlayWoo_MainPage.php:751
-#: includes/w/W_RafflePlayWoo_MainPage.php:825
-#: includes/w/W_RafflePlayWoo_MainPage.php:837
-#: includes/w/W_RafflePlayWoo_MainPage.php:1025
-#: includes/w/W_RafflePlayWoo_Raffles.php:94
-#: includes/w/W_RafflePlayWoo_Raffles.php:107
-#: includes/w/W_RafflePlayWoo_Raffles.php:130
-#: includes/w/W_RafflePlayWoo_Raffles.php:207
-#: includes/w/W_RafflePlayWoo_Raffles.php:220
-#: includes/w/W_RafflePlayWoo_Raffles.php:236
+#: includes/w/W_RafflePlayWoo_MainPage.php:157
+#: includes/w/W_RafflePlayWoo_MainPage.php:197
+#: includes/w/W_RafflePlayWoo_MainPage.php:313
+#: includes/w/W_RafflePlayWoo_MainPage.php:410
+#: includes/w/W_RafflePlayWoo_MainPage.php:432
+#: includes/w/W_RafflePlayWoo_MainPage.php:487
+#: includes/w/W_RafflePlayWoo_MainPage.php:528
+#: includes/w/W_RafflePlayWoo_MainPage.php:731
+#: includes/w/W_RafflePlayWoo_MainPage.php:732
+#: includes/w/W_RafflePlayWoo_MainPage.php:786
+#: includes/w/W_RafflePlayWoo_MainPage.php:860
+#: includes/w/W_RafflePlayWoo_MainPage.php:872
+#: includes/w/W_RafflePlayWoo_MainPage.php:1060
+#: includes/w/W_RafflePlayWoo_MainPage.php:1319
+#: includes/w/W_RafflePlayWoo_Raffles.php:98
+#: includes/w/W_RafflePlayWoo_Raffles.php:111
+#: includes/w/W_RafflePlayWoo_Raffles.php:134
+#: includes/w/W_RafflePlayWoo_Raffles.php:211
+#: includes/w/W_RafflePlayWoo_Raffles.php:224
+#: includes/w/W_RafflePlayWoo_Raffles.php:240
+#: includes/w/W_RafflePlayWoo_Raffles.php:301
 msgid "Yes"
 msgstr "Kyllä"
 
@@ -1749,7 +2120,7 @@ msgstr "Kyllä"
 msgid "Your license is not valid"
 msgstr "Lisenssi ei ole voimassa"
 
-#: includes/w/W_RafflePlayWoo_MainPage.php:722
+#: includes/w/W_RafflePlayWoo_MainPage.php:757
 msgid "Your PHP version is less than 7.1, therefore this feature wont work"
 msgstr "PHP-versiosi on alle 7.1, joten tämä ominaisuus ei toimi"
 

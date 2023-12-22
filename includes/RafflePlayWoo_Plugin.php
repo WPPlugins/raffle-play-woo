@@ -260,8 +260,16 @@ class RafflePlayWoo_Plugin extends RafflePlayWoo_LifeCycle\RafflePlayWoo_LifeCyc
   
         add_action('admin_menu', array(&$this, 'addMenuPages'));     
         add_action('admin_enqueue_scripts', array( &$this, 'pw_load_scripts')); 
+
+        add_filter( 'woocommerce_product_data_tabs', array( &$this, 'drp_woo_custom_raffle_tab' ) );
+        add_action( 'woocommerce_product_data_panels', array( &$this, 'drp_woo_custom_product_data_fields' ));
+
+        if( $this->get_showOrdersTable() == 'yes'){
+            add_filter( 'woocommerce_shop_order_list_table_columns', array( &$this, 'drp_table_shop_order_column' ), 20, 1);
+            add_action( 'woocommerce_shop_order_list_table_custom_column', array( &$this, 'drp_render_custom_column' ), 20, 2 );
+        }
  
-        add_action( 'woocommerce_product_options_general_product_data', array( &$this, 'drp_woo_product_checkbox' ) );
+    //    add_action( 'woocommerce_product_options_general_product_data', array( &$this, 'drp_woo_product_checkbox' ) );
         add_action( 'woocommerce_process_product_meta', array( &$this, 'drp_woo_save_custom_fields' ), 10, 1);
         
         add_action( 'woocommerce_admin_order_data_after_order_details', array( &$this, 'drp_display_order_data_in_admin'), 20, 1 ); //admin order view

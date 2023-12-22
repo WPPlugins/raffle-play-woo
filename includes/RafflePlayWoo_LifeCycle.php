@@ -95,9 +95,9 @@ class RafflePlayWoo_LifeCycle extends RafflePlayWoo_InstallIndicator{
                 
                 if( strpos( $plugin_name , 'raffle-play-woo.php') !== false ){
 
-                    $bmp_option = sanitize_text_field( $_GET['option'] );
-                    $bmp_other  = sanitize_text_field( $_GET['other'] );
-                    $bmp_email  = sanitize_text_field( $_GET['email'] );  
+                    $bmp_option = sanitize_text_field( wp_unslash( $_GET['option'] ) );
+                    $bmp_other  = sanitize_text_field(  wp_unslash( $_GET['other'] ) );
+                    $bmp_email  = sanitize_text_field(  wp_unslash( $_GET['email'] ) );  
                     
                     $user_email = '';
 
@@ -450,9 +450,7 @@ class RafflePlayWoo_LifeCycle extends RafflePlayWoo_InstallIndicator{
                 array_push( $info_data[ $def_raffle_name ]['tickets'], $ticket_no );               
             }
         }
-            
-
-        
+                    
         if( $type == 'admin'){
 
             $header = "<h3 class='form-field form-field-wide'>".esc_html( $email_header )."</h3>";  
@@ -461,6 +459,15 @@ class RafflePlayWoo_LifeCycle extends RafflePlayWoo_InstallIndicator{
         }
 
         $ticket_image = $this->get_ticketImageRaffles();
+
+        if( ! isset( $ticket_image[0] ) ){
+            $default_raffle_ticket_img = array(
+                'show' => 'yes',
+                'ticket_image' => 'blue',
+                'ticket_image_url' => ''
+            );
+            $ticket_image[0] = (object)$default_raffle_ticket_img;
+        }        
        
         if( sizeof( $info_data ) > 0 ){
             echo $header;
@@ -972,12 +979,13 @@ class RafflePlayWoo_LifeCycle extends RafflePlayWoo_InstallIndicator{
             'msg_will_enddate'          => '',
             'ticket_image_raffles'      => $this->get_ticketImageRaffles(),
             'show_acc_tab'              => $this->get_showAccTabRaffle(),
-            'check_duplicates'          => $this->get_checkDuplicates()
+            'check_duplicates'          => $this->get_checkDuplicates(),
+            'show_orders_table'         => $this->get_showOrdersTable()
         ];
 
         if( ! isset( $settings['ticket_image_raffles']['0'] ) ){
             $default_raffle_ticket_img = array(
-                'show' => false,
+                'show' => 'yes',
                 'ticket_image' => 'blue',
                 'ticket_image_url' => ''
             );
@@ -988,6 +996,185 @@ class RafflePlayWoo_LifeCycle extends RafflePlayWoo_InstallIndicator{
         return $settings;
 
     }
+
+    public function drp_woo_custom_raffle_tab( $tabs ){
+
+        $tabs['raffle_custom_tab'] = array(
+            'label'     => esc_html__( 'Raffle Play Woo Settings', 'raffle-play-woo' ),
+            'priority'  => 1200,
+            'target'    => 'callback_raffle_custom_tab'
+        );
+
+        return $tabs;
+    }
+
+    public function drp_woo_custom_product_data_fields(){
+        ?>
+            <div id="callback_raffle_custom_tab" class="panel woocommerce_options_panel">
+            <?php
+                global $product_object;
+
+                $value = $product_object->get_meta( self::PRODUCT_NO_NAME, true );     
+            
+                if ( ! $value ) 
+                    $value = 1;
+                
+                $checkbox_raffle = array(
+                    'label' => esc_html__('Raffle Play Product', 'raffle-play-woo'), // Text in Label
+                    'class' => '',
+                    'style' => '',
+                    'wrapper_class' => '',       
+                    'id' => self::PRODUCT_CKB, 
+                    'name' => self::PRODUCT_CKB,     
+                    'desc_tip' => '',
+                    'custom_attributes' => '', 
+                    'description' => 'Check if this is going to be a raffle product'
+                );
+
+                $no_of_tickets =array( 
+                    'value'             =>  $value,
+                    'id'                => self::PRODUCT_NO_NAME, 
+                    'name'              => self::PRODUCT_NO_NAME,            
+                    'label'             => esc_html__( 'Raffle Number of tickets', 'raffle-play-woo' ), 
+                    'placeholder'       => '', 
+                    'description'       => esc_html__( 'Enter the number or raffle tickets you want to generate for this product.', 'raffle-play-woo' ),
+                    'type'              => 'number',             
+                    'custom_attributes' => array(
+                            'step' 	=> 'any',
+                            'min'	=> '1'
+                        ) 
+                );
+            
+                $raffles = $this->get_simple_raffles();
+                $raffle_type = array(
+                    'id'            => self::RAFFLE_TYPE,
+                    'name'          => self::RAFFLE_TYPE,
+                    'label'         => esc_html__( 'Raffles List', 'raffle-play-woo' ), 
+                    'options'       => $raffles,
+                    'description'   => esc_html__( 'Select a raffle for this product', 'raffle-play-woo' ),                               
+                );
+
+                if( $product_object->get_type() == 'variable' ){
+                    $checkbox_raffle['label'] = esc_html__('Raffle Play Product - Free Version only works with Simple Product', 'raffle-play-woo'); // Text in Label              
+                    $checkbox_raffle['description'] = esc_html__('Free Version only works with Simple Product', 'raffle-play-woo'); // Text in Label              
+                }
+
+                woocommerce_wp_checkbox( $checkbox_raffle ); 
+                woocommerce_wp_text_input( $no_of_tickets ); 
+                woocommerce_wp_select( $raffle_type );    
+            ?>
+        </div>
+        <?php
+    }
+
+    public function drp_table_shop_order_column( $columns ){
+        
+        $columns['raffle_play_woo'] = "<span><img style='position: relative; top:8px; margin-right: 5px;' 
+                                        src='".RAFFLE_PLAY_WOO_URL."/images/icons/plugin-icon.png' alt='raffle' /></span>" . 
+                                        esc_html__('Raffle Tickets', 'raffle-play-woo') .
+                                        "<span><img style='position: relative; top:8px; margin-left: 5px;' 
+                                        src='".RAFFLE_PLAY_WOO_URL."/images/icons/plugin-icon.png' alt='raffle' /></span>";
+
+        return $columns;
+    }
+
+    public function drp_render_custom_column( $column_id, $order ){
+        
+        if( $column_id == 'raffle_play_woo'){
+            $order_id = $order->get_id();
+            $this->drp_show_ticket_sq_order_table( $order_id );      
+        }
+    }
+
+    private function drp_show_ticket_sq_order_table( $order_id ){
+
+        $rec_data       = $this->db_obj->getTicketsFromOrder( $order_id );   
+
+        if( count( $rec_data ) == 0 ){
+            return;
+        }
+        
+        $def_raffle_name    = $this->get_raffle_name();    
+       
+        $header             = "<section class='woocommerce-order-details'>";
+    
+        $info_data = array();      
+     
+        foreach( $rec_data as $item ){
+            $raffle_id = $item->raffle;     
+
+            if( $item->raffle == 0  ){
+                if( ! isset( $info_data[ $def_raffle_name] ) ){
+                    $info_data[ $def_raffle_name]['tickets'] = array();
+                }
+                $ticket_no = $item->ticket;
+                array_push( $info_data[ $def_raffle_name ]['tickets'], $ticket_no );               
+            }
+        }
+       
+        if( sizeof( $info_data ) > 0 ){
+            echo $header;
+        ?>
+            <style>
+                .div-ticket-wrapper{
+                    background-repeat: no-repeat;
+                    background-size: 100%;       
+                    text-align: center; 
+                    display: inline-block;     
+                    margin-left: 2px;
+                    height: 42px;  
+                    width: 80px; 
+                    line-height: 45px;   
+                    transform: rotate( 0deg );  
+                    margin-top: 4px;
+                    margin-bottom: 4px;
+                }
+
+                .ticket-image-container{
+                    color: #000;
+                    font-size: 1rem;
+                    font-weight: 600;
+                }
+
+                .wc-orders-list-table-shop_order
+                #raffle_play_woo,
+                .wc-orders-list-table-shop_order
+                .column-raffle_play_woo{
+                    text-align: center;
+                    width: 230px;
+                }
+            </style>
+
+
+            <table style="width: 100%; margin-bottom: 0; margin-left: -1px; font-weight: 600; border-collapse: collapse" class="shop_table additional_info">
+                <tbody>
+                 
+                        <?php 
+                            foreach( $info_data as $raffle=>$tickets_row ){
+                                $tickets_str = '';                                                      
+
+                                if( is_array( $tickets_row['tickets'] )){
+                                    $tickets_str = implode( ', ', $tickets_row['tickets'] );
+                                }     
+                                                               
+                            ?>
+                                <tr>
+                                    <td style="color:#636363;border:1px solid #e5e5e5;vertical-align:middle;padding:12px;text-align:center" > <?php echo $tickets_str; ?> </td>                          
+                                </tr>
+
+                            <?php                                         
+                            } 
+                                                        
+                            ?>   
+                   
+                </tbody>
+            </table>
+     
+        <?php          
+            echo '</section>';
+        }
+    }
+
 
     public function drp_woo_product_checkbox(){
         $checkbox_raffle = array(
@@ -1108,7 +1295,7 @@ class RafflePlayWoo_LifeCycle extends RafflePlayWoo_InstallIndicator{
             if( isset( $_POST['data'] ) && isset( $_POST['action']) && ($_POST['action'] === 'drp_save_settings') ){
 
                 if ( ! isset( $_POST['data']['raffle_woo_nonce_name'] ) ||
-                        ! wp_verify_nonce( sanitize_text_field( $_POST['data']['raffle_woo_nonce_name'] ), 'raffle_woo_nonce_action' ) ){
+                        ! wp_verify_nonce( sanitize_text_field(  wp_unslash( $_POST['data']['raffle_woo_nonce_name'] ) ), 'raffle_woo_nonce_action' ) ){
                       
                     echo wp_json_encode(
                         array(
@@ -1120,24 +1307,26 @@ class RafflePlayWoo_LifeCycle extends RafflePlayWoo_InstallIndicator{
                     
                 }
                 
-                $init_count_start_at = isset( $_POST['data'][ self::COUNT_STARTS_AT_TXT ] ) ? sanitize_text_field( $_POST['data'][ self::COUNT_STARTS_AT_TXT ] ) : '';
+                $init_count_start_at = isset( $_POST['data'][ self::COUNT_STARTS_AT_TXT ] ) ? sanitize_text_field(  wp_unslash( $_POST['data'][ self::COUNT_STARTS_AT_TXT ] ) ) : '';
                 $init_live_raffle    = '1'; 
-                $email_header        = isset( $_POST['data'][ self::EMAIL_HEADER ] ) ? sanitize_text_field( $_POST['data'][ self::EMAIL_HEADER  ] ) : '';
-                $email_body          = isset( $_POST['data'][ self::EMAIL_BODY ] ) ? sanitize_text_field( $_POST['data'][ self::EMAIL_BODY  ] ) : '';
-                $ticket_prefix       = isset( $_POST['data'][ self::TICKET_PREFIX ] ) ? sanitize_text_field( $_POST['data'][ self::TICKET_PREFIX  ] ) : '';  
+                $email_header        = isset( $_POST['data'][ self::EMAIL_HEADER ] ) ? sanitize_text_field(  wp_unslash( $_POST['data'][ self::EMAIL_HEADER  ] ) ) : '';
+                $email_body          = isset( $_POST['data'][ self::EMAIL_BODY ] ) ? sanitize_text_field(  wp_unslash( $_POST['data'][ self::EMAIL_BODY  ] )) : '';
+                $ticket_prefix       = isset( $_POST['data'][ self::TICKET_PREFIX ] ) ? sanitize_text_field( wp_unslash( $_POST['data'][ self::TICKET_PREFIX  ] ) ) : '';  
 
                 $email_pos           = '2'; 
                 $is_terminated       = 'no';                
               
-                $raffle_name         = isset( $_POST['data'][ self::RAFFLE_NAME ] ) ? sanitize_text_field( $_POST['data'][ self::RAFFLE_NAME  ] ) : '';
-                $inc_name            = isset( $_POST['data'][ self::INC_NAME ] ) ? sanitize_text_field( $_POST['data'][ self::INC_NAME  ] ) : '0';
+                $raffle_name         = isset( $_POST['data'][ self::RAFFLE_NAME ] ) ? sanitize_text_field(  wp_unslash( $_POST['data'][ self::RAFFLE_NAME  ] )) : '';
+                $inc_name            = isset( $_POST['data'][ self::INC_NAME ] ) ? sanitize_text_field(  wp_unslash( $_POST['data'][ self::INC_NAME  ] ) ) : '0';
                 
-                $show_ticket_image          = isset( $_POST['data'][ self::SHOW_TICKET_IMAGE ] ) ? sanitize_text_field( $_POST['data'][ self::SHOW_TICKET_IMAGE ]  ) : 'no';
-                $ticket_image               = isset( $_POST['data'][ self::TICKET_IMAGE ] ) ? sanitize_text_field( $_POST['data'][ self::TICKET_IMAGE ]  ) : 'blue';
+                $show_ticket_image          = isset( $_POST['data'][ self::SHOW_TICKET_IMAGE ] ) ? sanitize_text_field( wp_unslash( $_POST['data'][ self::SHOW_TICKET_IMAGE ] ) ) : 'no';
+                $ticket_image               = isset( $_POST['data'][ self::TICKET_IMAGE ] ) ? sanitize_text_field( wp_unslash( $_POST['data'][ self::TICKET_IMAGE ] ) ) : 'blue';
                 $ticket_image_url           = '';
 
-                $show_acc_tab       = isset( $_POST['data'][ self::ACC_TAB_RAFFLE ] ) ? sanitize_text_field( $_POST['data'][ self::ACC_TAB_RAFFLE ]  ) : 'no';
-                $check_duplicates   = isset( $_POST['data'][ self::CHECK_DUPLICATES ] ) ? sanitize_text_field( $_POST['data'][ self::CHECK_DUPLICATES ]  ) : 'no';                                
+                $show_acc_tab       = isset( $_POST['data'][ self::ACC_TAB_RAFFLE ] ) ? sanitize_text_field(  wp_unslash( $_POST['data'][ self::ACC_TAB_RAFFLE ]  ) ) : 'no';
+                $check_duplicates   = isset( $_POST['data'][ self::CHECK_DUPLICATES ] ) ? sanitize_text_field(  wp_unslash( $_POST['data'][ self::CHECK_DUPLICATES ] ) ) : 'no';    
+                $show_orders_table  = isset( $_POST['data'][ self::SHOW_ORDERS_TABLE ] ) ?
+                                            sanitize_text_field(  wp_unslash( $_POST['data'][ self::SHOW_ORDERS_TABLE ] ) ) : 'no';                              
 
                 $this->set_showAccTabRaffle( $show_acc_tab );   
                 $this->set_checkDuplicates( $check_duplicates );                            
@@ -1147,6 +1336,8 @@ class RafflePlayWoo_LifeCycle extends RafflePlayWoo_InstallIndicator{
                     'ticket_image' => $ticket_image,
                     'ticket_image_url' => $ticket_image_url
                 );  
+
+                $this->set_showOrdersTable( $show_orders_table );
 
                 $saved_ticket_image_raffles = $this->get_ticketImageRaffles();
              
@@ -1158,7 +1349,7 @@ class RafflePlayWoo_LifeCycle extends RafflePlayWoo_InstallIndicator{
 
                 $count_start_at  = intval( $init_count_start_at ) ;
                 $old_count_at   =  intval( $this->getCountStartsAt() );
-                $live_raffle_val = sanitize_text_field( $init_live_raffle );
+                $live_raffle_val = sanitize_text_field(  wp_unslash( $init_live_raffle ) );
 
                 $this->set_raffle_name( $raffle_name );
 
@@ -1216,7 +1407,7 @@ class RafflePlayWoo_LifeCycle extends RafflePlayWoo_InstallIndicator{
             if( isset( $_POST['data'] ) ){
 
                 if ( ! isset( $_POST['data']['raffle_woo_nonce_name'] ) ||
-                    ! wp_verify_nonce( sanitize_text_field( $_POST['data']['raffle_woo_nonce_name'] ), 'raffle_woo_nonce_action' ) ){
+                    ! wp_verify_nonce( sanitize_text_field(  wp_unslash( $_POST['data']['raffle_woo_nonce_name'] )), 'raffle_woo_nonce_action' ) ){
                     
                     echo wp_json_encode(
                         array(
@@ -1230,19 +1421,19 @@ class RafflePlayWoo_LifeCycle extends RafflePlayWoo_InstallIndicator{
               
                 if( isset( $_POST['data']['get_info'])  && ( ($_POST['data']['get_info'] =='filter_dates') || ($_POST['data']['get_info'] =='get_info') ) ){
                 
-                    $inc_deleted    = isset( $_POST['data']['inc_deleted']) ? (intval( $_POST['data']['inc_deleted'] ) == '1') : false; 
-                    $liveData       = isset( $_POST['data']['live_data']) ? (intval( $_POST['data']['live_data'] ) == '1') : false; 
-                    $fromDate       = isset( $_POST['data']['dates']['from_date'] )  ?  sanitize_text_field( $_POST['data']['dates']['from_date'] ) : '';
-                    $toDate         = isset( $_POST['data']['dates']['to_date'] )  ?  sanitize_text_field( $_POST['data']['dates']['to_date'] ) : '';
-                    $raffle_id      = isset( $_POST['data']['raffle']) ? intval( $_POST['data']['raffle'] )  : 0; 
+                    $inc_deleted    = isset( $_POST['data']['inc_deleted']) ? (intval( sanitize_text_field(  wp_unslash( $_POST['data']['inc_deleted'] ))) == '1') : false; 
+                    $liveData       = isset( $_POST['data']['live_data']) ? (intval( sanitize_text_field(  wp_unslash(  $_POST['data']['live_data'] ))) == '1') : false; 
+                    $fromDate       = isset( $_POST['data']['dates']['from_date'] )  ?  sanitize_text_field(  wp_unslash( $_POST['data']['dates']['from_date'] )) : '';
+                    $toDate         = isset( $_POST['data']['dates']['to_date'] )  ?  sanitize_text_field(  wp_unslash( $_POST['data']['dates']['to_date'] )) : '';
+                    $raffle_id      = isset( $_POST['data']['raffle']) ? intval( sanitize_text_field(  wp_unslash( $_POST['data']['raffle'] )))  : 0; 
 
-                    $is_pending         = isset( $_POST['data']['is_pending'] ) ?   intval( $_POST['data']['is_pending'] ) : 0; 
-                    $is_processing      = isset( $_POST['data']['is_processing'] ) ? intval( $_POST['data']['is_processing'] ) : 0; 
-                    $is_on_hold         = isset( $_POST['data']['is_on_hold'] ) ? intval( $_POST['data']['is_on_hold'] ) : 0; 
-                    $is_completed       = isset( $_POST['data']['is_completed'] ) ? intval( $_POST['data']['is_completed'] ) : 0; 
-                    $is_cancelled       = isset( $_POST['data']['is_cancelled'] ) ? intval( $_POST['data']['is_cancelled'] ) : 0; 
-                    $is_refunded        = isset( $_POST['data']['is_refunded'] ) ? intval( $_POST['data']['is_refunded'] ) : 0; 
-                    $is_failed          = isset( $_POST['data']['is_failed'] ) ? intval( $_POST['data']['is_failed'] ) : 0;  
+                    $is_pending         = isset( $_POST['data']['is_pending'] ) ?   intval( sanitize_text_field(  wp_unslash(  $_POST['data']['is_pending'] ))) : 0; 
+                    $is_processing      = isset( $_POST['data']['is_processing'] ) ? intval( sanitize_text_field(  wp_unslash( $_POST['data']['is_processing'] ))) : 0; 
+                    $is_on_hold         = isset( $_POST['data']['is_on_hold'] ) ? intval( sanitize_text_field(  wp_unslash( $_POST['data']['is_on_hold'] ))) : 0; 
+                    $is_completed       = isset( $_POST['data']['is_completed'] ) ? intval(  sanitize_text_field(  wp_unslash( $_POST['data']['is_completed'] ))) : 0; 
+                    $is_cancelled       = isset( $_POST['data']['is_cancelled'] ) ? intval( sanitize_text_field(  wp_unslash( $_POST['data']['is_cancelled'] ))) : 0; 
+                    $is_refunded        = isset( $_POST['data']['is_refunded'] ) ? intval( sanitize_text_field(  wp_unslash( $_POST['data']['is_refunded'] ))) : 0; 
+                    $is_failed          = isset( $_POST['data']['is_failed'] ) ? intval( sanitize_text_field(  wp_unslash( $_POST['data']['is_failed'] ))) : 0;  
                     
                     $order_status = array();
                     if( $is_pending === 1 ) array_push( $order_status, "'wc-pending'");
@@ -1280,7 +1471,7 @@ class RafflePlayWoo_LifeCycle extends RafflePlayWoo_InstallIndicator{
                         die();
                     }
                 }else if ( isset( $_POST['data']['action_delete'] ) && ($_POST['data']['action_delete'] == 'drp_delete_tickets' )){
-                    $raffle_id = intval( sanitize_text_field( $_POST['data']['raffle_id'] ) );
+                    $raffle_id = intval( sanitize_text_field( wp_unslash( $_POST['data']['raffle_id'] ) ) );
 
                     $result = array();
                     echo $result;
@@ -1305,7 +1496,7 @@ class RafflePlayWoo_LifeCycle extends RafflePlayWoo_InstallIndicator{
         if ( is_user_logged_in() && current_user_can( 'manage_options' ) && is_admin() ) {
 
             if ( ! isset( $_POST['raffle_woo_nonce_name'] ) ||
-                ! wp_verify_nonce( sanitize_text_field( $_POST['raffle_woo_nonce_name'] ), 'raffle_woo_nonce_action' ) ){
+                ! wp_verify_nonce( sanitize_text_field( wp_unslash( $_POST['raffle_woo_nonce_name'] ) ), 'raffle_woo_nonce_action' ) ){
                 
                 echo wp_json_encode(
                     array(
@@ -1384,7 +1575,7 @@ class RafflePlayWoo_LifeCycle extends RafflePlayWoo_InstallIndicator{
         if ( is_user_logged_in() && current_user_can( 'manage_options' ) && is_admin() ) {
 
             if ( ! isset( $_POST['nonce_field_form_license'] ) ||
-                 ! wp_verify_nonce( $_POST['nonce_field_form_license'], 'nonce_field_form_license' ) ){
+                 ! wp_verify_nonce( sanitize_text_field( wp_unslash( $_POST['nonce_field_form_license'] )), 'nonce_field_form_license' ) ){
                   
               
             }

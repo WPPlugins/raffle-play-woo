@@ -47,15 +47,31 @@ class RafflePlayWoo_OptionsManager {
 
     const CHECK_DUPLICATES           = 'check_duplicates';
 
+    const SHOW_ORDERS_TABLE          = 'show_orders_table';
+
     //-------------- show ticket image -----------------------------
     protected function get_ticketImageRaffles(){
-        return ( array )json_decode( $this->getOption( self::TICKET_IMAGE_RAFFLES, '{}' ) );
+
+        $result =  ( array )json_decode( $this->getOption( self::TICKET_IMAGE_RAFFLES, 
+                                    "{}")  );                                   
+
+        return $result;
     }
 
     protected function set_ticketImageRaffles( $value ){
         $value = json_encode( $value );
         if( ! $this->updateOption( self::TICKET_IMAGE_RAFFLES, $value ) )
             $this->addOption( self::TICKET_IMAGE_RAFFLES, $value );
+    }
+
+    // ------------------ Show Orders Table raffle tickets -----------------
+    protected function get_showOrdersTable(){
+        return  $this->getOption( self::SHOW_ORDERS_TABLE, 'yes' );
+    }
+
+    protected function set_showOrdersTable( $value ){
+        if( ! $this->updateOption( self::SHOW_ORDERS_TABLE, $value ) )
+            $this->addOption( self::SHOW_ORDERS_TABLE, $value );
     }
 
     //-------------- show Acc Tab Raffle -----------------------------
@@ -153,7 +169,7 @@ class RafflePlayWoo_OptionsManager {
     }
 
     protected function getTicketPrefix(){
-        return ( $this->getOption( self::TICKET_PREFIX, 'Ticket-') );
+        return ( $this->getOption( self::TICKET_PREFIX, 'T-') );
     }
 
     protected function setTicketPrefix( $ticket_prefix ){

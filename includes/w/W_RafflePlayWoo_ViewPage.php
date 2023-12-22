@@ -18,9 +18,10 @@ class W_RafflePlayWoo_ViewPage{
             <?php wp_nonce_field( 'raffle_woo_nonce_action', 'raffle_woo_nonce_name' ); ?>
            
                 <div class="panel panel-default bmp-pins-new-panel">
+                              
                     <div class="panel-heading">                  
                         <h3 class='show-tooltip-ticket' data-toggle='tooltip' title=''> <?php esc_html_e('View Tickets', 'raffle-play-woo');?></h3>                                      
-                    </div>
+                    </div>                
                  
                     <div class="panel-body">
                         <div class='row bmp-set-row' >
@@ -48,17 +49,23 @@ class W_RafflePlayWoo_ViewPage{
 
                             <div id='p_view_order_modal'> 
 
-                                <label for="view_order_modal">
+                                <label for="view_order_modal"  class='bmp-set-row'>
                                     <i class="fa fa-eye view-order-link"></i>  
                                     <input type="checkbox" checked name="" id="view_order_modal"> <?php esc_html_e('Order in Modal', 'raffle-play-woo' ); ?>
                                 </label>
 
+                                <label for="view_order_tickets" class='spacer5 bmp-set-row'>  
+                                    <?php RafflePlayWoo_Includes:: rpwoo_premium_image(); ?>                                  
+                                    <input type="checkbox" name="" id="view_order_tickets"> <?php esc_html_e('View Tickets by Order', 'raffle-play-woo' ); ?>
+                                </label>
+
                                 <?php 
-                                    echo "<span class='spacer5'></span>";
+                                    echo "<span class='spacer5 bmp-set-row'>";
                                     echo "<b>";
                                     esc_html_e('Raffle', 'raffle-play-woo' );
                                     echo "</b>";
                                     echo RafflePlayWoo_Includes::rpwoo_create_dropdown( $settings['raffles'], 'raffles_list' );
+                                    echo "</span>";
                                 ?>
                             </div>
 
@@ -82,6 +89,18 @@ class W_RafflePlayWoo_ViewPage{
                                     ?>
                                   
                                     </p>
+
+                                    <button id='btn_print_tickets' class='btn btn-secondary'>  
+                                        <?php RafflePlayWoo_Includes:: rpwoo_premium_image(); ?>                                                                           
+                                        <?php esc_html_e('Print Tickets', 'raffle-play-woo' ); ?>
+                                    </button>                                  
+                                    
+                                    <button id='btn_duplicates' class='btn btn-secondary'>
+                                        <?php RafflePlayWoo_Includes:: rpwoo_premium_image(); ?> 
+                                        <span class='dup-no'></span>                                        
+                                        <?php esc_html_e('Duplicates', 'raffle-play-woo' ); ?>
+                                    </button>
+
                                 </div>
 
                             <table class="table table-striped" id="tbl_view"  >

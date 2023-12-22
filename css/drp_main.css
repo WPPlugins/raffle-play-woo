@@ -45,10 +45,24 @@ color: red;
 font-size: 13px;
 }
 
+#btn_duplicates, 
+#btn_print_tickets{
+  float: right;
+  margin-top: -93px;
+}
+
+#btn_print_tickets{
+  margin-right: 125px;
+}
+
 .btn-edit-ticket{
   cursor: pointer;
   float: left;
   padding: 4px;
+}
+
+.toggle-off{
+  background: rgb(250,128,114, 0.7) !important;
 }
 
 .bmp-set-row{

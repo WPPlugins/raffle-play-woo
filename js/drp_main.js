@@ -41,9 +41,13 @@
 
             data.show_ticket_image      = $('#show_ticket_image').prop('checked') ? 'yes' : 'no';
             data.ticket_image           = $('#select_ticket_image option:selected').val();
+            if( data.ticket_image == 'custom'){
+                data.ticket_image = 'blue';
+            }
             data.acc_tab_raffle         = $('#show_acc_tab').prop('checked') ? 'yes' : 'no';
             data.check_duplicates       = $('#rdp_check_duplicates').prop('checked') ? 'yes' : 'no';
             data.raffle_woo_nonce_name  = $('#raffle_woo_nonce_name').val();
+            data.show_orders_table      = $('#show_orders_table').prop('checked') ? 'yes' : 'no';
 
         
             if ( isNaN( data.limit_tickets_no ))
@@ -95,9 +99,7 @@
         });
 
         if( $('#radio_limit_raffle_no').prop('checked'))
-            $('#limit_raffle_no_tickets').prop('readonly', true ); 
-
-    
+            $('#limit_raffle_no_tickets').prop('readonly', true );           
 
         $('.clockpicker_main').clockpicker({           
             autoclose : true          

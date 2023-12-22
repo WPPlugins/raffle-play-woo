@@ -49,6 +49,7 @@ $rpwoo_options->deleteOption('ticket_image_raffles');
 
 $rpwoo_options->deleteOption('acc_tab_raffle');
 $rpwoo_options->deleteOption('check_duplicates');
+$rpwoo_options->deleteOption('show_orders_table');
 
 $rpwoo_main_tbl     = $wpdb->prefix . strtolower( $rpwoo_options->prefix( 'main' ) );
 $rpwoo_main_tbl_bk  = $wpdb->prefix . strtolower( $rpwoo_options->prefix( 'main_bk') );
@@ -56,6 +57,26 @@ $rpwoo_audit_tbl    = $wpdb->prefix . strtolower( $rpwoo_options->prefix( 'audit
 $rpwoo_raffle_tbl   = $wpdb->prefix . strtolower( $rpwoo_options->prefix( 'raffle' ) );
 $rpwoo_products_tbl = $wpdb->prefix . strtolower( $rpwoo_options->prefix( 'product' ) );
 $rpwoo_winners_tbl  = $wpdb->prefix . strtolower( $rpwoo_options->prefix( 'winners' ) );
+
+try {
+
+	$rpwoo_ckb              = '_rpwoo_ckb';
+    $rpwoo_var_prod         = '_rpwoo_var_prod';
+    $rpwoo_ticket_no        = '_rpwoo_ticket_no';
+    $rpwoo_raffle_type      = '_rpwoo_raffle_type';
+   
+	
+	$query = $wpdb->get_results( "SELECT product_id from $rpwoo_products_tbl;");
+	foreach( $query as $item ){
+		$product_id = intval( $item->product_id );
+		delete_post_meta( $product_id, $rpwoo_ckb );
+		delete_post_meta( $product_id, $rpwoo_var_prod );
+		delete_post_meta( $product_id, $rpwoo_ticket_no );
+		delete_post_meta( $product_id, $rpwoo_raffle_type );		          
+	}
+} catch (\Throwable $th) {
+	error_log( $th->getMessage() );
+}
 
 try{	
 	
@@ -72,5 +93,5 @@ try{
 	$wpdb->query("DROP TABLE IF EXISTS $rpwoo_winners_tbl" );
 
 }catch( Exception $d ){
-    error_log( $e->getMessage() );
+    error_log( $d->getMessage() );
 }

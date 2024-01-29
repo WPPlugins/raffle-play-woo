@@ -52,6 +52,24 @@ class W_RafflePlayWoo_MainPage{
                     </p>
                 </div>
             <?php } ?>
+
+            <?php  if( $settings['live_tickets_purchased'] == 0 ){ ?>
+
+                <div class="alert alert-warning" id='alert_no_products' role="alert">
+                    <p>
+                        <b>
+                            <?php esc_html_e('No raffle tickets generated yet.', 'raffle-play-woo'); ?> <br/>
+                            <?php esc_html_e('Raffle tickets are only generated for "Processing" and "Completed" Orders', 'raffle-play-woo'); ?> <br/>
+                            <?php esc_html_e('If order is "On Hold", upon receiving payment, change status to "Processing" or "Completed" in the admin page and the Raffle Tickets will be generated.', 'raffle-play-woo'); ?> <br/>
+                            <?php esc_html_e('At checkout after purchasing the raffle product, the raffle system will generate the tickets only if the order is "Processing" or "Completed", meaning it has been paid.', 'raffle-play-woo'); ?> <br/>
+                            <?php esc_html_e('The Raffle will also generate tickets if you change in the Admin section, the order from any status to "Processing" or "Completed".', 'raffle-play-woo'); ?> <br/>
+                        </b>
+                    </p>
+                </div> 
+
+            <?php
+                }
+            ?>            
                 
             <?php wp_nonce_field( 'raffle_woo_nonce_action', 'raffle_woo_nonce_name' ); ?>
 
@@ -1364,26 +1382,25 @@ class W_RafflePlayWoo_MainPage{
                                     
                                         <div class="col-sm-7" >                               
                                             <div class="row">
-                                                <label for="inputTicketWidth" class="col-sm-5 col-form-label" > 
+                                                <label for="inputTicketWidth" class="col-sm-3 col-form-label" > 
                                                     <?php esc_html_e('Ticket Width', 'raffle-play-woo') ?> (px)
                                                 </label>
                                                 <div class="col-sm-3">
                                                     <input type="number" class="form-control" id="inputTicketWidth" 
-                                                        value='<?php echo esc_html( $settings['ticket_image_raffles']['ticket']->ticket_width); ?>' >
+                                                        value='' >
                                                         <?php RafflePlayWoo_Includes::rpwoo_premium_image(); ?> 
                                                 </div>
-                                            </div>
-                                            
+                                            </div>                                            
 
                                             <p></p>
 
                                             <div class="row">
-                                                <label for="inputTicketHeight" class="col-sm-5 col-form-label"> 
+                                                <label for="inputTicketHeight" class="col-sm-3 col-form-label"> 
                                                     <?php esc_html_e('Ticket Height', 'raffle-play-woo') ?> (px) 
                                                 </label>
                                                 <div class="col-sm-3">
                                                     <input type="number" class="form-control" id="inputTicketHeight" 
-                                                        value='<?php echo esc_html( $settings['ticket_image_raffles']['ticket']->ticket_height); ?>' >
+                                                        value='' >
                                                         <?php RafflePlayWoo_Includes::rpwoo_premium_image(); ?> 
                                                 </div>
                                             </div>
@@ -1391,12 +1408,12 @@ class W_RafflePlayWoo_MainPage{
                                             <p></p>
 
                                             <div class="row">
-                                                <label for="inputTicketHeight" class="col-sm-5 col-form-label"> 
+                                                <label for="inputTicketHeight" class="col-sm-3 col-form-label"> 
                                                     <?php esc_html_e('Line Height', 'raffle-play-woo') ?> (px) 
                                                 </label>
                                                 <div class="col-sm-3">
                                                     <input type="number" class="form-control" id="inputLineHeight" 
-                                                        value='<?php echo esc_html( $settings['ticket_image_raffles']['ticket']->line_height); ?>' >
+                                                        value='' >
                                                         <?php RafflePlayWoo_Includes::rpwoo_premium_image(); ?> 
                                                 </div>
                                             </div>
@@ -1404,12 +1421,12 @@ class W_RafflePlayWoo_MainPage{
                                             <p></p>
 
                                             <div class="row">
-                                                <label for="inputTextSize" class="col-sm-5 col-form-label"> 
+                                                <label for="inputTextSize" class="col-sm-3 col-form-label"> 
                                                     <?php esc_html_e('Text Size', 'raffle-play-woo') ?> (px) 
                                                 </label>
                                                 <div class="col-sm-3">
                                                     <input type="number" class="form-control" id="inputTextSize"  
-                                                        value='<?php echo esc_html( $settings['ticket_image_raffles']['ticket']->text_size); ?>'>
+                                                        value=''>
                                                         <?php RafflePlayWoo_Includes::rpwoo_premium_image(); ?> 
                                                 </div>
                                             </div>
@@ -1417,12 +1434,12 @@ class W_RafflePlayWoo_MainPage{
                                             <p></p>
 
                                             <div class="row">
-                                                <label for="inputTextColor" class="col-sm-5 col-form-label"> 
+                                                <label for="inputTextColor" class="col-sm-3 col-form-label"> 
                                                     <?php esc_html_e('Text Color', 'raffle-play-woo') ?> 
                                                 </label>
                                                 <div class="col-sm-3">
                                                     <input type="text" class="form-control" id="inputTextColor"  
-                                                        value='<?php echo esc_html( $settings['ticket_image_raffles']['ticket']->text_color); ?>' >
+                                                        value='' >
                                                         <?php RafflePlayWoo_Includes::rpwoo_premium_image(); ?> 
                                                 </div>
                                             </div>

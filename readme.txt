@@ -4,21 +4,17 @@ Donate link: https://www.paypal.com/cgi-bin/webscr?cmd=_s-xclick&hosted_button_i
 Tags: raffle, raffle tickets, tickets, woocommerce, woocommerce raffle, ticket raffle,
 Requires at least: 5.0.1
 Tested up to: 6.4
-Stable tag: 2.2.1
+Stable tag: 2.2.2
 Requires PHP: 5.2.4
 License: GPLv2 or later
 License URI: https://www.gnu.org/licenses/gpl-2.0.html
 
-Raffle Play Woo is the right raffle plugin for your website. Create unlimited raffle products with custom number of raffle tickets per each product. Raffle tickest are generated at checkout when the order is completed or processing.
-Generated tickets will be displayed in the Thank you Page / Customer email, also in the admin order view, along in a list supplied by the plugin with all the tickets from all orders.
-It offers a complete workflow of managing raffle tickets from the admin view to the user experience.
+Raffle Play Woo is generating raffle tickets for woocommerce products, based on the number defined by the admin. Adds raffle tickets to your woocommerce products. Embeds the raffle ticket numbers in the order email and admin view.
+It offers a complete workflow of managing raffle tickets from the admin view to the user experience.  
 
 == Description ==
-Raffle Play Woo is the right raffle plugin for your website. With Unlimited generated raffle tickets, custom email labels, and view over the orders, and tickets assigned, it offers a good control for a raffle system.
-Generate raffle tickets at the checkout page when the order is completed or processing. The customer can view the generated tickets in the Thank you page, and also a copy of the raffle tickets are sent to the customer's email.
-The raffle tickets can be viewed in the order details, as per order, and also can be viewed as list in the admin page Raffle Play Woo->View Tickets.
-Raffle Tickets can be displayed with background image in the Thank you page or email. Also tickets can have prefix added as letters or numbers. For demanding raffle with lots of orders per minute, duplicated tickets checking and fixing is done by the plugin core system. 
-More features are available in the premium version at www.tuskcode.com 
+Raffle Play Woo is the right plugin to manage a raffle system. With Unlimited tickets, custom email labels, and view over the orders, and tickets assigned, it offers a good control for a website raffle.
+The workflow is pretty easy to follow, create a simple product, mark it as raffle product, define the number of raffle tickets to generate for each product. When customer buys the product the raffle tickets are generated on "Processing" and "Completed" orders. The tickets are then displayed on the Thank you page, and also embeded on the customer email. In the admin page, you have full view of all the raffle tickets generated, for each order. Displayed on custom page of the plugin raffle called "View Tickets" but also the tickets are displayed on each order.
 For support or suggestions please email me at: developer@tuskcode.com
 
 Demo Video on how to setup Raffle Play woo
@@ -30,10 +26,7 @@ Demo Video on how to customize Thank you Page / Email templage
 == Installation ==
 1.Upload the plugin
 2.Activate it 
-3.Create a product and click on the tab "Raffle Settings" (in the product's page)
-4.Mark the product as Raffle Product 
-5.Set the number of tickets generated per product (not per raffle), set as: eg: 3
-6.All set, now you have a raffle product linked to the raffle.
+3.Go to Raffle Play Woo Installation page and follow the instructions (with steps, and pictures)
 
 == Frequently Asked Questions ==
 
@@ -44,6 +37,14 @@ Raffle Play Woo integrates a raffle ticket system on your woocommerce websites, 
 == Screenshots ==
 
 == Changelog ==
+
+= 2024-01-29
+* Changed email / thank you template into template folder
+* Changed how template is loaded (customized through woocommerce template folder)
+
+= 2024-01-23
+* Fixed warning in General Settings
+* Added warning if tickets not generated
 
 = 2023-12-07
 * Added Orders Table view raffle tickets

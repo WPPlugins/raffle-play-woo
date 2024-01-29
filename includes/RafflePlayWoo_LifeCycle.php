@@ -427,20 +427,11 @@ class RafflePlayWoo_LifeCycle extends RafflePlayWoo_InstallIndicator{
         $email_header       = trim( $this->getEmailHeaderLbl() );
         $email_body         = trim( $this->getEmailBodyLbl() );
         $def_raffle_name    = $this->get_raffle_name();
-        $inc_raffle_name    = $this->get_inc_name();    
-       
-        $header             = "<section class='woocommerce-order-details'>";
-
-        if( $email_header !== '' )
-            $header .= "<h2 class='woocommerce-order-details__title'>".esc_html( $email_header )."</h2>";
-
-        $table_margin_bottom = '40px';
-    
+        $inc_raffle_name    = $this->get_inc_name(); 
 
         $info_data = array();      
      
-        foreach( $rec_data as $item ){
-            $raffle_id = $item->raffle;     
+        foreach( $rec_data as $item ){  
 
             if( $item->raffle == 0  ){
                 if( ! isset( $info_data[ $def_raffle_name] ) ){
@@ -450,134 +441,38 @@ class RafflePlayWoo_LifeCycle extends RafflePlayWoo_InstallIndicator{
                 array_push( $info_data[ $def_raffle_name ]['tickets'], $ticket_no );               
             }
         }
-                    
-        if( $type == 'admin'){
 
-            $header = "<h3 class='form-field form-field-wide'>".esc_html( $email_header )."</h3>";  
-            $table_margin_bottom = '0px';
+        $content = '';
 
-        }
+        if( sizeof( $info_data ) > 0 ){  
 
-        $ticket_image = $this->get_ticketImageRaffles();
-
-        if( ! isset( $ticket_image[0] ) ){
-            $default_raffle_ticket_img = array(
-                'show' => 'yes',
-                'ticket_image' => 'blue',
-                'ticket_image_url' => ''
-            );
-            $ticket_image[0] = (object)$default_raffle_ticket_img;
-        }        
-       
-        if( sizeof( $info_data ) > 0 ){
-            echo $header;
-            
             $col_span = 1;
             if( $inc_raffle_name )
                 $col_span += 1;
             if( $email_body != '' )
                 $col_span += 1;
 
-        ?>
-            <style>
-                .div-ticket-wrapper{
-                    background-repeat: no-repeat;
-                    background-size: 100%;       
-                    text-align: center; 
-                    display: inline-block;     
-                    margin-left: 2px;
-                    height: 42px;  
-                    width: 80px; 
-                    line-height: 45px;   
-                    transform: rotate( 0deg );  
-                    margin-top: 4px;
-                    margin-bottom: 4px;
-                }
-
-                .ticket-image-container{
-                    color: #000;
-                    font-size: 1rem;
-                    font-weight: 600;
-                }
-            </style>
-
-
-            <table style="width: 100%; margin-bottom: <?php echo $table_margin_bottom;?>; margin-left: -1px; font-weight: 600; border-collapse: collapse" class="shop_table additional_info">
-                <tbody>
-                 
-                        <?php 
-                                foreach( $info_data as $raffle=>$tickets_row ){
-                                    $tickets_str = '';
-                                    $extra_row_email = '';                                  
-
-                                    if( isset( $ticket_image[ 0 ] ) && $ticket_image[ 0 ]->show == 'yes' ){
-
-                                        $bg_image = '';
-                                        $ticket_image_obj = $ticket_image[ 0 ];
-                                        $ticket_image_sel = '';
-                        
-                                        if( $ticket_image_obj->ticket_image == 'custom' )
-                                            $ticket_image_sel = $ticket_image_obj->ticket_image_url;
-                                        else
-                                            $ticket_image_sel = RAFFLE_PLAY_WOO_URL . '/images/ticket-image-' . $ticket_image_obj->ticket_image . '.png';
-                                        
-                                        
-                                        if( is_array( $tickets_row['tickets'] ) ){
-                                            foreach( $tickets_row['tickets'] as $ticket_no ){
-                                                $tickets_str .= "<div class='div-ticket-wrapper'" . 
-                                                                        " style=\"background-image: url('{$ticket_image_sel}');\" >" .
-                                                                        "<div class='ticket-image-container'> {$ticket_no} </div>" .
-                                                                     "</div>";
-                                            }
-                                        }
-                                    }else{
-
-                                        if( is_array( $tickets_row['tickets'] )){
-                                            $tickets_str = implode( ', ', $tickets_row['tickets'] );
-                                        }     
-                                    }                              
-                            ?>
-                            
-                            <?php if( $inc_raffle_name ) { ?>
-                                <tr>
-                                    <td style="font-weight: 600; color:#636363;border:1px solid #e5e5e5;vertical-align:middle;padding:12px;text-align:center;"><?php
-                                        echo esc_html( $raffle ) ; ?>
-                                    </td>
-                                </tr>
-                            <?php } ?>
-
-                            <?php if( $email_body != '' ){ ?>
-                                <tr>
-                                    <td style="font-weight: 600; color:#636363;border:1px solid #e5e5e5;vertical-align:middle;padding:12px;text-align:center;"><?php echo esc_html( $email_body) ; ?></td>
-                                </tr>
-                            <?php } ?>  
-
-                            <tr>
-                                <td style="color:#636363;border:1px solid #e5e5e5;vertical-align:middle;padding:12px;text-align:center" > <?php echo $tickets_str; ?> </td>                          
-                            </tr>
-
-                        <?php 
-                        
-                                if( $extra_row_email !== '' ){ ?>
-                                    <tr>                             
-                                        <td style="color:#636363;border:1px solid #e5e5e5;vertical-align:middle;padding:12px;text-align:center;" colspan='<?php echo $col_span; ?>'> 
-                                        <?php echo esc_html( $extra_row_email ); ?> </td>                                                       
-                                    </tr>  
-
-                           <?php
-                                }
-                                
-                            } 
-                                                    
-                            ?>   
-                   
-                </tbody>
-            </table>
-     
-        <?php
-            if( $type !== 'admin')
-              echo '</section>';
+            $template_content = wc_get_template_html(
+                "includes/templates/email_raffle_info.php",
+                array(
+                    'type'              => $type,
+                    'email_header'      => $email_header,
+                    'info_data'         => $info_data,
+                    'email_body'        => $email_body,
+                    'col_span'          => $col_span, 
+                    'inc_raffle_name'   => $inc_raffle_name,
+                    'ticket_image'      => $this->get_ticketImageRaffles()                                     
+                ),
+                '',
+                RAFFLE_PLAY_WOO_DIR_PATH
+            );    
+          
+            $content .= $template_content;    
+      
         }
+
+        echo $content;
+        
     }
 
     public function drp_display_order_data_in_admin( $order ){        

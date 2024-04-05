@@ -55,8 +55,6 @@ class RafflePlayWoo_OptionsManager {
     const GEN_CHECKOUT_SET           = 'gen_checkout_set';
     const RAFFLE_GEN_CHECKOUT        = 'raffle_gen_checkout';
 
-    const ORDER_STATUS_GEN_TICKETS   = 'order_status_gen_tickets';
-
     // ----------------  gen checkout settings ---------------------------------------
     protected function get_genCheckoutSettings(){        
         $result = ( array )json_decode( $this->getOption( self::GEN_CHECKOUT_SET, '{}' ) );
@@ -81,26 +79,6 @@ class RafflePlayWoo_OptionsManager {
         $value = wp_json_encode( $value );
         if( ! $this->updateOption( self::GEN_CHECKOUT_SET, $value ) )
             $this->addOption( self::GEN_CHECKOUT_SET, $value );
-    }
-
-    // ----------------  order status generate tickets ---------------------------------------
-    protected function get_orderStatusGenerateTickets(){     
-           
-        $result = ( array )json_decode( $this->getOption( self::ORDER_STATUS_GEN_TICKETS, '{}' ) );
-
-        if( ! isset( $result['woocommerce_order_status_processing'] ) ){
-            $result[ 'woocommerce_order_status_processing' ]    = 'yes';
-            $result[ 'woocommerce_order_status_completed' ]     = 'yes';
-            $result[ 'woocommerce_order_status_on-hold']        = 'no';
-        }
-        
-        return $result;
-    }
-
-    protected function set_orderStatusGenerateTickets( $value ){
-        $value = wp_json_encode( $value );
-        if( ! $this->updateOption( self::ORDER_STATUS_GEN_TICKETS, $value ) )
-            $this->addOption( self::ORDER_STATUS_GEN_TICKETS, $value );
     }
 
 

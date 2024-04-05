@@ -44,84 +44,7 @@ class RafflePlayWoo_MainTbl{
         $this->db = $wpdb;
     }
 
-    public function insertNewRecMain( $record ){  
-
-        return $this->bulk_insert( $record );                                              
-                                
-    }
-
-    private function bulk_insert( $record ){
-
-        $order_id       = (int)sanitize_text_field( $record['orderid'] );
-        $product_id     = (int)sanitize_text_field( $record['productid'] );  
-        $quantity       = (int)sanitize_text_field( $record['quantity'] );     
-        $customer_id    = (int)sanitize_text_field( $record['customerid'] );
-        $ticket_no      = (int)sanitize_text_field( $record['ticketno'] );
-        $ticket_from    = (int)sanitize_text_field( $record['ticketfrom'] );
-        $ticket_to      = (int)sanitize_text_field( $record['ticketto'] );
-        $total_price    = (float)sanitize_text_field( $record['totalprice'] );
-        $live_order     = (int)sanitize_text_field( $record['liveorder']);
-        $ticket_txt     = '';    
-        $tickets_purchased = (int)sanitize_text_field( $record['ticketspurchased']);
-        $order_status   = sanitize_text_field( $record['order_status']);
-        $ticket         = (int)sanitize_text_field( $record['ticket']);
-        $raffle_type    = (int) $record['catid_one'];
-        $session_id     = sanitize_text_field( $record['session_id'] );
-        $deleted        = (int) $record['deleted'];
-        
-        $values = $place_holders = array();
-        
-        if(count( $record ) > 0) {
-
-            foreach( $record['ticket'] as $ticket ) {
-
-                array_push( $values, 
-                    $order_id, 
-                    $product_id,
-                    $ticket, 
-                    $quantity, 
-                    $customer_id, 
-                    $tickets_purchased, 
-                    $ticket_no, 
-                    $ticket_from, 
-                    $ticket_to, 
-                    $total_price, 
-                    $ticket_txt, 
-                    $live_order, 
-                    $order_status, 
-                    $raffle_type, 
-                    $session_id, 
-                    $deleted
-                );
-
-                $place_holders[] = "(%d, %d, %d, %d, %d, %d, %d, %d, %d, %f, %s, %d, %s, %d, %s, %d)";                
-            }            
-        
-            $this->do_insert( $place_holders, $values );
-        }
-    }
-
-    private function do_insert($place_holders, $values) {
-
-        global $wpdb;
-    
-        $query           = "INSERT  INTO {$this->main_tbl}
-                                (order_id, product_id, ticket, quantity, customer_id, tickets_purchased, ticket_no, 
-                                ticket_from, ticket_to, total_price, ticket_txt, live_order, 
-                                order_status, catid_one, woo_session_id, deleted) VALUES ";
-        $query           .= implode( ', ', $place_holders );
-
-        $sql             = $wpdb->prepare( "$query ", $values );
-    
-        if ( $wpdb->query( $sql ) ) {
-            return true;
-        } else {
-            return false;
-        }
-    
-    }
-
-    public function insertNewRecMain_old( $record ){     
+    public function insertNewRecMain( $record ){     
         $order_id       = (int)sanitize_text_field( $record['orderid'] );
         $product_id     = (int)sanitize_text_field( $record['productid'] );  
         $quantity       = (int)sanitize_text_field( $record['quantity'] );     
@@ -178,14 +101,6 @@ class RafflePlayWoo_MainTbl{
                                                                 ( woo_session_id <> '') and
                                                                 ( created_at < (NOW() - INTERVAL %d MINUTE) );", $minutes ));
 
-    }
-
-    public function updateCustomerIdForOrder( $order_id, $customer_id ){
-        return $this->db->query( $this->db->prepare(" 
-                    UPDATE {$this->main_tbl}
-                    SET customer_id = %d
-                    WHERE order_id = %d", $customer_id, $order_id
-                ));
     }
 
     public function deleteTicketsBySessionId( $session_id, $inc_time_limit = false ){

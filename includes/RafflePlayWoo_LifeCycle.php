@@ -19,7 +19,6 @@ include_once('d/D_RafflePlayWoo_Main.php');
 include_once('d/D_RafflePlayWoo_Reports.php');
 include_once('RafflePlayWoo_Includes.php');
 include_once('w/W_RafflePlayWoo_Promotion.php');
-include_once('w/W_RafflePlayWoo_Lucky.php');
 
 use RafflePlayWoo_InstallIndicator\RafflePlayWoo_InstallIndicator as RafflePlayWoo_InstallIndicator;
 use RafflePlayWoo_MainTbl;
@@ -35,7 +34,6 @@ use W_RafflePlayWoo_Info\W_RafflePlayWoo_Info as W_RafflePlayWoo_Info;
 use W_RafflePlayWoo_AuditPage\W_RafflePlayWoo_AuditPage as W_RafflePlayWoo_AuditPage;
 use W_RafflePlayWoo_Releases\W_RafflePlayWoo_Releases as Releases;
 use W_RafflePlayWoo_Promotion\W_RafflePlayWoo_Promotion as Promotion;
-use W_RafflePlayWoo_Lucky\W_RafflePlayWoo_Lucky as Lucky;
 
 class RafflePlayWoo_LifeCycle extends RafflePlayWoo_InstallIndicator{
     private $db_obj     = null; 
@@ -181,8 +179,7 @@ class RafflePlayWoo_LifeCycle extends RafflePlayWoo_InstallIndicator{
         $this->addRaffleViewPage(); 
         $this->addRaffleProductPage();
         $this->addRaffleWinnersPage(); 
-        $this->addRafflePromotionPage(); 
-        $this->addRaffleLuckyPage();  
+        $this->addRafflePromotionPage();   
         $this->addRaffleReportsPage(); 
         $this->addRaffleInstructionsPage();    
         $this->addRaffleReleasesPage();                 
@@ -211,10 +208,6 @@ class RafflePlayWoo_LifeCycle extends RafflePlayWoo_InstallIndicator{
 
     protected function getPluginPromotionSlug(){
         return  'raffle_play_promotion';
-    }
-
-    protected function getPluginLuckySlug(){
-        return  'raffle_play_lucky_numbers';
     }
 
     protected function getPluginInfoSlug(){
@@ -305,20 +298,6 @@ class RafflePlayWoo_LifeCycle extends RafflePlayWoo_InstallIndicator{
                                           $this->getPluginPromotionSlug(),
                                           array( &$this, 'drp_promotion_page'),
                                           172 
-                        );
-    }
-
-    protected function addRaffleLuckyPage(){
-        global $rpwoo_lucky_page;
-        $displayName = esc_html__('Lucky Numbers (Instant Wins)', 'raffle-play-woo' );  
-
-        $rpwoo_lucky_page = add_submenu_page( $this->getPluginSlug(),
-                                          $displayName,
-                                          $displayName,
-                                          'manage_options',
-                                          $this->getPluginLuckySlug(),
-                                          array( &$this, 'drp_lucky_page'),
-                                          173
                         );
     }
 
@@ -905,14 +884,12 @@ class RafflePlayWoo_LifeCycle extends RafflePlayWoo_InstallIndicator{
 
                 if( ! isset( $result[ $product_id ] )){
                     $result[ $product_id ] = array();
-                    $result[ $product_id ]['q']  = $item['quantity'];
-                }else{
-                    $result[ $product_id ]['q'] += (int) $item['quantity']; 
                 }
                  
                 $result[ $product_id ]['product_id']   = $item['product_id'];
                 $result[ $product_id ]['variation_id'] = $variation_id;
-                $result[ $product_id ]['name']      = $product->get_name();           
+                $result[ $product_id ]['name']      = $product->get_name();
+                $result[ $product_id ]['q']         = $item['quantity'];
                 $result[ $product_id ]['cat']       = $cat_ids;
                 $result[ $product_id ]['is_raffle'] = $is_raffle_product ? 'yes' : 'no';
                 $result[ $product_id ]['is_promo']  = $is_promo_product ? 'yes' : 'no';
@@ -1041,12 +1018,10 @@ class RafflePlayWoo_LifeCycle extends RafflePlayWoo_InstallIndicator{
        }
 
        if( $type != 'checkout'){
-        try {  
-            if( WC() !==  null && WC()->session !== null ){             
-                WC()->session->set( self::SESSION_CHECKOUT_CYCLE, 0 ); 
-                WC()->session->set( self::SESSION_DATA, '' ); 
-                WC()->session->set( self::SESSION_TICKETS_GEN, 'no' ); 
-            }
+        try {               
+            WC()->session->set( self::SESSION_CHECKOUT_CYCLE, 0 ); 
+            WC()->session->set( self::SESSION_DATA, '' ); 
+            WC()->session->set( self::SESSION_TICKETS_GEN, 'no' ); 
         } catch (\Throwable $th) {
             error_log( $th->getMessage() );
         }
@@ -1058,11 +1033,8 @@ class RafflePlayWoo_LifeCycle extends RafflePlayWoo_InstallIndicator{
 
         //process the products from the order
         $last_ticket_no = '';
-
         foreach( $items as $item ){
-
             $product_id = intval( $item['product_id'] );
-            
             if( $product_id > -1 ){
                               
                 $product_obj = wc_get_product( $product_id ); 
@@ -1086,13 +1058,11 @@ class RafflePlayWoo_LifeCycle extends RafflePlayWoo_InstallIndicator{
 
                     //processing order for checkout tickets
                     if( $type != 'checkout' && isset( $raffles_gen_tickets_checkout[ $raffle_id ] ) && $raffles_gen_tickets_checkout[ $raffle_id ] == 'yes' ){                    
-                        if( WC() !==  null  && WC()->session !==  null ){
-                            if( $order_id != -1 ){
-                                $sess_id = WC()->session->get_customer_id();
-                                $this->update_ticketsFromCheckout( $order_id, $customer_id, $sess_id );
-                            }
-                            continue;
+                        if( $order_id != -1 ){
+                            $sess_id = WC()->session->get_customer_id();
+                            $this->update_ticketsFromCheckout( $order_id, $customer_id, $sess_id );
                         }
+                        continue;
                     }
 
                     //get raffle object
@@ -1137,7 +1107,7 @@ class RafflePlayWoo_LifeCycle extends RafflePlayWoo_InstallIndicator{
                             'tickettxt'     => '',
                             'liveorder'     => $is_live,
                             'order_status'  => '',
-                            'ticket'        => array(),
+                            'ticket'        => 0,
                             'catid_one'     => $raffle_id,
                             'session_id'    => $session_id,
                             'deleted'       => $deleted 
@@ -1150,14 +1120,13 @@ class RafflePlayWoo_LifeCycle extends RafflePlayWoo_InstallIndicator{
                         $product_tickets = $tmp_last_ticket_no + ( $tickets_purchased - 1 );
                       
                         while( $tmp_last_ticket_no <= $product_tickets ){
-
-                            $record_main['ticket'][] = $tmp_last_ticket_no;                                       
-                            $generated_tickets[] = $tmp_last_ticket_no;
+                            $record_main['ticket'] = $tmp_last_ticket_no;
+                        
+                            $exec_sql = $this->db_obj->insertNewRecMain( $record_main ); 
+                            array_push( $generated_tickets, $tmp_last_ticket_no );
                             $tmp_last_ticket_no += 1; 
+                        }
 
-                        }                   
-
-                        $this->db_obj->insertNewRecMain( $record_main ); 
 
                         if( $this->get_checkDuplicates() == 'yes'){
 
@@ -1319,7 +1288,6 @@ class RafflePlayWoo_LifeCycle extends RafflePlayWoo_InstallIndicator{
             'show_orders_table'         => $this->get_showOrdersTable(),
             'gen_c_set'                 => $this->get_genCheckoutSettings(),
             'gen_checkout'              => $this->get_rafflesGenCheckout(),
-            'order_status_gen'          => $this->get_orderStatusGenerateTickets()
         ];
 
         
@@ -1633,31 +1601,6 @@ class RafflePlayWoo_LifeCycle extends RafflePlayWoo_InstallIndicator{
         } 
     }
 
-
-    public function drp_update_order_customer_id( $order_id, $items ){    
-
-        try {
-            //code...
-
-            if( $order_id ){
-
-                if( isset( $items['customer_user'])  ){
-
-                    $customer_id = 0;
-
-                    if( $items['customer_user'] ){
-                        $customer_id = (int)$items['customer_user'];
-                    }
-                
-                    $this->db_obj->updateCustomerIdForOrder( (int)$order_id, $customer_id );
-                }
-            }
-
-        } catch (\Throwable $th) {
-            error_log( 'drp_update_order_customer_id - ' . $th->getMessage() );
-        }
-    }
-
     public function drp_save_settings(){
         //make sure user is logged in, and is administrator
         if( is_user_logged_in() && current_user_can( 'manage_options' ) && is_admin() ){
@@ -1713,15 +1656,7 @@ class RafflePlayWoo_LifeCycle extends RafflePlayWoo_InstallIndicator{
                         'cycles'          => sanitize_text_field( wp_unslash( $_POST['data'][ 'gen_c_set_cycles'] )),    
                         'msg_removed'     => sanitize_text_field( wp_unslash( $_POST['data'][ 'gen_c_msg_removed'] )),                      
                     )   
-                ); 
-                
-                $arr_order_status = array(
-                    'woocommerce_order_status_processing' => sanitize_text_field( wp_unslash( $_POST['data'][ 'order_status_processing'] )),
-                    'woocommerce_order_status_completed'  => sanitize_text_field( wp_unslash( $_POST['data'][ 'order_status_completed'] )),
-                    'woocommerce_order_status_on-hold'    => sanitize_text_field( wp_unslash( $_POST['data'][ 'order_status_onhold'] )),
-                );
-
-                $this->set_orderStatusGenerateTickets( $arr_order_status );
+                );             
 
                 $this->set_showAccTabRaffle( $show_acc_tab );   
                 $this->set_checkDuplicates( $check_duplicates );                            
@@ -1808,7 +1743,7 @@ class RafflePlayWoo_LifeCycle extends RafflePlayWoo_InstallIndicator{
                     
                     echo wp_json_encode(
                         array(
-                            'error' => 'Page did not verify'
+                            'error' => 'Page did no verify'
                         )
                     );
                     
@@ -2013,19 +1948,6 @@ class RafflePlayWoo_LifeCycle extends RafflePlayWoo_InstallIndicator{
             W_RafflePlayWoo_Info::drp_InfoPage( $settings );
         }
 
-    }
-
-    public function drp_lucky_page(){
-
-        if ( is_user_logged_in() && 
-            current_user_can( 'manage_options'  ) && 
-            is_admin() ) {
-                
-                $settings = array();
-
-                Lucky::drp_luckyPage( $settings );  
-                
-        }
     }
 
 }

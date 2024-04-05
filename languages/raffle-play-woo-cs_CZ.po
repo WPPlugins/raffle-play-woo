@@ -3,7 +3,7 @@ msgstr ""
 "Project-Id-Version: Raffle Play Woo\n"
 "Report-Msgid-Bugs-To: \n"
 "POT-Creation-Date: 2023-02-08 09:54+0000\n"
-"PO-Revision-Date: 2024-05-24 21:30+0000\n"
+"PO-Revision-Date: 2024-04-02 19:24+0000\n"
 "Last-Translator: \n"
 "Language-Team: Czech\n"
 "Language: cs_CZ\n"
@@ -16,15 +16,11 @@ msgstr ""
 "X-Loco-Version: 2.6.3; wp-6.1.1\n"
 "X-Domain: raffle-play-woo"
 
-#: includes/w/W_RafflePlayWoo_Promotion.php:354
-msgid " All value from Category"
-msgstr " Všechny hodnoty z Kategorie"
-
-#: includes/w/W_RafflePlayWoo_Reports.php:123
+#: includes/w/W_RafflePlayWoo_Reports.php:127
 msgid " Include the rest of the Countries "
 msgstr " Zahrňte i ostatní země"
 
-#: includes/w/W_RafflePlayWoo_MainPage.php:960
+#: includes/w/W_RafflePlayWoo_MainPage.php:1671
 msgid ""
 " is optional, if productid is added, the raffle linked to that product will "
 "be retrieved."
@@ -32,359 +28,309 @@ msgstr ""
 " je nepovinné, pokud je přidáno productid, bude vyhledána loterie spojená s "
 "tímto produktem."
 
-#: includes/w/W_RafflePlayWoo_MainPage.php:961
+#: includes/w/W_RafflePlayWoo_MainPage.php:1672
 msgid ""
 " is optional, used to filter the code, if the shortcode is present in "
 "multiple pages (Dedicated keyword. Do not use keyword \"."
 msgstr ""
-" je nepovinný, slouží k filtrování kódu, pokud se zkratka vyskytuje na více "
-"stránkách (Dedicated keyword. Nepoužívejte klíčové slovo \"."
+" je nepovinný a slouží k filtrování kódu, pokud se zkratka vyskytuje na více "
+"stránkách (klíčové slovo Dedicated. Nepoužívejte klíčové slovo \"."
 
-#: includes/w/main/W_RafflePlayWoo_Main_GenCheckout.php:68
+#: includes/w/W_RafflePlayWoo_MainPage.php:1975
+msgid " keyword for remaining tickets"
+msgstr " klíčové slovo pro zbývající vstupenky"
+
+#: includes/w/W_RafflePlayWoo_MainPage.php:1974
+msgid " keyword for total number of tickets"
+msgstr " klíčové slovo pro celkový počet vstupenek"
+
+#: includes/w/W_RafflePlayWoo_MainPage.php:1973
+msgid " keyword to display sold tickets"
+msgstr " klíčové slovo pro zobrazení prodaných vstupenek"
+
+#: includes/w/main/W_RafflePlayWoo_Main_GenCheckout.php:75
 msgid " will be swapped with the number above"
 msgstr " bude vyměněno za číslo uvedené výše"
 
-#: raffle-play-woo.php:42
+#: raffle-play-woo.php:40
 msgid " WooCommerce is not installed/active"
 msgstr " WooCommerce není nainstalován/aktivní"
 
-#: includes/docs/RafflePlayWoo_Docs_Installation.php:21
+#: includes/w/W_RafflePlayWoo_MainPage.php:944
+#, php-format
+msgid ""
+"%s - 2, 3 uses date replacer; %d - 5, 6 uses numeric replacer; If deleted "
+"won't replace the values"
+msgstr ""
+"%s - 2, 3 používá nahrazení data; %d - 5, 6 používá číselné nahrazení; Pokud "
+"se odstraní, nenahradí hodnoty"
+
+#: includes/docs/RafflePlayWoo_Docs_Installation.php:24
 msgid "(Add Number of thickets for this raffle product)"
 msgstr "(Přidejte počet houštin pro tento produkt v tombole)"
 
-#: includes/w/W_RafflePlayWoo_Lucky.php:354
-#, fuzzy
-#| msgid "At least"
-msgid "(at least)"
-msgstr "Přinejmenším"
-
-#: includes/w/W_RafflePlayWoo_MainPage.php:482
+#: includes/w/W_RafflePlayWoo_MainPage.php:1192
 msgid ""
 "(can be found and edited (styled) under plugin folder /includes/templates )"
 msgstr ""
 "(lze nalézt a upravit (nastylovat) ve složce pluginu /includes/templates )"
 
-#: includes/d/D_RafflePlayWoo_Main.php:1083
+#: includes/d/D_RafflePlayWoo_Main.php:729
 msgid "(D)"
 msgstr "(D)"
 
-#: includes/d/D_RafflePlayWoo_Main.php:1056
+#: includes/d/D_RafflePlayWoo_Main.php:707
 msgid "(Deleted)"
 msgstr "(vymazáno)"
 
-#: includes/docs/RafflePlayWoo_Docs_Installation.php:19
+#: includes/docs/RafflePlayWoo_Docs_Installation.php:22
 msgid "(Enable the option)"
 msgstr "(Povolte tuto možnost)"
 
-#: includes/w/main/W_RafflePlayWoo_Main_GenCheckout.php:18
+#: includes/w/main/W_RafflePlayWoo_Main_GenCheckout.php:23
 msgid ""
 "(Generated tickets need to have a time limit for each order at checkout)"
 msgstr ""
 "(Vygenerované tipy musí mít časový limit pro každou objednávku u pokladny)"
 
-#: includes/w/W_RafflePlayWoo_Reports.php:279
+#: includes/w/W_RafflePlayWoo_Reports.php:131
+msgid "(grouped by country)"
+msgstr "(seskupené podle zemí)"
+
+#: includes/w/W_RafflePlayWoo_Reports.php:261
 msgid "(In order to save the column changes, run this report)"
 msgstr "(Chcete-li uložit změny sloupců, spusťte tuto zprávu)"
 
-#: includes/w/W_RafflePlayWoo_Raffles.php:148
+#: includes/w/W_RafflePlayWoo_Raffles.php:123
 msgid "(limited to 15 characters)"
 msgstr "(omezeno na 15 znaků)"
 
-#: includes/w/W_RafflePlayWoo_Reports.php:32
+#: includes/w/W_RafflePlayWoo_Reports.php:37
 msgid "(live data)"
 msgstr "(živá data)"
 
-#: includes/w/W_RafflePlayWoo_Reports.php:80
+#: includes/w/W_RafflePlayWoo_Reports.php:85
 msgid "(Monday to Sunday)"
 msgstr "(od pondělí do neděle)"
 
-#: includes/w/W_RafflePlayWoo_MainPage.php:422
+#: includes/w/W_RafflePlayWoo_MainPage.php:1131
 msgid "(PDFs are only generated for processing, invoice, and completed orders)"
 msgstr "(PDF se generují pouze pro zpracování, faktury a dokončené objednávky)"
 
-#: includes/d/D_RafflePlayWoo_Main.php:1082
+#: includes/d/D_RafflePlayWoo_Main.php:728
 msgid "(T)"
 msgstr "(T)"
 
-#: includes/d/D_RafflePlayWoo_Main.php:1055
+#: includes/d/D_RafflePlayWoo_Main.php:706
 msgid "(Terminated)"
 msgstr "(Ukončeno)"
 
-#: includes/w/W_RafflePlayWoo_Lucky.php:383
-msgid "(Winning Product)"
-msgstr "(Vítězný výrobek)"
-
-#: includes/w/W_RafflePlayWoo_MainPage.php:304
+#: includes/w/W_RafflePlayWoo_MainPage.php:1024
 msgid "(Your Message) All raffle tickets have been sold"
 msgstr "(Vaše zpráva) Všechny lístky do tomboly byly prodány"
 
-#: includes/w/W_RafflePlayWoo_MainPage.php:256
+#: includes/w/W_RafflePlayWoo_MainPage.php:969
 msgid "(Your Message) The raffle has finished"
 msgstr "(Vaše zpráva) Tombola skončila"
 
-#: includes/w/W_RafflePlayWoo_MainPage.php:280
+#: includes/w/W_RafflePlayWoo_MainPage.php:997
 #, php-format
 msgid "(Your Message) The raffle has finished on %s"
 msgstr "(Vaše zpráva) Tombola byla ukončena na %s"
 
-#: includes/w/W_RafflePlayWoo_MainPage.php:292
+#: includes/w/W_RafflePlayWoo_MainPage.php:1011
 #, php-format
 msgid "(Your Message) The raffle will end on %s"
 msgstr "(Vaše zpráva) Tombola končí dne %s"
 
-#: includes/w/W_RafflePlayWoo_MainPage.php:268
+#: includes/w/W_RafflePlayWoo_MainPage.php:983
 #, php-format
 msgid "(Your Message) The raffle will start on %s"
 msgstr "(Vaše zpráva) Tombola bude zahájena dne %s"
 
-#: includes/w/W_RafflePlayWoo_MainPage.php:316
-#: includes/w/W_RafflePlayWoo_MainPage.php:328
+#: includes/w/W_RafflePlayWoo_MainPage.php:1037
+#: includes/w/W_RafflePlayWoo_MainPage.php:1050
+#, php-format
 msgid "(Your Message) There are only %d tickets left"
 msgstr "(Vaše zpráva) Zbývá pouze %d vstupenek"
 
-#: includes/docs/RafflePlayWoo_Docs_DefaultRaffle.php:110
+#: includes/docs/RafflePlayWoo_Docs_DefaultRaffle.php:112
 msgid "*** Leave empty not to display ***"
 msgstr "*** Pro nezobrazování nechte prázdné ***"
 
-#: includes/docs/RafflePlayWoo_Docs_DefaultRaffle.php:111
+#: includes/docs/RafflePlayWoo_Docs_DefaultRaffle.php:113
 msgid "*** To display copy the short code and paste it into the post/page ***"
 msgstr ""
 "*** Pro zobrazení zkopírujte krátký kód a vložte jej do příspěvku/stránky ***"
 
-#: includes/w/W_RafflePlayWoo_MainPage.php:1032
-msgid ""
-"***IMPORTANT*** If this option is YES (Hide Cart), the position to display "
-"the countdown only works for the first 3 top positions (Before Single "
-"Product, Before Single Product Summary, Top of Single Product Summary), the "
-"other positions will be hidden by woocommerce"
-msgstr ""
-"***DŮLEŽITÉ*** Pokud je tato možnost ANO (Skrýt košík), pozice pro zobrazení "
-"odpočtu funguje pouze pro první 3 horní pozice (Před jednotlivým produktem, "
-"Před souhrnem jednotlivých produktů, Nahoře v souhrnu jednotlivých produktů),"
-" ostatní pozice budou skryty woocommerce"
-
-#: includes/docs/RafflePlayWoo_Docs_DefaultRaffle.php:93
+#: includes/docs/RafflePlayWoo_Docs_DefaultRaffle.php:95
 msgid "***Or it can be left empty***"
 msgstr "***Nebo ji můžete nechat prázdnou***"
 
-#: includes/w/W_RafflePlayWoo_MainPage.php:966
+#: includes/w/W_RafflePlayWoo_MainPage.php:1677
 msgid "1. Copy the shortcode and paste it in the page/post/etc"
 msgstr "1. Zkopírujte zkratku a vložte ji do stránky/příspěvku atd"
 
-#: includes/w/W_RafflePlayWoo_MainPage.php:967
+#: includes/w/W_RafflePlayWoo_MainPage.php:34
+msgid ""
+"126 hours (around 15 working days) of development were dedicated for this "
+"free plugin."
+msgstr ""
+"vývoji tohoto bezplatného pluginu bylo věnováno 126 hodin (přibližně 15 "
+"pracovních dní)."
+
+#: includes/w/W_RafflePlayWoo_MainPage.php:1678
 msgid "2. In the functions.php of your child theme add following filter hook"
 msgstr ""
 "2. Do souboru functions.php vašeho podřízeného tématu přidejte následující "
 "háček filtru"
 
-#: includes/w/W_RafflePlayWoo_Lucky.php:458
-#: includes/w/W_RafflePlayWoo_Promotion.php:59
-#: includes/w/W_RafflePlayWoo_Promotion.php:286
-msgid "Action"
-msgstr "Akce"
-
-#: includes/w/W_RafflePlayWoo_Lucky.php:250
-#: includes/w/W_RafflePlayWoo_Lucky.php:459
-msgid "Active"
-msgstr "Aktivní"
-
-#: includes/w/W_RafflePlayWoo_Promotion.php:212
-msgid "Active Promotion (In use or not)"
-msgstr "Aktivní propagace (v provozu nebo ne)"
-
-#: includes/w/W_RafflePlayWoo_Lucky.php:143
-#: includes/w/W_RafflePlayWoo_Reports.php:266
+#: includes/w/W_RafflePlayWoo_Reports.php:248
 msgid "Add"
 msgstr "Přidat"
 
-#: includes/w/W_RafflePlayWoo_Promotion.php:186
-msgid "Add / remove free raffle tickets to cart based on the rules"
-msgstr ""
-"Přidání / odebrání volných lístků do tomboly v košíku na základě pravidel"
-
-#: includes/w/W_RafflePlayWoo_Promotion.php:228
-msgid "Add [end] at the end to break the text into a new line"
-msgstr "Přidáním [end] na konec přerušíte text na nový řádek"
-
-#: includes/docs/RafflePlayWoo_Docs_DefaultRaffle.php:142
+#: includes/docs/RafflePlayWoo_Docs_DefaultRaffle.php:144
+#, php-format
 msgid "Add to Cart (exceeding tickets %d)"
 msgstr "Přidat do košíku (nad rámec vstupenek %d)"
 
-#: includes/w/W_RafflePlayWoo_MainPage.php:311
+#: includes/w/W_RafflePlayWoo_MainPage.php:1032
+#, php-format
 msgid "Add To Cart (limit on - exceeding tickets - %d)"
 msgstr "Přidat do košíku (limit na - překročení vstupenek - %d)"
 
-#: includes/w/W_RafflePlayWoo_MainPage.php:299
+#: includes/w/W_RafflePlayWoo_MainPage.php:1019
 msgid "Add To Cart (limit on - no tickets left)"
 msgstr "Přidat do košíku (limit na - nezbývají žádné vstupenky)"
 
-#: includes/docs/RafflePlayWoo_Docs_DefaultRaffle.php:136
+#: includes/docs/RafflePlayWoo_Docs_DefaultRaffle.php:138
 msgid "Add to Cart (no tickets left)"
 msgstr "Přidat do košíku (už nejsou žádné vstupenky)"
 
-#: includes/releases/RafflePlayWoo_Release_581.php:24
-msgid ""
-"Added \"View by Order\" - tickets can be grouped by order in \"View "
-"Tickets\" tab "
+#: includes/releases/RafflePlayWoo_Release_22.php:20
+msgid "Added - Countdown view for the premium version."
+msgstr "Přidáno - zobrazení odpočítávání pro prémiovou verzi."
+
+#: includes/releases/RafflePlayWoo_Release_22.php:25
+msgid "Added - Feedback form when the plugin is uninstalled"
+msgstr "Přidáno - Formulář zpětné vazby při odinstalování zásuvného modulu"
+
+#: includes/releases/RafflePlayWoo_Release_23.php:9
+msgid "Added Generate and Display raffle tickets at checkout"
+msgstr "Přidáno Generování a zobrazení lístků do tomboly při pokladně"
+
+#: includes/releases/RafflePlayWoo_Release_221.php:24
+msgid "Added Info on how to start the raffle."
+msgstr "Přidány informace o tom, jak spustit tombolu."
+
+#: includes/releases/RafflePlayWoo_Release_221.php:9
+msgid "Added Orders Table view raffle tickets"
+msgstr "Přidáno zobrazení tabulky objednávek na tombolové lístky"
+
+#: includes/releases/RafflePlayWoo_Release_221.php:13
+msgid "Added Switch on/off Order Table view raffle tickets"
 msgstr ""
-"Přidáno \"Zobrazit podle pořadí\" - tipy lze seskupit podle pořadí na kartě "
-"\"Zobrazit tipy\""
+"Přidáno Zapnutí/vypnutí zobrazení tombolových lístků tabulky objednávek"
 
-#: includes/releases/RafflePlayWoo_Release_581.php:46
-msgid "Added - Customize Progress Bar from template"
-msgstr "Přidáno - Přizpůsobení panelu průběhu ze šablony"
+#: includes/releases/RafflePlayWoo_Release_221.php:19
+msgid "Added Tab \"Raffle Play Woo Settings\" tab in the product page"
+msgstr ""
+"Na stránce produktu byla přidána karta \"Nastavení hry Raffle Play Woo\""
 
-#: includes/releases/RafflePlayWoo_Release_581.php:41
-msgid "Added - Customize Progress Bar tab in General Raffle."
-msgstr "Přidáno - karta Přizpůsobit panel průběhu v obecné loterii."
-
-#: includes/releases/RafflePlayWoo_Release_581.php:18
-msgid "Added Countdown in product card"
-msgstr "Přidáno Odpočítávání na kartě produktu"
-
-#: includes/releases/RafflePlayWoo_Release_581.php:21
-msgid "Added Progress bar in product card and product page"
-msgstr "Přidán panel pokroku na kartě produktu a stránce produktu"
-
-#: includes/releases/RafflePlayWoo_Release_581.php:27
-msgid "Added Raffle tab in product page"
-msgstr "Přidána karta Tombola na stránce produktu"
-
-#: includes/w/W_RafflePlayWoo_Promotion.php:256
-msgid "Added to cart message"
-msgstr "Zpráva přidána do košíku"
-
-#: includes/RafflePlayWoo_Plugin.php:302
+#: includes/RafflePlayWoo_Plugin.php:305
 msgid "Address"
 msgstr "Adresa"
 
-#: includes/d/D_RafflePlayWoo_Reports.php:979
-#: includes/w/W_RafflePlayWoo_Reports.php:292
+#: includes/w/W_RafflePlayWoo_Reports.php:275
 msgid "Address One"
 msgstr "Adresa jedna"
 
-#: includes/d/D_RafflePlayWoo_Reports.php:980
-#: includes/w/W_RafflePlayWoo_Reports.php:293
+#: includes/w/W_RafflePlayWoo_Reports.php:276
 msgid "Address Two"
 msgstr "Adresa dvě"
 
-#: includes/w/main/W_RafflePlayWoo_Main_General.php:472
-#: includes/w/main/W_RafflePlayWoo_Main_General.php:608
+#: includes/w/W_RafflePlayWoo_MainPage.php:622
+#: includes/w/W_RafflePlayWoo_MainPage.php:755
+#: includes/w/W_RafflePlayWoo_MainPage.php:1751
 msgid "After Add to Cart Button"
 msgstr "Po tlačítku Přidat do košíku"
 
-#: includes/w/main/W_RafflePlayWoo_Main_General.php:473
-#: includes/w/main/W_RafflePlayWoo_Main_General.php:609
+#: includes/w/W_RafflePlayWoo_MainPage.php:623
+#: includes/w/W_RafflePlayWoo_MainPage.php:756
+#: includes/w/W_RafflePlayWoo_MainPage.php:1752
 msgid "After Add to Cart Form"
 msgstr "Po přidání do košíku"
 
-#: includes/w/main/W_RafflePlayWoo_Main_General.php:471
+#: includes/w/W_RafflePlayWoo_MainPage.php:621
+#: includes/w/W_RafflePlayWoo_MainPage.php:1750
 msgid "After Add to Cart Quanitity"
 msgstr "Po přidání do košíku"
 
-#: includes/w/main/W_RafflePlayWoo_Main_General.php:607
+#: includes/w/W_RafflePlayWoo_MainPage.php:754
 msgid "After Add to Cart Quantity"
 msgstr "Po přidání do košíku Množství"
 
-#: includes/w/W_RafflePlayWoo_MainPage.php:207
+#: includes/w/W_RafflePlayWoo_MainPage.php:924
 msgid "After Billing Address"
 msgstr "Po fakturační adrese"
 
-#: includes/w/W_RafflePlayWoo_ViewPage.php:338
-msgid "After changing ticket, resend email order details to customer."
-msgstr ""
-"Po změně tiketu znovu odešlete zákazníkovi e-mail s údaji o objednávce."
-
-#: includes/w/main/W_RafflePlayWoo_Main_GenCheckout.php:207
+#: includes/w/main/W_RafflePlayWoo_Main_GenCheckout.php:216
 msgid ""
 "After how many Reserved Time cycles to remove the raffle products from "
 "Checkout"
 msgstr "Po kolika cyklech rezervovaného času odstranit produkty z pokladny?"
 
-#: includes/w/main/W_RafflePlayWoo_Main_General.php:536
-#: includes/w/main/W_RafflePlayWoo_Main_General.php:671
+#: includes/w/W_RafflePlayWoo_MainPage.php:686
+#: includes/w/W_RafflePlayWoo_MainPage.php:818
 msgid "After Loop Item Title"
 msgstr "Po smyčce Název položky"
 
-#: includes/w/main/W_RafflePlayWoo_Main_General.php:537
-#: includes/w/main/W_RafflePlayWoo_Main_General.php:672
+#: includes/w/W_RafflePlayWoo_MainPage.php:687
+#: includes/w/W_RafflePlayWoo_MainPage.php:819
 msgid "After Price Loop Item"
 msgstr "Položka po cenové smyčce"
 
-#: includes/w/main/W_RafflePlayWoo_Main_General.php:474
-#: includes/w/main/W_RafflePlayWoo_Main_General.php:610
+#: includes/w/W_RafflePlayWoo_MainPage.php:624
+#: includes/w/W_RafflePlayWoo_MainPage.php:757
+#: includes/w/W_RafflePlayWoo_MainPage.php:1753
 msgid "After Single Product Summary"
 msgstr "Shrnutí po jednotlivých produktech"
 
-#: includes/w/W_RafflePlayWoo_Lucky.php:462
-msgid "After Sold"
-msgstr "Po prodeji"
-
-#: includes/releases/RafflePlayWoo_Release_600.php:31
-msgid ""
-"After the reserved time has passed a custom message can be displayed to "
-"notify the customer the tickets are no longer reserved but can still be "
-"purchased"
-msgstr ""
-"Po uplynutí rezervovaného času lze zobrazit vlastní zprávu, která zákazníka "
-"upozorní, že vstupenky již nejsou rezervovány, ale stále je lze zakoupit"
-
-#: includes/w/main/W_RafflePlayWoo_Main_GenCheckout.php:182
+#: includes/w/main/W_RafflePlayWoo_Main_GenCheckout.php:191
 msgid ""
 "After the reserved time has passed removed the reserved raffle products from "
 "the checkout. When raffle tickets are generated at checkout are reserved as "
 "purchased tickets"
 msgstr ""
 "Po uplynutí rezervovaného času odstraňte rezervované produkty z pokladny. "
-"Když jsou lístky do tomboly vygenerovány v pokladně, jsou rezervovány jako "
+"Když jsou lístky tomboly vygenerovány v pokladně, jsou rezervovány jako "
 "zakoupené lístky"
 
-#: includes/w/W_RafflePlayWoo_Reports.php:102
+#: includes/w/W_RafflePlayWoo_Reports.php:109
 msgid "All"
 msgstr "Všechny"
 
-#: includes/docs/RafflePlayWoo_Docs_RafflesSetup.php:17
+#: includes/docs/RafflePlayWoo_Docs_RafflesSetup.php:20
 msgid "All new raffles cannot be deleted, but can be edited."
 msgstr "Všechny nové tomboly nelze smazat, ale lze je upravovat."
 
-#: includes/docs/RafflePlayWoo_Docs_Reports.php:9
+#: includes/docs/RafflePlayWoo_Docs_Reports.php:12
 msgid "All the report are self explanatory"
 msgstr "Všechny zprávy jsou samozřejmé"
 
-#: includes/docs/RafflePlayWoo_Docs_Reports.php:14
+#: includes/docs/RafflePlayWoo_Docs_Reports.php:17
 msgid "Allows to export any order field"
 msgstr "Umožňuje exportovat libovolné pole objednávky"
 
-#: includes/w/main/W_RafflePlayWoo_Main_Woocomerce_Info.php:25
-msgid ""
-"Also can be created using shortcodes [woocommerce_cart] and "
-"[woocommerce_checkout]"
-msgstr ""
-"Lze také vytvořit pomocí zkratek [woocommerce_cart] a [woocommerce_checkout]"
+#: includes/w/promotion/W_RafflePlayWoo_Promotion_Tabs.php:20
+msgid "Anonymous Users"
+msgstr "Anonymní uživatelé"
 
-#: includes/releases/RafflePlayWoo_Release_590.php:23
-msgid ""
-"Also can be customized to giveaway tickets based on amount spent on specific "
-"categories"
-msgstr ""
-"Lze také přizpůsobit rozdávání vstupenek na základě částky utracené v "
-"konkrétních kategoriích"
-
-#: includes/w/main/W_RafflePlayWoo_Main_SearchTickets.php:71
-#: includes/w/main/W_RafflePlayWoo_Main_SearchTickets.php:85
-#: includes/w/main/W_RafflePlayWoo_Main_SearchTickets.php:98
-msgid "AND"
-msgstr "A"
-
-#: includes/docs/RafflePlayWoo_Docs_DefaultRaffle.php:72
+#: includes/docs/RafflePlayWoo_Docs_DefaultRaffle.php:74
 msgid "Any fields left empty will not be displayed"
 msgstr "Pole, která zůstanou prázdná, se nezobrazí"
 
-#: includes/d/D_RafflePlayWoo_Reports.php:500
-msgid "April"
-msgstr "Duben"
-
-#: includes/w/main/W_RafflePlayWoo_Main_General.php:416
+#: includes/w/W_RafflePlayWoo_MainPage.php:502
 msgid ""
 "Are you getting duplicated tickets? Enable this option, and the system will "
 "check for duplicates, and fix them after the order is created"
@@ -392,110 +338,114 @@ msgstr ""
 "Dostáváte duplicitní tipy? Povolte tuto možnost a systém bude kontrolovat "
 "duplicity a opravovat je po vytvoření objednávky"
 
-#: includes/RafflePlayWoo_Plugin.php:317
-msgid "Are you sure you want to change this ticket?"
-msgstr "Opravdu chcete tento tip změnit?"
-
-#: includes/RafflePlayWoo_Plugin.php:306
+#: includes/RafflePlayWoo_Plugin.php:309
 msgid "Are you sure you want to delete it?"
 msgstr "Jste si jisti, že ji chcete odstranit?"
 
-#: includes/RafflePlayWoo_Plugin.php:309
-msgid "Are you sure you want to PERMANENTLY delete this raffle's tickets?"
+#: includes/RafflePlayWoo_Plugin.php:312
+#, fuzzy
+#| msgid "Are you sure you want to PERMANENTLY delete this raffle's tickets?"
+msgid "Are you sure you want to delete this raffle's tickets?"
 msgstr "Jste si jisti, že chcete trvale smazat tikety této tomboly?"
 
-#: includes/w/main/W_RafflePlayWoo_Main_General.php:359
+#: includes/w/W_RafflePlayWoo_MainPage.php:69
+msgid ""
+"At checkout after purchasing the raffle product, the raffle system will "
+"generate the tickets only if the order is \"Processing\" or \"Completed\", "
+"meaning it has been paid."
+msgstr ""
+"Po zakoupení produktu do tomboly systém vygeneruje lístky pouze v případě, "
+"že je objednávka v režimu \"Zpracováno\" nebo \"Dokončeno\", což znamená, že "
+"byla zaplacena."
+
+#: includes/w/W_RafflePlayWoo_MainPage.php:468
 msgid "At Checkout, do not assign raffle tickets to following orders"
 msgstr "U pokladny nepřiřazujte lístky do tomboly k následujícím objednávkám"
 
-#: includes/w/W_RafflePlayWoo_AuditPage.php:14
+#: includes/RafflePlayWoo_LifeCycle.php:351
+msgid "Audit"
+msgstr "Audit"
+
+#: includes/w/W_RafflePlayWoo_AuditPage.php:19
 msgid "Audit Info"
 msgstr "Informace o auditu"
 
-#: includes/d/D_RafflePlayWoo_Reports.php:504
-msgid "August"
-msgstr "Srpen"
-
-#: includes/w/W_RafflePlayWoo_Reports.php:246
+#: includes/w/W_RafflePlayWoo_Reports.php:229
 msgid "Available Columns"
 msgstr "Dostupné sloupce"
 
-#: includes/w/W_RafflePlayWoo_ViewPage.php:363
-msgid "Available Tickets"
-msgstr "Dostupné vstupenky"
-
-#: includes/w/W_RafflePlayWoo_MainPage.php:1038
-#: includes/w/W_RafflePlayWoo_MainPage.php:1265
+#: includes/w/W_RafflePlayWoo_MainPage.php:1792
+#: includes/w/W_RafflePlayWoo_MainPage.php:2003
 msgid "Background Color"
 msgstr "Barva pozadí"
 
-#: includes/w/W_RafflePlayWoo_MainPage.php:1297
-msgid "Background color of the progress, text, hex, rgb, and rgba accepted."
-msgstr "Barva pozadí postupu, textu, hex, rgb a rgba jsou akceptovány."
-
-#: includes/w/W_RafflePlayWoo_Lucky.php:399
-msgid "Background Image"
-msgstr "Obrázek na pozadí"
-
-#: includes/w/W_RafflePlayWoo_ViewPage.php:31
+#: includes/w/W_RafflePlayWoo_ViewPage.php:37
 msgid "Backup"
 msgstr "Záloha"
 
-#: includes/w/W_RafflePlayWoo_ViewPage.php:444
+#: includes/w/W_RafflePlayWoo_ViewPage.php:209
 msgid "Backup Actions"
 msgstr "Záložní akce"
 
-#: includes/w/W_RafflePlayWoo_ViewPage.php:468
+#: includes/w/W_RafflePlayWoo_ViewPage.php:233
 msgid "Backup All Live Data"
 msgstr "Zálohování všech živých dat"
 
-#: includes/w/W_RafflePlayWoo_ViewPage.php:472
+#: includes/w/W_RafflePlayWoo_ViewPage.php:237
 msgid "Backup Data from Table View"
 msgstr "Zálohování dat ze zobrazení tabulky"
 
-#: includes/w/W_RafflePlayWoo_ViewPage.php:454
+#: includes/w/W_RafflePlayWoo_ViewPage.php:219
 msgid "Backup Name (max 10 characters)*"
 msgstr "Název zálohy (max. 10 znaků)*"
 
-#: includes/w/W_RafflePlayWoo_MainPage.php:1295
-msgid "Bar color of the progress, text, hex, rgb, and rgba accepted."
-msgstr "Barva pruhu průběhu, text, hex, rgb a rgba jsou akceptovány."
+#: includes/w/W_RafflePlayWoo_MainPage.php:1372
+msgid "Be aware: inproper css manipulation will break the pdf file"
+msgstr "Pozor: nesprávná manipulace s css způsobí rozbití souboru pdf"
 
-#: includes/w/W_RafflePlayWoo_MainPage.php:886
+#: includes/w/W_RafflePlayWoo_MainPage.php:1329
+#: includes/w/W_RafflePlayWoo_MainPage.php:1346
+msgid "Be aware: inproper html manipulation will break the pdf file"
+msgstr "Pozor: nesprávná manipulace s html rozbije soubor pdf"
+
+#: includes/w/W_RafflePlayWoo_MainPage.php:1564
 msgid "Before Account Details"
 msgstr "Před vyplněním údajů o účtu"
 
-#: includes/w/main/W_RafflePlayWoo_Main_General.php:467
-#: includes/w/main/W_RafflePlayWoo_Main_General.php:603
+#: includes/w/W_RafflePlayWoo_MainPage.php:617
+#: includes/w/W_RafflePlayWoo_MainPage.php:750
+#: includes/w/W_RafflePlayWoo_MainPage.php:1746
 msgid "Before Add to Cart Button"
 msgstr "Před tlačítkem Přidat do košíku"
 
-#: includes/w/main/W_RafflePlayWoo_Main_General.php:465
-#: includes/w/main/W_RafflePlayWoo_Main_General.php:601
+#: includes/w/W_RafflePlayWoo_MainPage.php:615
+#: includes/w/W_RafflePlayWoo_MainPage.php:748
+#: includes/w/W_RafflePlayWoo_MainPage.php:1744
 msgid "Before Add to Cart Form"
 msgstr "Před formulářem Přidat do košíku"
 
-#: includes/w/main/W_RafflePlayWoo_Main_General.php:470
+#: includes/w/W_RafflePlayWoo_MainPage.php:620
+#: includes/w/W_RafflePlayWoo_MainPage.php:1749
 msgid "Before Add to Cart Quanitity"
 msgstr "Před přidáním do košíku"
 
-#: includes/w/main/W_RafflePlayWoo_Main_General.php:606
+#: includes/w/W_RafflePlayWoo_MainPage.php:753
 msgid "Before Add to Cart Quantity"
 msgstr "Před přidáním do košíku Množství"
 
-#: includes/w/W_RafflePlayWoo_MainPage.php:884
+#: includes/w/W_RafflePlayWoo_MainPage.php:1562
 msgid "Before Addresses"
 msgstr "Před adresami"
 
-#: includes/w/W_RafflePlayWoo_MainPage.php:881
+#: includes/w/W_RafflePlayWoo_MainPage.php:1559
 msgid "Before Dashboard"
 msgstr "Před přístrojovou deskou"
 
-#: includes/w/W_RafflePlayWoo_MainPage.php:883
+#: includes/w/W_RafflePlayWoo_MainPage.php:1561
 msgid "Before Downloads"
 msgstr "Před stažením"
 
-#: includes/docs/RafflePlayWoo_Docs_DefaultRaffle.php:180
+#: includes/docs/RafflePlayWoo_Docs_DefaultRaffle.php:182
 msgid ""
 "Before going live with the raffle as a good practice is good to do a few "
 "tests, this will give you an idea how the system works"
@@ -503,153 +453,106 @@ msgstr ""
 "Před spuštěním tomboly je dobré provést několik testů, které vám poskytnou "
 "představu o tom, jak systém funguje"
 
-#: includes/w/W_RafflePlayWoo_MainPage.php:887
+#: includes/w/W_RafflePlayWoo_MainPage.php:1565
 msgid "Before Logout"
 msgstr "Před odhlášením"
 
-#: includes/w/main/W_RafflePlayWoo_Main_General.php:533
-#: includes/w/main/W_RafflePlayWoo_Main_General.php:668
+#: includes/w/W_RafflePlayWoo_MainPage.php:683
+#: includes/w/W_RafflePlayWoo_MainPage.php:815
 msgid "Before Loop Item"
 msgstr "Položka před smyčkou"
 
-#: includes/w/main/W_RafflePlayWoo_Main_General.php:534
-#: includes/w/main/W_RafflePlayWoo_Main_General.php:669
+#: includes/w/W_RafflePlayWoo_MainPage.php:684
+#: includes/w/W_RafflePlayWoo_MainPage.php:816
 msgid "Before Loop Item Title"
 msgstr "Před smyčkou Název položky"
 
-#: includes/w/W_RafflePlayWoo_MainPage.php:882
+#: includes/w/W_RafflePlayWoo_MainPage.php:1560
 msgid "Before Order"
 msgstr "Před objednávkou"
 
-#: includes/w/W_RafflePlayWoo_MainPage.php:197
+#: includes/w/W_RafflePlayWoo_MainPage.php:913
 msgid "Before Order Info"
 msgstr "Před objednáním informací"
 
-#: includes/w/W_RafflePlayWoo_MainPage.php:885
+#: includes/w/W_RafflePlayWoo_MainPage.php:1563
 msgid "Before Payments Methods"
 msgstr "Před metodami plateb"
 
-#: includes/w/main/W_RafflePlayWoo_Main_General.php:462
-#: includes/w/main/W_RafflePlayWoo_Main_General.php:598
+#: includes/w/W_RafflePlayWoo_MainPage.php:612
+#: includes/w/W_RafflePlayWoo_MainPage.php:745
+#: includes/w/W_RafflePlayWoo_MainPage.php:1741
 msgid "Before Single Product"
 msgstr "Před jednotlivým produktem"
 
-#: includes/w/main/W_RafflePlayWoo_Main_General.php:463
-#: includes/w/main/W_RafflePlayWoo_Main_General.php:599
+#: includes/w/W_RafflePlayWoo_MainPage.php:613
+#: includes/w/W_RafflePlayWoo_MainPage.php:746
+#: includes/w/W_RafflePlayWoo_MainPage.php:1742
 msgid "Before Single Product Summary"
 msgstr "Před shrnutím jednotlivých produktů"
 
-#: includes/w/main/W_RafflePlayWoo_Main_General.php:468
-#: includes/w/main/W_RafflePlayWoo_Main_General.php:469
-#: includes/w/main/W_RafflePlayWoo_Main_General.php:604
-#: includes/w/main/W_RafflePlayWoo_Main_General.php:605
+#: includes/w/W_RafflePlayWoo_MainPage.php:618
+#: includes/w/W_RafflePlayWoo_MainPage.php:619
+#: includes/w/W_RafflePlayWoo_MainPage.php:751
+#: includes/w/W_RafflePlayWoo_MainPage.php:752
+#: includes/w/W_RafflePlayWoo_MainPage.php:1747
+#: includes/w/W_RafflePlayWoo_MainPage.php:1748
 msgid "Before Single Variation"
 msgstr "Před jednotlivými variantami"
 
-#: includes/w/main/W_RafflePlayWoo_Main_General.php:466
-#: includes/w/main/W_RafflePlayWoo_Main_General.php:602
+#: includes/w/W_RafflePlayWoo_MainPage.php:616
+#: includes/w/W_RafflePlayWoo_MainPage.php:749
+#: includes/w/W_RafflePlayWoo_MainPage.php:1745
 msgid "Before Variations Form"
 msgstr "Formulář před změnami"
 
-#: includes/w/W_RafflePlayWoo_MainPage.php:231
-msgid ""
-"Below messages are displayed in the raffle product page (when adding to cart)"
-", and in the cart page (when updating cart)"
-msgstr ""
-"Níže uvedené zprávy se zobrazují na stránce produktu tomboly (při přidávání "
-"do košíku) a na stránce košíku (při aktualizaci košíku)"
-
-#: includes/w/main/W_RafflePlayWoo_Main_SearchTickets.php:50
-msgid "Below selected must match the order data to show the tickets"
-msgstr ""
-"Níže vybrané údaje musí odpovídat údajům objednávky, aby se lístky zobrazily"
-
-#: includes/w/W_RafflePlayWoo_MainPage.php:202
+#: includes/w/W_RafflePlayWoo_MainPage.php:919
 msgid "Between Order Info and Billing Address"
 msgstr "Mezi informacemi o objednávce a fakturační adresou"
 
-#: includes/w/main/W_RafflePlayWoo_Main_Woocomerce_Info.php:45
-#: includes/w/main/W_RafflePlayWoo_Main_Woocomerce_Info.php:73
-msgid "Block"
-msgstr "Blok"
-
-#: includes/w/W_RafflePlayWoo_Lucky.php:19
-#: includes/w/W_RafflePlayWoo_MainPage.php:723
-#: includes/w/W_RafflePlayWoo_Raffles.php:354
+#: includes/w/W_RafflePlayWoo_MainPage.php:553
+#: includes/w/W_RafflePlayWoo_Raffles.php:255
 msgid "Blue"
 msgstr "Modrá"
 
-#: includes/docs/RafflePlayWoo_Docs_DefaultRaffle.php:85
-#: includes/w/W_RafflePlayWoo_MainPage.php:164
+#: includes/docs/RafflePlayWoo_Docs_DefaultRaffle.php:87
+#: includes/w/W_RafflePlayWoo_MainPage.php:878
 msgid "Body Tickets"
 msgstr "Vstupenky na tělo"
 
-#: includes/w/W_RafflePlayWoo_MainPage.php:610
+#: includes/w/W_RafflePlayWoo_MainPage.php:1328
 msgid "Business Info Header (html)"
 msgstr "Záhlaví obchodních informací (html)"
 
-#: includes/w/W_RafflePlayWoo_Raffles.php:268
-#: includes/w/main/W_RafflePlayWoo_Main_General.php:242
+#: includes/w/W_RafflePlayWoo_MainPage.php:419
 msgid "Buy Out Product "
 msgstr "Výkup produktu"
 
-#: includes/RafflePlayWoo_Plugin.php:312
-msgid "Buyout"
-msgstr "Výkup"
-
-#: includes/RafflePlayWoo_Plugin.php:313
-msgid "Buyout Product"
-msgstr "Výkup produktu"
-
-#: includes/d/D_RafflePlayWoo_Reports.php:155
-msgid "By Raffle Ticket"
+#: includes/w/W_RafflePlayWoo_Reports.php:144
+msgid "By Raffle Ticket "
 msgstr "Podle tombolového lístku"
 
-#: includes/docs/RafflePlayWoo_Docs_Reports.php:13
+#: includes/docs/RafflePlayWoo_Docs_Reports.php:16
 msgid "By Raffle Tickets"
 msgstr "Podle tombolových lístků"
 
-#: includes/w/W_RafflePlayWoo_Lucky.php:172
-#: includes/w/W_RafflePlayWoo_Promotion.php:449
-#: includes/w/W_RafflePlayWoo_Raffles.php:495
-#: includes/w/W_RafflePlayWoo_Reports.php:265
-#: includes/w/W_RafflePlayWoo_ViewPage.php:180
-#: includes/w/W_RafflePlayWoo_ViewPage.php:290
-#: includes/w/W_RafflePlayWoo_ViewPage.php:480
-#: includes/w/W_RafflePlayWoo_Winners.php:111
+#: includes/w/W_RafflePlayWoo_Raffles.php:317
+#: includes/w/W_RafflePlayWoo_Reports.php:247
+#: includes/w/W_RafflePlayWoo_ViewPage.php:170
+#: includes/w/W_RafflePlayWoo_ViewPage.php:245
+#: includes/w/W_RafflePlayWoo_Winners.php:98
 msgid "Cancel"
 msgstr "Zrušit"
 
-#: includes/w/main/W_RafflePlayWoo_Main_General.php:354
+#: includes/w/W_RafflePlayWoo_MainPage.php:463
 msgid "Cancelled"
 msgstr "Zrušeno"
 
-#: includes/w/main/W_RafflePlayWoo_Main_General.php:353
+#: includes/w/W_RafflePlayWoo_MainPage.php:461
 msgid "Cancelled by an admin or the customer – no further action required"
 msgstr "Zrušeno administrátorem nebo zákazníkem - není nutná žádná další akce"
 
-#: includes/w/W_RafflePlayWoo_Lucky.php:153
-msgid "Cannot create lucky numbers for this raffle."
-msgstr "Pro tuto tombolu nelze vytvořit šťastná čísla."
-
-#: includes/w/main/W_RafflePlayWoo_Main_Woocomerce_Info.php:21
-msgid "Cart and Checkout are now built using blocks by default"
-msgstr ""
-"Košík a Pokladna jsou nyní ve výchozím nastavení vytvořeny pomocí bloků"
-
-#: includes/w/main/W_RafflePlayWoo_Main_Woocomerce_Info.php:35
-msgid "Cart page is built using:"
-msgstr "Stránka košíku je vytvořena pomocí:"
-
-#: includes/w/W_RafflePlayWoo_ViewPage.php:345
-msgid "Change"
-msgstr "Změna"
-
-#: includes/w/W_RafflePlayWoo_ViewPage.php:341
-msgid "Change Ticket Number to: "
-msgstr "Změnit číslo letenky na:"
-
-#: includes/w/W_RafflePlayWoo_MainPage.php:756
+#: includes/w/W_RafflePlayWoo_MainPage.php:1429
 msgid ""
 "Change width, height, color, text size of the raffle ticket view in Thank "
 "you / Email"
@@ -657,86 +560,57 @@ msgstr ""
 "Změna šířky, výšky, barvy a velikosti textu zobrazení tombolového lístku v "
 "sekci Děkuji / E-mail"
 
-#: includes/w/main/W_RafflePlayWoo_Main_Woocomerce_Info.php:63
-msgid "Checkout page is built using:"
-msgstr "Pokladní stránka je vytvořena pomocí:"
+#: includes/releases/RafflePlayWoo_Release_221.php:29
+msgid "Changed Default background image is On, and color is Blue"
+msgstr "Změněno Výchozí obrázek na pozadí je Zapnuto a barva je Modrá"
 
-#: includes/RafflePlayWoo_Plugin.php:276
-#: includes/d/D_RafflePlayWoo_Reports.php:981
-#: includes/w/W_RafflePlayWoo_Reports.php:294
+#: includes/RafflePlayWoo_Plugin.php:278
+#: includes/w/W_RafflePlayWoo_Reports.php:277
 msgid "City"
 msgstr "Město"
 
-#: includes/w/W_RafflePlayWoo_ViewPage.php:181
+#: includes/w/W_RafflePlayWoo_ViewPage.php:171
 msgid "Clear"
 msgstr "Přehledně"
 
-#: includes/w/W_RafflePlayWoo_Reports.php:63
+#: includes/w/W_RafflePlayWoo_Reports.php:68
 msgid "Clear Dates"
 msgstr "Jasná data"
 
-#: includes/w/W_RafflePlayWoo_ViewPage.php:35
+#: includes/w/W_RafflePlayWoo_ViewPage.php:41
 msgid "Clear Filter"
 msgstr "Vymazat filtr"
 
-#: includes/w/W_RafflePlayWoo_Lucky.php:311
-#: includes/w/W_RafflePlayWoo_ViewPage.php:316
-#: includes/w/W_RafflePlayWoo_ViewPage.php:384
-#: includes/w/W_RafflePlayWoo_ViewPage.php:431
+#: includes/w/W_RafflePlayWoo_ViewPage.php:196
 msgid "Close"
 msgstr "Zavřít"
 
-#: includes/w/W_RafflePlayWoo_Reports.php:251
+#: includes/w/W_RafflePlayWoo_Reports.php:234
 msgid "Col Text"
 msgstr "Col Text"
 
-#: includes/w/W_RafflePlayWoo_MainPage.php:1048
+#: includes/w/W_RafflePlayWoo_MainPage.php:1802
 msgid "Color"
 msgstr "Barva"
 
-#: includes/w/main/W_RafflePlayWoo_Main_General.php:381
-msgid "Complete"
-msgstr "Kompletní"
+#: includes/releases/RafflePlayWoo_Release_22.php:8
+msgid "Compatible and tested with Wordpress Version 6.4"
+msgstr "Kompatibilní a testováno s verzí Wordpress 6.4"
 
-#: includes/w/main/W_RafflePlayWoo_Main_General.php:302
-#: includes/w/main/W_RafflePlayWoo_Main_General.php:306
-msgid "Completed"
-msgstr "Dokončeno"
+#: includes/releases/RafflePlayWoo_Release_23.php:19
+msgid "Compatible with Woocommerce Checkout blocks"
+msgstr "Kompatibilní s Woocommerce Checkout bloky"
 
-#: includes/w/W_RafflePlayWoo_Lucky.php:197
-msgid "Concentrate Number (pool)"
-msgstr "Číslo koncentrátu (bazén)"
-
-#: includes/w/W_RafflePlayWoo_Lucky.php:237
-msgid "Concentrate Number (Set per raffle)"
-msgstr "Číslo koncentrátu (sada na tombolu)"
-
-#: includes/RafflePlayWoo_Plugin.php:318
-msgid "Confirm Ticket Change"
-msgstr "Potvrzení změny letenky"
-
-#: includes/w/W_RafflePlayWoo_Promotion.php:261
-msgid ""
-"Congratulations, you are now entering the free raffle draw. Complete the "
-"purchase"
-msgstr ""
-"Gratulujeme, nyní se účastníte losování bezplatné tomboly. Dokončete nákup"
-
-#: includes/w/W_RafflePlayWoo_MainPage.php:902
+#: includes/w/W_RafflePlayWoo_MainPage.php:1581
 msgid "Content Display - Raffle Tickets"
 msgstr "Zobrazení obsahu - tombolové lístky"
 
-#: includes/w/main/W_RafflePlayWoo_Main_SearchTickets.php:163
-msgid "Copy Shortcode"
-msgstr "Kopírovat zkrácený kód"
+#: includes/w/promotion/W_RafflePlayWoo_Promotion_Tabs.php:43
+#: includes/w/promotion/W_RafflePlayWoo_Promotion_Tabs.php:76
+msgid "Copy and paste image url here"
+msgstr "Zkopírujte a vložte url adresu obrázku sem"
 
-#: includes/w/main/W_RafflePlayWoo_Main_SearchTickets.php:147
-msgid ""
-"Copy the shortcode and paste it in the page. (Enter unique shortcode id)"
-msgstr ""
-"Zkopírujte zkratku a vložte ji na stránku. (Zadejte jedinečné ID zkratky)"
-
-#: includes/w/W_RafflePlayWoo_MainPage.php:1155
+#: includes/w/W_RafflePlayWoo_MainPage.php:1909
 msgid ""
 "Copy the shortcode on any page or post, and change the values. Datetime can "
 "be of timestamp or format yyyy-mm-dd hh:mm:ss. Color and bgcolor can be of "
@@ -746,58 +620,39 @@ msgstr ""
 "Datum může být časové razítko nebo formát rrrr-mm-dd hh:mm:ss. Barva a "
 "bgcolor mohou být hexadecimální nebo rgb. Zbytek jsou jen popisky."
 
-#: includes/RafflePlayWoo_Plugin.php:316
-msgid "Could not generate Random ticket"
-msgstr "Nelze vygenerovat náhodný tip"
-
-#: includes/RafflePlayWoo_Raffles.php:415
-msgid "Could not remove products linked to this raffle"
-msgstr "Nelze odstranit produkty spojené s touto tombolou"
-
-#: includes/RafflePlayWoo_Raffles.php:411
-msgid "Could not remove raffle data"
-msgstr "Nelze odstranit údaje z tomboly"
-
-#: includes/RafflePlayWoo_Raffles.php:407
-msgid "Could not remove tickets for this raffle"
-msgstr "Nelze odstranit lístky pro tuto tombolu"
-
-#: includes/w/W_RafflePlayWoo_Raffles.php:405
-#: includes/w/W_RafflePlayWoo_Raffles.php:431
-#: includes/w/main/W_RafflePlayWoo_Main_General.php:450
-#: includes/w/main/W_RafflePlayWoo_Main_General.php:521
+#: includes/w/W_RafflePlayWoo_MainPage.php:600
+#: includes/w/W_RafflePlayWoo_MainPage.php:671
+#: includes/w/W_RafflePlayWoo_Raffles.php:307
 msgid "Countdown Image"
 msgstr "Odpočítávání obrazu"
 
-#: includes/w/W_RafflePlayWoo_MainPage.php:103
+#: includes/w/W_RafflePlayWoo_MainPage.php:148
 msgid "Countdown Settings"
 msgstr "Nastavení odpočítávání"
 
-#: includes/RafflePlayWoo_Plugin.php:273
-#: includes/d/D_RafflePlayWoo_Reports.php:549
-#: includes/d/D_RafflePlayWoo_Reports.php:679
-#: includes/d/D_RafflePlayWoo_Reports.php:983
-#: includes/w/W_RafflePlayWoo_Reports.php:296
+#: includes/RafflePlayWoo_Plugin.php:275
+#: includes/w/W_RafflePlayWoo_Reports.php:279
 msgid "Country"
 msgstr "Země"
 
-#: includes/RafflePlayWoo_Plugin.php:274
-#: includes/d/D_RafflePlayWoo_Reports.php:550
-#: includes/d/D_RafflePlayWoo_Reports.php:680
-#: includes/d/D_RafflePlayWoo_Reports.php:984
-#: includes/w/W_RafflePlayWoo_Reports.php:297
+#: includes/RafflePlayWoo_Plugin.php:276
+#: includes/w/W_RafflePlayWoo_Reports.php:280
 msgid "County"
 msgstr "Okres"
 
-#: includes/w/main/W_RafflePlayWoo_Main_SearchTickets.php:17
-msgid "Create a custom shortcode and show it on a page"
-msgstr "Vytvoření vlastního zkratkového kódu a jeho zobrazení na stránce"
+#: includes/w/W_RafflePlayWoo_MainPage.php:52
+msgid ""
+"Create a new product, go to \"Raffle Play Woo Settings\" tab and check the "
+"checkbox \"Raffle Play Product\""
+msgstr ""
+"Vytvořte nový produkt, přejděte na záložku \"Raffle Play Woo Settings\" a "
+"zaškrtněte políčko \"Raffle Play Product\""
 
-#: includes/w/W_RafflePlayWoo_MainPage.php:410
+#: includes/w/W_RafflePlayWoo_MainPage.php:1119
 msgid "Create a pdf attachment with the raffle info. Attached to the email"
 msgstr "Vytvořte přílohu pdf s informacemi o tombole. Přiložte k e-mailu"
 
-#: includes/w/W_RafflePlayWoo_Promotion.php:37
+#: includes/w/W_RafflePlayWoo_Promotion.php:40
 msgid ""
 "Create a promotional raffle with free tickets to boost your sales on your "
 "shop."
@@ -805,17 +660,15 @@ msgstr ""
 "Vytvořte propagační tombolu s volnými vstupenkami, abyste zvýšili prodej ve "
 "svém obchodě."
 
-#: includes/w/W_RafflePlayWoo_Lucky.php:26
-#: includes/w/W_RafflePlayWoo_MainPage.php:730
-#: includes/w/W_RafflePlayWoo_Raffles.php:361
+#: includes/w/W_RafflePlayWoo_Raffles.php:262
 msgid "Custom"
 msgstr "Vlastní"
 
-#: includes/w/W_RafflePlayWoo_Reports.php:180
+#: includes/w/W_RafflePlayWoo_Reports.php:172
 msgid "Custom Currency Symbol"
 msgstr "Vlastní symbol měny"
 
-#: includes/docs/RafflePlayWoo_Docs_Reports.php:15
+#: includes/docs/RafflePlayWoo_Docs_Reports.php:18
 msgid ""
 "Custom data captured at checkout. Click on the plus button, add the field "
 "META name in the db, and the column name"
@@ -823,317 +676,249 @@ msgstr ""
 "Vlastní údaje zachycené při pokladně. Klikněte na tlačítko plus, přidejte "
 "název pole META v db a název sloupce"
 
-#: includes/w/W_RafflePlayWoo_MainPage.php:1304
-msgid "Custom html class"
-msgstr "Vlastní třída html"
-
-#: includes/w/W_RafflePlayWoo_MainPage.php:1275
+#: includes/w/W_RafflePlayWoo_MainPage.php:2013
 msgid "Custom HTML classes"
 msgstr "Vlastní třídy HTML"
 
-#: includes/w/W_RafflePlayWoo_MainPage.php:1286
-msgid "Custom Progress Bar Shortcode"
-msgstr "Vlastní zkratka panelu průběhu"
+#: includes/w/W_RafflePlayWoo_MainPage.php:556
+msgid "Custom Image"
+msgstr "Vlastní obrázek"
 
-#: includes/RafflePlayWoo_Plugin.php:268
+#: includes/RafflePlayWoo_Plugin.php:270
 msgid "Customer Id"
 msgstr "Id zákazníka"
 
-#: includes/w/W_RafflePlayWoo_MainPage.php:118
-msgid "Customer Search Tickets"
-msgstr "Vyhledávání vstupenek zákazníků"
-
-#: includes/w/W_RafflePlayWoo_Promotion.php:222
-msgid ""
-"Customers are not allowed to add to cart, delete or update the promotional "
-"raffle product "
-msgstr ""
-"Zákazníci nemohou přidávat do košíku, mazat ani aktualizovat propagační "
-"produkt v tombole"
-
-#: includes/w/main/W_RafflePlayWoo_Main_SearchTickets.php:11
-msgid "Customers can search for their tickets"
-msgstr "Zákazníci mohou vyhledávat své vstupenky"
-
-#: includes/w/W_RafflePlayWoo_MainPage.php:1012
+#: includes/w/W_RafflePlayWoo_MainPage.php:1721
 msgid "Customize Countdown"
 msgstr "Přizpůsobení odpočítávání"
 
-#: includes/w/W_RafflePlayWoo_MainPage.php:754
+#: includes/w/W_RafflePlayWoo_MainPage.php:1427
 msgid "Customize how raffle ticket will show in Thank you Page / Email"
 msgstr ""
 "Přizpůsobení způsobu zobrazení tombolového lístku na stránce s poděkováním / "
 "v e-mailu"
 
-#: includes/w/W_RafflePlayWoo_MainPage.php:1189
+#: includes/w/W_RafflePlayWoo_MainPage.php:1922
 msgid "Customize Progress Bar"
 msgstr "Přizpůsobení panelu průběhu"
 
-#: includes/d/D_RafflePlayWoo_Reports.php:136
-#: includes/w/W_RafflePlayWoo_Reports.php:72
+#: includes/w/W_RafflePlayWoo_Reports.php:77
 msgid "Daily Sales"
 msgstr "Denní prodej"
 
-#. Author of the plugin
-msgid "dan009"
-msgstr "dan009"
-
-#: includes/docs/RafflePlayWoo_Docs_DefaultRaffle.php:41
+#: includes/docs/RafflePlayWoo_Docs_DefaultRaffle.php:43
 msgid "Date and time when the raffle tickets are available for purchase"
 msgstr "Datum a čas, kdy je možné zakoupit lístky do tomboly"
 
-#: includes/docs/RafflePlayWoo_Docs_DefaultRaffle.php:46
+#: includes/docs/RafflePlayWoo_Docs_DefaultRaffle.php:48
 msgid "Date and time when the raffle will end"
 msgstr "Datum a čas ukončení tomboly"
 
-#: includes/RafflePlayWoo_Countdown.php:52
-msgid "Days"
-msgstr "Dny"
-
-#: includes/w/W_RafflePlayWoo_MainPage.php:1058
+#: includes/w/W_RafflePlayWoo_MainPage.php:1812
 msgid "Days Label"
 msgstr "Označení dnů"
 
-#: includes/w/W_RafflePlayWoo_MainPage.php:1144
-#: includes/w/W_RafflePlayWoo_MainPage.php:1171
-msgid "Days left until Christmas 2025"
-msgstr "Dny zbývající do Vánoc 2025"
-
-#: includes/w/W_RafflePlayWoo_Reports.php:256
+#: includes/w/W_RafflePlayWoo_Reports.php:238
+#, fuzzy
+#| msgid ""
+#| "DB  Name  is going to be extracted from the order metadata. ( E.g Data "
+#| "captured at checkout)"
 msgid ""
-"DB  Name  is going to be extracted from the order metadata. ( E.g Data "
+"DB  Name  is going to be extracted from the order metadata. (E.g. Data "
 "captured at checkout)"
 msgstr ""
 "Název DB bude získán z metadat objednávky. ( Např. údaje zachycené při "
 "objednávce)"
 
-#: includes/w/W_RafflePlayWoo_Reports.php:252
+#: includes/w/W_RafflePlayWoo_Reports.php:235
 msgid "DB Meta Name"
 msgstr "Meta název DB"
 
-#: includes/d/D_RafflePlayWoo_Reports.php:508
-msgid "December"
-msgstr "Prosinec"
+#: includes/w/W_RafflePlayWoo_MainPage.php:99
+msgid "Default Raffle"
+msgstr "Výchozí tombola"
 
-#: includes/w/W_RafflePlayWoo_MainPage.php:53
-msgid "Default Raffle (ID - 0)"
-msgstr "Výchozí tombola (ID - 0)"
+#: includes/w/W_RafflePlayWoo_MainPage.php:434
+msgid "Default Raffle has no products linked"
+msgstr "Výchozí tombola nemá žádné propojené produkty"
 
-#: includes/w/main/W_RafflePlayWoo_Main_General.php:273
-msgid "Default Raffle has no products"
-msgstr "Výchozí tombola nemá žádné produkty"
-
-#: includes/RafflePlayWoo_Plugin.php:326
-#: includes/w/W_RafflePlayWoo_Lucky.php:485
-msgid "Delete"
-msgstr "Odstranit"
-
-#: includes/w/W_RafflePlayWoo_ViewPage.php:38
-#, fuzzy
-#| msgid "Delete Raffle Tickets"
-msgid "Delete All Raffle Tickets"
+#: includes/w/W_RafflePlayWoo_ViewPage.php:44
+msgid "Delete Raffle Tickets"
 msgstr "Odstranění lístků do tomboly"
 
-#: includes/RafflePlayWoo_Plugin.php:333
-msgid "Delete Lucky Number?"
-msgstr "Smazat šťastné číslo?"
+#: includes/w/W_RafflePlayWoo_MainPage.php:1733
+msgid "Display Countdown on Product Page"
+msgstr "Zobrazení odpočítávání na stránce produktu"
 
-#: includes/w/main/W_RafflePlayWoo_Main_General.php:388
-msgid "Deprecated functionality - use function above"
-msgstr "Zastaralá funkce - použijte výše uvedenou funkci"
+#: includes/w/promotion/W_RafflePlayWoo_Promotion_Tabs.php:41
+#: includes/w/promotion/W_RafflePlayWoo_Promotion_Tabs.php:74
+msgid "Display image instead of the crossword"
+msgstr "Zobrazení obrázku místo křížovky"
 
-#: includes/w/W_RafflePlayWoo_MainPage.php:227
-msgid ""
-"Display information to user when raffle is terminated, or there are no more "
-"tickets, or raffle hasnt started etc."
-msgstr ""
-"Zobrazení informace uživateli, když je tombola ukončena, nebo nejsou k "
-"dispozici žádné další lístky, nebo tombola nebyla zahájena atd."
-
-#: includes/w/main/W_RafflePlayWoo_Main_SearchTickets.php:122
-msgid "Display message when no tickets found"
-msgstr "Zobrazení zprávy, když nebyly nalezeny žádné tipy"
-
-#: includes/w/main/W_RafflePlayWoo_Main_General.php:333
-msgid "Do not generate Raffle Tickets for Orders with Status:"
-msgstr "Nevytvářejte tombolové lístky pro objednávky se stavem:"
-
-#: includes/w/W_RafflePlayWoo_MainPage.php:1124
+#: includes/w/W_RafflePlayWoo_MainPage.php:1878
 msgid "Do you want to display a countdown in the home page? or any other page?"
 msgstr "Chcete zobrazit odpočet na domovské stránce? nebo na jiné stránce?"
 
-#: includes/w/W_RafflePlayWoo_Info.php:54
+#: includes/w/W_RafflePlayWoo_Info.php:23
 msgid "Doc - Default Raffle Setup"
 msgstr "Dokument - Výchozí nastavení tomboly"
 
-#: includes/w/W_RafflePlayWoo_Info.php:70
+#: includes/w/W_RafflePlayWoo_Info.php:39
 msgid "Doc - Email PDF Attachment"
 msgstr "Dokument - Příloha PDF e-mailem"
 
-#: includes/w/W_RafflePlayWoo_Info.php:50
+#: includes/w/W_RafflePlayWoo_Info.php:19
 msgid "Doc - Installation"
 msgstr "Dokument - Instalace"
 
-#: includes/w/W_RafflePlayWoo_Info.php:58
+#: includes/w/W_RafflePlayWoo_Info.php:27
 msgid "Doc - Raffles Setup"
 msgstr "Doc - Nastavení tomboly"
 
-#: includes/w/W_RafflePlayWoo_Info.php:66
+#: includes/w/W_RafflePlayWoo_Info.php:35
 msgid "Doc - Reports Page"
 msgstr "Dokument - Stránka se zprávami"
 
-#: includes/w/W_RafflePlayWoo_Info.php:62
+#: includes/w/W_RafflePlayWoo_Info.php:31
 msgid "Doc - Winners Page"
 msgstr "Doc - Stránka vítězů"
 
-#: includes/w/W_RafflePlayWoo_Info.php:133
-msgid "Domain License"
-msgstr "Licence na doménu"
+#: includes/RafflePlayWoo_LifeCycle.php:321
+msgid "Documentation"
+msgstr "Dokumentace"
 
-#: includes/w/W_RafflePlayWoo_Reports.php:235
+#: includes/docs/RafflePlayWoo_Docs_Pdf_Attachment.php:18
+#, php-format
+msgid "Documentation - How to add custom data to pdf. View %s "
+msgstr "Dokumentace - Jak přidat vlastní data do pdf. Zobrazit %s"
+
+#: includes/w/W_RafflePlayWoo_Reports.php:218
 msgid "Drag & drop to remove from Report Columns"
 msgstr "Odstranění ze sloupců sestavy přetažením myší"
 
-#: includes/docs/RafflePlayWoo_Docs_Winners.php:5
+#: includes/docs/RafflePlayWoo_Docs_Winners.php:8
 msgid "Due to lack of transparency, we do not provide random winner generator"
 msgstr ""
 "Z důvodu nedostatečné transparentnosti neposkytujeme generátor náhodných "
 "výherců"
 
-#: includes/w/W_RafflePlayWoo_ViewPage.php:94
+#: includes/w/W_RafflePlayWoo_MainPage.php:421
+msgid "Dummy - Non Raffle Product"
+msgstr "Figurína - výrobek, který není součástí tomboly"
+
+#: includes/w/W_RafflePlayWoo_ViewPage.php:101
 msgid "Duplicates"
 msgstr "Duplikáty"
 
-#: includes/w/W_RafflePlayWoo_ViewPage.php:397
-msgid "Duplicates found in this raffle"
-msgstr "Duplikáty nalezené v této tombole"
+#: includes/docs/RafflePlayWoo_Docs_Pdf_Attachment.php:11
+#, php-format
+msgid "Each Setting explained for PDF Attachment. View %s "
+msgstr "Každé nastavení vysvětleno pro přílohu PDF. Zobrazit %s"
 
-#: includes/RafflePlayWoo_Plugin.php:325
-#: includes/w/W_RafflePlayWoo_Lucky.php:472
-msgid "Edit"
-msgstr "Upravit"
-
-#: includes/RafflePlayWoo_Plugin.php:289
+#: includes/RafflePlayWoo_Plugin.php:292
 msgid "Edit Raffle"
 msgstr "Upravit tombolu"
 
-#: includes/w/W_RafflePlayWoo_ViewPage.php:331
-msgid "Edit Ticket"
-msgstr "Upravit letenku"
-
-#: includes/w/W_RafflePlayWoo_MainPage.php:1239
+#: includes/w/W_RafflePlayWoo_MainPage.php:1977
 msgid "eg: 20/100 tickets sold - 80 left"
 msgstr "např.: 20/100 prodaných vstupenek - zbývá 80"
 
-#: includes/w/W_RafflePlayWoo_Raffles.php:134
-#: includes/w/main/W_RafflePlayWoo_Main_General.php:165
+#: includes/w/W_RafflePlayWoo_MainPage.php:334
 msgid "Eg: Leading zero set to 5, prefix T-, ticket is 12 => result: T-00012"
 msgstr ""
 "Např.: Vedoucí nula nastavena na 5, prefix T-, tip je 12 => výsledek: T-00012"
 
-#: includes/w/W_RafflePlayWoo_MainPage.php:184
+#: includes/w/W_RafflePlayWoo_MainPage.php:899
 msgid "Eg: Raffle draw is on 25th of June 2021"
 msgstr "Například: Losování tomboly se koná 25. června 2021"
 
-#: includes/w/W_RafflePlayWoo_MainPage.php:1216
+#: includes/w/W_RafflePlayWoo_MainPage.php:1955
 msgid "eg: Raffle has 1000 tickets available, the progress will show."
 msgstr "např.: Tombola má k dispozici 1000 vstupenek, zobrazí se průběh."
 
-#: includes/w/W_RafflePlayWoo_MainPage.php:1197
+#: includes/w/W_RafflePlayWoo_MainPage.php:1936
 msgid "eg: raffle is terminated, raffle hasn't started, raffle has ended"
 msgstr "např.: tombola je ukončena, tombola nezačala, tombola skončila"
 
-#: includes/w/W_RafflePlayWoo_Raffles.php:294
+#: includes/w/W_RafflePlayWoo_Raffles.php:198
 msgid "Eg: Raffle takes place on 10th of January 2021"
 msgstr "Např.: tombola se koná 10. ledna 2021"
 
-#: includes/RafflePlayWoo_Plugin.php:267
-#: includes/d/D_RafflePlayWoo_Reports.php:985
-#: includes/templates/customer_search.php:15
-#: includes/w/W_RafflePlayWoo_Reports.php:298
-#: includes/w/main/W_RafflePlayWoo_Main_SearchTickets.php:61
+#: includes/RafflePlayWoo_Plugin.php:269
+#: includes/w/W_RafflePlayWoo_Reports.php:281
 msgid "Email"
 msgstr "E-mail"
 
-#: includes/w/W_RafflePlayWoo_Raffles.php:291
+#: includes/w/W_RafflePlayWoo_Raffles.php:195
 msgid "Email Extra Line Text"
 msgstr "Text extra řádku e-mailu"
 
-#: includes/docs/RafflePlayWoo_Docs_DefaultRaffle.php:68
-#: includes/w/W_RafflePlayWoo_MainPage.php:68
-msgid "Email Template & Thank you Page"
-msgstr "Šablona e-mailu a děkovná stránka"
+#: includes/docs/RafflePlayWoo_Docs_DefaultRaffle.php:70
+#: includes/w/W_RafflePlayWoo_MainPage.php:110
+msgid "Email Template"
+msgstr "Šablona e-mailu"
 
-#: includes/w/main/W_RafflePlayWoo_Main_General.php:414
+#: includes/w/W_RafflePlayWoo_MainPage.php:500
 msgid "Enable Duplicates Fixing after Order Created"
 msgstr "Povolit opravu duplicit po vytvoření objednávky"
 
-#: includes/w/W_RafflePlayWoo_MainPage.php:408
+#: includes/w/W_RafflePlayWoo_MainPage.php:1117
 msgid "Enable PDF Email Attachment"
 msgstr "Povolení přílohy e-mailu PDF"
 
-#: includes/w/W_RafflePlayWoo_MainPage.php:836
+#: includes/w/W_RafflePlayWoo_MainPage.php:1514
 msgid "Enable Raffle Tab in Woocommerce Account"
 msgstr "Povolení karty Tombola v účtu Woocommerce"
 
-#: includes/RafflePlayWoo_Plugin.php:296
-#: includes/w/W_RafflePlayWoo_Raffles.php:230
+#: includes/RafflePlayWoo_Plugin.php:299
+#: includes/w/W_RafflePlayWoo_Raffles.php:169
 msgid "End Date"
 msgstr "Datum ukončení"
 
-#: includes/docs/RafflePlayWoo_Docs_DefaultRaffle.php:127
+#: includes/docs/RafflePlayWoo_Docs_DefaultRaffle.php:129
 #, php-format
 msgid "End date is set as early than today - notify user - %s as end date"
 msgstr ""
 "Datum ukončení je nastaveno dříve než dnes - upozorněte uživatele - %s jako "
 "datum ukončení"
 
-#: includes/w/W_RafflePlayWoo_MainPage.php:1109
+#: includes/w/W_RafflePlayWoo_MainPage.php:1863
 msgid "Ends In Label"
 msgstr "Končí na štítku"
 
-#: includes/w/W_RafflePlayWoo_Info.php:88
-msgid "Enter the license number"
-msgstr "Zadejte číslo licence"
+#: includes/RafflePlayWoo_LifeCycle.php:1349
+msgid ""
+"Enter the number or raffle tickets you want to generate for this product."
+msgstr ""
+"Zadejte počet tombolových lístků, které chcete pro tento produkt vygenerovat."
 
-#: includes/RafflePlayWoo_Plugin.php:257
+#: includes/RafflePlayWoo_Plugin.php:259
 msgid "Error Parsing Data"
 msgstr "Chyba při parsování dat"
 
-#: includes/RafflePlayWoo_Plugin.php:319
-msgid "Error. Could not change the number. Refresh the page and try again"
-msgstr "Chyba. Číslo se nepodařilo změnit. Obnovte stránku a zkuste to znovu"
-
-#: raffle-play-woo.php:27
+#: raffle-play-woo.php:26
 msgid ""
 "Error: plugin \"Raffle Play\" requires a higher version of PHP to be running."
 msgstr "Chyba: zásuvný modul \"Raffle Play\" vyžaduje vyšší verzi PHP."
 
-#: includes/w/W_RafflePlayWoo_Lucky.php:213
-msgid ""
-"Example: Concentrate number is 100, customer buys 20 tickets, and there are "
-"4 lucky numbers not won. The pool to draw one winning number is 124. Changes "
-"to win is 4/124 for each number drawn from 24 purchased. (Extremely high to "
-"win)"
-msgstr ""
-"Příklad: Zákazník si koupí 20 tiketů a nevyhraje 4 šťastná čísla. Fond pro "
-"vylosování jednoho výherního čísla je 124. Změna na výhru je 4/124 pro každé "
-"vylosované číslo z 24 zakoupených. (Extrémně vysoká pravděpodobnost výhry)"
-
-#: includes/w/W_RafflePlayWoo_ViewPage.php:479
+#: includes/w/W_RafflePlayWoo_ViewPage.php:244
 msgid "Execute"
 msgstr "Provést"
 
-#: includes/w/W_RafflePlayWoo_Reports.php:144
+#: includes/w/W_RafflePlayWoo_Reports.php:145
 msgid "Export Columns"
 msgstr "Sloupce pro export"
 
-#: includes/RafflePlayWoo_Plugin.php:303
-#: includes/w/W_RafflePlayWoo_Winners.php:99
+#: includes/RafflePlayWoo_Includes.php:194
+msgid "Extra Feedback..."
+msgstr "Zpětná vazba navíc..."
+
+#: includes/RafflePlayWoo_Plugin.php:306
+#: includes/w/W_RafflePlayWoo_Winners.php:86
 msgid "Extra Info"
 msgstr "Další informace"
 
-#: includes/w/W_RafflePlayWoo_MainPage.php:179
+#: includes/w/W_RafflePlayWoo_MainPage.php:893
 msgid ""
 "Extra info about raffle displayed on next table row. Leave empty to skip. Eg:"
 " Raffle draw is on 25th of June 2021. Good Luck!"
@@ -1141,120 +926,96 @@ msgstr ""
 "Další informace o tombole se zobrazí na dalším řádku tabulky. Pro přeskočení "
 "nechte prázdné. Např: Losování tomboly se koná 25. června 2021. Hodně štěstí!"
 
-#: includes/w/W_RafflePlayWoo_MainPage.php:624
+#: includes/w/W_RafflePlayWoo_MainPage.php:1345
 msgid "Extra Info Footer (html)"
 msgstr "Další informace v zápatí (html)"
 
-#: includes/docs/RafflePlayWoo_Docs_DefaultRaffle.php:90
+#: includes/docs/RafflePlayWoo_Docs_DefaultRaffle.php:92
 msgid "Extra Info Line"
 msgstr "Extra informační linka"
 
-#: includes/docs/RafflePlayWoo_Docs_DefaultRaffle.php:91
+#: includes/docs/RafflePlayWoo_Docs_DefaultRaffle.php:93
 msgid ""
 "Extra information about the raffle (like when/where the draw is taking place)"
 msgstr "Další informace o tombole (např. kdy/kde se losování koná)"
 
-#: includes/w/W_RafflePlayWoo_MainPage.php:177
+#: includes/w/W_RafflePlayWoo_MainPage.php:891
 msgid "Extra Line Info"
 msgstr "Další informace o lince"
 
-#: includes/w/W_RafflePlayWoo_MainPage.php:88
+#: includes/w/W_RafflePlayWoo_MainPage.php:129
 msgid "Extra Settings"
 msgstr "Další nastavení"
 
-#: includes/w/W_RafflePlayWoo_MainPage.php:647
+#: includes/w/W_RafflePlayWoo_MainPage.php:1371
 msgid "Extra Style (CSS)"
 msgstr "Extra styl (CSS)"
 
-#: includes/w/main/W_RafflePlayWoo_Main_General.php:349
+#: includes/w/W_RafflePlayWoo_MainPage.php:457
 msgid "Failed"
 msgstr "Neúspěšný"
 
-#: includes/d/D_RafflePlayWoo_Reports.php:498
-msgid "February"
-msgstr "Únor"
-
-#: includes/w/W_RafflePlayWoo_ViewPage.php:32
-#: includes/w/W_RafflePlayWoo_ViewPage.php:130
-#: includes/w/W_RafflePlayWoo_ViewPage.php:179
-#: includes/w/W_RafflePlayWoo_ViewPage.php:305
+#: includes/w/W_RafflePlayWoo_ViewPage.php:38
+#: includes/w/W_RafflePlayWoo_ViewPage.php:135
+#: includes/w/W_RafflePlayWoo_ViewPage.php:169
+#: includes/w/W_RafflePlayWoo_ViewPage.php:185
 msgid "Filter"
 msgstr "Filtr"
 
-#: includes/docs/RafflePlayWoo_Docs_Installation.php:49
+#: includes/docs/RafflePlayWoo_Docs_Installation.php:52
 msgid "Finish"
 msgstr "Dokončení"
 
-#: includes/RafflePlayWoo_Plugin.php:265
-#: includes/d/D_RafflePlayWoo_Reports.php:977
-#: includes/templates/customer_search.php:16
-#: includes/w/W_RafflePlayWoo_Reports.php:290
-#: includes/w/main/W_RafflePlayWoo_Main_SearchTickets.php:91
+#: includes/RafflePlayWoo_Plugin.php:267
+#: includes/w/W_RafflePlayWoo_Reports.php:273
 msgid "First Name"
 msgstr "Jméno"
 
-#: includes/w/W_RafflePlayWoo_MainPage.php:637
+#: includes/releases/RafflePlayWoo_Release_23.php:14
+msgid "Fixed Backround image display for tickets."
+msgstr "Opraveno zobrazení obrázku v pozadí u tipů."
+
+#: includes/w/W_RafflePlayWoo_MainPage.php:1360
 msgid "Footer Height (px)"
 msgstr "Výška zápatí (px)"
 
-#: includes/docs/RafflePlayWoo_Docs_Installation.php:27
+#: includes/docs/RafflePlayWoo_Docs_Installation.php:30
 msgid "For now your product is under the Default raffle "
 msgstr "Prozatím je váš produkt v části Výchozí tombola"
 
-#: includes/docs/RafflePlayWoo_Docs_Installation.php:56
+#: includes/docs/RafflePlayWoo_Docs_Installation.php:59
 msgid "For suggestions email me at developer@tuskcode.com"
 msgstr "Návrhy mi napište na developer@tuskcode.com"
 
-#: includes/w/main/W_RafflePlayWoo_Main_Woocomerce_Info.php:29
-msgid ""
-"For the plugin to work properly you need to correct the below based on your "
-"website"
-msgstr ""
-"Aby plugin fungoval správně, je třeba na základě vašich webových stránek "
-"opravit následující položky"
+#: includes/RafflePlayWoo_LifeCycle.php:1368
+msgid "Free Version only works with Simple Product"
+msgstr "Bezplatná verze funguje pouze s jednoduchým produktem"
 
-#: includes/w/W_RafflePlayWoo_ViewPage.php:140
+#: includes/w/W_RafflePlayWoo_ViewPage.php:145
 msgid "From"
 msgstr "Z"
 
-#: includes/w/W_RafflePlayWoo_Reports.php:53
+#: includes/w/W_RafflePlayWoo_Reports.php:57
 msgid "From Date"
 msgstr "Od data"
 
-#: includes/w/main/W_RafflePlayWoo_Main_General.php:407
-msgid ""
-"Functionality moved into \"View Tickets\" page - now checking per raffle"
-msgstr ""
-"Funkce přesunuta na stránku \"Zobrazit vstupenky\" - nyní se kontroluje "
-"podle jednotlivých loterií"
-
-#: includes/w/W_RafflePlayWoo_MainPage.php:62
+#: includes/w/W_RafflePlayWoo_MainPage.php:106
 msgid "General"
 msgstr "Obecné"
 
-#: includes/docs/RafflePlayWoo_Docs_DefaultRaffle.php:4
+#: includes/docs/RafflePlayWoo_Docs_DefaultRaffle.php:6
 msgid "General Settings"
 msgstr "Obecná nastavení"
 
-#: includes/releases/RafflePlayWoo_Release_600.php:8
-msgid "Generate and Show Raffle tickets at Checkout"
-msgstr "Generování a zobrazování tombolových lístků na pokladně"
-
-#: includes/w/W_RafflePlayWoo_Raffles.php:183
+#: includes/w/W_RafflePlayWoo_MainPage.php:292
 msgid "Generate and Show Raffle tickets at checkout"
 msgstr "Generování a zobrazení tombolových lístků u pokladny"
 
-#: includes/w/main/W_RafflePlayWoo_Main_General.php:286
-msgid "Generate Raffle Tickets for Order Status"
-msgstr "Generování tombolových lístků pro stav objednávky"
-
-#: includes/w/W_RafflePlayWoo_Raffles.php:173
-#: includes/w/main/W_RafflePlayWoo_Main_General.php:112
+#: includes/w/W_RafflePlayWoo_MainPage.php:275
 msgid "Generate Random Tickets "
 msgstr "Generování náhodných tipů"
 
-#: includes/w/W_RafflePlayWoo_Raffles.php:163
-#: includes/w/main/W_RafflePlayWoo_Main_General.php:103
+#: includes/w/W_RafflePlayWoo_MainPage.php:266
 msgid ""
 "Generate Random Tickets within the range created by start ticket plus number "
 "of tickets. ***IMPORTANT*** Do not change the raffle ticket system from "
@@ -1264,50 +1025,36 @@ msgstr ""
 "tipů. ***DŮLEŽITÉ*** Po zakoupení vstupenek neměňte systém losování z "
 "náhodného na inline***"
 
-#: includes/w/W_RafflePlayWoo_Reports.php:157
-msgid "Generate Report"
-msgstr "Vytvořit zprávu"
-
-#: includes/w/main/W_RafflePlayWoo_Main_General.php:124
-msgid "Generate, Reserve, and Show Raffle tickets at checkout"
-msgstr "Generování, rezervace a zobrazení lístků do tomboly u pokladny"
-
-#: includes/w/main/W_RafflePlayWoo_Main_GenCheckout.php:11
+#: includes/w/main/W_RafflePlayWoo_Main_GenCheckout.php:16
+#, fuzzy
+#| msgid "One Raffle tickets at checkout."
 msgid "Generated Raffle tickets at Checkout"
-msgstr "Vygenerované lístky do tomboly na pokladně"
+msgstr "Jeden lístek do tomboly u pokladny."
 
-#: includes/w/W_RafflePlayWoo_MainPage.php:113
+#: includes/w/W_RafflePlayWoo_MainPage.php:158
 msgid "Generated Tickets at Checkout"
 msgstr "Vygenerované vstupenky na pokladně"
 
-#: includes/w/W_RafflePlayWoo_Lucky.php:320
-msgid "Get Random"
-msgstr "Získat náhodný výběr"
+#: includes/RafflePlayWoo_Includes.php:36
+msgid "Get Premium License"
+msgstr "Získat prémiovou licenci"
 
-#: includes/w/W_RafflePlayWoo_Reports.php:211
+#: includes/w/W_RafflePlayWoo_Reports.php:201
 msgid "Get Sale By Product"
 msgstr "Získat prodej podle produktu"
 
-#: includes/w/W_RafflePlayWoo_ViewPage.php:349
-msgid "Give Random"
-msgstr "Dejte náhodný"
+#: includes/w/W_RafflePlayWoo_Reports.php:153
+msgid "Go"
+msgstr "Přejít na"
 
-#: includes/releases/RafflePlayWoo_Release_590.php:19
-msgid ""
-"Giveaway free raffle tickets when customers buy a certain amount at the "
-"checkout"
-msgstr ""
-"Rozdávání lístků do tomboly zdarma, když zákazníci u pokladny nakoupí "
-"určitou částku"
-
-#: includes/docs/RafflePlayWoo_Docs_Installation.php:14
+#: includes/docs/RafflePlayWoo_Docs_Installation.php:17
 msgid ""
 "Go to 'Products' page and create a new product. But don't leave the page yet."
 msgstr ""
 "Přejděte na stránku \"Produkty\" a vytvořte nový produkt. Stránku však zatím "
 "neopouštějte."
 
-#: includes/docs/RafflePlayWoo_Docs_Installation.php:35
+#: includes/docs/RafflePlayWoo_Docs_Installation.php:38
 msgid ""
 "Go to General Setting (Default Raffle)  and edit the 'Email Template' "
 "section."
@@ -1315,73 +1062,43 @@ msgstr ""
 "Přejděte do části Obecné nastavení (Výchozí loterie) a upravte část "
 "\"Šablona e-mailu\"."
 
-#: includes/w/W_RafflePlayWoo_Lucky.php:20
-#: includes/w/W_RafflePlayWoo_MainPage.php:724
-#: includes/w/W_RafflePlayWoo_Raffles.php:355
+#: includes/w/W_RafflePlayWoo_MainPage.php:554
+#: includes/w/W_RafflePlayWoo_Raffles.php:256
 msgid "Gold"
 msgstr "Zlato"
 
-#: includes/w/W_RafflePlayWoo_Lucky.php:21
-#: includes/w/W_RafflePlayWoo_MainPage.php:725
-#: includes/w/W_RafflePlayWoo_Raffles.php:356
+#: includes/w/W_RafflePlayWoo_Raffles.php:257
 msgid "Gold Lines"
 msgstr "Zlaté linie"
 
-#: includes/docs/RafflePlayWoo_Docs_Installation.php:51
+#: includes/docs/RafflePlayWoo_Docs_Installation.php:54
 msgid "Good luck, and stay updated for new plugin changes on "
 msgstr ""
 "Hodně štěstí, a zůstaňte informováni o nových změnách zásuvných modulů na "
 "webu"
 
-#: includes/w/W_RafflePlayWoo_Lucky.php:22
-#: includes/w/W_RafflePlayWoo_MainPage.php:726
-#: includes/w/W_RafflePlayWoo_Raffles.php:357
+#: includes/w/W_RafflePlayWoo_Raffles.php:258
 msgid "Gray"
 msgstr "Šedá"
 
-#: includes/w/W_RafflePlayWoo_Reports.php:149
-msgid "Group Tickets by Order"
-msgstr "Skupinové vstupenky podle objednávky"
-
-#: includes/RafflePlayWoo_Plugin.php:322
-msgid ""
-"Have you waited for the request to load? No Tickets Changes yet recorded"
-msgstr ""
-"Čekali jste na načtení požadavku? Zatím nebyly zaznamenány žádné změny tipů"
-
-#: includes/w/W_RafflePlayWoo_Reports.php:217
-msgid ""
-"Having different raffle tickets in the same Order, the reports will not "
-"retrieve the correct data (choose Product)"
-msgstr ""
-"Pokud jsou ve stejné objednávce různé tombolové lístky, sestavy nezískají "
-"správná data (vyberte produkt)"
-
-#: includes/w/W_RafflePlayWoo_MainPage.php:537
+#: includes/w/W_RafflePlayWoo_MainPage.php:1250
 msgid "Header Logo Image (only .jpeg)"
 msgstr "Obrázek loga v záhlaví (pouze .jpeg)"
 
-#: includes/docs/RafflePlayWoo_Docs_DefaultRaffle.php:75
-#: includes/w/W_RafflePlayWoo_MainPage.php:139
+#: includes/docs/RafflePlayWoo_Docs_DefaultRaffle.php:77
+#: includes/w/W_RafflePlayWoo_MainPage.php:852
 msgid "Header Text"
 msgstr "Text záhlaví"
 
-#: includes/w/main/W_RafflePlayWoo_Main_SearchTickets.php:28
-msgid "HERE"
-msgstr "ZDE"
-
-#: includes/w/main/W_RafflePlayWoo_Main_General.php:488
-#: includes/w/main/W_RafflePlayWoo_Main_General.php:551
-#: includes/w/main/W_RafflePlayWoo_Main_General.php:624
-#: includes/w/main/W_RafflePlayWoo_Main_General.php:686
+#: includes/w/W_RafflePlayWoo_MainPage.php:637
+#: includes/w/W_RafflePlayWoo_MainPage.php:699
+#: includes/w/W_RafflePlayWoo_MainPage.php:769
+#: includes/w/W_RafflePlayWoo_MainPage.php:831
+#: includes/w/W_RafflePlayWoo_MainPage.php:1763
 msgid "Here"
 msgstr "Zde"
 
-#: includes/releases/RafflePlayWoo_Release_584.php:32
-msgid "Here are the Capabilities listed:"
-msgstr "Zde jsou uvedeny schopnosti:"
-
-#: includes/w/W_RafflePlayWoo_MainPage.php:1128
+#: includes/w/W_RafflePlayWoo_MainPage.php:1882
 msgid ""
 "Here is an example on how to display a custom counter on any page with "
 "tuskcode countdwon"
@@ -1389,43 +1106,31 @@ msgstr ""
 "Zde je příklad, jak zobrazit vlastní počítadlo na libovolné stránce pomocí "
 "tuskcode countdwon"
 
-#: includes/w/W_RafflePlayWoo_MainPage.php:1020
+#: includes/w/W_RafflePlayWoo_MainPage.php:1775
 msgid "Hide \"Add To Cart\" Button"
 msgstr "Skrýt tlačítko \"Přidat do košíku\""
 
-#: includes/w/W_RafflePlayWoo_MainPage.php:1195
+#: includes/w/W_RafflePlayWoo_MainPage.php:1934
 msgid "Hide Progress Bar if the product is not purchasable"
 msgstr "Skrýt ukazatel průběhu, pokud produkt nelze zakoupit"
 
-#: includes/w/W_RafflePlayWoo_MainPage.php:666
+#: includes/w/W_RafflePlayWoo_MainPage.php:1391
 msgid "Hide Terminated Raffles in the Product->Raffles List"
 msgstr "Skrytí ukončených loterií v seznamu Produkt->Loterie"
 
-#: includes/w/W_RafflePlayWoo_ViewPage.php:357
-msgid "History Changes"
-msgstr "Změny v historii"
-
-#: includes/RafflePlayWoo_Countdown.php:53
-msgid "Hours"
-msgstr "Hodiny"
-
-#: includes/w/W_RafflePlayWoo_MainPage.php:1068
+#: includes/w/W_RafflePlayWoo_MainPage.php:1822
 msgid "Hours Label"
 msgstr "Označení hodin"
 
-#: includes/w/W_RafflePlayWoo_MainPage.php:1151
+#: includes/w/W_RafflePlayWoo_MainPage.php:1905
 msgid "How it works."
 msgstr "Jak to funguje."
 
-#. URI of the plugin
-msgid "https://tuskcode.com"
-msgstr "https://tuskcode.com"
-
-#: includes/RafflePlayWoo_Plugin.php:277
+#: includes/RafflePlayWoo_Plugin.php:279
 msgid "Id"
 msgstr "Id"
 
-#: includes/w/main/W_RafflePlayWoo_Main_General.php:80
+#: includes/w/W_RafflePlayWoo_MainPage.php:242
 msgid ""
 "If changing the ticket no while raffle is running, make sure is above the "
 "last used ticket."
@@ -1433,11 +1138,11 @@ msgstr ""
 "Pokud měníte tip č. v průběhu losování, ujistěte se, že je nad posledním "
 "použitým tipem."
 
-#: includes/w/W_RafflePlayWoo_Reports.php:182
+#: includes/w/W_RafflePlayWoo_Reports.php:174
 msgid "If empty, use woocommerce currency"
 msgstr "Pokud je prázdný, použijte měnu woocommerce"
 
-#: includes/w/W_RafflePlayWoo_MainPage.php:839
+#: includes/w/W_RafflePlayWoo_MainPage.php:1517
 msgid ""
 "If Enabled go to Settings ->\n"
 "                                                     Permalinks and click on "
@@ -1448,38 +1153,59 @@ msgstr ""
 "na Uložit změny, aby se karta zobrazila v účtu Woocommerce - proveďte to "
 "jednou"
 
-#: includes/w/W_RafflePlayWoo_MainPage.php:1022
-msgid "If Raffle hasn't started, it's finished or terminated"
-msgstr "Pokud loterie nebyla spuštěna, je ukončena nebo přerušena"
+#: includes/w/promotion/W_RafflePlayWoo_Promotion_Tabs.php:38
+#: includes/w/promotion/W_RafflePlayWoo_Promotion_Tabs.php:71
+msgid "If not allowed to play the crossword based on the rules"
+msgstr "Pokud není povoleno hrát křížovku na základě pravidel"
 
-#: includes/docs/RafflePlayWoo_Docs_RafflesSetup.php:5
+#: includes/w/W_RafflePlayWoo_MainPage.php:68
+msgid ""
+"If order is \"On Hold\", upon receiving payment, change status to "
+"\"Processing\" or \"Completed\" in the admin page and the Raffle Tickets "
+"will be generated."
+msgstr ""
+"Pokud je objednávka \"Pozastaveno\", po obdržení platby změňte stav na "
+"\"Zpracovává se\" nebo \"Dokončeno\" na stránce správce a vygenerují se "
+"lístky do tomboly."
+
+#: includes/w/W_RafflePlayWoo_MainPage.php:1777
+msgid "If Raffle hasn't started, or it's finished"
+msgstr "Pokud tombola nebyla spuštěna nebo byla ukončena"
+
+#: includes/docs/RafflePlayWoo_Docs_RafflesSetup.php:8
 msgid ""
 "If you are planning to run multiple raffles, on this page you can create a "
 "new one"
 msgstr ""
 "Pokud plánujete uspořádat více loterií, můžete na této stránce vytvořit novou"
 
-#: includes/docs/RafflePlayWoo_Docs_Installation.php:55
+#: includes/RafflePlayWoo_Includes.php:158
+msgid ""
+"If you have a moment, please let us know why you're deactivating the plugin."
+msgstr ""
+"Pokud máte chvilku času, dejte nám prosím vědět, proč zásuvný modul "
+"deaktivujete."
+
+#: includes/w/W_RafflePlayWoo_MainPage.php:35
+msgid ""
+"If you like it and want to show your support, please rate it. Thank you very "
+"much."
+msgstr ""
+"Pokud se vám líbí a chcete mu vyjádřit podporu, ohodnoťte ho. Děkujeme vám."
+
+#: includes/docs/RafflePlayWoo_Docs_Installation.php:58
 msgid "If you like this plugin don't forget to rate it"
 msgstr "Pokud se vám tento plugin líbí, nezapomeňte jej ohodnotit"
 
-#: includes/w/W_RafflePlayWoo_Reports.php:214
-msgid ""
-"IMPORTANT - PLEASE READ IF YOU ARE RUNNING MULTIPLE RAFFLES AT THE SAME TIME "
-"(MIXED CHECKOUT RAFFLE PRODUCTS)"
-msgstr ""
-"DŮLEŽITÉ - POKUD POŘÁDÁTE VÍCE TOMBOL NAJEDNOU (SMÍŠENÉ POKLADNÍ PRODUKTY), "
-"PŘEČTĚTE SI, PROSÍM, TUTO INFORMACI"
+#: includes/w/W_RafflePlayWoo_MainPage.php:447
+msgid "Ignore Orders at Checkout"
+msgstr "Ignorování objednávek u pokladny"
 
-#: includes/docs/RafflePlayWoo_Docs_DefaultRaffle.php:98
+#: includes/docs/RafflePlayWoo_Docs_DefaultRaffle.php:100
 msgid "In the email can be positioned in different places"
 msgstr "V e-mailu mohou být umístěny na různých místech"
 
-#: includes/w/W_RafflePlayWoo_ViewPage.php:412
-msgid "In the next version you will be able to fix duplicates from this page."
-msgstr "V příští verzi budete moci opravovat duplicity z této stránky."
-
-#: includes/w/W_RafflePlayWoo_MainPage.php:668
+#: includes/w/W_RafflePlayWoo_MainPage.php:1393
 msgid ""
 "In the product settings. Hide Terminated Raffles from the raffles list. This "
 "is convenient when you have a long list of raffles. Beaware that the product "
@@ -1489,51 +1215,31 @@ msgstr ""
 "vhodné, pokud máte dlouhý seznam tombol. Pozor na to, že produkt může být "
 "spojen s některou ze skrytých ukončených tombol."
 
-#: includes/w/W_RafflePlayWoo_MainPage.php:499
+#: includes/w/W_RafflePlayWoo_MainPage.php:1210
 msgid "Include Billing Info"
 msgstr "Zahrnout fakturační údaje"
 
-#: includes/w/W_RafflePlayWoo_Promotion.php:288
-#: includes/w/W_RafflePlayWoo_Promotion.php:336
-msgid "Include Category"
-msgstr "Zahrnout kategorii"
+#: includes/RafflePlayWoo_Includes.php:199
+msgid "Include my email. I want to be contacted by the developer."
+msgstr "Uveďte můj e-mail. Chci, aby mě vývojář kontaktoval."
 
-#: includes/w/W_RafflePlayWoo_Lucky.php:353
-msgid "Include in draw after tickets purchased"
-msgstr "Zařazení do slosování po zakoupení vstupenek"
-
-#: includes/RafflePlayWoo_Plugin.php:328
-msgid ""
-"Include in draw after tickets purchased cannot be greater than maximum limit"
-msgstr ""
-"Zařazení do slosování po zakoupení vstupenek nesmí být vyšší než maximální "
-"limit"
-
-#: includes/w/W_RafflePlayWoo_ViewPage.php:282
-msgid "Include Leading Zero"
-msgstr "Zahrnout přední nulu"
-
-#: includes/w/W_RafflePlayWoo_ViewPage.php:268
-msgid "Include Prefix"
-msgstr "Včetně předpony"
-
-#: includes/w/W_RafflePlayWoo_MainPage.php:488
+#: includes/w/W_RafflePlayWoo_MainPage.php:1198
 msgid "Include Product Name & Quantity"
 msgstr "Zahrňte název produktu a množství"
 
-#: includes/w/W_RafflePlayWoo_MainPage.php:152
+#: includes/w/W_RafflePlayWoo_MainPage.php:866
 msgid "Include Raffle Name"
 msgstr "Včetně názvu tomboly"
 
-#: includes/RafflePlayWoo_Plugin.php:286
+#: includes/RafflePlayWoo_Plugin.php:289
 msgid "Info"
 msgstr "Informace"
 
-#: includes/docs/RafflePlayWoo_Docs_DefaultRaffle.php:76
+#: includes/docs/RafflePlayWoo_Docs_DefaultRaffle.php:78
 msgid "Info about the raffle"
 msgstr "Informace o tombole"
 
-#: includes/docs/RafflePlayWoo_Docs_DefaultRaffle.php:61
+#: includes/docs/RafflePlayWoo_Docs_DefaultRaffle.php:63
 msgid ""
 "Informational - Might be the case when 2 raffle tickets to have the same "
 "number (should not happen)"
@@ -1541,51 +1247,47 @@ msgstr ""
 "Informativní - Může se stát, že 2 losy budou mít stejné číslo (nemělo by se "
 "to stávat)"
 
-#: includes/docs/RafflePlayWoo_Docs_DefaultRaffle.php:56
+#: includes/docs/RafflePlayWoo_Docs_DefaultRaffle.php:58
 msgid "Informational - Shows the raffle products linked to this raffle"
 msgstr "Informační - Zobrazuje produkty tomboly spojené s touto tombolou"
 
-#: includes/docs/RafflePlayWoo_Docs_DefaultRaffle.php:51
+#: includes/docs/RafflePlayWoo_Docs_DefaultRaffle.php:53
 msgid "Informational - what's the last ticket purchased"
 msgstr "Informační - jaká je poslední zakoupená vstupenka"
 
-#: includes/w/W_RafflePlayWoo_Raffles.php:303
+#: includes/w/W_RafflePlayWoo_Raffles.php:207
 msgid "Inherit Email Format from Default Raffle"
 msgstr "Zdědit formát e-mailu z výchozí loterie"
 
-#: includes/w/W_RafflePlayWoo_Raffles.php:318
+#: includes/w/W_RafflePlayWoo_Raffles.php:220
 msgid "Inherit Messages from Default Raffle"
 msgstr "Zdědění zpráv z výchozí loterie"
 
-#: includes/w/W_RafflePlayWoo_Reports.php:257
+#: includes/RafflePlayWoo_LifeCycle.php:374
+msgid "Installation Info"
+msgstr "Informace o instalaci"
+
+#: includes/w/W_RafflePlayWoo_Reports.php:239
 msgid "Invalid chars (<,>,&,%,',\")"
 msgstr "Neplatné znaky (<,>,&,%,',\")"
 
-#: includes/templates/customer_search.php:31
-msgid "Invalid Email"
-msgstr "Neplatný e-mail"
-
-#: includes/RafflePlayWoo_Plugin.php:294
+#: includes/RafflePlayWoo_Plugin.php:297
 msgid "Invalid Limit Number"
 msgstr "Neplatné číslo limitu"
 
-#: includes/RafflePlayWoo_Plugin.php:271
+#: includes/RafflePlayWoo_Plugin.php:273
 msgid "Invalid Number"
 msgstr "Neplatné číslo"
 
-#: includes/RafflePlayWoo_Plugin.php:293
+#: includes/RafflePlayWoo_Plugin.php:296
 msgid "Invalid Start Ticket Number"
 msgstr "Neplatné číslo tipu"
 
-#: includes/RafflePlayWoo_Plugin.php:304
+#: includes/RafflePlayWoo_Plugin.php:307
 msgid "Invalid Ticket Number"
 msgstr "Neplatné číslo letenky"
 
-#: includes/templates/customer_search.php:19
-msgid "is required field"
-msgstr "je povinné pole"
-
-#: includes/docs/RafflePlayWoo_Docs_DefaultRaffle.php:15
+#: includes/docs/RafflePlayWoo_Docs_DefaultRaffle.php:17
 msgid ""
 "It can be of type test, used for testing purposes, with special raffle "
 "numbers, and live.\n"
@@ -1595,7 +1297,7 @@ msgstr ""
 "čísly a živý.\n"
 "             Po dokončení testování nezapomeňte přepnout do režimu live."
 
-#: includes/docs/RafflePlayWoo_Docs_RafflesSetup.php:13
+#: includes/docs/RafflePlayWoo_Docs_RafflesSetup.php:16
 msgid ""
 "It doesnt inherit the extra message from the email template as it can be "
 "custom set for the new raffle"
@@ -1603,7 +1305,7 @@ msgstr ""
 "Nedědí dodatečnou zprávu ze šablony e-mailu, protože ji lze nastavit pro "
 "novou tombolu"
 
-#: includes/docs/RafflePlayWoo_Docs_RafflesSetup.php:9
+#: includes/docs/RafflePlayWoo_Docs_RafflesSetup.php:12
 msgid ""
 "It inherits the other settings from the Default Raffle like (message, email "
 "temaplate)"
@@ -1611,116 +1313,69 @@ msgstr ""
 "Ostatní nastavení zdědí z Výchozí loterie, například (zpráva, e-mailová "
 "šablona)"
 
-#: includes/w/main/W_RafflePlayWoo_Main_General.php:335
+#: includes/w/W_RafflePlayWoo_MainPage.php:449
 msgid "It wont affect the order, raffle tickets won't be created"
 msgstr "Na pořadí to nebude mít vliv, lístky do tomboly se nevytvoří"
 
-#: includes/d/D_RafflePlayWoo_Reports.php:497
-msgid "January"
-msgstr "Leden"
-
-#: includes/d/D_RafflePlayWoo_Reports.php:503
-msgid "July"
-msgstr "Červenec"
-
-#: includes/d/D_RafflePlayWoo_Reports.php:502
-msgid "June"
-msgstr "Červen"
-
-#: includes/docs/RafflePlayWoo_Docs_DefaultRaffle.php:70
+#: includes/docs/RafflePlayWoo_Docs_DefaultRaffle.php:72
 msgid ""
 "Labels and info that will show in the email confirmation, and thank you page"
 msgstr ""
 "Štítky a informace, které se zobrazí v potvrzovacím e-mailu a na stránce s "
 "poděkováním"
 
-#: includes/w/W_RafflePlayWoo_MainPage.php:527
+#: includes/RafflePlayWoo_Includes.php:165
+msgid "Lack of functionality"
+msgstr "Nedostatek funkcí"
+
+#: includes/w/W_RafflePlayWoo_MainPage.php:1240
 msgid "Landscape"
 msgstr "Krajina"
 
-#: includes/docs/RafflePlayWoo_Docs_DefaultRaffle.php:50
+#: includes/docs/RafflePlayWoo_Docs_DefaultRaffle.php:52
 msgid "Last Live Ticket"
 msgstr "Poslední vstupenka na živý přenos"
 
-#: includes/w/main/W_RafflePlayWoo_Main_General.php:210
+#: includes/w/W_RafflePlayWoo_MainPage.php:385
 msgid "Last Live Used Ticket"
 msgstr "Poslední použitá vstupenka na živý přenos"
 
-#: includes/RafflePlayWoo_Plugin.php:266
-#: includes/d/D_RafflePlayWoo_Reports.php:978
-#: includes/templates/customer_search.php:17
-#: includes/w/W_RafflePlayWoo_Reports.php:291
-#: includes/w/main/W_RafflePlayWoo_Main_SearchTickets.php:104
+#: includes/RafflePlayWoo_Plugin.php:268
+#: includes/w/W_RafflePlayWoo_Reports.php:274
 msgid "Last Name"
 msgstr "Příjmení"
 
-#: includes/RafflePlayWoo_Plugin.php:299
+#: includes/w/W_RafflePlayWoo_MainPage.php:1623
+msgid "Last Test Ticket"
+msgstr "Poslední testovací lístek"
+
+#: includes/RafflePlayWoo_Plugin.php:302
 msgid "Last Ticket"
 msgstr "Poslední letenka"
 
-#: includes/w/W_RafflePlayWoo_Info.php:167
-msgid "Latest Version Available"
-msgstr "Nejnovější dostupná verze"
-
-#: includes/w/main/W_RafflePlayWoo_Main_General.php:176
+#: includes/w/W_RafflePlayWoo_MainPage.php:345
 msgid "Leave empty if no prefix wanted. (eg: Ticket-10024)"
 msgstr "Nechte prázdné, pokud nechcete žádnou předponu. (např.: Ticket-10024)"
 
-#: includes/w/W_RafflePlayWoo_Lucky.php:280
-msgid "Let the System pick the number randomly when tickets are generated"
-msgstr "Nechte systém při generování tipů náhodně vybrat číslo"
-
-#: includes/w/W_RafflePlayWoo_MainPage.php:541
-#: includes/w/W_RafflePlayWoo_MainPage.php:739
-#: includes/w/W_RafflePlayWoo_Raffles.php:369
+#: includes/w/W_RafflePlayWoo_MainPage.php:565
+#: includes/w/W_RafflePlayWoo_MainPage.php:1255
+#: includes/w/W_RafflePlayWoo_Raffles.php:271
 msgid "Library"
 msgstr "Knihovna"
 
-#: includes/w/W_RafflePlayWoo_Info.php:46
-msgid "License"
-msgstr "Licence"
-
-#: includes/w/W_RafflePlayWoo_Info.php:85
-msgid "License (paste it here)"
-msgstr "Licence (vložte ji sem)"
-
-#: includes/w/W_RafflePlayWoo_Info.php:123
-msgid "License Active"
-msgstr "Licence aktivní"
-
-#: includes/w/W_RafflePlayWoo_Info.php:187
-msgid "License Date last checked"
-msgstr "Licence Datum poslední kontroly"
-
-#: includes/w/W_RafflePlayWoo_Info.php:201
-msgid ""
-"License is valid. Thank you for using our product. We much appreciate it."
-msgstr ""
-"Licence je platná. Děkujeme vám za používání našeho produktu. Velmi si toho "
-"vážíme."
-
-#: includes/w/W_RafflePlayWoo_Info.php:113
-msgid "License Version"
-msgstr "Verze licence"
-
-#: includes/w/W_RafflePlayWoo_Info.php:97
-#: includes/w/W_RafflePlayWoo_Info.php:100
-msgid "Licensing Server Url"
-msgstr "URL adresa licenčního serveru"
-
-#: includes/RafflePlayWoo_Plugin.php:285
+#: includes/RafflePlayWoo_Plugin.php:288
 msgid "Limit No"
 msgstr "Limit Ne"
 
-#: includes/docs/RafflePlayWoo_Docs_DefaultRaffle.php:30
+#: includes/docs/RafflePlayWoo_Docs_DefaultRaffle.php:32
 msgid "Limit number of tickets"
 msgstr "Omezení počtu vstupenek"
 
-#: includes/w/main/W_RafflePlayWoo_Main_General.php:90
+#: includes/w/W_RafflePlayWoo_MainPage.php:252
 msgid "Limit Number or Raffle Tickets"
 msgstr "Limit počtu nebo tombolových lístků"
 
-#: includes/w/W_RafflePlayWoo_MainPage.php:360
+#: includes/w/W_RafflePlayWoo_MainPage.php:1067
 msgid ""
 "Limit order per raffle tickets. Avoid mixing raffle tickets per order. The "
 "check is made on add to cart event."
@@ -1729,48 +1384,42 @@ msgstr ""
 "lístků v jedné objednávce. Kontrola se provádí při události přidání do "
 "košíku."
 
-#: includes/RafflePlayWoo_Plugin.php:284
+#: includes/RafflePlayWoo_Plugin.php:287
 msgid "Limited"
 msgstr "Omezené"
 
-#: includes/w/W_RafflePlayWoo_Raffles.php:156
+#: includes/w/W_RafflePlayWoo_Raffles.php:131
 msgid "Limited Tickets"
 msgstr "Omezený počet vstupenek"
 
-#: includes/w/W_RafflePlayWoo_MainPage.php:790
-#: includes/w/W_RafflePlayWoo_ViewPage.php:234
+#: includes/w/W_RafflePlayWoo_MainPage.php:1466
 msgid "Line Height"
 msgstr "Výška řádku"
 
-#: includes/w/W_RafflePlayWoo_Lucky.php:382
-msgid "Linked to Product"
-msgstr "Propojeno s produktem"
-
-#: includes/RafflePlayWoo_Plugin.php:279
-#: includes/w/W_RafflePlayWoo_Raffles.php:87
-#: includes/w/W_RafflePlayWoo_ViewPage.php:27
-#: includes/w/main/W_RafflePlayWoo_Main_General.php:44
-#: includes/w/main/W_RafflePlayWoo_Main_General.php:45
+#: includes/RafflePlayWoo_Plugin.php:281
+#: includes/w/W_RafflePlayWoo_MainPage.php:201
+#: includes/w/W_RafflePlayWoo_Raffles.php:94
+#: includes/w/W_RafflePlayWoo_ViewPage.php:33
 msgid "Live"
 msgstr "Živě"
 
-#: includes/w/main/W_RafflePlayWoo_Main_General.php:221
+#: includes/w/W_RafflePlayWoo_MainPage.php:397
 msgid "Live Raffle Tickets Purchased"
 msgstr "Zakoupené lístky do živé tomboly"
 
-#: includes/w/main/W_RafflePlayWoo_Main_General.php:72
+#: includes/w/W_RafflePlayWoo_MainPage.php:228
 msgid "Live Ticket Starts At"
 msgstr "Live Ticket začíná na"
 
-#: includes/docs/RafflePlayWoo_Docs_DefaultRaffle.php:25
+#: includes/docs/RafflePlayWoo_Docs_DefaultRaffle.php:27
 msgid "Live Tickets Start At"
 msgstr "Vstupenky na živé vysílání začínají na"
 
-#: includes/w/main/W_RafflePlayWoo_Main_GenCheckout.php:149
+#: includes/w/main/W_RafflePlayWoo_Main_GenCheckout.php:157
 msgid "Location at Checkout (if checkout is created using blocks)"
 msgstr "Umístění u pokladny (pokud je pokladna vytvořena pomocí bloků)"
 
-#: includes/w/main/W_RafflePlayWoo_Main_GenCheckout.php:115
+#: includes/w/main/W_RafflePlayWoo_Main_GenCheckout.php:122
 msgid ""
 "Location at Checkout (if checkout is created with shortcode "
 "[woocommerce_checkout])"
@@ -1778,43 +1427,27 @@ msgstr ""
 "Umístění u pokladny (pokud je pokladna vytvořena pomocí zkratky "
 "[woocommerce_checkout])"
 
-#: includes/w/W_RafflePlayWoo_Lucky.php:298
-msgid "Look up Available Numbers"
-msgstr "Vyhledat dostupná čísla"
+#: includes/w/promotion/W_RafflePlayWoo_Promotion_Tabs.php:26
+msgid "Logged In Users"
+msgstr "Přihlášení uživatelé"
 
-#: includes/RafflePlayWoo_Plugin.php:329
-msgid "Lucky number cannot be above the maximum limit"
-msgstr "Číslo štěstí nesmí být vyšší než maximální limit"
+#: includes/w/promotion/W_RafflePlayWoo_Promotion_Tabs.php:50
+msgid "Login url (or product url)"
+msgstr "Přihlašovací url (nebo url produktu)"
 
-#: includes/w/W_RafflePlayWoo_Lucky.php:259
-msgid "Lucky Number Name"
-msgstr "Jméno šťastného čísla"
+#: includes/w/W_RafflePlayWoo_MainPage.php:350
+msgid "Max 15 alpha-numeric"
+msgstr "Max. 15 alfanumerických znaků"
 
-#: includes/w/W_RafflePlayWoo_Lucky.php:99
-msgid "Lucky Numbers (Instant Wins)"
-msgstr "Šťastná čísla (okamžité výhry)"
-
-#: includes/w/W_RafflePlayWoo_Lucky.php:274
-msgid "Lukcy Number"
-msgstr "Číslo Lukcy"
-
-#: includes/d/D_RafflePlayWoo_Reports.php:499
-msgid "March"
-msgstr "Březen"
-
-#: includes/w/W_RafflePlayWoo_Winners.php:102
+#: includes/w/W_RafflePlayWoo_Winners.php:89
 msgid "Maximum 200 characters"
 msgstr "Maximálně 200 znaků"
 
-#: includes/d/D_RafflePlayWoo_Reports.php:501
-msgid "May"
-msgstr "Květen"
-
-#: includes/w/main/W_RafflePlayWoo_Main_GenCheckout.php:82
+#: includes/w/main/W_RafflePlayWoo_Main_GenCheckout.php:89
 msgid "Message after reserved time has passed!"
 msgstr "Zpráva po uplynutí vyhrazeného času!"
 
-#: includes/docs/RafflePlayWoo_Docs_DefaultRaffle.php:109
+#: includes/docs/RafflePlayWoo_Docs_DefaultRaffle.php:111
 msgid ""
 "Messages are connected to general settings like terminated, start/end dates "
 "etc"
@@ -1822,504 +1455,392 @@ msgstr ""
 "Zprávy jsou spojeny s obecnými nastaveními, jako je ukončení, datum "
 "zahájení/ukončení atd"
 
-#: includes/w/W_RafflePlayWoo_MainPage.php:336
+#: includes/w/W_RafflePlayWoo_MainPage.php:950
 msgid "Messages Shortcode"
 msgstr "Zprávy Shortcode"
 
-#: raffle-play-woo.php:28
+#: raffle-play-woo.php:27
 msgid "Minimal version of PHP required: "
 msgstr "Vyžaduje se minimální verze PHP:"
 
-#: includes/RafflePlayWoo_Countdown.php:54
-msgid "Minutes"
-msgstr "Zápis"
-
-#: includes/w/main/W_RafflePlayWoo_Main_GenCheckout.php:39
+#: includes/w/main/W_RafflePlayWoo_Main_GenCheckout.php:44
 msgid "minutes"
 msgstr "minuty"
 
-#: includes/w/W_RafflePlayWoo_MainPage.php:1078
+#: includes/w/W_RafflePlayWoo_MainPage.php:1832
 msgid "Minutes Label"
 msgstr "Označení protokolu"
 
-#: includes/d/D_RafflePlayWoo_Reports.php:484
-msgid "Month"
-msgstr "Měsíc"
-
-#: includes/d/D_RafflePlayWoo_Reports.php:143
-#: includes/w/W_RafflePlayWoo_Reports.php:86
+#: includes/w/W_RafflePlayWoo_Reports.php:92
 msgid "Monthly Sales"
 msgstr "Měsíční prodeje"
 
-#: includes/docs/RafflePlayWoo_Docs_DefaultRaffle.php:10
+#: includes/docs/RafflePlayWoo_Docs_DefaultRaffle.php:12
 msgid "Most of the settings found on this page are self explanatory."
 msgstr "Většina nastavení uvedených na této stránce se vysvětluje sama."
 
-#: includes/docs/RafflePlayWoo_Docs_DefaultRaffle.php:157
-#: includes/w/W_RafflePlayWoo_MainPage.php:78
+#: includes/docs/RafflePlayWoo_Docs_DefaultRaffle.php:159
+#: includes/w/W_RafflePlayWoo_MainPage.php:119
 msgid "Multiple Raffles"
 msgstr "Vícenásobná tombola"
 
-#: includes/w/W_RafflePlayWoo_Lucky.php:460
-#: includes/w/W_RafflePlayWoo_Promotion.php:198
-msgid "Name"
-msgstr "Název"
-
-#: includes/RafflePlayWoo_Plugin.php:324
-msgid "New"
-msgstr "Nový"
-
-#: includes/w/W_RafflePlayWoo_Raffles.php:190
-#: includes/w/main/W_RafflePlayWoo_Main_General.php:131
+#: includes/w/W_RafflePlayWoo_MainPage.php:299
 msgid "New feature"
 msgstr "Nová funkce"
 
-#: includes/w/W_RafflePlayWoo_MainPage.php:119
-msgid "new in 6.2"
-msgstr "novinka ve verzi 6.2"
-
-#: includes/RafflePlayWoo_Plugin.php:288
+#: includes/RafflePlayWoo_Plugin.php:291
 msgid "New Raffle"
 msgstr "Nová tombola"
 
-#: includes/RafflePlayWoo_Plugin.php:282 includes/w/W_RafflePlayWoo_Info.php:13
-#: includes/w/W_RafflePlayWoo_MainPage.php:157
-#: includes/w/W_RafflePlayWoo_MainPage.php:368
-#: includes/w/W_RafflePlayWoo_MainPage.php:421
-#: includes/w/W_RafflePlayWoo_MainPage.php:493
-#: includes/w/W_RafflePlayWoo_MainPage.php:504
-#: includes/w/W_RafflePlayWoo_MainPage.php:676
-#: includes/w/W_RafflePlayWoo_MainPage.php:692
-#: includes/w/W_RafflePlayWoo_MainPage.php:709
-#: includes/w/W_RafflePlayWoo_MainPage.php:848
-#: includes/w/W_RafflePlayWoo_MainPage.php:1030
-#: includes/w/W_RafflePlayWoo_MainPage.php:1208
-#: includes/w/W_RafflePlayWoo_MainPage.php:1223
-#: includes/w/W_RafflePlayWoo_Raffles.php:92
-#: includes/w/W_RafflePlayWoo_Raffles.php:105
-#: includes/w/W_RafflePlayWoo_Raffles.php:169
-#: includes/w/W_RafflePlayWoo_Raffles.php:177
-#: includes/w/W_RafflePlayWoo_Raffles.php:198
-#: includes/w/W_RafflePlayWoo_Raffles.php:265
-#: includes/w/W_RafflePlayWoo_Raffles.php:308
-#: includes/w/W_RafflePlayWoo_Raffles.php:323
-#: includes/w/W_RafflePlayWoo_Raffles.php:342
-#: includes/w/W_RafflePlayWoo_Raffles.php:400
-#: includes/w/W_RafflePlayWoo_Raffles.php:426
-#: includes/w/W_RafflePlayWoo_Raffles.php:453
-#: includes/w/W_RafflePlayWoo_Raffles.php:479
-#: includes/w/main/W_RafflePlayWoo_Main_GenCheckout.php:58
-#: includes/w/main/W_RafflePlayWoo_Main_GenCheckout.php:195
-#: includes/w/main/W_RafflePlayWoo_Main_General.php:63
-#: includes/w/main/W_RafflePlayWoo_Main_General.php:108
-#: includes/w/main/W_RafflePlayWoo_Main_General.php:117
-#: includes/w/main/W_RafflePlayWoo_Main_General.php:139
-#: includes/w/main/W_RafflePlayWoo_Main_General.php:239
-#: includes/w/main/W_RafflePlayWoo_Main_General.php:425
-#: includes/w/main/W_RafflePlayWoo_Main_General.php:445
-#: includes/w/main/W_RafflePlayWoo_Main_General.php:516
-#: includes/w/main/W_RafflePlayWoo_Main_General.php:581
-#: includes/w/main/W_RafflePlayWoo_Main_General.php:651
+#: includes/w/W_RafflePlayWoo_MainPage.php:53
+msgid ""
+"Next enter the number of raffle tickets to be generated per product (under "
+"the checkbox)"
+msgstr ""
+"Dále zadejte počet tombolových lístků, které se mají vygenerovat pro každý "
+"produkt (pod zaškrtávacím políčkem)"
+
+#: includes/RafflePlayWoo_Plugin.php:284
+#: includes/w/W_RafflePlayWoo_MainPage.php:218
+#: includes/w/W_RafflePlayWoo_MainPage.php:271
+#: includes/w/W_RafflePlayWoo_MainPage.php:282
+#: includes/w/W_RafflePlayWoo_MainPage.php:307
+#: includes/w/W_RafflePlayWoo_MainPage.php:417
+#: includes/w/W_RafflePlayWoo_MainPage.php:514
+#: includes/w/W_RafflePlayWoo_MainPage.php:536
+#: includes/w/W_RafflePlayWoo_MainPage.php:593
+#: includes/w/W_RafflePlayWoo_MainPage.php:664
+#: includes/w/W_RafflePlayWoo_MainPage.php:726
+#: includes/w/W_RafflePlayWoo_MainPage.php:796
+#: includes/w/W_RafflePlayWoo_MainPage.php:871
+#: includes/w/W_RafflePlayWoo_MainPage.php:1130
+#: includes/w/W_RafflePlayWoo_MainPage.php:1204
+#: includes/w/W_RafflePlayWoo_MainPage.php:1216
+#: includes/w/W_RafflePlayWoo_MainPage.php:1401
+#: includes/w/W_RafflePlayWoo_MainPage.php:1420
+#: includes/w/W_RafflePlayWoo_MainPage.php:1526
+#: includes/w/W_RafflePlayWoo_MainPage.php:1785
+#: includes/w/W_RafflePlayWoo_MainPage.php:1947
+#: includes/w/W_RafflePlayWoo_MainPage.php:1962
+#: includes/w/W_RafflePlayWoo_Raffles.php:99
+#: includes/w/W_RafflePlayWoo_Raffles.php:112
+#: includes/w/W_RafflePlayWoo_Raffles.php:137
+#: includes/w/W_RafflePlayWoo_Raffles.php:212
+#: includes/w/W_RafflePlayWoo_Raffles.php:225
+#: includes/w/W_RafflePlayWoo_Raffles.php:241
+#: includes/w/W_RafflePlayWoo_Raffles.php:302
+#: includes/w/main/W_RafflePlayWoo_Main_GenCheckout.php:64
+#: includes/w/main/W_RafflePlayWoo_Main_GenCheckout.php:204
 msgid "No"
 msgstr "Ne"
 
-#: includes/RafflePlayWoo_Plugin.php:321
-msgid ""
-"No available tickets found, increase the number of available raffle tickets."
-msgstr ""
-"Nebyly nalezeny žádné dostupné lístky, zvyšte počet dostupných lístků do "
-"tomboly."
+#: includes/w/W_RafflePlayWoo_MainPage.php:489
+msgid "No issues found!"
+msgstr "Nebyly nalezeny žádné problémy!"
 
-#: includes/w/main/W_RafflePlayWoo_Main_General.php:55
+#: includes/w/W_RafflePlayWoo_MainPage.php:210
 msgid "No raffle products will be available at checkout while disabled."
 msgstr ""
 "V době, kdy bude tombola vypnutá, nebudou u pokladny k dispozici žádné "
 "produkty."
 
-#: includes/RafflePlayWoo_Plugin.php:291
+#: includes/RafflePlayWoo_Plugin.php:294
 msgid "No Raffle Selected"
 msgstr "Nebyla vybrána žádná tombola"
 
-#: includes/w/main/W_RafflePlayWoo_Main_SearchTickets.php:132
-msgid "No Raffle Tickets found on this search"
-msgstr "Při tomto vyhledávání nebyly nalezeny žádné lístky do tomboly"
+#: includes/w/W_RafflePlayWoo_MainPage.php:66
+msgid "No raffle tickets generated yet."
+msgstr "Zatím nebyly vygenerovány žádné lístky do tomboly."
 
-#: includes/w/W_RafflePlayWoo_MainPage.php:926
-msgid "No Raffle Tickets to display - message"
-msgstr "Nezobrazují se žádné tombolové lístky - zpráva"
-
-#: includes/w/main/W_RafflePlayWoo_Main_General.php:326
-msgid ""
-"No raffle tickets will be generated. You need to select at least one order "
-"status to generate tickets. Recommending to enable Processing and Completed"
-msgstr ""
-"Žádné lístky do tomboly se nevydávají. Pro vygenerování lístků je třeba "
-"vybrat alespoň jeden stav objednávky. Doporučujeme povolit Zpracování a "
-"Dokončeno"
-
-#: includes/w/W_RafflePlayWoo_MainPage.php:439
+#: includes/w/W_RafflePlayWoo_MainPage.php:1148
 msgid "No Restrict"
 msgstr "Ne Omezit"
 
-#: includes/RafflePlayWoo_Plugin.php:290
+#: includes/RafflePlayWoo_Plugin.php:293
 msgid "No Row Selected"
 msgstr "Není vybrán žádný řádek"
 
-#: includes/RafflePlayWoo_Plugin.php:262
+#: includes/RafflePlayWoo_Plugin.php:264
 msgid "No Tickets"
 msgstr "Žádné vstupenky"
 
-#: includes/w/main/W_RafflePlayWoo_Main_SearchTickets.php:116
-msgid "No tickets found message"
-msgstr "Nebyly nalezeny žádné vstupenky"
-
-#: includes/d/D_RafflePlayWoo_Reports.php:496
-#: includes/w/W_RafflePlayWoo_Lucky.php:14
-msgid "None"
-msgstr "Žádné"
-
-#: includes/RafflePlayWoo_Plugin.php:323
-msgid "Not Found"
-msgstr "Nenalezeno"
-
-#: includes/d/D_RafflePlayWoo_Reports.php:507
-msgid "November"
-msgstr "Listopad"
-
-#: includes/releases/RafflePlayWoo_Release_584.php:20
-msgid ""
-"Now you can delegate some of the work to different users thanks to the new "
-"update on User Access."
-msgstr ""
-"Nyní můžete díky nové aktualizaci uživatelského přístupu delegovat část "
-"práce na různé uživatele."
-
-#: includes/w/W_RafflePlayWoo_Lucky.php:461
-msgid "Number"
-msgstr "Číslo"
-
-#: includes/d/D_RafflePlayWoo_Reports.php:506
-msgid "October"
-msgstr "Říjen"
-
-#: includes/docs/RafflePlayWoo_Docs_DefaultRaffle.php:167
+#: includes/docs/RafflePlayWoo_Docs_DefaultRaffle.php:169
 msgid "Off as Default"
 msgstr "Vypnuto jako výchozí"
 
-#: includes/w/W_RafflePlayWoo_Reports.php:278
+#: includes/w/W_RafflePlayWoo_Reports.php:260
 msgid "OK"
 msgstr "OK"
 
-#: includes/w/main/W_RafflePlayWoo_Main_General.php:310
-#: includes/w/main/W_RafflePlayWoo_Main_General.php:314
-msgid "On Hold"
-msgstr "Na počkání"
-
-#: includes/w/W_RafflePlayWoo_MainPage.php:478
+#: includes/w/W_RafflePlayWoo_MainPage.php:1188
 msgid "One"
 msgstr "Jeden"
 
-#: includes/docs/RafflePlayWoo_Docs_DefaultRaffle.php:162
+#: includes/docs/RafflePlayWoo_Docs_DefaultRaffle.php:164
 msgid "One Raffle Tickets at checkout"
 msgstr "Jeden lístek do tomboly u pokladny"
 
-#: includes/w/W_RafflePlayWoo_MainPage.php:358
+#: includes/w/W_RafflePlayWoo_MainPage.php:1065
 msgid "One Raffle tickets at checkout."
 msgstr "Jeden lístek do tomboly u pokladny."
 
-#: includes/w/W_RafflePlayWoo_Lucky.php:23
-#: includes/w/W_RafflePlayWoo_MainPage.php:727
-#: includes/w/W_RafflePlayWoo_Raffles.php:358
+#: includes/w/W_RafflePlayWoo_Promotion.php:35
+msgid "Only Available in Premium Version"
+msgstr "K dispozici pouze ve verzi Premium"
+
+#: includes/w/W_RafflePlayWoo_MainPage.php:1652
+#: includes/w/W_RafflePlayWoo_MainPage.php:1727
+#: includes/w/W_RafflePlayWoo_MainPage.php:1928
+msgid "Only in Premium version"
+msgstr "Pouze ve verzi Premium"
+
+#: includes/w/W_RafflePlayWoo_MainPage.php:555
+#: includes/w/W_RafflePlayWoo_Raffles.php:259
 msgid "Orange"
 msgstr "Orange"
 
-#: includes/w/W_RafflePlayWoo_MainPage.php:910
-#: includes/w/W_RafflePlayWoo_Reports.php:210
+#: includes/RafflePlayWoo_LifeCycle.php:579
+#: includes/w/W_RafflePlayWoo_MainPage.php:1589
+#: includes/w/W_RafflePlayWoo_Reports.php:200
 msgid "Order"
 msgstr "Objednávka"
 
-#: includes/w/W_RafflePlayWoo_Reports.php:236
+#: includes/w/W_RafflePlayWoo_Reports.php:219
 msgid "Order can be changed by dragging to desired position number"
 msgstr "Pořadí lze změnit přetažením na požadované číslo pozice"
 
-#: includes/d/D_RafflePlayWoo_Reports.php:240
-#: includes/d/D_RafflePlayWoo_Reports.php:989
-#: includes/w/W_RafflePlayWoo_Reports.php:301
+#: includes/w/W_RafflePlayWoo_Reports.php:284
 msgid "Order Date"
 msgstr "Datum objednávky"
 
-#: includes/RafflePlayWoo_Plugin.php:269
+#: includes/RafflePlayWoo_Plugin.php:271
 msgid "Order Date/Time"
 msgstr "Datum/čas objednávky"
 
-#: includes/w/W_RafflePlayWoo_Reports.php:207
+#: includes/w/W_RafflePlayWoo_Reports.php:197
 msgid "Order has mixed raffle products"
 msgstr "Objednávka má smíšené produkty tomboly"
 
-#: includes/RafflePlayWoo_Plugin.php:258
-#: includes/w/W_RafflePlayWoo_ViewPage.php:339
-#: includes/w/main/W_RafflePlayWoo_Main_SearchTickets.php:77
+#: includes/RafflePlayWoo_Plugin.php:260
 msgid "Order Id"
 msgstr "Id objednávky"
 
-#: includes/templates/customer_search.php:14
-msgid "Order id"
-msgstr "ID objednávky"
-
-#: includes/w/W_RafflePlayWoo_MainPage.php:463
+#: includes/w/W_RafflePlayWoo_MainPage.php:1173
 msgid ""
 "Order Id + Customer First Name + Customer Last Name (eg: 5_John_Silva.pdf)"
 msgstr ""
 "Id objednávky + jméno zákazníka + příjmení zákazníka (např.: 5_John_Silva."
 "pdf)"
 
-#: includes/w/W_RafflePlayWoo_MainPage.php:455
+#: includes/w/W_RafflePlayWoo_MainPage.php:1165
 msgid ""
 "Order Id + GUID (eg: 5_ADFE2345ADEFEF-42ADFG-34TERE.pdf) ***RECOMMENDED***"
 msgstr ""
 "Id objednávky + GUID (např.: 5_ADFE2345ADEFEF-42ADFG-34TERE.pdf) "
 "***DOPORUČUJEME***"
 
-#: includes/w/W_RafflePlayWoo_ViewPage.php:47
+#: includes/w/W_RafflePlayWoo_ViewPage.php:54
 msgid "Order in Modal"
 msgstr "Objednávka v modálním režimu"
 
-#: includes/d/D_RafflePlayWoo_Reports.php:976
-#: includes/w/W_RafflePlayWoo_Reports.php:288
+#: includes/w/W_RafflePlayWoo_Reports.php:271
 msgid "Order No"
 msgstr "Objednací číslo"
 
-#: includes/RafflePlayWoo_Plugin.php:264
+#: includes/RafflePlayWoo_Plugin.php:266
 msgid "Order Sale"
 msgstr "Prodej objednávek"
 
-#: includes/RafflePlayWoo_Plugin.php:314
-#: includes/d/D_RafflePlayWoo_Reports.php:988
-#: includes/w/W_RafflePlayWoo_Reports.php:300
+#: includes/w/W_RafflePlayWoo_Reports.php:283
 msgid "Order Status"
 msgstr "Stav objednávky"
 
-#: includes/w/W_RafflePlayWoo_Reports.php:188
-#: includes/w/W_RafflePlayWoo_ViewPage.php:72
+#: includes/w/W_RafflePlayWoo_Reports.php:179
+#: includes/w/W_RafflePlayWoo_ViewPage.php:78
 msgid "Order Status "
 msgstr "Stav objednávky"
 
-#: includes/d/D_RafflePlayWoo_Reports.php:987
-#: includes/w/W_RafflePlayWoo_Reports.php:289
+#: includes/w/W_RafflePlayWoo_Reports.php:272
 msgid "Order Total"
 msgstr "Objednávka celkem"
 
-#: includes/w/W_RafflePlayWoo_ViewPage.php:420
-msgid "Orders"
-msgstr "Objednávky"
+#: includes/RafflePlayWoo_Includes.php:170
+msgid "Other"
+msgstr "Další"
 
-#: includes/w/W_RafflePlayWoo_MainPage.php:511
+#: includes/w/W_RafflePlayWoo_MainPage.php:1223
 msgid "Page Orientation"
 msgstr "Orientace stránky"
 
-#: includes/w/main/W_RafflePlayWoo_Main_General.php:348
+#: includes/w/W_RafflePlayWoo_MainPage.php:455
 msgid "Payment failed or was declined (unpaid)"
 msgstr "Platba se nezdařila nebo byla odmítnuta (nezaplaceno)"
 
-#: includes/docs/RafflePlayWoo_Docs_Pdf_Attachment.php:3
-#: includes/w/W_RafflePlayWoo_MainPage.php:83
+#: includes/docs/RafflePlayWoo_Docs_Pdf_Attachment.php:7
+#: includes/w/W_RafflePlayWoo_MainPage.php:124
 msgid "PDF Email Attachment"
 msgstr "Příloha e-mailu PDF"
 
-#: includes/w/W_RafflePlayWoo_MainPage.php:447
+#: includes/w/W_RafflePlayWoo_MainPage.php:1156
 msgid "PDF Filename"
 msgstr "Název souboru PDF"
 
-#: includes/w/W_RafflePlayWoo_MainPage.php:472
+#: includes/w/W_RafflePlayWoo_MainPage.php:1182
 msgid "PDF Template"
 msgstr "Šablona PDF"
 
-#: includes/RafflePlayWoo_Plugin.php:275
-#: includes/d/D_RafflePlayWoo_Reports.php:986
-#: includes/w/W_RafflePlayWoo_Reports.php:299
+#: includes/RafflePlayWoo_Plugin.php:277
+#: includes/w/W_RafflePlayWoo_Reports.php:282
 msgid "Phone"
 msgstr "Telefon"
 
-#: includes/w/W_RafflePlayWoo_Lucky.php:288
-msgid "Pick the number manually"
-msgstr "Ruční výběr čísla"
-
-#: includes/RafflePlayWoo_Plugin.php:315
-#: includes/w/W_RafflePlayWoo_ViewPage.php:372
-msgid "Please Wait."
-msgstr "Počkejte prosím."
-
-#: includes/w/W_RafflePlayWoo_MainPage.php:519
+#: includes/w/W_RafflePlayWoo_MainPage.php:1232
 msgid "Portrait"
 msgstr "Portrét"
 
-#: includes/w/main/W_RafflePlayWoo_Main_General.php:527
-#: includes/w/main/W_RafflePlayWoo_Main_General.php:662
+#: includes/w/W_RafflePlayWoo_MainPage.php:677
+#: includes/w/W_RafflePlayWoo_MainPage.php:809
 msgid "Position on Grid Card"
 msgstr "Umístění na kartě mřížky"
 
-#: includes/w/main/W_RafflePlayWoo_Main_General.php:456
-#: includes/w/main/W_RafflePlayWoo_Main_General.php:592
+#: includes/w/W_RafflePlayWoo_MainPage.php:606
+#: includes/w/W_RafflePlayWoo_MainPage.php:739
 msgid "Position on Product page"
 msgstr "Pozice na stránce produktu"
 
-#: includes/d/D_RafflePlayWoo_Reports.php:982
-#: includes/w/W_RafflePlayWoo_Reports.php:295
+#: includes/w/W_RafflePlayWoo_Reports.php:278
 msgid "Post Code"
 msgstr "Poštovní směrovací číslo"
 
-#: includes/RafflePlayWoo_Plugin.php:297
+#: includes/RafflePlayWoo_Plugin.php:300
 msgid "Prefix"
 msgstr "Předpona"
 
-#: includes/w/W_RafflePlayWoo_ViewPage.php:291
-msgid "Print"
-msgstr "Tisk"
+#: includes/RafflePlayWoo_Includes.php:31
+msgid "Premium Feature"
+msgstr "Prémiová funkce"
 
-#: includes/w/W_RafflePlayWoo_ViewPage.php:196
-msgid "Print Options"
-msgstr "Možnosti tisku"
-
-#: includes/w/W_RafflePlayWoo_ViewPage.php:89
+#: includes/w/W_RafflePlayWoo_ViewPage.php:95
 msgid "Print Tickets"
 msgstr "Tisk vstupenek"
 
-#: includes/RafflePlayWoo_Plugin.php:305
-#: includes/w/W_RafflePlayWoo_Winners.php:64
+#: includes/RafflePlayWoo_Plugin.php:308
+#: includes/w/W_RafflePlayWoo_Winners.php:63
 msgid "Prize"
 msgstr "Cena"
 
-#: includes/w/W_RafflePlayWoo_Winners.php:67
+#: includes/w/W_RafflePlayWoo_Winners.php:66
 msgid "Prize Name"
 msgstr "Název ceny"
 
-#: includes/w/main/W_RafflePlayWoo_Main_General.php:294
-#: includes/w/main/W_RafflePlayWoo_Main_General.php:298
-#: includes/w/main/W_RafflePlayWoo_Main_General.php:372
-msgid "Processing"
-msgstr "Zpracování"
-
-#: includes/w/W_RafflePlayWoo_Lucky.php:463
-#: includes/w/W_RafflePlayWoo_Reports.php:210
+#: includes/RafflePlayWoo_Plugin.php:286
+#: includes/w/W_RafflePlayWoo_Reports.php:200
 msgid "Product"
 msgstr "Produkt"
 
-#: includes/w/W_RafflePlayWoo_Promotion.php:370
-msgid "Product from Category"
-msgstr "Produkt z kategorie"
-
-#: includes/d/D_RafflePlayWoo_Reports.php:855
-msgid "Product Name"
-msgstr "Název produktu"
-
-#: includes/RafflePlayWoo_Plugin.php:283
+#: includes/RafflePlayWoo_Plugin.php:285
 msgid "Products"
 msgstr "Produkty"
 
-#: includes/w/W_RafflePlayWoo_MainPage.php:1255
+#: includes/w/W_RafflePlayWoo_MainPage.php:1993
 msgid "Progress Bar Color"
 msgstr "Barva panelu průběhu"
 
-#: includes/w/W_RafflePlayWoo_Raffles.php:458
-#: includes/w/W_RafflePlayWoo_Raffles.php:484
-#: includes/w/main/W_RafflePlayWoo_Main_General.php:656
+#: includes/w/W_RafflePlayWoo_MainPage.php:803
 msgid "Progress Bar Image"
 msgstr "Obrázek panelu průběhu"
 
-#: includes/w/W_RafflePlayWoo_MainPage.php:108
+#: includes/w/W_RafflePlayWoo_MainPage.php:153
 msgid "Progress Bar Settings"
 msgstr "Nastavení panelu průběhu"
 
-#: includes/w/W_RafflePlayWoo_MainPage.php:1200
+#: includes/w/W_RafflePlayWoo_MainPage.php:1939
 msgid "Progress Bar would be hidden if the raffle not running."
 msgstr "Pokud by tombola neběžela, byl by ukazatel průběhu skrytý."
 
-#: includes/w/main/W_RafflePlayWoo_Main_General.php:586
+#: includes/w/W_RafflePlayWoo_MainPage.php:733
 msgid "Progressbar Image"
 msgstr "Obrázek panelu průběhu"
 
-#: includes/w/W_RafflePlayWoo_Promotion.php:171
+#: includes/RafflePlayWoo_LifeCycle.php:290
 msgid "Promotion"
 msgstr "Propagace"
 
-#: includes/w/W_RafflePlayWoo_Promotion.php:60
-#: includes/w/W_RafflePlayWoo_Promotion.php:192
-msgid "Promotion Name"
-msgstr "Název propagace"
-
-#: includes/releases/RafflePlayWoo_Release_590.php:8
-#: includes/w/W_RafflePlayWoo_Promotion.php:34
+#: includes/w/W_RafflePlayWoo_Promotion.php:37
 msgid "Promotional Raffle"
 msgstr "Propagační tombola"
 
-#: includes/w/W_RafflePlayWoo_Lucky.php:24
-#: includes/w/W_RafflePlayWoo_MainPage.php:728
-#: includes/w/W_RafflePlayWoo_Raffles.php:359
+#: includes/w/W_RafflePlayWoo_Promotion.php:51
+msgid ""
+"Promotions can also be set based on products bought from specific category. "
+"See video for more."
+msgstr ""
+"Akce lze také nastavit na základě produktů zakoupených v určité kategorii. "
+"Více viz video."
+
+#: includes/w/W_RafflePlayWoo_Raffles.php:260
 msgid "Purple"
 msgstr "Fialová"
 
-#: includes/w/W_RafflePlayWoo_Raffles.php:117
-#: includes/w/main/W_RafflePlayWoo_Main_General.php:149
+#: includes/w/W_RafflePlayWoo_MainPage.php:317
 msgid "Put leading zeros to the number, the prefix will be included"
 msgstr "Vložte do čísla počáteční nuly, předpona bude zahrnuta"
 
-#: includes/w/W_RafflePlayWoo_MainPage.php:684
+#: includes/w/W_RafflePlayWoo_MainPage.php:1410
 msgid "Quick view of the raffle tickets in the Orders Table View"
 msgstr "Rychlé zobrazení tombolových lístků v zobrazení tabulky objednávek"
 
-#: includes/RafflePlayWoo_Plugin.php:308
-#: includes/w/W_RafflePlayWoo_MainPage.php:438
-#: includes/w/W_RafflePlayWoo_MainPage.php:911
-#: includes/w/W_RafflePlayWoo_Promotion.php:241
-#: includes/w/W_RafflePlayWoo_Reports.php:42
-#: includes/w/W_RafflePlayWoo_ViewPage.php:58
-#: includes/w/W_RafflePlayWoo_Winners.php:75
+#: includes/RafflePlayWoo_LifeCycle.php:601
+#: includes/RafflePlayWoo_LifeCycle.php:930
+#: includes/RafflePlayWoo_LifeCycle.php:1523
+#: includes/RafflePlayWoo_Plugin.php:311
+#: includes/w/W_RafflePlayWoo_MainPage.php:1147
+#: includes/w/W_RafflePlayWoo_MainPage.php:1544
+#: includes/w/W_RafflePlayWoo_MainPage.php:1590
+#: includes/w/W_RafflePlayWoo_Reports.php:46
+#: includes/w/W_RafflePlayWoo_ViewPage.php:65
 msgid "Raffle"
 msgstr "Tombola"
 
-#: includes/w/W_RafflePlayWoo_Raffles.php:56
+#: includes/w/W_RafflePlayWoo_Raffles.php:57
 msgid "Raffle Action"
 msgstr "Akce tombola"
 
-#: includes/docs/RafflePlayWoo_Docs_DefaultRaffle.php:60
-#: includes/w/main/W_RafflePlayWoo_Main_General.php:399
+#: includes/docs/RafflePlayWoo_Docs_DefaultRaffle.php:62
+#: includes/w/W_RafflePlayWoo_MainPage.php:477
 msgid "Raffle Duplicate Tickets"
 msgstr "Duplikáty vstupenek do tomboly"
 
-#: includes/w/main/W_RafflePlayWoo_Main_General.php:199
+#: includes/w/W_RafflePlayWoo_MainPage.php:371
 msgid "Raffle End Date Time"
 msgstr "Datum ukončení tomboly Čas"
 
-#: includes/docs/RafflePlayWoo_Docs_DefaultRaffle.php:132
+#: includes/docs/RafflePlayWoo_Docs_DefaultRaffle.php:134
 #, php-format
 msgid "Raffle has an ending date - notify user - %s as end date"
 msgstr ""
 "Tombola má datum ukončení - upozorněte uživatele - %s jako datum ukončení"
 
-#: includes/docs/RafflePlayWoo_Docs_DefaultRaffle.php:126
+#: includes/docs/RafflePlayWoo_Docs_DefaultRaffle.php:128
 msgid "Raffle has ended"
 msgstr "Tombola byla ukončena"
 
-#: includes/w/W_RafflePlayWoo_MainPage.php:275
+#: includes/w/W_RafflePlayWoo_MainPage.php:991
 #, php-format
 msgid "Raffle has ended (end date - %s)"
 msgstr "Tombola skončila (datum ukončení - %s)"
 
-#: includes/w/W_RafflePlayWoo_MainPage.php:263
+#: includes/w/W_RafflePlayWoo_MainPage.php:977
 #, php-format
 msgid "Raffle hasn't started (start date - %s)"
 msgstr "Tombola nebyla zahájena (datum zahájení - %s)"
 
-#: includes/docs/RafflePlayWoo_Docs_DefaultRaffle.php:121
+#: includes/docs/RafflePlayWoo_Docs_DefaultRaffle.php:123
 msgid "Raffle hasn't started yet"
 msgstr "Tombola ještě nezačala"
 
-#: includes/w/W_RafflePlayWoo_MainPage.php:1294
-msgid "Raffle id, swap 0 to your desired raffle id"
-msgstr "ID tomboly, vyměňte 0 za požadované ID tomboly"
-
-#: includes/w/W_RafflePlayWoo_MainPage.php:701
-#: includes/w/W_RafflePlayWoo_Raffles.php:334
+#: includes/w/W_RafflePlayWoo_MainPage.php:526
+#: includes/w/W_RafflePlayWoo_Raffles.php:233
 msgid ""
 "Raffle image will be placed in the background of the ticket number. Custom "
 "images can be used, or customized in the template"
@@ -2327,182 +1848,185 @@ msgstr ""
 "Obrázek tomboly bude umístěn na pozadí čísla tipu. Lze použít vlastní "
 "obrázky nebo je upravit v šabloně"
 
-#: includes/w/W_RafflePlayWoo_MainPage.php:38
-#: includes/w/W_RafflePlayWoo_MainPage.php:251
+#: includes/w/W_RafflePlayWoo_MainPage.php:85
+#: includes/w/W_RafflePlayWoo_MainPage.php:963
 msgid "Raffle is Terminated"
 msgstr "Tombola je ukončena"
 
-#: includes/docs/RafflePlayWoo_Docs_DefaultRaffle.php:116
+#: includes/docs/RafflePlayWoo_Docs_DefaultRaffle.php:118
 msgid "Raffle is Termindated"
 msgstr "Tombola je ukončena"
 
-#: includes/RafflePlayWoo_Plugin.php:278
-#: includes/docs/RafflePlayWoo_Docs_DefaultRaffle.php:80
-#: includes/w/W_RafflePlayWoo_Raffles.php:67
-#: includes/w/main/W_RafflePlayWoo_Main_General.php:27
+#: includes/RafflePlayWoo_Plugin.php:280
+#: includes/docs/RafflePlayWoo_Docs_DefaultRaffle.php:82
+#: includes/w/W_RafflePlayWoo_MainPage.php:186
+#: includes/w/W_RafflePlayWoo_Raffles.php:72
 msgid "Raffle Name"
 msgstr "Název tomboly"
 
-#: includes/RafflePlayWoo_Plugin.php:292
+#: includes/RafflePlayWoo_Plugin.php:295
 msgid "Raffle Name Required"
 msgstr "Požadovaný název tomboly"
 
-#: includes/docs/RafflePlayWoo_Docs_Installation.php:21
+#: includes/RafflePlayWoo_LifeCycle.php:1347
+#: includes/RafflePlayWoo_LifeCycle.php:1507
+msgid "Raffle Number of tickets"
+msgstr "Tombola Počet vstupenek"
+
+#: includes/docs/RafflePlayWoo_Docs_Installation.php:24
 msgid "Raffle Number or Tickets"
 msgstr "Číslo tomboly nebo vstupenky"
 
-#: includes/docs/RafflePlayWoo_Docs_Installation.php:19
+#: includes/RafflePlayWoo_LifeCycle.php:1332
+#: includes/RafflePlayWoo_LifeCycle.php:1493
+#: includes/docs/RafflePlayWoo_Docs_Installation.php:22
 msgid "Raffle Play Product"
 msgstr "Tombola Hrací produkt"
 
-#. Name of the plugin
-#: raffle-play-woo.php:35 raffle-play-woo.php:41 raffle-play-woo.php:47
+#: includes/RafflePlayWoo_LifeCycle.php:1367
+msgid "Raffle Play Product - Free Version only works with Simple Product"
+msgstr ""
+"Tombola Play Produkt - Bezplatná verze funguje pouze s jednoduchým produktem"
+
+#: raffle-play-woo.php:33 raffle-play-woo.php:39 raffle-play-woo.php:45
 msgid "Raffle Play Woo"
 msgstr "Tombola Play Woo"
 
-#. Description of the plugin
-msgid "Raffle Play Woo - Premium"
-msgstr "Tombola Play Woo - Premium"
+#: includes/RafflePlayWoo_LifeCycle.php:1312
+msgid "Raffle Play Woo Settings"
+msgstr "Nastavení tomboly Play Woo"
 
-#: includes/docs/RafflePlayWoo_Docs_DefaultRaffle.php:55
-#: includes/w/main/W_RafflePlayWoo_Main_General.php:268
+#: includes/docs/RafflePlayWoo_Docs_DefaultRaffle.php:57
+#: includes/w/W_RafflePlayWoo_MainPage.php:429
 msgid "Raffle Products"
 msgstr "Produkty pro tombolu"
 
-#: includes/docs/RafflePlayWoo_Docs_DefaultRaffle.php:40
-#: includes/docs/RafflePlayWoo_Docs_DefaultRaffle.php:45
-#: includes/w/main/W_RafflePlayWoo_Main_General.php:188
+#: includes/docs/RafflePlayWoo_Docs_DefaultRaffle.php:42
+#: includes/docs/RafflePlayWoo_Docs_DefaultRaffle.php:47
+#: includes/w/W_RafflePlayWoo_MainPage.php:357
 msgid "Raffle Start Date Time"
 msgstr "Datum zahájení tomboly Čas"
 
-#: includes/docs/RafflePlayWoo_Docs_DefaultRaffle.php:14
-#: includes/w/main/W_RafflePlayWoo_Main_General.php:37
+#: includes/docs/RafflePlayWoo_Docs_DefaultRaffle.php:16
+#: includes/w/W_RafflePlayWoo_MainPage.php:196
 msgid "Raffle Status"
 msgstr "Stav tomboly"
 
-#: includes/RafflePlayWoo_Plugin.php:270
+#: includes/RafflePlayWoo_Plugin.php:272
 msgid "Raffle Ticket"
 msgstr "Lístek do tomboly"
 
-#: includes/d/D_RafflePlayWoo_Reports.php:975
-#: includes/w/W_RafflePlayWoo_Reports.php:287
+#: includes/w/W_RafflePlayWoo_Reports.php:270
 msgid "Raffle Ticket No"
 msgstr "Tombolový lístek č"
 
-#: includes/w/W_RafflePlayWoo_Promotion.php:289
+#: includes/RafflePlayWoo_LifeCycle.php:1383
+#, fuzzy
+#| msgid "By Raffle Ticket "
 msgid "Raffle Tickets"
-msgstr "Lístky do tomboly"
+msgstr "Podle tombolového lístku"
 
-#: includes/RafflePlayWoo_Plugin.php:330
-msgid "Raffle tickets are Generated and Displayed at Checkout - Turn Off"
-msgstr "Tombolové lístky se generují a zobrazují při pokladně - vypnout"
+#: includes/w/W_RafflePlayWoo_MainPage.php:67
+msgid ""
+"Raffle tickets are only generated for \"Processing\" and \"Completed\" Orders"
+msgstr ""
+"Tombolové lístky se generují pouze pro \"Zpracovávané\" a \"Dokončené\" "
+"objednávky"
 
-#: includes/w/W_RafflePlayWoo_MainPage.php:145
+#: includes/w/W_RafflePlayWoo_MainPage.php:548
+#: includes/w/W_RafflePlayWoo_Raffles.php:249
+msgid "Raffle Tickets Images"
+msgstr "Tombolové lístky Images"
+
+#: includes/w/W_RafflePlayWoo_MainPage.php:858
 msgid "Raffle Tickets Info"
 msgstr "Informace o tombole"
 
-#: includes/w/main/W_RafflePlayWoo_Main_General.php:288
-msgid "Raffle Tickets will only be generated for these statuses"
-msgstr "Lístky do tomboly budou vygenerovány pouze pro tyto stavy"
-
-#: includes/w/main/W_RafflePlayWoo_Main_General.php:339
-msgid "Raffle tickets wont be generated if ticked on"
-msgstr "Tombolové lístky se nevytvoří, pokud je zaškrtnuta možnost"
-
-#: includes/docs/RafflePlayWoo_Docs_DefaultRaffle.php:131
+#: includes/docs/RafflePlayWoo_Docs_DefaultRaffle.php:133
 msgid "Raffle will end"
 msgstr "Tombola bude ukončena"
 
-#: includes/w/W_RafflePlayWoo_MainPage.php:287
+#: includes/w/W_RafflePlayWoo_MainPage.php:1005
 #, php-format
 msgid "Raffle will end (end date - %s)"
 msgstr "Tombola končí (datum ukončení - %s)"
 
-#: includes/w/W_RafflePlayWoo_Raffles.php:13
+#: includes/RafflePlayWoo_LifeCycle.php:248
 msgid "Raffles"
 msgstr "Raffles"
 
-#: includes/docs/RafflePlayWoo_Docs_RafflesSetup.php:3
+#: includes/RafflePlayWoo_LifeCycle.php:1361
+msgid "Raffles List"
+msgstr "Seznam tombol"
+
+#: includes/docs/RafflePlayWoo_Docs_RafflesSetup.php:6
 msgid "Raffles Setup"
 msgstr "Nastavení tomboly"
 
-#: includes/w/W_RafflePlayWoo_ViewPage.php:348
-msgid "Random from available tickets"
-msgstr "Náhodný výběr z dostupných vstupenek"
+#: includes/w/W_RafflePlayWoo_MainPage.php:36
+msgid "Rate It Here"
+msgstr "Ohodnoťte ji zde"
 
-#: includes/w/main/W_RafflePlayWoo_Main_SearchTickets.php:42
-msgid "Recommended to have at least search on by email and order id"
-msgstr ""
-"Doporučujeme mít zapnuté alespoň vyhledávání podle e-mailu a ID objednávky"
-
-#: includes/RafflePlayWoo_Plugin.php:310
+#: includes/RafflePlayWoo_Plugin.php:313
 msgid "Records Deleted"
 msgstr "Odstraněné záznamy"
 
-#: includes/w/W_RafflePlayWoo_Lucky.php:25
-#: includes/w/W_RafflePlayWoo_MainPage.php:729
-#: includes/w/W_RafflePlayWoo_Raffles.php:360
+#: includes/w/W_RafflePlayWoo_Raffles.php:261
 msgid "Red"
 msgstr "Červená"
 
-#: includes/releases/RafflePlayWoo_Release_581.php:7
-msgid "Release 5.8.1  - 2023-December-05"
-msgstr "Verze 5.8.1 - 2023-December-05"
+#: includes/releases/RafflePlayWoo_Release_22.php:6
+msgid "Release 2.2  - 2023-November-10"
+msgstr "Vydání 2.2 - 2023-November-10"
 
-#: includes/releases/RafflePlayWoo_Release_584.php:7
-msgid "Release 5.8.4  - 2024-Jan-4"
-msgstr "Verze 5.8.4 - 2024-Jan-4"
+#: includes/releases/RafflePlayWoo_Release_221.php:6
+msgid "Release 2.2.1  - 2023-December-08"
+msgstr "Verze 2.2.1 - 2023-December-08"
 
-#: includes/releases/RafflePlayWoo_Release_590.php:7
-msgid "Release 5.9.0  - 2024-Feb-18"
-msgstr "Verze 5.9.0 - 2024-Feb-18"
-
-#: includes/releases/RafflePlayWoo_Release_600.php:7
-msgid "Release 6.0.0  - 2024-Mar-23"
-msgstr "Verze 6.0.0 - 2024-Mar-23"
+#: includes/releases/RafflePlayWoo_Release_23.php:6
+msgid "Release 2.3  - 2024-04-02"
+msgstr "Verze 2.3 - 2024-04-02"
 
 #: includes/w/W_RafflePlayWoo_Releases.php:13
 msgid "Release Notes"
 msgstr "Poznámky k vydání"
 
-#: includes/w/W_RafflePlayWoo_Releases.php:21
+#: includes/RafflePlayWoo_LifeCycle.php:336
+#: includes/w/W_RafflePlayWoo_Releases.php:22
 msgid "Releases"
 msgstr "Uvolňuje"
 
-#: includes/w/W_RafflePlayWoo_Reports.php:239
+#: includes/w/W_RafflePlayWoo_Reports.php:222
 msgid "Report Columns"
 msgstr "Sloupce zprávy"
 
-#: includes/w/W_RafflePlayWoo_Reports.php:172
+#: includes/w/W_RafflePlayWoo_Reports.php:166
 msgid "Report Settings"
 msgstr "Nastavení hlášení"
 
-#: includes/docs/RafflePlayWoo_Docs_Reports.php:3
-#: includes/w/W_RafflePlayWoo_Reports.php:31
+#: includes/RafflePlayWoo_LifeCycle.php:306
+#: includes/docs/RafflePlayWoo_Docs_Reports.php:6
+#: includes/w/W_RafflePlayWoo_Reports.php:36
 msgid "Reports"
 msgstr "Zprávy"
 
-#: includes/w/main/W_RafflePlayWoo_Main_SearchTickets.php:64
-msgid "Required"
-msgstr "Požadované"
-
-#: includes/w/main/W_RafflePlayWoo_Main_GenCheckout.php:65
+#: includes/w/main/W_RafflePlayWoo_Main_GenCheckout.php:72
 msgid "Reserve time message"
 msgstr "Zpráva o rezervovaném čase"
 
-#: includes/w/main/W_RafflePlayWoo_Main_GenCheckout.php:17
+#: includes/w/main/W_RafflePlayWoo_Main_GenCheckout.php:22
 msgid "Reserved Time - Cycle"
 msgstr "Rezervovaný čas - cyklus"
 
-#: includes/w/main/W_RafflePlayWoo_Main_GenCheckout.php:28
+#: includes/w/main/W_RafflePlayWoo_Main_GenCheckout.php:33
 msgid "Reserved time for the raffle tickets at checkout"
 msgstr "Rezervovaný čas pro lístky do tomboly u pokladny"
 
-#: includes/w/main/W_RafflePlayWoo_Main_GenCheckout.php:48
+#: includes/w/main/W_RafflePlayWoo_Main_GenCheckout.php:53
 msgid "Reserved time for tickets at checkout, show countdown."
 msgstr "Rezervovaný čas pro vstupenky u pokladny, odpočet představení."
 
-#: includes/w/W_RafflePlayWoo_MainPage.php:430
+#: includes/w/W_RafflePlayWoo_MainPage.php:1139
 msgid ""
 "Restrict attachement only for Order with raffle products, or let all orders "
 "to have pdf attachment"
@@ -2510,11 +2034,11 @@ msgstr ""
 "Omezit přílohu pouze pro objednávky s produkty tomboly, nebo nechat všechny "
 "objednávky mít přílohu pdf"
 
-#: includes/w/W_RafflePlayWoo_MainPage.php:428
+#: includes/w/W_RafflePlayWoo_MainPage.php:1137
 msgid "Restrict attachment only for Orders with: "
 msgstr "Omezit přílohu pouze pro objednávky s:"
 
-#: includes/docs/RafflePlayWoo_Docs_DefaultRaffle.php:163
+#: includes/docs/RafflePlayWoo_Docs_DefaultRaffle.php:165
 msgid ""
 "Restrict the user of adding mixed raffle tickets at checkout. Some customers "
 "want only one raffle tickets at checkout"
@@ -2522,150 +2046,92 @@ msgstr ""
 "Omezit přidávání smíšených lístků do tomboly u pokladny. Někteří zákazníci "
 "chtějí při pokladně pouze jeden tombolový lístek"
 
-#: includes/w/W_RafflePlayWoo_Promotion.php:42
-msgid "Reward customers with free raffle tickets for each purchase they make"
+#: includes/w/W_RafflePlayWoo_Promotion.php:45
+msgid ""
+"Reward customers with free raffle tickets for each purchase they make based "
+"on the amount at the checkout"
 msgstr ""
-"Odměňujte zákazníky volnými lístky do tomboly za každý uskutečněný nákup"
+"Odměňte zákazníky lístky do tomboly zdarma za každý nákup, který provedou, "
+"na základě částky na pokladně"
 
-#: includes/w/W_RafflePlayWoo_Promotion.php:61
-#: includes/w/W_RafflePlayWoo_Promotion.php:101
-#: includes/w/W_RafflePlayWoo_Promotion.php:269
-msgid "Rules"
-msgstr "Pravidla"
-
-#: includes/w/main/W_RafflePlayWoo_Main_General.php:19
+#: includes/w/W_RafflePlayWoo_MainPage.php:178
 msgid "Run Fix"
 msgstr "Spustit opravu"
 
-#: includes/w/W_RafflePlayWoo_Reports.php:205
+#: includes/w/W_RafflePlayWoo_Reports.php:195
 msgid "Running Multiple Raffles at the same time"
 msgstr "Spuštění více loterií najednou"
 
-#: includes/d/D_RafflePlayWoo_Reports.php:149
-msgid "Sales by Country and County"
-msgstr "Prodej podle země a okresu"
-
-#: includes/w/W_RafflePlayWoo_Reports.php:99
+#: includes/w/W_RafflePlayWoo_Reports.php:106
 msgid "Sales by Country&County"
 msgstr "Prodej podle země a okresu"
 
-#: includes/d/D_RafflePlayWoo_Reports.php:152
-#: includes/w/W_RafflePlayWoo_Reports.php:135
+#: includes/w/W_RafflePlayWoo_Reports.php:137
 msgid "Sales by Product"
 msgstr "Prodej podle produktů"
 
-#: includes/w/W_RafflePlayWoo_Reports.php:216
-msgid ""
-"Sales by Product will retrieve the sale based on the product price and "
-"quantity. When used coupons, the sale price is not retrieved correctly"
-msgstr ""
-"Prodej podle produktu načte prodej na základě ceny a množství produktu. Při "
-"použití kupónů se prodejní cena nenačte správně"
-
-#: includes/d/D_RafflePlayWoo_Reports.php:146
-#: includes/w/W_RafflePlayWoo_Reports.php:92
+#: includes/w/W_RafflePlayWoo_Reports.php:99
 msgid "Sales by Region/County"
 msgstr "Prodej podle regionu/okresu"
 
-#: includes/docs/RafflePlayWoo_Docs_DefaultRaffle.php:148
+#: includes/docs/RafflePlayWoo_Docs_DefaultRaffle.php:150
 msgid "Same as the above one. The check is done on update cart"
 msgstr "Stejně jako výše uvedený. Kontrola se provádí při aktualizaci košíku"
 
-#: includes/w/W_RafflePlayWoo_Lucky.php:161
-#: includes/w/W_RafflePlayWoo_MainPage.php:49
-#: includes/w/W_RafflePlayWoo_MainPage.php:1331
-#: includes/w/W_RafflePlayWoo_Promotion.php:456
-#: includes/w/W_RafflePlayWoo_Raffles.php:496
-#: includes/w/W_RafflePlayWoo_Winners.php:112
+#: includes/w/W_RafflePlayWoo_MainPage.php:97
+#: includes/w/W_RafflePlayWoo_MainPage.php:2037
+#: includes/w/W_RafflePlayWoo_Raffles.php:318
+#: includes/w/W_RafflePlayWoo_Winners.php:99
+#: includes/w/promotion/W_RafflePlayWoo_Promotion_Tabs.php:126
 msgid "Save"
 msgstr "Uložit"
 
-#: includes/RafflePlayWoo_Plugin.php:256
+#: includes/RafflePlayWoo_Plugin.php:258
 msgid "Saved"
 msgstr "Uloženo"
 
-#: includes/RafflePlayWoo_Plugin.php:327
+#: includes/w/promotion/W_RafflePlayWoo_Promotion_Tabs.php:130
 msgid "Saving ..."
 msgstr "Úspora ..."
 
-#: includes/templates/customer_search.php:18
-msgid "Search"
-msgstr "Vyhledávání"
-
-#: includes/w/main/W_RafflePlayWoo_Main_SearchTickets.php:36
-msgid "Search By"
-msgstr "Vyhledávání podle"
-
-#: includes/RafflePlayWoo_Countdown.php:55
-msgid "Seconds"
-msgstr "Sekundy"
-
-#: includes/w/W_RafflePlayWoo_MainPage.php:1088
+#: includes/w/W_RafflePlayWoo_MainPage.php:1842
 msgid "Seconds Label"
 msgstr "Vteřinový štítek"
 
-#: includes/w/W_RafflePlayWoo_Lucky.php:403
-#: includes/w/W_RafflePlayWoo_MainPage.php:721
-#: includes/w/W_RafflePlayWoo_Raffles.php:352
-msgid "Select image for background ticket. (Select custom to add your own)"
-msgstr ""
-"Vyberte obrázek pro tip na pozadí. (Chcete-li přidat vlastní, vyberte "
-"možnost Vlastní)"
+#: includes/RafflePlayWoo_LifeCycle.php:1363
+msgid "Select a raffle for this product"
+msgstr "Vyberte tombolu pro tento produkt"
 
-#: includes/d/D_RafflePlayWoo_Reports.php:505
-msgid "September"
-msgstr "Září"
-
-#: includes/docs/RafflePlayWoo_Docs_DefaultRaffle.php:159
+#: includes/docs/RafflePlayWoo_Docs_DefaultRaffle.php:161
 msgid "Setting when running multiple raffless at the same time"
 msgstr "Nastavení při současném spuštění více raffless"
 
-#: includes/w/main/W_RafflePlayWoo_Main_General.php:535
-#: includes/w/main/W_RafflePlayWoo_Main_General.php:670
+#: includes/w/W_RafflePlayWoo_MainPage.php:685
+#: includes/w/W_RafflePlayWoo_MainPage.php:817
 msgid "Shop Loop Item Title"
 msgstr "Smyčka obchodu Název položky"
 
-#: includes/RafflePlayWoo_Plugin.php:301
-#: includes/w/main/W_RafflePlayWoo_Main_Woocomerce_Info.php:54
-#: includes/w/main/W_RafflePlayWoo_Main_Woocomerce_Info.php:82
+#: includes/RafflePlayWoo_Plugin.php:304
 msgid "Shortcode"
 msgstr "Zkrácený kód"
 
-#: includes/w/main/W_RafflePlayWoo_Main_SearchTickets.php:141
-msgid "Shortcode Generated"
-msgstr "Vygenerovaný zkrácený kód"
-
-#: includes/w/main/W_RafflePlayWoo_Main_SearchTickets.php:167
-msgid "Shortcode Id - Enter unique id for this shortcode before copy"
-msgstr ""
-"Shortcode Id - Zadejte jedinečné id pro tento zkrácený kód před kopírováním"
-
-#: includes/w/W_RafflePlayWoo_MainPage.php:98
+#: includes/w/W_RafflePlayWoo_MainPage.php:143
 msgid "Shortcode Info Raffle"
 msgstr "Informační tombola s krátkým kódem"
 
-#: includes/w/W_RafflePlayWoo_MainPage.php:946
+#: includes/w/W_RafflePlayWoo_MainPage.php:1657
 msgid "Shortcode Info Raffle Data"
 msgstr "Informační kód o tombole"
 
-#: includes/w/W_RafflePlayWoo_Lucky.php:184
-msgid "Shortcode to display Lucky Numbers"
-msgstr "Zkratka pro zobrazení šťastných čísel"
-
-#: includes/RafflePlayWoo_Plugin.php:272
+#: includes/RafflePlayWoo_Plugin.php:274
 msgid "Should be greater than zero"
 msgstr "Měla by být větší než nula"
 
-#: includes/w/W_RafflePlayWoo_Promotion.php:224
-msgid "Show a message to explain in case someone will try."
-msgstr "Zobrazte zprávu pro vysvětlení v případě, že se o to někdo pokusí."
-
-#: includes/w/main/W_RafflePlayWoo_Main_GenCheckout.php:45
+#: includes/w/main/W_RafflePlayWoo_Main_GenCheckout.php:50
 msgid "Show Countdown for Reserved time"
 msgstr "Zobrazit odpočítávání pro rezervovaný čas"
 
-#: includes/w/W_RafflePlayWoo_Raffles.php:389
-#: includes/w/W_RafflePlayWoo_Raffles.php:417
+#: includes/w/W_RafflePlayWoo_Raffles.php:291
 msgid ""
 "Show Countdown if Raffle has start date or end date set for the products "
 "linked to this raffle"
@@ -2673,8 +2139,8 @@ msgstr ""
 "Zobrazit odpočet, pokud je u produktů spojených s touto loterií nastaveno "
 "datum zahájení nebo ukončení loterie"
 
-#: includes/w/main/W_RafflePlayWoo_Main_General.php:434
-#: includes/w/main/W_RafflePlayWoo_Main_General.php:504
+#: includes/w/W_RafflePlayWoo_MainPage.php:583
+#: includes/w/W_RafflePlayWoo_MainPage.php:653
 msgid ""
 "Show Countdown if Raffle has start date or end date set for the products "
 "linked to this raffle."
@@ -2682,89 +2148,65 @@ msgstr ""
 "Zobrazit odpočet, pokud je u produktů spojených s touto loterií nastaveno "
 "datum zahájení nebo ukončení loterie."
 
-#: includes/w/W_RafflePlayWoo_Raffles.php:413
-msgid "Show Countdown on Card Product"
-msgstr "Zobrazit odpočet na kartě produktu"
-
-#: includes/w/W_RafflePlayWoo_Raffles.php:385
-#: includes/w/main/W_RafflePlayWoo_Main_General.php:432
+#: includes/w/W_RafflePlayWoo_MainPage.php:581
+#: includes/w/W_RafflePlayWoo_Raffles.php:287
 msgid "Show Countdown on Product Page"
 msgstr "Zobrazit odpočet na stránce produktu"
 
-#: includes/w/main/W_RafflePlayWoo_Main_General.php:502
+#: includes/w/W_RafflePlayWoo_MainPage.php:651
 msgid "Show Countdown on Shop Grid Cards"
 msgstr "Zobrazit odpočet na kartách mřížky obchodu"
 
-#: includes/w/main/W_RafflePlayWoo_Main_General.php:640
+#: includes/w/W_RafflePlayWoo_MainPage.php:785
 msgid "Show Progress bar if the raffle has limited number of tickets."
 msgstr "Pokud je počet losů v tombole omezen, zobrazí se ukazatel průběhu."
 
-#: includes/w/W_RafflePlayWoo_Raffles.php:444
-msgid ""
-"Show Progress Bar in the product page. Position is set in the Main Settings"
-msgstr ""
-"Zobrazení panelu průběhu na stránce produktu. Pozice je nastavena v Hlavním "
-"nastavení"
-
-#: includes/w/W_RafflePlayWoo_Raffles.php:466
-msgid "Show Progress Bar on Card Product"
-msgstr "Zobrazit ukazatel průběhu na kartě produktu"
-
-#: includes/w/W_RafflePlayWoo_Raffles.php:470
-msgid ""
-"Show Progress Bar on Loop Card (eg: shop page). Position is set in the Main "
-"Settings"
-msgstr ""
-"Zobrazit ukazatel průběhu na kartě smyčky (např. na stránce obchodu). Pozice "
-"se nastavuje v hlavním nastavení"
-
-#: includes/w/W_RafflePlayWoo_Raffles.php:440
-#: includes/w/main/W_RafflePlayWoo_Main_General.php:566
+#: includes/w/W_RafflePlayWoo_MainPage.php:714
 msgid "Show Progress Bar on Product Page"
 msgstr "Zobrazení panelu průběhu na stránce produktu"
 
-#: includes/w/main/W_RafflePlayWoo_Main_General.php:638
+#: includes/w/W_RafflePlayWoo_MainPage.php:783
 msgid "Show Progress Bar on Shop Grid Cards"
 msgstr "Zobrazení panelu průběhu na kartách mřížky obchodu"
 
-#: includes/w/W_RafflePlayWoo_MainPage.php:1214
+#: includes/w/W_RafflePlayWoo_MainPage.php:1953
 msgid "Show Progress Bar only for limited raffle tickets"
 msgstr "Zobrazení panelu průběhu pouze pro omezený počet lístků do tomboly"
 
-#: includes/w/main/W_RafflePlayWoo_Main_General.php:568
+#: includes/w/W_RafflePlayWoo_MainPage.php:716
 msgid "Show Progress Bar, if the raffle has limited number of tickets"
 msgstr "Zobrazení panelu průběhu, pokud je počet losů v tombole omezen"
 
-#: includes/docs/RafflePlayWoo_Docs_DefaultRaffle.php:81
+#: includes/docs/RafflePlayWoo_Docs_DefaultRaffle.php:83
 msgid "Show raffle name"
 msgstr "Zobrazit název tomboly"
 
-#: includes/w/W_RafflePlayWoo_MainPage.php:682
+#: includes/w/W_RafflePlayWoo_MainPage.php:1408
 msgid "Show Raffle Tickets in Woocommerce Orders Table View"
 msgstr "Zobrazit lístky do tomboly v zobrazení tabulky objednávek Woocommerce"
 
-#: includes/w/W_RafflePlayWoo_MainPage.php:906
+#: includes/w/W_RafflePlayWoo_MainPage.php:1585
 msgid "Show Tickets Grouped by:"
 msgstr "Zobrazit vstupenky seskupené podle:"
 
-#: includes/w/W_RafflePlayWoo_MainPage.php:699
-#: includes/w/W_RafflePlayWoo_Raffles.php:332
+#: includes/w/W_RafflePlayWoo_MainPage.php:524
+#: includes/w/W_RafflePlayWoo_Raffles.php:231
 msgid ""
 "Show Tickets Number with Raffle image in background (Thank you Page / Email )"
 msgstr ""
 "Zobrazit počet vstupenek s obrázkem tomboly na pozadí (děkovná stránka / e-"
 "mail )"
 
-#: includes/w/W_RafflePlayWoo_Lucky.php:367
-msgid "Sold"
-msgstr "Prodává se na"
+#: includes/RafflePlayWoo_Includes.php:218
+msgid "Skip & deactivate"
+msgstr "Přeskočit a deaktivovat"
 
-#: includes/RafflePlayWoo_Plugin.php:300
+#: includes/RafflePlayWoo_Plugin.php:303
 msgid "Sold Tickets"
 msgstr "Prodané vstupenky"
 
-#: includes/w/main/W_RafflePlayWoo_Main_General.php:555
-#: includes/w/main/W_RafflePlayWoo_Main_General.php:690
+#: includes/w/W_RafflePlayWoo_MainPage.php:703
+#: includes/w/W_RafflePlayWoo_MainPage.php:835
 msgid ""
 "Some themes change the position of hooks with different style or html "
 "applied to the page."
@@ -2772,108 +2214,123 @@ msgstr ""
 "Některá témata mění pozici háčků pomocí různých stylů nebo html použitých na "
 "stránce."
 
-#: includes/RafflePlayWoo_Plugin.php:295
-#: includes/w/W_RafflePlayWoo_Raffles.php:206
+#: includes/RafflePlayWoo_Plugin.php:298
+#: includes/w/W_RafflePlayWoo_Raffles.php:145
 msgid "Start Date"
 msgstr "Datum zahájení"
 
-#: includes/docs/RafflePlayWoo_Docs_DefaultRaffle.php:122
+#: includes/docs/RafflePlayWoo_Docs_DefaultRaffle.php:124
 #, php-format
 msgid "Start date is later than today - notify user - %s as start date"
 msgstr ""
 "Datum zahájení je pozdější než dnes - upozorněte uživatele - %s jako datum "
 "zahájení"
 
-#: includes/RafflePlayWoo_Plugin.php:287
-#: includes/w/W_RafflePlayWoo_Raffles.php:78
+#: includes/RafflePlayWoo_Plugin.php:290
+#: includes/w/W_RafflePlayWoo_Raffles.php:83
 msgid "Start Ticket"
 msgstr "Startovní lístek"
 
-#: includes/w/W_RafflePlayWoo_MainPage.php:1099
+#: includes/w/W_RafflePlayWoo_MainPage.php:1853
 msgid "Starts In Label"
 msgstr "Začíná na štítku"
 
-#: includes/docs/RafflePlayWoo_Docs_Installation.php:3
+#: includes/docs/RafflePlayWoo_Docs_Installation.php:6
 msgid "Step One - Install the Plugin"
 msgstr "První krok - Instalace pluginu"
 
-#: includes/docs/RafflePlayWoo_Docs_Installation.php:33
+#: includes/docs/RafflePlayWoo_Docs_Installation.php:36
 msgid "Step Three - Configure Email Raffle Labels"
 msgstr "Třetí krok - Konfigurace štítků e-mailové tomboly"
 
-#: includes/docs/RafflePlayWoo_Docs_Installation.php:12
+#: includes/docs/RafflePlayWoo_Docs_Installation.php:15
 msgid "Step Two - Create Raffle Product"
 msgstr "Druhý krok - Vytvoření produktu tomboly"
 
-#: includes/w/main/W_RafflePlayWoo_Main_GenCheckout.php:179
+#: includes/w/main/W_RafflePlayWoo_Main_GenCheckout.php:188
 msgid "Stop Reserving Tickets after the Time Cycles have passed"
 msgstr "Zastavení rezervace vstupenek po uplynutí časových cyklů"
 
-#: includes/w/W_RafflePlayWoo_Info.php:156
-msgid "Support & Updates End Date"
-msgstr "Datum ukončení podpory a aktualizací"
+#: includes/RafflePlayWoo_Includes.php:214
+msgid "Submit & deactivate"
+msgstr "Odeslat a deaktivovat"
 
-#: includes/w/W_RafflePlayWoo_MainPage.php:873
+#: includes/w/W_RafflePlayWoo_MainPage.php:1551
 msgid "Tab Location"
 msgstr "Umístění karty"
 
-#: includes/w/W_RafflePlayWoo_MainPage.php:861
+#: includes/w/W_RafflePlayWoo_MainPage.php:1539
 msgid "Tab Name"
 msgstr "Název karty"
 
-#: includes/docs/RafflePlayWoo_Docs_DefaultRaffle.php:20
+#: includes/RafflePlayWoo_Includes.php:169
+msgid "Temporarily disabling or troubleshooting"
+msgstr "Dočasné vypnutí nebo řešení problémů"
+
+#: includes/docs/RafflePlayWoo_Docs_DefaultRaffle.php:22
 msgid "Terminate Raffle"
 msgstr "Ukončení tomboly"
 
-#: includes/w/main/W_RafflePlayWoo_Main_General.php:53
+#: includes/w/W_RafflePlayWoo_MainPage.php:208
 msgid "Terminate Raffle Now"
 msgstr "Ukončit tombolu"
 
-#: includes/w/W_RafflePlayWoo_Raffles.php:256
-#: includes/w/main/W_RafflePlayWoo_Main_General.php:231
+#: includes/w/W_RafflePlayWoo_MainPage.php:408
 msgid "Terminate Raffle on Buy Out Product"
 msgstr "Ukončení tomboly o výkup produktu"
 
-#: includes/RafflePlayWoo_Plugin.php:280
-#: includes/w/W_RafflePlayWoo_Raffles.php:100
+#: includes/RafflePlayWoo_LifeCycle.php:1882
+#: includes/RafflePlayWoo_Plugin.php:282
+#: includes/w/W_RafflePlayWoo_Raffles.php:107
 msgid "Terminated"
 msgstr "Ukončeno"
 
-#: includes/RafflePlayWoo_Plugin.php:298
-#: includes/w/W_RafflePlayWoo_ViewPage.php:28
+#: includes/RafflePlayWoo_Plugin.php:301
+#: includes/w/W_RafflePlayWoo_MainPage.php:201
+#: includes/w/W_RafflePlayWoo_ViewPage.php:34
 msgid "Test"
 msgstr "Test"
 
-#: includes/docs/RafflePlayWoo_Docs_DefaultRaffle.php:174
+#: includes/docs/RafflePlayWoo_Docs_DefaultRaffle.php:176
+#: includes/w/W_RafflePlayWoo_MainPage.php:138
 msgid "Test Info"
 msgstr "Informace o testu"
 
-#: includes/w/W_RafflePlayWoo_MainPage.php:814
-#: includes/w/W_RafflePlayWoo_MainPage.php:1245
-#: includes/w/W_RafflePlayWoo_ViewPage.php:253
+#: includes/w/W_RafflePlayWoo_MainPage.php:1635
+msgid "Test Raffle Tickets Purchased"
+msgstr "Zakoupené lístky do testovací tomboly"
+
+#: includes/w/W_RafflePlayWoo_MainPage.php:1611
+msgid "Test Ticket Starts At"
+msgstr "Testovací vstupenka začíná na"
+
+#: includes/w/W_RafflePlayWoo_MainPage.php:1492
+#: includes/w/W_RafflePlayWoo_MainPage.php:1983
 msgid "Text Color"
 msgstr "Barva textu"
 
-#: includes/w/W_RafflePlayWoo_MainPage.php:802
-#: includes/w/W_RafflePlayWoo_ViewPage.php:243
+#: includes/w/promotion/W_RafflePlayWoo_Promotion_Tabs.php:57
+#: includes/w/promotion/W_RafflePlayWoo_Promotion_Tabs.php:100
+msgid "Text over image (html accepted)"
+msgstr "Text nad obrázkem (lze použít html)"
+
+#: includes/w/W_RafflePlayWoo_MainPage.php:1479
 msgid "Text Size"
 msgstr "Velikost textu"
 
-#: includes/w/W_RafflePlayWoo_MainPage.php:1229
+#: includes/w/W_RafflePlayWoo_MainPage.php:1968
 msgid "Text to display"
 msgstr "Text, který se má zobrazit"
 
-#: includes/w/W_RafflePlayWoo_MainPage.php:1301
-msgid "Text to display, for shortcode use the following text replaces"
-msgstr ""
-"Text, který se má zobrazit, pro zkrácený kód použijte následující text, "
-"který nahradí"
+#: includes/RafflePlayWoo_Includes.php:207
+msgid "Thank you for your feedback. Much appreciated."
+msgstr "Děkujeme za vaši zpětnou vazbu. Velmi si toho vážíme."
 
-#: includes/docs/RafflePlayWoo_Docs_DefaultRaffle.php:26
+#: includes/docs/RafflePlayWoo_Docs_DefaultRaffle.php:28
 msgid "That's the starting point of the raffle tickets."
 msgstr "To je výchozí bod tombolových lístků."
 
-#: includes/w/W_RafflePlayWoo_MainPage.php:1120
+#: includes/w/W_RafflePlayWoo_MainPage.php:1874
 msgid ""
 "The above settings are used to display the raffle countdown in the product "
 "page"
@@ -2881,11 +2338,12 @@ msgstr ""
 "Výše uvedená nastavení se používají k zobrazení odpočtu tomboly na stránce "
 "produktu"
 
-#: includes/w/W_RafflePlayWoo_MainPage.php:965
+#: includes/w/W_RafflePlayWoo_MainPage.php:1676
 msgid "The code with other plugin integration is found "
 msgstr "Kód s integrací dalších zásuvných modulů se nachází"
 
-#: includes/w/main/W_RafflePlayWoo_Main_General.php:492
+#: includes/w/W_RafflePlayWoo_MainPage.php:641
+#: includes/w/W_RafflePlayWoo_MainPage.php:1767
 msgid ""
 "The countdown does not show in the position you have selected? Some themes "
 "change the position of hooks with different style or html applied to the "
@@ -2894,7 +2352,7 @@ msgstr ""
 "Odpočet se nezobrazuje na vybrané pozici? Některá témata mění pozici háčků "
 "pomocí jiného stylu nebo html použitého na stránce."
 
-#: includes/w/main/W_RafflePlayWoo_Main_GenCheckout.php:88
+#: includes/w/main/W_RafflePlayWoo_Main_GenCheckout.php:95
 msgid ""
 "The customer can still buy the tickets, but will be generated at thank you "
 "page"
@@ -2902,7 +2360,7 @@ msgstr ""
 "Zákazník si stále může koupit vstupenky, ale bude mu vygenerována stránka s "
 "poděkováním"
 
-#: includes/docs/RafflePlayWoo_Docs_DefaultRaffle.php:6
+#: includes/docs/RafflePlayWoo_Docs_DefaultRaffle.php:8
 msgid ""
 "The Default Raffle is the main raffle, and all other raffles created inherit "
 "some of the settings from it"
@@ -2910,15 +2368,23 @@ msgstr ""
 "Výchozí tombola je hlavní tombolou a všechny ostatní vytvořené tomboly od ní "
 "dědí některá nastavení"
 
-#: includes/w/W_RafflePlayWoo_MainPage.php:1238
+#: includes/w/W_RafflePlayWoo_MainPage.php:1976
 msgid "The keywords will be replaced with the numbers when displayed"
 msgstr "Klíčová slova budou při zobrazení nahrazena čísly"
 
-#: raffle-play-woo.php:36
+#: raffle-play-woo.php:34
 msgid "The plugin is not licensed"
 msgstr "Zásuvný modul není licencován"
 
-#: includes/docs/RafflePlayWoo_Docs_Installation.php:5
+#: includes/RafflePlayWoo_Includes.php:168
+msgid "The plugin isn't useful"
+msgstr "Zásuvný modul není užitečný"
+
+#: includes/RafflePlayWoo_Includes.php:167
+msgid "The plugin isn't working"
+msgstr "Zásuvný modul nefunguje"
+
+#: includes/docs/RafflePlayWoo_Docs_Installation.php:8
 msgid ""
 "The Plugin requires no special installation, just as any regular plugin "
 "proceed with instalation, and activation."
@@ -2926,25 +2392,16 @@ msgstr ""
 "Zásuvný modul nevyžaduje žádnou zvláštní instalaci, stejně jako každý běžný "
 "zásuvný modul pokračuje instalací a aktivací."
 
-#: includes/w/main/W_RafflePlayWoo_Main_General.php:628
+#: includes/w/W_RafflePlayWoo_MainPage.php:773
 msgid ""
 "The Progress bar does not show in the position you have selected? Some "
 "themes change the position of hooks with different style or html applied to "
 "the page."
 msgstr ""
 "Lišta průběhu se nezobrazuje na vybrané pozici? Některá témata mění pozici "
-"háčků s různým stylem nebo html použitým na stránce."
+"háčků s jiným stylem nebo html použitým na stránce."
 
-#: includes/RafflePlayWoo_Plugin.php:332
-msgid ""
-"The Raffle does not generate tickets randomly - Change to random generated"
-msgstr "Tombola negeneruje losy náhodně - Změnit na náhodně generované"
-
-#: includes/RafflePlayWoo_Plugin.php:331
-msgid "The Raffle does not have limited tickets - Put a limit"
-msgstr "Tombola nemá omezený počet vstupenek - Vložte limit"
-
-#: includes/docs/RafflePlayWoo_Docs_DefaultRaffle.php:143
+#: includes/docs/RafflePlayWoo_Docs_DefaultRaffle.php:145
 msgid ""
 "The raffle has limited tickets - notify user - eg: 3 tickets left, user "
 "wants to buy 5, exceeds with 2 - show message"
@@ -2952,7 +2409,7 @@ msgstr ""
 "Tombola má omezený počet lístků - upozorní uživatele - např.: zbývají 3 "
 "lístky, uživatel chce koupit 5, překročí 2 - zobrazí zprávu"
 
-#: includes/docs/RafflePlayWoo_Docs_DefaultRaffle.php:137
+#: includes/docs/RafflePlayWoo_Docs_DefaultRaffle.php:139
 msgid ""
 "The raffle has limited tickets - Upon adding to cart, the system checks if "
 "any tickets left, if not show message "
@@ -2960,57 +2417,50 @@ msgstr ""
 "Tombola má omezený počet vstupenek - po přidání do košíku systém zkontroluje,"
 " zda ještě nějaké vstupenky zbývají, pokud ne, zobrazí se zpráva"
 
-#: includes/docs/RafflePlayWoo_Docs_DefaultRaffle.php:117
+#: includes/docs/RafflePlayWoo_Docs_DefaultRaffle.php:119
 msgid "The raffle is set as terminated"
 msgstr "Tombola je nastavena jako ukončená"
 
-#: includes/w/W_RafflePlayWoo_Raffles.php:258
+#: includes/w/W_RafflePlayWoo_MainPage.php:70
 msgid ""
-"The raffle will be set to terminated if the \"Buyout Product\" is out of "
-"stock."
-msgstr "Tombola bude ukončena, pokud \"výkupní produkt\" nebude na skladě."
+"The Raffle will also generate tickets if you change in the Admin section, "
+"the order from any status to \"Processing\" or \"Completed\"."
+msgstr ""
+"Lístky se vygenerují také v případě, že v sekci Správce změníte objednávku z "
+"jakéhokoli stavu na \"Zpracovává se\" nebo \"Dokončeno\"."
 
-#: includes/w/main/W_RafflePlayWoo_Main_General.php:233
+#: includes/w/W_RafflePlayWoo_MainPage.php:410
 msgid ""
 "The raffle will be set to terminated if the \"Buyout Product\" is sold (out "
-"of stock). Terminate Raffle by selling a single not raffle product."
+"of stock). Terminate raffle by selling one non raffle product"
 msgstr ""
 "Tombola bude ukončena, pokud bude \"Výkupní produkt\" prodán (vyprodán). "
-"Ukončení tomboly prodejem jediného produktu, který není součástí tomboly."
+"Ukončení tomboly prodejem jednoho produktu, který není součástí tomboly"
 
-#: includes/docs/RafflePlayWoo_Docs_DefaultRaffle.php:21
+#: includes/docs/RafflePlayWoo_Docs_DefaultRaffle.php:23
 msgid ""
 "The raffle will be terminated. No raffle tickets will be available for sale."
 msgstr "Tombola bude ukončena. Žádné lístky do tomboly nebudou k prodeji."
 
-#: includes/docs/RafflePlayWoo_Docs_DefaultRaffle.php:31
+#: includes/docs/RafflePlayWoo_Docs_DefaultRaffle.php:33
 msgid "The raffle will have a limited number of tickets"
 msgstr "Tombola bude mít omezený počet vstupenek"
 
-#: includes/w/W_RafflePlayWoo_Promotion.php:223
-msgid "The system will do it automatically based on the rules"
-msgstr "Systém to provede automaticky na základě pravidel"
-
-#: includes/w/W_RafflePlayWoo_Raffles.php:185
-#: includes/w/main/W_RafflePlayWoo_Main_General.php:126
+#: includes/w/W_RafflePlayWoo_MainPage.php:294
 msgid "The tickets will be generated and shown at checkout page"
 msgstr "Vstupenky budou vygenerovány a zobrazeny na stránce pokladny"
 
-#: includes/w/main/W_RafflePlayWoo_Main_General.php:15
+#: includes/w/W_RafflePlayWoo_MainPage.php:174
 msgid "There are issues with the DB Tables"
 msgstr "Existují problémy s tabulkami DB"
 
-#: includes/releases/RafflePlayWoo_Release_600.php:27
-msgid "There is a custom reserved time in minutes"
-msgstr "K dispozici je vlastní vyhrazený čas v minutách"
-
-#: includes/docs/RafflePlayWoo_Docs_Installation.php:37
+#: includes/docs/RafflePlayWoo_Docs_Installation.php:40
 msgid ""
 "These labels will show in the 'Thank you page' and the 'Confirmation Email' "
 msgstr ""
 "Tyto štítky se zobrazí na \"děkovné stránce\" a v \"potvrzovacím e-mailu\""
 
-#: includes/w/main/W_RafflePlayWoo_Main_GenCheckout.php:23
+#: includes/w/main/W_RafflePlayWoo_Main_GenCheckout.php:28
 msgid ""
 "These tickets are counted as purchased because are reserved for the customer "
 "for a specific time"
@@ -3018,23 +2468,19 @@ msgstr ""
 "Tyto vstupenky se počítají jako zakoupené, protože jsou pro zákazníka "
 "rezervovány na určitý čas"
 
-#: includes/w/W_RafflePlayWoo_Promotion.php:230
+#: includes/w/W_RafflePlayWoo_MainPage.php:541
 msgid ""
-"This is a promotional raffle, based on your cart value we award free entry "
-"tickets to raffle."
+"This feature is FREE. In the PREMIUM version is located in \"Extra Settings "
+"Tab\""
 msgstr ""
-"Jedná se o propagační tombolu, v níž na základě hodnoty vašeho košíku "
-"udělujeme volné vstupenky do tomboly."
+"Tato funkce je ZDARMA. Ve verzi PREMIUM se nachází na kartě \"Extra "
+"nastavení\""
 
-#: includes/RafflePlayWoo_Plugin.php:334
-msgid "This is a won ticket, are you sure?"
-msgstr "Tohle je vyhraný lístek, jste si jistý?"
-
-#: includes/docs/RafflePlayWoo_Docs_Installation.php:50
+#: includes/docs/RafflePlayWoo_Docs_Installation.php:53
 msgid "This is the minimal setup to have a raffle running"
 msgstr "Toto je minimální nastavení pro spuštění tomboly"
 
-#: includes/docs/RafflePlayWoo_Docs_Winners.php:9
+#: includes/docs/RafflePlayWoo_Docs_Winners.php:12
 msgid ""
 "This page is set only to keep track of the winning tickets, and the "
 "customers associated"
@@ -3042,140 +2488,92 @@ msgstr ""
 "Tato stránka je nastavena pouze na sledování výherních tipů a zákazníků, "
 "kteří jsou s nimi spojeni"
 
-#: includes/RafflePlayWoo_Plugin.php:259
-#: includes/w/W_RafflePlayWoo_ViewPage.php:419
-#: includes/w/W_RafflePlayWoo_Winners.php:88
+#: includes/RafflePlayWoo_Plugin.php:261
+#: includes/w/W_RafflePlayWoo_Winners.php:75
 msgid "Ticket"
 msgstr "Vstupenka"
 
-#: includes/RafflePlayWoo_Plugin.php:320
-msgid "Ticket Changed Successfully"
-msgstr "Tiket byl úspěšně změněn"
-
-#: includes/RafflePlayWoo_Plugin.php:260
+#: includes/RafflePlayWoo_Plugin.php:262
 msgid "Ticket From"
 msgstr "Vstupenka od"
 
-#: includes/w/W_RafflePlayWoo_MainPage.php:778
-#: includes/w/W_RafflePlayWoo_ViewPage.php:225
+#: includes/w/W_RafflePlayWoo_MainPage.php:1453
 msgid "Ticket Height"
 msgstr "Výška vstupenky"
 
-#: includes/docs/RafflePlayWoo_Docs_DefaultRaffle.php:97
-#: includes/w/W_RafflePlayWoo_MainPage.php:191
+#: includes/docs/RafflePlayWoo_Docs_DefaultRaffle.php:99
+#: includes/w/W_RafflePlayWoo_MainPage.php:907
 msgid "Ticket Info Position"
 msgstr "Informace o vstupence Pozice"
 
-#: includes/w/W_RafflePlayWoo_Winners.php:91
+#: includes/w/W_RafflePlayWoo_Winners.php:78
 msgid "Ticket Number"
 msgstr "Číslo letenky"
 
-#: includes/w/W_RafflePlayWoo_Raffles.php:114
-#: includes/w/main/W_RafflePlayWoo_Main_General.php:147
+#: includes/w/W_RafflePlayWoo_MainPage.php:315
 msgid "Ticket Number Leading Zeros"
 msgstr "Čísla tipů s předními nulami"
 
-#: includes/docs/RafflePlayWoo_Docs_DefaultRaffle.php:35
-#: includes/w/W_RafflePlayWoo_Raffles.php:145
-#: includes/w/main/W_RafflePlayWoo_Main_General.php:174
+#: includes/docs/RafflePlayWoo_Docs_DefaultRaffle.php:37
+#: includes/w/W_RafflePlayWoo_MainPage.php:343
+#: includes/w/W_RafflePlayWoo_Raffles.php:120
 msgid "Ticket Prefix"
 msgstr "Předpona letenky"
 
-#: includes/RafflePlayWoo_Plugin.php:261
+#: includes/RafflePlayWoo_Plugin.php:263
 msgid "Ticket To"
 msgstr "Vstupenka na"
 
-#: includes/w/W_RafflePlayWoo_MainPage.php:765
-#: includes/w/W_RafflePlayWoo_ViewPage.php:215
+#: includes/w/W_RafflePlayWoo_MainPage.php:1438
 msgid "Ticket Width"
 msgstr "Šířka vstupenky"
 
-#: includes/w/main/W_RafflePlayWoo_Main_General.php:181
-msgid "Ticket-"
-msgstr "Vstupenka -"
-
-#: includes/releases/RafflePlayWoo_Release_600.php:23
-msgid ""
-"Tickets are generated and displayed per raffle, you need to enable the "
-"option for each raffle"
-msgstr ""
-"Lístky se generují a zobrazují pro každou tombolu zvlášť, je třeba tuto "
-"možnost povolit pro každou tombolu"
-
-#: includes/releases/RafflePlayWoo_Release_600.php:19
-msgid ""
-"Tickets can now be generated and displayed at checkout before the order is "
-"placed"
-msgstr ""
-"Lístky lze nyní vygenerovat a zobrazit u pokladny ještě před odesláním "
-"objednávky"
-
-#: includes/docs/RafflePlayWoo_Docs_DefaultRaffle.php:86
+#: includes/docs/RafflePlayWoo_Docs_DefaultRaffle.php:88
 msgid "Tickets Info"
 msgstr "Informace o vstupenkách"
 
-#: includes/w/W_RafflePlayWoo_MainPage.php:170
+#: includes/w/W_RafflePlayWoo_MainPage.php:884
 msgid "Tickets Purchased"
 msgstr "Zakoupené vstupenky"
 
-#: includes/w/main/W_RafflePlayWoo_Main_GenCheckout.php:96
+#: includes/w/main/W_RafflePlayWoo_Main_GenCheckout.php:103
 msgid "Tickets will not be visible at checkout anymore"
 msgstr "Vstupenky již nebudou u pokladny viditelné"
 
-#: includes/w/main/W_RafflePlayWoo_Main_General.php:319
-msgid "Tickets will only be generated for these order statuses"
-msgstr "Tikety budou generovány pouze pro tyto stavy objednávek"
-
-#: includes/w/W_RafflePlayWoo_Reports.php:58
-#: includes/w/W_RafflePlayWoo_ViewPage.php:160
+#: includes/w/W_RafflePlayWoo_Reports.php:63
+#: includes/w/W_RafflePlayWoo_ViewPage.php:158
 msgid "To"
 msgstr "Na"
 
-#: includes/w/W_RafflePlayWoo_Lucky.php:437
-msgid "to display link to product (Thank you page / Email)"
-msgstr "zobrazit odkaz na produkt (děkovná stránka / e-mail)"
-
-#: includes/w/W_RafflePlayWoo_MainPage.php:338
-msgid ""
-"To display messages in custom page, copy the shortcode, change the it to "
-"match the raffle id and paste it in custom page"
-msgstr ""
-"Chcete-li zobrazit zprávy na vlastní stránce, zkopírujte zkratku, změňte ji "
-"tak, aby odpovídala id tomboly, a vložte ji na vlastní stránku"
-
-#: includes/RafflePlayWoo_Plugin.php:307
+#: includes/RafflePlayWoo_Plugin.php:310
 msgid "To display the raffle name add show_raffle_name in the shortcode"
 msgstr "Chcete-li zobrazit název tomboly, přidejte do zkratky show_raffle_name"
 
-#: includes/w/W_RafflePlayWoo_MainPage.php:344
+#: includes/w/W_RafflePlayWoo_MainPage.php:956
 msgid "To show raffle name add (show_raffle_name='1') in the shortcode"
 msgstr ""
 "Chcete-li zobrazit název tomboly, přidejte (show_raffle_name='1') do "
 "zkráceného kódu"
 
-#: includes/w/main/W_RafflePlayWoo_Main_General.php:464
-#: includes/w/main/W_RafflePlayWoo_Main_General.php:600
+#: includes/RafflePlayWoo_Includes.php:166
+msgid "Too difficult to use"
+msgstr "Příliš obtížné použití"
+
+#: includes/w/W_RafflePlayWoo_MainPage.php:614
+#: includes/w/W_RafflePlayWoo_MainPage.php:747
+#: includes/w/W_RafflePlayWoo_MainPage.php:1743
 msgid "Top of Single Product Summary"
 msgstr "Na začátek přehledu jednotlivých produktů"
 
-#: includes/d/D_RafflePlayWoo_Reports.php:241
-#: includes/d/D_RafflePlayWoo_Reports.php:361
-#: includes/d/D_RafflePlayWoo_Reports.php:485
-#: includes/d/D_RafflePlayWoo_Reports.php:551
-#: includes/d/D_RafflePlayWoo_Reports.php:681
-#: includes/d/D_RafflePlayWoo_Reports.php:856
-msgid "Total"
-msgstr "Celkem"
-
-#: includes/RafflePlayWoo_Plugin.php:263
+#: includes/RafflePlayWoo_Plugin.php:265
 msgid "Total Tickets"
 msgstr "Celkový počet vstupenek"
 
-#: includes/w/W_RafflePlayWoo_MainPage.php:479
+#: includes/w/W_RafflePlayWoo_MainPage.php:1189
 msgid "Two"
 msgstr "Dva"
 
-#: includes/w/main/W_RafflePlayWoo_Main_General.php:401
+#: includes/w/W_RafflePlayWoo_MainPage.php:479
 msgid ""
 "Two customers buying raffle products at the same time, might cause the db to "
 "overlap the orders, and create duplicate tickets. Chances are minimal. But "
@@ -3185,7 +2583,7 @@ msgstr ""
 "způsobit, že se objednávky v db překryjí a vytvoří duplicitní lístky. "
 "Pravděpodobnost je minimální. Systém však případné závady odhalí"
 
-#: includes/docs/RafflePlayWoo_Docs_Installation.php:17
+#: includes/docs/RafflePlayWoo_Docs_Installation.php:20
 msgid ""
 "Under 'Product' page go to 'General' tab and you should see two extra "
 "options "
@@ -3193,52 +2591,35 @@ msgstr ""
 "Na stránce \"Produkt\" přejděte na kartu \"Obecné\" a měli byste vidět dvě "
 "další možnosti"
 
-#: includes/templates/progressbar_info.php:55
-#: includes/templates/progressbar_info.php:56
-msgid "unlimited"
-msgstr "neomezené"
-
-#: includes/w/W_RafflePlayWoo_Lucky.php:303
-msgid "Up to 1000 random numbers displayed. Want more? Use filter "
-msgstr "Zobrazí se až 1000 náhodných čísel. Chcete více? Použijte filtr"
-
-#: includes/w/W_RafflePlayWoo_ViewPage.php:365
-msgid ""
-"up to 1000 random tickets will be displayed, can be increased, use filter "
-msgstr "zobrazí se až 1000 náhodných tipů, lze zvýšit, použijte filtr"
-
-#: includes/w/W_RafflePlayWoo_Promotion.php:221
-msgid "Update / Delete / Add to Cart Promotional Product message"
-msgstr ""
-"Aktualizace / odstranění / přidání do košíku Zpráva o propagačním produktu"
-
-#: includes/docs/RafflePlayWoo_Docs_DefaultRaffle.php:147
+#: includes/docs/RafflePlayWoo_Docs_DefaultRaffle.php:149
+#, php-format
 msgid "Update Cart (exceeding tickets %d)"
 msgstr "Aktualizovat košík (překročení počtu vstupenek %d)"
 
-#: includes/w/W_RafflePlayWoo_MainPage.php:323
+#: includes/w/W_RafflePlayWoo_MainPage.php:1045
+#, php-format
 msgid "Update Cart (limit on - exceeding tickets - %d)"
 msgstr "Aktualizovat košík (limit na - překročení tipů - %d)"
 
-#: includes/releases/RafflePlayWoo_Release_581.php:33
+#: includes/releases/RafflePlayWoo_Release_22.php:12
 msgid "Updated - Compatible with new HPOS, and legacy order storage "
 msgstr ""
 "Aktualizováno - kompatibilní s novým systémem HPOS a starším úložištěm "
 "objednávek"
 
-#: includes/w/W_RafflePlayWoo_Lucky.php:435
-msgid "Use"
-msgstr "Použijte"
+#: includes/w/promotion/W_RafflePlayWoo_Promotion_Tabs.php:88
+msgid "Url redirect when clicking on image (like url to product)"
+msgstr "Přesměrování url při kliknutí na obrázek (jako url na produkt)"
 
-#: includes/w/W_RafflePlayWoo_MainPage.php:1276
+#: includes/w/W_RafflePlayWoo_MainPage.php:2014
 msgid "Use spaces as delimiter"
 msgstr "Použití mezer jako oddělovače"
 
-#: includes/docs/RafflePlayWoo_Docs_DefaultRaffle.php:176
+#: includes/docs/RafflePlayWoo_Docs_DefaultRaffle.php:178
 msgid "Used with 'Test' option in the settings"
 msgstr "Používá se s možností \"Test\" v nastavení"
 
-#: includes/docs/RafflePlayWoo_Docs_DefaultRaffle.php:36
+#: includes/docs/RafflePlayWoo_Docs_DefaultRaffle.php:38
 msgid ""
 "Used with ticket number as Tkt-1001, Tkt-1002, etc. Instead of display a "
 "dull number as 1001, 1002"
@@ -3246,257 +2627,165 @@ msgstr ""
 "Používá se s číslem tipu jako Tkt-1001, Tkt-1002 atd. Místo zobrazení tupého "
 "čísla jako 1001, 1002"
 
-#: includes/docs/RafflePlayWoo_Docs_DefaultRaffle.php:107
+#: includes/docs/RafflePlayWoo_Docs_DefaultRaffle.php:109
 msgid ""
 "User Message are very effective on showing the tickets status to the users"
 msgstr ""
 "Zprávy pro uživatele jsou velmi účinné při zobrazování stavu tiketů "
 "uživatelům"
 
-#: includes/docs/RafflePlayWoo_Docs_DefaultRaffle.php:105
-#: includes/w/W_RafflePlayWoo_MainPage.php:73
+#: includes/docs/RafflePlayWoo_Docs_DefaultRaffle.php:107
+#: includes/w/W_RafflePlayWoo_MainPage.php:114
 msgid "User Messages"
 msgstr "Zprávy pro uživatele"
 
-#: includes/w/W_RafflePlayWoo_Info.php:212
-msgid "Validate License"
-msgstr "Ověření platnosti licence"
-
-#: includes/w/W_RafflePlayWoo_Promotion.php:287
-msgid "Value Above"
-msgstr "Hodnota nad"
-
-#: includes/w/W_RafflePlayWoo_MainPage.php:30
+#: includes/w/W_RafflePlayWoo_MainPage.php:42
 msgid "Version"
 msgstr "Verze"
 
-#: includes/w/W_RafflePlayWoo_MainPage.php:223
-msgid "Very IMPORTANT to setup messages"
-msgstr "Velmi DŮLEŽITÉ pro nastavení zpráv"
-
-#: includes/releases/RafflePlayWoo_Release_581.php:10
-#: includes/releases/RafflePlayWoo_Release_584.php:10
-#: includes/releases/RafflePlayWoo_Release_590.php:11
-#: includes/releases/RafflePlayWoo_Release_600.php:11
-msgid "Video available"
-msgstr "K dispozici je video"
-
-#: includes/w/W_RafflePlayWoo_Info.php:175
-msgid "View"
-msgstr "Zobrazit"
-
-#: includes/w/W_RafflePlayWoo_MainPage.php:400
-#, fuzzy
-#| msgid "View PDF Attachment Documentation %s "
-msgid "View PDF Attachment Documentation "
+#: includes/w/W_RafflePlayWoo_MainPage.php:1109
+#, php-format
+msgid "View PDF Attachment Documentation %s "
 msgstr "Zobrazení přílohy PDF Dokumentace %s"
 
-#: includes/w/main/W_RafflePlayWoo_Main_General.php:487
-#: includes/w/main/W_RafflePlayWoo_Main_General.php:550
-#: includes/w/main/W_RafflePlayWoo_Main_General.php:623
-#: includes/w/main/W_RafflePlayWoo_Main_General.php:685
+#: includes/w/W_RafflePlayWoo_MainPage.php:636
+#: includes/w/W_RafflePlayWoo_MainPage.php:698
+#: includes/w/W_RafflePlayWoo_MainPage.php:768
+#: includes/w/W_RafflePlayWoo_MainPage.php:830
+#: includes/w/W_RafflePlayWoo_MainPage.php:1762
 #, php-format
 msgid "View Positions %s"
 msgstr "Zobrazit pozice %s"
 
-#: includes/w/W_RafflePlayWoo_ViewPage.php:17
+#: includes/RafflePlayWoo_LifeCycle.php:262
+#: includes/w/W_RafflePlayWoo_ViewPage.php:23
 msgid "View Tickets"
 msgstr "Zobrazit vstupenky"
 
-#: includes/w/W_RafflePlayWoo_ViewPage.php:51
+#: includes/w/W_RafflePlayWoo_ViewPage.php:59
 msgid "View Tickets by Order"
 msgstr "Zobrazit vstupenky podle objednávky"
 
-#: includes/docs/RafflePlayWoo_Docs_Reports.php:5
+#: includes/docs/RafflePlayWoo_Docs_Reports.php:8
 msgid "View your sale by raffle"
 msgstr "Zobrazit prodej podle tomboly"
 
-#: includes/w/W_RafflePlayWoo_ViewPage.php:75
+#: includes/w/W_RafflePlayWoo_ViewPage.php:81
 msgid "wait to load after changing status"
 msgstr "čekání na načtení po změně stavu"
 
-#: includes/RafflePlayWoo_Plugin.php:311
+#: includes/RafflePlayWoo_Plugin.php:314
 msgid "Warning. There is another column with same DB Meta Name"
 msgstr "Varování. Existuje další sloupec se stejným názvem DB Meta"
 
-#: includes/w/W_RafflePlayWoo_MainPage.php:962
-#, fuzzy, php-format
-#| msgid "Watch explanation %s on this youtube video I made"
+#: includes/w/W_RafflePlayWoo_MainPage.php:1673
+#, php-format
 msgid "Watch explanation %s and %s on this youtube videos I made"
 msgstr ""
-"Podívejte se na vysvětlení %s na tomto videu na youtube, které jsem natočil"
+"Podívejte se na vysvětlení %s a %s na tomto videu na youtube, které jsem "
+"natočil"
 
-#: includes/w/W_RafflePlayWoo_Promotion.php:49
+#: includes/w/W_RafflePlayWoo_Promotion.php:58
 msgid "Watch promotional raffle setup video here"
 msgstr "Podívejte se na propagační video s nastavením tomboly zde"
 
-#: includes/w/main/W_RafflePlayWoo_Main_SearchTickets.php:23
-msgid "Watch setup video"
-msgstr "Podívejte se na video s nastavením"
+#: includes/RafflePlayWoo_Includes.php:148
+msgid "We're sorry to see you go"
+msgstr "Je nám líto, že odcházíte"
 
-#: includes/w/W_RafflePlayWoo_Lucky.php:116
-msgid "Watch setup video here"
-msgstr "Podívejte se na video s nastavením zde"
-
-#: includes/releases/RafflePlayWoo_Release_584.php:25
-msgid "Watch the video on the right for better understanding."
-msgstr "Pro lepší pochopení se podívejte na video vpravo."
-
-#: includes/d/D_RafflePlayWoo_Reports.php:360
-msgid "Week"
-msgstr "Týden"
-
-#: includes/d/D_RafflePlayWoo_Reports.php:140
-#: includes/w/W_RafflePlayWoo_Reports.php:78
+#: includes/w/W_RafflePlayWoo_Reports.php:84
 msgid "Weekly Sales"
 msgstr "Týdenní prodeje"
 
-#: includes/releases/RafflePlayWoo_Release_581.php:35
+#: includes/releases/RafflePlayWoo_Release_22.php:14
 msgid "What is HPOS? Read more about it here"
 msgstr "Co je HPOS? Přečtěte si o něm více zde"
 
-#: includes/w/W_RafflePlayWoo_ViewPage.php:207
+#: includes/w/W_RafflePlayWoo_MainPage.php:506
 msgid ""
-"When printing if the background image is not visible, go to print page -> "
-"More Settings and select \"Background graphics\" from the options."
+"Why do I get duplicated tickets? Slow server combined with lots of orders."
 msgstr ""
-"Pokud při tisku není obrázek na pozadí viditelný, přejděte na stránku tisku -"
-"> Další nastavení a v možnostech vyberte \"Grafika na pozadí\"."
+"Proč dostávám duplicitní tipy? Pomalý server v kombinaci s velkým množstvím "
+"objednávek."
 
-#: includes/w/W_RafflePlayWoo_Lucky.php:103
-msgid ""
-"While running a raffle reward your customers with smaller prizes as instant "
-"wins"
-msgstr ""
-"Při pořádání tomboly odměňte své zákazníky menšími cenami jako okamžitými "
-"výhrami"
-
-#: includes/w/W_RafflePlayWoo_ViewPage.php:409
-msgid ""
-"Why Duplicates? Slow hosting, too many order requests at the same time "
-"(server cannot cope), caching issues."
-msgstr ""
-"Proč duplikáty? Pomalý hosting, příliš mnoho požadavků na objednávku "
-"najednou (server to nezvládá), problémy s ukládáním do mezipaměti."
-
-#: includes/w/W_RafflePlayWoo_Winners.php:53
+#: includes/w/W_RafflePlayWoo_Winners.php:52
 msgid "Winner"
 msgstr "Vítěz"
 
-#: includes/docs/RafflePlayWoo_Docs_Winners.php:3
-#: includes/w/W_RafflePlayWoo_Winners.php:16
+#: includes/RafflePlayWoo_LifeCycle.php:276
+#: includes/docs/RafflePlayWoo_Docs_Winners.php:6
 msgid "Winners"
 msgstr "Vítězové"
 
-#: includes/w/W_RafflePlayWoo_Lucky.php:433
-msgid "Winning Message"
-msgstr "Vítězná zpráva"
-
-#: includes/w/W_RafflePlayWoo_MainPage.php:957
+#: includes/w/W_RafflePlayWoo_MainPage.php:1668
 msgid ""
 "With this shortcode you can retrieve the primary attributes of any raffle. \n"
-"                                                            It can be used "
-"to display raffle information or integrate it with other plugins. Check the "
-"link below to the youtube video."
+"                                                                    It can "
+"be used to display raffle information or integrate it with other plugins. "
+"Check the link below to the youtube video."
 msgstr ""
 "Pomocí tohoto zkráceného kódu můžete načíst primární atributy libovolné "
 "tomboly.\n"
-"                                                            Lze jej použít k "
-"zobrazení informací o tombole nebo k integraci s jinými pluginy. Podívejte "
-"se na níže uvedený odkaz na video na youtube."
+"                                                                    Lze jej "
+"použít k zobrazení informací o tombole nebo k integraci s jinými pluginy. "
+"Podívejte se na níže uvedený odkaz na video na youtube."
 
-#: includes/w/W_RafflePlayWoo_Lucky.php:464
-msgid "Won"
-msgstr "Won"
-
-#: includes/w/W_RafflePlayWoo_Lucky.php:227
-#, fuzzy
-#| msgid "Old Ticket"
-msgid "Won Ticket"
-msgstr "Stará vstupenka"
-
-#: includes/w/W_RafflePlayWoo_MainPage.php:93
+#: includes/w/W_RafflePlayWoo_MainPage.php:134
 msgid "Woocommerce Account"
 msgstr "Účet Woocommerce"
 
-#: includes/w/main/W_RafflePlayWoo_Main_Woocomerce_Info.php:17
-msgid "Woocommerce has made changes to cart and checkout pages recently."
-msgstr "Woocommerce nedávno provedl změny na stránkách košíku a pokladny."
-
-#: includes/w/main/W_RafflePlayWoo_Main_Woocomerce_Info.php:11
-msgid "Woocommerce Info"
-msgstr "Informace o Woocommerce"
-
-#: includes/w/W_RafflePlayWoo_MainPage.php:386
+#: includes/w/W_RafflePlayWoo_MainPage.php:1095
 msgid "Works only with PHP version 7.1, and above"
 msgstr "Funguje pouze s verzí PHP 7.1 a vyšší"
 
-#: includes/RafflePlayWoo_Plugin.php:281 includes/w/W_RafflePlayWoo_Info.php:20
-#: includes/w/W_RafflePlayWoo_MainPage.php:157
-#: includes/w/W_RafflePlayWoo_MainPage.php:367
-#: includes/w/W_RafflePlayWoo_MainPage.php:420
-#: includes/w/W_RafflePlayWoo_MainPage.php:492
-#: includes/w/W_RafflePlayWoo_MainPage.php:503
-#: includes/w/W_RafflePlayWoo_MainPage.php:675
-#: includes/w/W_RafflePlayWoo_MainPage.php:691
-#: includes/w/W_RafflePlayWoo_MainPage.php:708
-#: includes/w/W_RafflePlayWoo_MainPage.php:847
-#: includes/w/W_RafflePlayWoo_MainPage.php:1029
-#: includes/w/W_RafflePlayWoo_MainPage.php:1207
-#: includes/w/W_RafflePlayWoo_MainPage.php:1222
-#: includes/w/W_RafflePlayWoo_Raffles.php:91
-#: includes/w/W_RafflePlayWoo_Raffles.php:104
-#: includes/w/W_RafflePlayWoo_Raffles.php:159
-#: includes/w/W_RafflePlayWoo_Raffles.php:168
-#: includes/w/W_RafflePlayWoo_Raffles.php:197
-#: includes/w/W_RafflePlayWoo_Raffles.php:264
-#: includes/w/W_RafflePlayWoo_Raffles.php:307
-#: includes/w/W_RafflePlayWoo_Raffles.php:322
-#: includes/w/W_RafflePlayWoo_Raffles.php:341
-#: includes/w/W_RafflePlayWoo_Raffles.php:399
-#: includes/w/W_RafflePlayWoo_Raffles.php:425
-#: includes/w/W_RafflePlayWoo_Raffles.php:452
-#: includes/w/W_RafflePlayWoo_Raffles.php:478
-#: includes/w/main/W_RafflePlayWoo_Main_GenCheckout.php:57
-#: includes/w/main/W_RafflePlayWoo_Main_GenCheckout.php:194
-#: includes/w/main/W_RafflePlayWoo_Main_General.php:63
-#: includes/w/main/W_RafflePlayWoo_Main_General.php:96
-#: includes/w/main/W_RafflePlayWoo_Main_General.php:108
-#: includes/w/main/W_RafflePlayWoo_Main_General.php:138
-#: includes/w/main/W_RafflePlayWoo_Main_General.php:239
-#: includes/w/main/W_RafflePlayWoo_Main_General.php:424
-#: includes/w/main/W_RafflePlayWoo_Main_General.php:444
-#: includes/w/main/W_RafflePlayWoo_Main_General.php:515
-#: includes/w/main/W_RafflePlayWoo_Main_General.php:580
-#: includes/w/main/W_RafflePlayWoo_Main_General.php:650
+#: includes/RafflePlayWoo_Plugin.php:283
+#: includes/w/W_RafflePlayWoo_MainPage.php:218
+#: includes/w/W_RafflePlayWoo_MainPage.php:258
+#: includes/w/W_RafflePlayWoo_MainPage.php:271
+#: includes/w/W_RafflePlayWoo_MainPage.php:306
+#: includes/w/W_RafflePlayWoo_MainPage.php:416
+#: includes/w/W_RafflePlayWoo_MainPage.php:513
+#: includes/w/W_RafflePlayWoo_MainPage.php:535
+#: includes/w/W_RafflePlayWoo_MainPage.php:592
+#: includes/w/W_RafflePlayWoo_MainPage.php:663
+#: includes/w/W_RafflePlayWoo_MainPage.php:725
+#: includes/w/W_RafflePlayWoo_MainPage.php:795
+#: includes/w/W_RafflePlayWoo_MainPage.php:871
+#: includes/w/W_RafflePlayWoo_MainPage.php:1074
+#: includes/w/W_RafflePlayWoo_MainPage.php:1075
+#: includes/w/W_RafflePlayWoo_MainPage.php:1129
+#: includes/w/W_RafflePlayWoo_MainPage.php:1203
+#: includes/w/W_RafflePlayWoo_MainPage.php:1215
+#: includes/w/W_RafflePlayWoo_MainPage.php:1400
+#: includes/w/W_RafflePlayWoo_MainPage.php:1419
+#: includes/w/W_RafflePlayWoo_MainPage.php:1525
+#: includes/w/W_RafflePlayWoo_MainPage.php:1784
+#: includes/w/W_RafflePlayWoo_MainPage.php:1946
+#: includes/w/W_RafflePlayWoo_MainPage.php:1961
+#: includes/w/W_RafflePlayWoo_Raffles.php:98
+#: includes/w/W_RafflePlayWoo_Raffles.php:111
+#: includes/w/W_RafflePlayWoo_Raffles.php:134
+#: includes/w/W_RafflePlayWoo_Raffles.php:211
+#: includes/w/W_RafflePlayWoo_Raffles.php:224
+#: includes/w/W_RafflePlayWoo_Raffles.php:240
+#: includes/w/W_RafflePlayWoo_Raffles.php:301
+#: includes/w/main/W_RafflePlayWoo_Main_GenCheckout.php:63
+#: includes/w/main/W_RafflePlayWoo_Main_GenCheckout.php:203
 msgid "Yes"
 msgstr "Ano"
 
-#: includes/w/W_RafflePlayWoo_Lucky.php:109
-msgid ""
-"You can define a winning number or let the system pick one. It only works "
-"with Random Tickets"
-msgstr ""
-"Můžete určit výherní číslo nebo nechat systém, aby ho vybral. Funguje pouze "
-"s náhodnými tipy"
+#: includes/w/W_RafflePlayWoo_MainPage.php:51
+msgid "You have no Raffle Products linked to this raffle."
+msgstr "S touto tombolou nejsou spojeny žádné produkty."
 
-#: includes/w/W_RafflePlayWoo_MainPage.php:1291
-msgid ""
-"You can place custom progress bar on any page with the following shortcode - "
-"if options left empty will pick the default setting set above."
-msgstr ""
-"Vlastní ukazatel průběhu můžete umístit na libovolnou stránku pomocí "
-"následujícího zkratkového kódu - pokud zůstanou možnosti prázdné, vybere se "
-"výchozí nastavení nastavené výše."
-
-#: raffle-play-woo.php:48
+#: raffle-play-woo.php:46
 msgid "Your license is not valid"
 msgstr "Vaše licence není platná"
 
-#: includes/w/W_RafflePlayWoo_MainPage.php:391
+#: includes/w/W_RafflePlayWoo_MainPage.php:1100
 msgid "Your PHP version is less than 7.1, therefore this feature wont work"
 msgstr "Vaše verze PHP je nižší než 7.1, proto tato funkce nebude fungovat"
 
-#: raffle-play-woo.php:29
+#: raffle-play-woo.php:28
 msgid "Your server's PHP version: "
 msgstr "Verze PHP vašeho serveru:"

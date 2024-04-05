@@ -3,8 +3,8 @@ Contributors: dan009
 Donate link: https://www.paypal.com/cgi-bin/webscr?cmd=_s-xclick&hosted_button_id=HH7J3U2U9YYQ2
 Tags: raffle, raffle tickets, raffle tickets generator, woocommerce raffle tickets
 Requires at least: 5.0.1
-Tested up to: 6.6
-Stable tag: 2.3.3
+Tested up to: 6.5
+Stable tag: 2.3
 Requires PHP: 5.2.4
 License: GPLv2 or later
 License URI: https://www.gnu.org/licenses/gpl-2.0.html
@@ -13,12 +13,15 @@ Raffle Play Woo is generating raffle tickets for woocommerce products, based on 
 It offers a complete workflow of managing raffle tickets from the admin view to the user experience.  
 
 == Description ==
-Raffle Play Woo is the right plugin to manage a raffle tickets generator system. With Unlimited tickets, custom email labels, and view over the orders.
-Raffle tickets are emailed to the custemer after checkout, and are visible in the Thank you page. Also in the order admin, and displayed in a view page.
-For support or suggestions: developer@tuskcode.com
+Raffle Play Woo is the right plugin to manage a raffle tickets generator system. With Unlimited tickets, custom email labels, and view over the orders, and tickets assigned, it offers a good control for a website raffle.
+The workflow is pretty easy to follow, create a simple product, mark it as raffle product, define the number of raffle tickets to generate for each product. 
+For support or suggestions please email me at: developer@tuskcode.com
 
 Demo Video on how to setup Raffle Play woo
 [youtube https://youtu.be/IznIClpeBzM]
+
+Demo Video on how to customize Thank you Page / Email template
+[youtube https://youtu.be/0W5yGMBDKRo]
 
 == Installation ==
 1.Upload the plugin
@@ -34,22 +37,6 @@ Raffle Play Woo integrates a raffle ticket system on your woocommerce websites, 
 == Screenshots ==
 
 == Changelog ==
-
-= 2024-07-17
-* Compatible with wordpress 6.6
-* Fixed quantity of raffle products when updated cart is done through ajax 
-* Added new premium tab in the General settings called "Custom Search Settings"
-* Added new premium tab in the General settings called "Product Raffle Tab"
-
-= 2024-05-26
-* Fixed changing customer for order - tickets assigned to new customer (eg: from guest to registered customer)
-* Improved insert raffle tickets in bulk - faster insert 
-* Added Lucky Numbers Page - Premium
-
-= 2024-04-17
-* Fixed error when order is created manually
-* Fixed tickets generated when order is created manually
-* Added option to select to which order status to generate tickets
 
 = 2024-04-02
 * Added Generate and Display raffle tickets at checkout

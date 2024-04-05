@@ -57,7 +57,6 @@ $rpwoo_options->deleteOption('gen_checkout_set');
 
 $rpwoo_options->deleteOption('raffle_gen_checkout');
 
-$rpwoo_options->deleteOption('order_status_gen_tickets');
 
 $rpwoo_main_tbl     = $wpdb->prefix . strtolower( $rpwoo_options->prefix( 'main' ) );
 $rpwoo_main_tbl_bk  = $wpdb->prefix . strtolower( $rpwoo_options->prefix( 'main_bk') );

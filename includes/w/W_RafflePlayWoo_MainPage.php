@@ -312,7 +312,7 @@ class W_RafflePlayWoo_MainPage{
 
                                     <div class='row bmp-set-row border border-success' style='background-color: rgba(144, 238, 144, 0.4);' >
                                         <div class="col-sm-5 " style='display: inline-block'> 
-                                                <?php esc_html_e('Generate and Show Raffle tickets at checkout', 'raffle-play-woo' );?> 
+                                                <?php esc_html_e('Generate, Reserve, and Show Raffle tickets at checkout', 'raffle-play-woo' );?> 
                                             <span data-toggle='tooltip' 
                                                 title="<?php esc_html_e('The tickets will be generated and shown at checkout page', 'raffle-play-woo' ); ?>" > 
                                                 <i class="fa fa-info-circle text-info"></i> 
@@ -463,6 +463,53 @@ class W_RafflePlayWoo_MainPage{
                                             cols="30" rows="<?php echo $no_products + 1;?>" 
                                             style="width: 100%;" readonly><?php echo $products_to_display; ?></textarea>                                        
                                         </div>
+                                    </div>
+
+                                    <div class='row bmp-set-row border border-success' style='background-color: rgba(144, 238, 144, 0.4);' >
+                                        <div class="col-sm-5 " style='display: inline-block'> 
+                                            <?php esc_html_e('Generate Raffle Tickets for Order Status', 'raffle-play-woo' );?> 
+                                            <span data-toggle='tooltip' 
+                                                title="<?php esc_html_e('Raffle Tickets will only be generated for these statuses', 'raffle-play-woo' ); ?>"> 
+                                            <i class="fa fa-info-circle text-info"></i> </span>
+                                        </div>
+                                    
+                                        <div id='order_status_generate' class="col-sm-7" style='display: inline-block'>   
+                                            <label style="cursor: pointer;"
+                                                   title="<?php esc_html_e('Processing', 'raffle-play-woo' ); ?>">                            
+                                                    <input type="checkbox" id="rpwoo_checkout_order_processing"  
+                                                        <?php if( $settings['order_status_gen']['woocommerce_order_status_processing'] == 'yes') echo 'checked'; ?>
+                                                    />
+                                                        <?php esc_html_e('Processing', 'raffle-play-woo' );?>                                                                        
+                                            </label>
+
+                                            <label style='margin-left: 8px; cursor: pointer;'
+                                                title="<?php esc_html_e('Completed', 'raffle-play-woo' ); ?>">                            
+                                                <input type="checkbox" id="rpwoo_checkout_order_completed" 
+                                                    <?php if( $settings['order_status_gen']['woocommerce_order_status_completed'] == 'yes') echo 'checked'; ?>
+                                                /> 
+                                                <?php esc_html_e('Completed', 'raffle-play-woo' );?>                                                                        
+                                            </label>
+
+                                            <label style='margin-left: 8px; cursor: pointer;'
+                                                title="<?php esc_html_e('On Hold', 'raffle-play-woo' ); ?>">                            
+                                                <input type="checkbox"  id="rpwoo_checkout_order_onhold" 
+                                                    <?php if( $settings['order_status_gen']['woocommerce_order_status_on-hold'] == 'yes') echo 'checked'; ?>
+                                                /> 
+                                                <?php esc_html_e('On Hold', 'raffle-play-woo' );?>                                                                        
+                                            </label>
+                                           
+                                            <span > 
+                                                <i data-toggle='tooltip' 
+                                                    title='<?php esc_html_e('Tickets will only be generated for these order statuses', 'raffle-play-woo' ); ?>' class="fa fa-info-circle text-info">
+                                                </i> 
+                                            </span>   
+                                            
+                                        </div>
+
+                                        <div class="alert alert-danger alert-order-status" style='display: none' role="alert">
+                                               <?php esc_html_e('No raffle tickets will be generated. You need to select at least one order status to generate tickets. Recommending to enable Processing and Completed', 'raffle-play-woo'); ?>
+                                        </div>
+
                                     </div>
 
                                     <div class='row bmp-set-row' >

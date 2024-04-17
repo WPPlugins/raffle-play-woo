@@ -373,8 +373,14 @@ class RafflePlayWoo_Plugin extends RafflePlayWoo_LifeCycle\RafflePlayWoo_LifeCyc
         
         /* order status */
         
-        add_action( 'woocommerce_order_status_processing', array( &$this, 'drp_woo_process_checkout' ), 10, 1);
-        add_action( 'woocommerce_order_status_completed', array( &$this, 'drp_woo_process_checkout' ), 10, 1);   
+        $order_status_gen = $this->get_orderStatusGenerateTickets();
+
+        foreach( $order_status_gen as $hook=>$action ){
+
+            if( $action == 'yes'){                
+                add_action( esc_html( $hook ), array( &$this, 'drp_woo_process_checkout' ), 10, 1);
+            }
+        }
 
         if( is_admin() ){
                 add_action( 'woocommerce_order_status_failed', array( &$this, 'drp_woo_mark_deleted_order' ), 10, 1); 

@@ -1018,10 +1018,12 @@ class RafflePlayWoo_LifeCycle extends RafflePlayWoo_InstallIndicator{
        }
 
        if( $type != 'checkout'){
-        try {               
-            WC()->session->set( self::SESSION_CHECKOUT_CYCLE, 0 ); 
-            WC()->session->set( self::SESSION_DATA, '' ); 
-            WC()->session->set( self::SESSION_TICKETS_GEN, 'no' ); 
+        try {  
+            if( WC() !==  null && WC()->session !== null ){             
+                WC()->session->set( self::SESSION_CHECKOUT_CYCLE, 0 ); 
+                WC()->session->set( self::SESSION_DATA, '' ); 
+                WC()->session->set( self::SESSION_TICKETS_GEN, 'no' ); 
+            }
         } catch (\Throwable $th) {
             error_log( $th->getMessage() );
         }
@@ -1058,11 +1060,13 @@ class RafflePlayWoo_LifeCycle extends RafflePlayWoo_InstallIndicator{
 
                     //processing order for checkout tickets
                     if( $type != 'checkout' && isset( $raffles_gen_tickets_checkout[ $raffle_id ] ) && $raffles_gen_tickets_checkout[ $raffle_id ] == 'yes' ){                    
-                        if( $order_id != -1 ){
-                            $sess_id = WC()->session->get_customer_id();
-                            $this->update_ticketsFromCheckout( $order_id, $customer_id, $sess_id );
+                        if( WC() !==  null  && WC()->session !==  null ){
+                            if( $order_id != -1 ){
+                                $sess_id = WC()->session->get_customer_id();
+                                $this->update_ticketsFromCheckout( $order_id, $customer_id, $sess_id );
+                            }
+                            continue;
                         }
-                        continue;
                     }
 
                     //get raffle object
@@ -1288,6 +1292,7 @@ class RafflePlayWoo_LifeCycle extends RafflePlayWoo_InstallIndicator{
             'show_orders_table'         => $this->get_showOrdersTable(),
             'gen_c_set'                 => $this->get_genCheckoutSettings(),
             'gen_checkout'              => $this->get_rafflesGenCheckout(),
+            'order_status_gen'          => $this->get_orderStatusGenerateTickets()
         ];
 
         
@@ -1656,7 +1661,15 @@ class RafflePlayWoo_LifeCycle extends RafflePlayWoo_InstallIndicator{
                         'cycles'          => sanitize_text_field( wp_unslash( $_POST['data'][ 'gen_c_set_cycles'] )),    
                         'msg_removed'     => sanitize_text_field( wp_unslash( $_POST['data'][ 'gen_c_msg_removed'] )),                      
                     )   
-                );             
+                ); 
+                
+                $arr_order_status = array(
+                    'woocommerce_order_status_processing' => sanitize_text_field( wp_unslash( $_POST['data'][ 'order_status_processing'] )),
+                    'woocommerce_order_status_completed'  => sanitize_text_field( wp_unslash( $_POST['data'][ 'order_status_completed'] )),
+                    'woocommerce_order_status_on-hold'    => sanitize_text_field( wp_unslash( $_POST['data'][ 'order_status_onhold'] )),
+                );
+
+                $this->set_orderStatusGenerateTickets( $arr_order_status );
 
                 $this->set_showAccTabRaffle( $show_acc_tab );   
                 $this->set_checkDuplicates( $check_duplicates );                            

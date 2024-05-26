@@ -4,7 +4,7 @@ Donate link: https://www.paypal.com/cgi-bin/webscr?cmd=_s-xclick&hosted_button_i
 Tags: raffle, raffle tickets, raffle tickets generator, woocommerce raffle tickets
 Requires at least: 5.0.1
 Tested up to: 6.5
-Stable tag: 2.3.1
+Stable tag: 2.3.2
 Requires PHP: 5.2.4
 License: GPLv2 or later
 License URI: https://www.gnu.org/licenses/gpl-2.0.html
@@ -37,6 +37,11 @@ Raffle Play Woo integrates a raffle ticket system on your woocommerce websites, 
 == Screenshots ==
 
 == Changelog ==
+
+= 2024-05-26
+* Fixed changing customer for order - tickets assigned to new customer (eg: from guest to registered customer)
+* Improved insert raffle tickets in bulk - faster insert 
+* Added Lucky Numbers Page - Premium
 
 = 2024-04-17
 * Fixed error when order is created manually

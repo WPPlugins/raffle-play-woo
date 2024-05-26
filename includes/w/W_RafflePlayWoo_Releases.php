@@ -36,6 +36,10 @@ class W_RafflePlayWoo_Releases{
                                 aria-labelledby="v-pills-release221-tab">     
 
                                 <?php
+                                    include_once( RAFFLE_PLAY_WOO_DIR_PATH . '/includes/releases/RafflePlayWoo_Release_232.php');
+                                ?>
+
+                                <?php
                                     include_once( RAFFLE_PLAY_WOO_DIR_PATH . '/includes/releases/RafflePlayWoo_Release_23.php');
                                 ?>
 

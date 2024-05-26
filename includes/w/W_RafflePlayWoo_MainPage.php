@@ -2088,6 +2088,35 @@ header='Days left until Christmas 2025']";
                                     <input type="text" id="pb_html_class" readonly style='width: 100%' value='custom-class' />
                                 </div>
                             </div>
+
+                            <div class='row bmp-set-row' >
+                                <div class="col-sm-5 " style='display: inline-block'> 
+                                    <?php esc_html_e('Custom Progress Bar Shortcode', 'raffle-play-woo' );?> <br/>
+                                    
+                                </div>                                    
+                            
+                                <div class="col-sm-7">  
+                                    <p><?php esc_html_e('You can place custom progress bar on any page with the following shortcode - if options left empty will pick the default setting set above.', 'raffle-play-woo'); ?></p>
+                                    <p> <?php esc_html_e( 'Optional settings');?></p>
+                                    <ul>
+                                        <li> <p> <b> raffle_id="0" </b>  - <?php esc_html_e('Raffle id, swap 0 to your desired raffle id', 'raffle-play-woo');?> </p></li>
+                                        <li> <p> <b> bar_color="red"</b> - <?php esc_html_e('Bar color of the progress, text, hex, rgb, and rgba accepted.', 'raffle-play-woo');?> </p></li>
+                                        <li> <p> <b> bg_color="rgba(100, 200, 100, 0.3)" </b> -
+                                                <?php esc_html_e('Background color of the progress, text, hex, rgb, and rgba accepted.', 'raffle-play-woo');?>
+                                            <p>
+                                        </li>
+                                        <li> <p> <b> text="Sold %sold% - Percentage %percentage% - Remaining %remaining% - Total %total%" </b> -
+                                            <?php esc_html_e('Text to display, for shortcode use the following text replaces', 'raffle-play-woo');?>
+                                            </p>
+                                        </li>
+                                        <li> <p> <b> html_class="custom-class" </b> - <?php esc_html_e('Custom html class', 'raffle-play-woo');?> </p> </li>
+                                        
+                                    </ul>
+                                    <code>
+                                        [RAFFLE_PROGRESSBAR raffle_id="0" bar_color="red" bg_color="rgba(100, 200, 100, 0.3)" text="Sold %sold% - Percentage %percentage% - Remaining %remaining% - Total %total%" html_class="custom-class"]  
+                                    </code>
+                                </div>
+                            </div>
                             
 
                         </div>

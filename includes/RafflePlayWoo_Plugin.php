@@ -348,6 +348,8 @@ class RafflePlayWoo_Plugin extends RafflePlayWoo_LifeCycle\RafflePlayWoo_LifeCyc
         
         add_action( 'woocommerce_email_after_order_table', array( &$this, 'drp_order_email_instructions'), 21, 4); 
 
+        add_action( 'woocommerce_before_save_order_items', array( &$this, 'drp_update_order_customer_id'), 10, 2 );
+
         try {
             $gen_checkout_set = $this->get_genCheckoutSettings();
             $location = trim( apply_filters( 'raffle_location_checkout_generated_tickets', $gen_checkout_set['location'] ) );  
@@ -432,6 +434,7 @@ class RafflePlayWoo_Plugin extends RafflePlayWoo_LifeCycle\RafflePlayWoo_LifeCyc
         global $rpwoo_winners_page;
         global $rpwoo_releases_page;
         global $rpwoo_promotion_page;
+        global $rpwoo_lucky_page;
 
         if( $hook === 'edit.php'){
             //raffle_column with, wrap issue
@@ -442,7 +445,7 @@ class RafflePlayWoo_Plugin extends RafflePlayWoo_LifeCycle\RafflePlayWoo_LifeCyc
             ($rpwoo_audit_page != $hook) && ( $rpwoo_reports_page != $hook ) &&
             ($rpwoo_info_page != $hook) && ( $rpwoo_product_page != $hook ) &&
             ($rpwoo_winners_page != $hook ) && ( $rpwoo_releases_page != $hook ) &&
-            ($rpwoo_promotion_page != $hook ) )
+            ($rpwoo_promotion_page != $hook )  && ( $rpwoo_lucky_page != $hook ) )
             return;
 
         wp_enqueue_style('rpwoo-style-main', RAFFLE_PLAY_WOO_URL.'/css/drp_main.css' . '?v='.$this->getVersion(), array(), $this->getVersion() );

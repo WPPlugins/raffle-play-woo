@@ -31,9 +31,13 @@ class W_RafflePlayWoo_Promotion{
             <div class="container-fluid" 
                 ref='main_container' >
                 <div class="bmp-set-row">
-                    <?php RafflePlayWoo_Includes::rpwoo_premium_image(); ?> 
-                        <h3 class='h2'> <?php esc_html_e('Only Available in Premium Version', 'raffle-play-woo'); ?> </h3>
-                    <?php RafflePlayWoo_Includes::rpwoo_premium_image(); ?> 
+                   
+                        <h3 class='h3'>
+                            <?php RafflePlayWoo_Includes::rpwoo_premium_image(); ?> 
+                                <?php esc_html_e('Only Available in Premium Version', 'raffle-play-woo'); ?> 
+                            <?php RafflePlayWoo_Includes::rpwoo_premium_image(); ?> 
+                        </h3>
+                  
                     <h3 class='h4'> <?php esc_html_e('Promotional Raffle', 'raffle-play-woo'); ?> </h3>
                     <p style='font-size: .85rem;'> 
                         <i> 
@@ -59,6 +63,14 @@ class W_RafflePlayWoo_Promotion{
                             </a>
                         </i> 
                     </p>
+
+
+                    <div>
+                        <h5>
+                            <?php esc_html_e('Demo Image - Admin setup', 'raffle-play-woo');?>
+                        </h5>
+                        <img class='img-fluid' src="<?php echo RAFFLE_PLAY_WOO_URL . '/images/demo-promotion-image.png'; ?>" alt="">
+                    </div>
 
                 </div>
 

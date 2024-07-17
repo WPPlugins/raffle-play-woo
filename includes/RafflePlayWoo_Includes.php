@@ -27,14 +27,14 @@ class RafflePlayWoo_Includes {
     }
 
     static function rpwoo_premium_image(){
-        echo  "<img class='rpwoo-premium-image' src='".RAFFLE_PLAY_WOO_URL."/images/icons/premium-image-16.png' 
+        echo  "<img class='rpwoo-premium-image' src='".  RAFFLE_PLAY_WOO_URL."/images/icons/premium-image-16.png' 
                 data-toggle='tooltip' data-placement='right'  title='". esc_html__('Premium Feature', 'raffle-play-woo')."' />";
     }
 
     static function rpwoo_premium_link(){
-        echo " <span style='font-size: 14px; float: right; white-space:nowrap;'><img class='rpwoo-premium-image' src='".RAFFLE_PLAY_WOO_URL."/images/icons/premium-image-16.png' /> 
+        echo " <span style='font-size: 14px; float: right; white-space:nowrap;'><img class='rpwoo-premium-image' src='".RAFFLE_PLAY_WOO_URL ."/images/icons/premium-image-16.png' /> 
                <a href='https://tuskcode.com' target='_blank'>"  . esc_html__('Get Premium License', 'raffle-play-woo')." </a> 
-               <img class='rpwoo-premium-image' src='".RAFFLE_PLAY_WOO_URL."/images/icons/premium-image-16.png' /> </span> ";
+               <img class='rpwoo-premium-image' src='". RAFFLE_PLAY_WOO_URL ."/images/icons/premium-image-16.png' /> </span> ";
     }
 
 

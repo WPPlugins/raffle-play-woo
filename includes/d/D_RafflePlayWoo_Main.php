@@ -44,7 +44,84 @@ class RafflePlayWoo_MainTbl{
         $this->db = $wpdb;
     }
 
-    public function insertNewRecMain( $record ){     
+    public function insertNewRecMain( $record ){  
+
+        return $this->bulk_insert( $record );                                              
+                                
+    }
+
+    private function bulk_insert( $record ){
+
+        $order_id       = (int)sanitize_text_field( $record['orderid'] );
+        $product_id     = (int)sanitize_text_field( $record['productid'] );  
+        $quantity       = (int)sanitize_text_field( $record['quantity'] );     
+        $customer_id    = (int)sanitize_text_field( $record['customerid'] );
+        $ticket_no      = (int)sanitize_text_field( $record['ticketno'] );
+        $ticket_from    = (int)sanitize_text_field( $record['ticketfrom'] );
+        $ticket_to      = (int)sanitize_text_field( $record['ticketto'] );
+        $total_price    = (float)sanitize_text_field( $record['totalprice'] );
+        $live_order     = (int)sanitize_text_field( $record['liveorder']);
+        $ticket_txt     = '';    
+        $tickets_purchased = (int)sanitize_text_field( $record['ticketspurchased']);
+        $order_status   = sanitize_text_field( $record['order_status']);
+        $ticket         = (int)sanitize_text_field( $record['ticket']);
+        $raffle_type    = (int) $record['catid_one'];
+        $session_id     = sanitize_text_field( $record['session_id'] );
+        $deleted        = (int) $record['deleted'];
+        
+        $values = $place_holders = array();
+        
+        if(count( $record ) > 0) {
+
+            foreach( $record['ticket'] as $ticket ) {
+
+                array_push( $values, 
+                    $order_id, 
+                    $product_id,
+                    $ticket, 
+                    $quantity, 
+                    $customer_id, 
+                    $tickets_purchased, 
+                    $ticket_no, 
+                    $ticket_from, 
+                    $ticket_to, 
+                    $total_price, 
+                    $ticket_txt, 
+                    $live_order, 
+                    $order_status, 
+                    $raffle_type, 
+                    $session_id, 
+                    $deleted
+                );
+
+                $place_holders[] = "(%d, %d, %d, %d, %d, %d, %d, %d, %d, %f, %s, %d, %s, %d, %s, %d)";                
+            }            
+        
+            $this->do_insert( $place_holders, $values );
+        }
+    }
+
+    private function do_insert($place_holders, $values) {
+
+        global $wpdb;
+    
+        $query           = "INSERT  INTO {$this->main_tbl}
+                                (order_id, product_id, ticket, quantity, customer_id, tickets_purchased, ticket_no, 
+                                ticket_from, ticket_to, total_price, ticket_txt, live_order, 
+                                order_status, catid_one, woo_session_id, deleted) VALUES ";
+        $query           .= implode( ', ', $place_holders );
+
+        $sql             = $wpdb->prepare( "$query ", $values );
+    
+        if ( $wpdb->query( $sql ) ) {
+            return true;
+        } else {
+            return false;
+        }
+    
+    }
+
+    public function insertNewRecMain_old( $record ){     
         $order_id       = (int)sanitize_text_field( $record['orderid'] );
         $product_id     = (int)sanitize_text_field( $record['productid'] );  
         $quantity       = (int)sanitize_text_field( $record['quantity'] );     
@@ -59,14 +136,16 @@ class RafflePlayWoo_MainTbl{
         $order_status   = sanitize_text_field( $record['order_status']);
         $ticket         = (int)sanitize_text_field( $record['ticket']);
         $raffle_type    = (int) $record['catid_one'];
+        $session_id     = sanitize_text_field( $record['session_id'] );
+        $deleted        = (int) $record['deleted'];
 
         try{
             $result = $this->db->query( $this->db->prepare("INSERT  INTO {$this->main_tbl}
                                             (order_id, product_id, ticket, quantity, customer_id, tickets_purchased, ticket_no, ticket_from, ticket_to,
-                                            total_price, ticket_txt, live_order, order_status, catid_one)
-                                    VALUES(%d, %d, %d, %d, %d, %d, %d, %d, %d, %f, %d, %d, %s, %d)", 
+                                            total_price, ticket_txt, live_order, order_status, catid_one, woo_session_id, deleted)
+                                    VALUES(%d, %d, %d, %d, %d, %d, %d, %d, %d, %f, %d, %d, %s, %d, %s, %d)", 
                                     $order_id, $product_id, $ticket, $quantity, $customer_id, $tickets_purchased, $ticket_no, $ticket_from, $ticket_to, 
-                                    $total_price, $ticket_txt, $live_order, $order_status, $raffle_type ));
+                                    $total_price, $ticket_txt, $live_order, $order_status, $raffle_type, $session_id, $deleted ));
         }catch( Exception $e ){
 
         }
@@ -92,6 +171,66 @@ class RafflePlayWoo_MainTbl{
         return $result;    
     }
 
+    public function deleteSessionTicketsByTime( $minutes ){
+
+        return $this->db->query( $this->db->prepare("DELETE FROM {$this->main_tbl} 
+                                                       WHERE    ( order_id = -1 ) and
+                                                                ( woo_session_id <> '') and
+                                                                ( created_at < (NOW() - INTERVAL %d MINUTE) );", $minutes ));
+
+    }
+
+    public function updateCustomerIdForOrder( $order_id, $customer_id ){
+        return $this->db->query( $this->db->prepare(" 
+                    UPDATE {$this->main_tbl}
+                    SET customer_id = %d
+                    WHERE order_id = %d", $customer_id, $order_id
+                ));
+    }
+
+    public function deleteTicketsBySessionId( $session_id, $inc_time_limit = false ){
+
+        return $this->db->query( $this->db->prepare("DELETE FROM {$this->main_tbl} 
+                                                       WHERE woo_session_id = %s;", $session_id ));
+
+    }
+
+    public function updateTicketsFromCheckout( $order_id, $customer_id, $session_id ){
+        $order_id = intval( $order_id );
+        $query = $this->db->query( $this->db->prepare("UPDATE {$this->main_tbl}
+                                                       SET order_id = %d,
+                                                            customer_id = %d,
+                                                            woo_session_id = ''
+                                                       WHERE woo_session_id = %s", 
+                                                       $order_id, $customer_id, $session_id ));
+        return $query; 
+    }
+
+
+    public function getTicketsBySessionId( $session_id, $inc_time_limit = false ){
+
+        return $this->db->get_results( $this->db->prepare("SELECT * FROM {$this->main_tbl} 
+                                                       WHERE woo_session_id = %s;", $session_id ));
+
+    }
+
+    public function getCreatedTimeBySessionId( $session_id ){
+
+        return $this->db->get_results( $this->db->prepare("SELECT created_at FROM {$this->main_tbl} 
+                                                       WHERE woo_session_id = %s
+                                                       LIMIT 1;", $session_id ));
+
+    }
+
+    public function getTicketsBySessionIdAndTime( $session_id, $time ){
+
+        return $this->db->get_results( $this->db->prepare("SELECT * FROM {$this->main_tbl} 
+                                                                WHERE
+                                                                ( woo_session_id = %s) and
+                                                                ( created_at > (NOW() - INTERVAL %d MINUTE) );", $session_id, $time));
+
+    }
+
     public function getTicketsFromOrder( $order_id ){
         $order_id = intval( $order_id );
 
@@ -103,6 +242,38 @@ class RafflePlayWoo_MainTbl{
                                                                 GROUP BY ticket
                                                                 ORDER BY ticket ASC;", $order_id ));
         return $result;   
+    }
+
+    public function getTicketsFromSession( $session_id ){
+
+        $result = $this->db->get_results( $this->db->prepare( " SELECT ticket, 
+                                                                catid_one as raffle, 
+                                                                r_name as raffle_name, 
+                                                                raffle_tbl.prefix as prefix, 
+                                                                extra_email,
+                                                                raffle_tbl.shrt_extra as extra_settings
+                                                                FROM {$this->main_tbl} as ticket_tbl 
+                                                                LEFT OUTER JOIN {$this->raffle_tbl} as raffle_tbl ON
+                                                                ticket_tbl.catid_one = raffle_tbl.raffle_id
+                                                                WHERE ((woo_session_id = %s) AND ( ticket_tbl.deleted = 0) )
+                                                                GROUP BY ticket, catid_one, ticket_tbl.id
+                                                                ORDER BY ticket ASC;", $session_id ));
+        return $result;  
+    }
+
+    public function getTicketsFromCustomer( $customer_id ){
+        $customer_id = intval( $customer_id );
+
+        $result = $this->db->get_results( $this->db->prepare( " SELECT ticket, catid_one as raffle, r_name as raffle_name, 
+                                                                raffle_tbl.prefix as prefix, extra_email, customer_id,
+																raffle_tbl.shrt_extra as extra_settings
+                                                                FROM {$this->main_tbl} as ticket_tbl 
+                                                                LEFT OUTER JOIN {$this->raffle_tbl} as raffle_tbl ON
+                                                                ticket_tbl.catid_one = raffle_tbl.raffle_id
+                                                                WHERE ((customer_id = %d) AND ( ticket_tbl.deleted = 0) )
+                                                                GROUP BY ticket, catid_one
+                                                                ORDER BY ticket ASC;", $customer_id ));
+        return $result;  
     }
 
     public function getDuplicatesForRaffle( $raffle_id ){

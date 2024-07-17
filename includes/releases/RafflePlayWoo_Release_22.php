@@ -26,3 +26,7 @@
         </p>
 
     </div>
+    = 2024-04-02
+* Added Generate and Display raffle tickets at checkout
+* Fixed Backround image display for tickets
+* Compatible with Woocommerce Checkout blocks

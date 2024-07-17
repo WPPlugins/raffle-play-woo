@@ -31,41 +31,69 @@ class W_RafflePlayWoo_MainPage{
             <div class="container-fluid"> 
             <div class='h6 row bmp-set-row'>
                 <p>
-                    <?php esc_html_e('126 hours (around 15 working days) of development were dedicated for this free plugin.', 'raffle-play-woo'); ?> <br/>
+                    <?php esc_html_e('146 hours (around 15 working days) of development were dedicated for this free plugin.', 'raffle-play-woo'); ?> <br/>
                     <?php esc_html_e('If you like it and want to show your support, please rate it. Thank you very much.', 'raffle-play-woo'); ?>
                     <a href="https://wordpress.org/support/plugin/raffle-play-woo/reviews/#new-post" target='_blank'> <?php esc_html_e( 'Rate It Here', 'raffle-play-woo');?> </a>
+                    <br/>
+                    <a href="https://youtu.be/IznIClpeBzM" target='_blank'> <?php esc_html_e( 'Setup Video HERE', 'raffle-play-woo');?> </a>
                 </p>
             </div>
             <hr />
 
-            <?php if( count( $settings['products'] ) == 0 ){ ?>
-                <div class="alert alert-warning" id='alert_no_products' role="alert">
-                    <img style='height: 400px;' src='<?php echo RAFFLE_PLAY_WOO_URL."/images/product-setup-image.png";?>' /> 
-                    <p>
-                        <b>
-                            <?php esc_html_e('You have no Raffle Products linked to this raffle.', 'raffle-play-woo'); ?> <br/>
-                            <?php esc_html_e('Create a new product, go to "Raffle Play Woo Settings" tab and check the checkbox "Raffle Play Product"', 'raffle-play-woo'); ?> <br/>
-                            <?php esc_html_e('Next enter the number of raffle tickets to be generated per product (under the checkbox)', 'raffle-play-woo'); ?> <br/>
-                         
+            <p style='text-align: right;'>
+                    <strong> <?php esc_html_e('Version', 'raffle-play-woo'); ?> </strong>
+                    <input type="text" readonly value="<?php echo esc_html( RAFFLE_PLAY_WOO_VERSION ); ?>">
+            </p>
 
-                        </b>
-                    </p>
+            <?php if( count( $settings['products'] ) == 0 ){ ?>
+
+                <div class="row">
+                    <div class="col-lg-6 col-sm-12">
+
+                        <div class="alert alert-warning" id='alert_no_products' role="alert">
+                            <img class='img-fluid' src='<?php echo RAFFLE_PLAY_WOO_URL."/images/product-setup-image.png";?>' /> 
+                            <p>
+                                <b>
+                                    <?php esc_html_e('You have no Raffle Products linked to this raffle.', 'raffle-play-woo'); ?> <br/>
+                                    <?php esc_html_e('Create a new product, go to "Raffle Play Woo Settings" tab and check the checkbox "Raffle Play Product"', 'raffle-play-woo'); ?> <br/>
+                                    <?php esc_html_e('Next enter the number of raffle tickets to be generated per product (under the checkbox)', 'raffle-play-woo'); ?> <br/>
+                                
+
+                                </b>
+                            </p>
+                        </div>
+                    </div>
+
+                    <div class="col-lg-6 col-sm-12">
+                        <p> <?php esc_html_e('Setup Video', 'raffle-play-woo'); ?> </p>
+                        <iframe width="100%" height="380" src="https://www.youtube.com/embed/IznIClpeBzM" title="How to Setup Raffle Play Woo - Wordpress Plugin - Free Version" 
+                            frameborder="0" allow="accelerometer; autoplay; clipboard-write; encrypted-media; gyroscope; picture-in-picture; web-share" referrerpolicy="strict-origin-when-cross-origin" allowfullscreen></iframe>
+                    </div>
                 </div>
+
             <?php } ?>
 
             <?php  if( $settings['live_tickets_purchased'] == 0 ){ ?>
 
-                <div class="alert alert-warning" id='alert_no_products' role="alert">
-                    <p>
-                        <b>
-                            <?php esc_html_e('No raffle tickets generated yet.', 'raffle-play-woo'); ?> <br/>
-                            <?php esc_html_e('Raffle tickets are only generated for "Processing" and "Completed" Orders', 'raffle-play-woo'); ?> <br/>
-                            <?php esc_html_e('If order is "On Hold", upon receiving payment, change status to "Processing" or "Completed" in the admin page and the Raffle Tickets will be generated.', 'raffle-play-woo'); ?> <br/>
-                            <?php esc_html_e('At checkout after purchasing the raffle product, the raffle system will generate the tickets only if the order is "Processing" or "Completed", meaning it has been paid.', 'raffle-play-woo'); ?> <br/>
-                            <?php esc_html_e('The Raffle will also generate tickets if you change in the Admin section, the order from any status to "Processing" or "Completed".', 'raffle-play-woo'); ?> <br/>
-                        </b>
-                    </p>
-                </div> 
+                <div class="row">
+                    <div class="col-12">
+                        <div class="alert alert-warning" id='alert_no_products' role="alert">
+                            <p>
+                                <b>
+                                    <?php esc_html_e('No raffle tickets generated yet.', 'raffle-play-woo'); ?> <br/>
+                                    <?php esc_html_e('Raffle tickets are only generated for "Processing" and "Completed" Orders', 'raffle-play-woo'); ?> <br/>
+                                    <?php esc_html_e('If order is "On Hold", upon receiving payment, change status to "Processing" or "Completed" in the admin page and the Raffle Tickets will be generated.', 'raffle-play-woo'); ?> <br/>
+                                    <?php esc_html_e('At checkout after purchasing the raffle product, the raffle system will generate the tickets only if the order is "Processing" or "Completed", meaning it has been paid.', 'raffle-play-woo'); ?> <br/>
+                                    <?php esc_html_e('The Raffle will also generate tickets if you change in the Admin section, the order from any status to "Processing" or "Completed".', 'raffle-play-woo'); ?> <br/>
+                                </b>
+                            </p>
+                        </div> 
+                    </div>
+
+                </div>
+
+                <p></p>
+                <p></p>
 
             <?php
                 }
@@ -129,11 +157,11 @@ class W_RafflePlayWoo_MainPage{
                                     <?php esc_html_e('Woocommerce Account',  'raffle-play-woo' ); ?>
                                 </a>
 
-                                <a class="nav-link" id="v-pills-test-tab" data-toggle="pill" href="#v-pills-test" role="tab" aria-controls="v-pills-test" aria-selected="false">
+                                <a class="nav-link d-none" id="v-pills-test-tab" data-toggle="pill" href="#v-pills-test" role="tab" aria-controls="v-pills-test" aria-selected="false">
                                     <?php esc_html_e('Test Info',  'raffle-play-woo' ); ?>
                                 </a>
 
-                                <a class="nav-link" id="v-pills-shortinfo-tab" data-toggle="pill" href="#v-pills-shortinfo" 
+                                <a class="nav-link d-none" id="v-pills-shortinfo-tab" data-toggle="pill" href="#v-pills-shortinfo" 
                                     role="tab" aria-controls="v-pills-shortinfo" aria-selected="false">
                                     <?php esc_html_e('Shortcode Info Raffle',  'raffle-play-woo' ); ?>
                                 </a>
@@ -146,6 +174,22 @@ class W_RafflePlayWoo_MainPage{
                                 <a class="nav-link" id="v-pills-progressbar-tab" data-toggle="pill" href="#v-pills-progressbar" 
                                     role="tab" aria-controls="v-pills-progressbar" aria-selected="false">
                                     <?php esc_html_e('Progress Bar Settings',  'raffle-play-woo' ); ?>
+                                </a>
+
+                                <a class="nav-link" id="v-pills-gencheckout-tab" data-toggle="pill" href="#v-pills-gencheckout" 
+                                    role="tab" aria-controls="v-pills-gencheckout" aria-selected="false">
+                                    <?php esc_html_e('Generated Tickets at Checkout',  'raffle-play-woo' ); ?>
+                                </a>
+
+                                <a class="nav-link" id="v-pills-user_search-tab" data-toggle="pill" href="#v-pills-user_search" 
+                                    role="tab" aria-controls="v-pills-user_search" aria-selected="false">
+                                    <?php esc_html_e('Customer Search Tickets',  'raffle-play-woo' ); ?>                                
+                                </a>
+
+                                <a class="nav-link" id="v-pills-producttab-tab" data-toggle="pill" href="#v-pills-producttab"                                  
+                                    role="tab" aria-controls="v-pills-producttab" aria-selected="false">
+                                    <?php esc_html_e('Product Raffle Tab (Last Tickets Sold)',  'raffle-play-woo' ); ?>  
+                           
                                 </a>
 
 
@@ -177,7 +221,7 @@ class W_RafflePlayWoo_MainPage{
                                         </div>
                                     
                                         <div class="col-sm-7" style=''>                               
-                                            <input type="text"  value="<?php esc_html_e( $settings['raffle_name']);?>" id='rpwoo_raffle_name' />       
+                                            <input type="text"  value="<?php echo esc_html( $settings['raffle_name']);?>" id='rpwoo_raffle_name' />       
                                         </div>
                                     </div>
 
@@ -248,13 +292,52 @@ class W_RafflePlayWoo_MainPage{
                                                 <?php esc_html_e('Yes', 'raffle-play-woo' ); ?>                                      
                                             </label>
                                             <input type="number" disabled   id="limit_raffle_no_tickets" min='1'  value="<?php echo esc_html( $settings['limit_no'] ); ?>" />
+                                            <?php RafflePlayWoo_Includes::rpwoo_premium_image(); ?>                                          
+
+                                            <span class="spacer5"></span>
+
+                                            <span data-toggle='tooltip' 
+                                                title="<?php esc_html_e('Generate Random Tickets within the range created by start ticket plus number of tickets. ***IMPORTANT*** Do not change the raffle ticket system from random to inline after tickets have been purchased***', 'raffle-play-woo' ); ?>" > 
+                                                <i class="fa fa-info-circle text-info"></i> 
+                                            </span>
+                                           
+                                            <input type="checkbox"  data-toggle="toggle" data-size='small' id='gen_random_tickets'
+                                                data-on="<?php esc_html_e('Yes', 'raffle-play-woo');?>"  data-off="<?php esc_html_e('No', 'raffle-play-woo');?>" 
+                                                disabled
+                                            />  
                                             <?php RafflePlayWoo_Includes::rpwoo_premium_image(); ?>  
+                                            <?php esc_html_e('Generate Random Tickets ', 'raffle-play-woo' ); ?>   
+
                                             <br />
+
                                             <label for="radio_limit_raffle_no">
-                                                <input type='radio' disabled <?php if( ! $settings['is_limited'] ) echo 'checked'; ?>  id='radio_limit_raffle_no' name='radio_limit_raffle' /> 
+                                                <input type='radio' disabled <?php if( ! $settings['is_limited'] ) echo 'checked'; ?>  
+                                                id='radio_limit_raffle_no' name='radio_limit_raffle' /> 
                                                     <?php esc_html_e('No', 'raffle-play-woo' ); ?>                                                     
                                             </label>
+
+                                            
                                            
+                                        </div>
+                                    </div>
+
+                                    <div class='row bmp-set-row border border-success' >
+                                        <div class="col-sm-5 " style='display: inline-block'> 
+                                                <?php esc_html_e('Generate, Reserve, and Show Raffle tickets at checkout', 'raffle-play-woo' );?> 
+                                            <span data-toggle='tooltip' 
+                                                title="<?php esc_html_e('The tickets will be generated and shown at checkout page', 'raffle-play-woo' ); ?>" > 
+                                                <i class="fa fa-info-circle text-info"></i> 
+
+                                            </span>
+                                        </div>
+                                    
+                                        <div class="col-sm-7" style=''>                               
+                                            <input type="checkbox"  data-toggle="toggle" data-size='small' 
+                                                id='rdp_gen_checkout'
+                                                data-on="<?php esc_html_e('Yes', 'raffle-play-woo');?>"  
+                                                data-off="<?php esc_html_e('No', 'raffle-play-woo');?>" 
+                                                <?php if( isset(  $settings['gen_checkout'][0]) && $settings['gen_checkout'][0] == 'yes' ) echo 'checked'; ?>
+                                            />       
                                         </div>
                                     </div>
 
@@ -279,7 +362,7 @@ class W_RafflePlayWoo_MainPage{
                                             <p style='display: inline'> 
                                                 <i>                                                                                 
                                                     <?php 
-                                                        _e('Eg: Leading zero set to 5, prefix T-, ticket is 12 => result: T-00012', 'raffle-play-woo');
+                                                        esc_html_e('Eg: Leading zero set to 5, prefix T-, ticket is 12 => result: T-00012', 'raffle-play-woo');
                                                     ?>
                                                 </i>
                                             </p>
@@ -388,6 +471,53 @@ class W_RafflePlayWoo_MainPage{
                                             cols="30" rows="<?php echo $no_products + 1;?>" 
                                             style="width: 100%;" readonly><?php echo $products_to_display; ?></textarea>                                        
                                         </div>
+                                    </div>
+
+                                    <div class='row bmp-set-row border border-success' style='background-color: rgba(144, 238, 144, 0.4);' >
+                                        <div class="col-sm-5 " style='display: inline-block'> 
+                                            <?php esc_html_e('Generate Raffle Tickets for Order Status', 'raffle-play-woo' );?> 
+                                            <span data-toggle='tooltip' 
+                                                title="<?php esc_html_e('Raffle Tickets will only be generated for these statuses', 'raffle-play-woo' ); ?>"> 
+                                            <i class="fa fa-info-circle text-info"></i> </span>
+                                        </div>
+                                    
+                                        <div id='order_status_generate' class="col-sm-7" style='display: inline-block'>   
+                                            <label style="cursor: pointer;"
+                                                   title="<?php esc_html_e('Processing', 'raffle-play-woo' ); ?>">                            
+                                                    <input type="checkbox" id="rpwoo_checkout_order_processing"  
+                                                        <?php if( $settings['order_status_gen']['woocommerce_order_status_processing'] == 'yes') echo 'checked'; ?>
+                                                    />
+                                                        <?php esc_html_e('Processing', 'raffle-play-woo' );?>                                                                        
+                                            </label>
+
+                                            <label style='margin-left: 8px; cursor: pointer;'
+                                                title="<?php esc_html_e('Completed', 'raffle-play-woo' ); ?>">                            
+                                                <input type="checkbox" id="rpwoo_checkout_order_completed" 
+                                                    <?php if( $settings['order_status_gen']['woocommerce_order_status_completed'] == 'yes') echo 'checked'; ?>
+                                                /> 
+                                                <?php esc_html_e('Completed', 'raffle-play-woo' );?>                                                                        
+                                            </label>
+
+                                            <label style='margin-left: 8px; cursor: pointer;'
+                                                title="<?php esc_html_e('On Hold', 'raffle-play-woo' ); ?>">                            
+                                                <input type="checkbox"  id="rpwoo_checkout_order_onhold" 
+                                                    <?php if( $settings['order_status_gen']['woocommerce_order_status_on-hold'] == 'yes') echo 'checked'; ?>
+                                                /> 
+                                                <?php esc_html_e('On Hold', 'raffle-play-woo' );?>                                                                        
+                                            </label>
+                                           
+                                            <span > 
+                                                <i data-toggle='tooltip' 
+                                                    title='<?php esc_html_e('Tickets will only be generated for these order statuses', 'raffle-play-woo' ); ?>' class="fa fa-info-circle text-info">
+                                                </i> 
+                                            </span>   
+                                            
+                                        </div>
+
+                                        <div class="alert alert-danger alert-order-status" style='display: none' role="alert">
+                                               <?php esc_html_e('No raffle tickets will be generated. You need to select at least one order status to generate tickets. Recommending to enable Processing and Completed', 'raffle-play-woo'); ?>
+                                        </div>
+
                                     </div>
 
                                     <div class='row bmp-set-row' >
@@ -1040,7 +1170,7 @@ class W_RafflePlayWoo_MainPage{
                                 
                                 <div class='row bmp-set-row' >
                                     <div class="col-sm-5 " > 
-                                    <h5> <?php _e('Works only with PHP version 7.1, and above', 'raffle-play-woo');?> </h5>
+                                    <h5> <?php esc_html_e('Works only with PHP version 7.1, and above', 'raffle-play-woo');?> </h5>
                                         <?php
 
                                             if( version_compare( phpversion(), '7.1' ) < 0 ){
@@ -1054,8 +1184,8 @@ class W_RafflePlayWoo_MainPage{
 
                                     <div class="col-sm-7" >                               
                                         <?php
-                                            $link_documentation = sprintf( __("View PDF Attachment Documentation %s "), "<a href='https://tuskcode.com/raffle-play-woo/raffle-play-woo-premium/' target='_blank'> HERE </a>");    
-                                            _e( $link_documentation );
+                                            $link_documentation = sprintf( esc_html__("View PDF Attachment Documentation %s "), "<a href='https://tuskcode.com/raffle-play-woo/raffle-play-woo-premium/' target='_blank'> HERE </a>");    
+                                            echo ( $link_documentation );
                                         ?>
                                     </div>
                                 </div>
@@ -1110,7 +1240,7 @@ class W_RafflePlayWoo_MainPage{
                                             <label for="pdf_filename_guid">
                                                 <input type="radio" id="pdf_filename_guid" name='pdf_filename_name'
                                                 checked />
-                                                <?php _e('Order Id + GUID (eg: 5_ADFE2345ADEFEF-42ADFG-34TERE.pdf) ***RECOMMENDED***', 'raffle-play-woo' ); ?>
+                                                <?php esc_html_e('Order Id + GUID (eg: 5_ADFE2345ADEFEF-42ADFG-34TERE.pdf) ***RECOMMENDED***', 'raffle-play-woo' ); ?>
                                             </label>
                                         </p>
 
@@ -1118,7 +1248,7 @@ class W_RafflePlayWoo_MainPage{
                                             <label for="pdf_filename_name">
                                                 <input type="radio" id="pdf_filename_name"  name='pdf_filename_name'
                                                 />
-                                                <?php _e('Order Id + Customer First Name + Customer Last Name (eg: 5_John_Silva.pdf)', 'raffle-play-woo' ); ?>
+                                                <?php esc_html_e('Order Id + Customer First Name + Customer Last Name (eg: 5_John_Silva.pdf)', 'raffle-play-woo' ); ?>
                                             </label>
                                         </p>
 
@@ -1133,11 +1263,11 @@ class W_RafflePlayWoo_MainPage{
 
                                     <div class="col-sm-7" >                                                               
                                         <select name="pdf_template" id="pdf_template">                                           
-                                            <option value="one" selected='selected' ><?php _e('One', 'raffle-play-woo');?> </option>
-                                            <option value="two"> <?php _e('Two', 'raffle-play-woo');?> </option>
+                                            <option value="one" selected='selected' ><?php esc_html_e('One', 'raffle-play-woo');?> </option>
+                                            <option value="two"> <?php esc_html_e('Two', 'raffle-play-woo');?> </option>
                                         
                                         </select>
-                                        <i> <b> <?php _e('(can be found and edited (styled) under plugin folder /includes/templates )', 'raffle-play-woo' );?> </b> </i> 
+                                        <i> <b> <?php esc_html_e('(can be found and edited (styled) under plugin folder /includes/templates )', 'raffle-play-woo' );?> </b> </i> 
                                     </div>
                                 </div>
 
@@ -1177,7 +1307,7 @@ class W_RafflePlayWoo_MainPage{
                                             <label for="pdf_ori_port">
                                                 <input type="radio" id="pdf_ori_port" name='pdf_orientation'
                                                 />
-                                                <?php _e('Portrait', 'raffle-play-woo' ); ?>
+                                                <?php esc_html_e('Portrait', 'raffle-play-woo' ); ?>
                                             </label>
                                         </p>
 
@@ -1185,7 +1315,7 @@ class W_RafflePlayWoo_MainPage{
                                             <label for="pdf_ori_land">
                                                 <input type="radio" id="pdf_ori_land"  name='pdf_orientation'
                                                  />
-                                                <?php _e('Landscape', 'raffle-play-woo' ); ?>
+                                                <?php esc_html_e('Landscape', 'raffle-play-woo' ); ?>
                                             </label>
                                         </p>
 
@@ -1385,10 +1515,12 @@ class W_RafflePlayWoo_MainPage{
                                                 <label for="inputTicketWidth" class="col-sm-3 col-form-label" > 
                                                     <?php esc_html_e('Ticket Width', 'raffle-play-woo') ?> (px)
                                                 </label>
-                                                <div class="col-sm-3">
-                                                    <input type="number" class="form-control" id="inputTicketWidth" 
-                                                        value='' >
-                                                        <?php RafflePlayWoo_Includes::rpwoo_premium_image(); ?> 
+                                                <div class="col-sm-5">
+                                              
+                                                    <input type="number" id="inputTicketWidth" 
+                                                    value='' />
+                                                    <?php RafflePlayWoo_Includes::rpwoo_premium_image(); ?> 
+                                                    
                                                 </div>
                                             </div>                                            
 
@@ -1398,8 +1530,8 @@ class W_RafflePlayWoo_MainPage{
                                                 <label for="inputTicketHeight" class="col-sm-3 col-form-label"> 
                                                     <?php esc_html_e('Ticket Height', 'raffle-play-woo') ?> (px) 
                                                 </label>
-                                                <div class="col-sm-3">
-                                                    <input type="number" class="form-control" id="inputTicketHeight" 
+                                                <div class="col-sm-5">
+                                                    <input type="number"  id="inputTicketHeight" 
                                                         value='' >
                                                         <?php RafflePlayWoo_Includes::rpwoo_premium_image(); ?> 
                                                 </div>
@@ -1411,8 +1543,8 @@ class W_RafflePlayWoo_MainPage{
                                                 <label for="inputTicketHeight" class="col-sm-3 col-form-label"> 
                                                     <?php esc_html_e('Line Height', 'raffle-play-woo') ?> (px) 
                                                 </label>
-                                                <div class="col-sm-3">
-                                                    <input type="number" class="form-control" id="inputLineHeight" 
+                                                <div class="col-sm-5">
+                                                    <input type="number" id="inputLineHeight" 
                                                         value='' >
                                                         <?php RafflePlayWoo_Includes::rpwoo_premium_image(); ?> 
                                                 </div>
@@ -1424,8 +1556,8 @@ class W_RafflePlayWoo_MainPage{
                                                 <label for="inputTextSize" class="col-sm-3 col-form-label"> 
                                                     <?php esc_html_e('Text Size', 'raffle-play-woo') ?> (px) 
                                                 </label>
-                                                <div class="col-sm-3">
-                                                    <input type="number" class="form-control" id="inputTextSize"  
+                                                <div class="col-sm-5">
+                                                    <input type="number"  id="inputTextSize"  
                                                         value=''>
                                                         <?php RafflePlayWoo_Includes::rpwoo_premium_image(); ?> 
                                                 </div>
@@ -1437,8 +1569,8 @@ class W_RafflePlayWoo_MainPage{
                                                 <label for="inputTextColor" class="col-sm-3 col-form-label"> 
                                                     <?php esc_html_e('Text Color', 'raffle-play-woo') ?> 
                                                 </label>
-                                                <div class="col-sm-3">
-                                                    <input type="text" class="form-control" id="inputTextColor"  
+                                                <div class="col-sm-5">
+                                                    <input type="text"  id="inputTextColor"  
                                                         value='' >
                                                         <?php RafflePlayWoo_Includes::rpwoo_premium_image(); ?> 
                                                 </div>
@@ -1487,7 +1619,7 @@ class W_RafflePlayWoo_MainPage{
                                     
                                         <div class="col-sm-7" >                               
                                             <input type="text" id="" readonly 
-                                                value="<?php _e('Raffle', 'raffle-play-woo');?>" />
+                                                value="<?php esc_html_e('Raffle', 'raffle-play-woo');?>" />
                                             <?php RafflePlayWoo_Includes::rpwoo_premium_image(); ?>
                                         </div>
                                     </div>
@@ -1528,7 +1660,7 @@ class W_RafflePlayWoo_MainPage{
                                         </div>
                                     
                                         <div class="col-sm-7" >                                                                          
-                                            <?php _e('Show Tickets Grouped by:', 'raffle-play-woo'); ?> <br/>
+                                            <?php esc_html_e('Show Tickets Grouped by:', 'raffle-play-woo'); ?> <br/>
                                             <select>
                                             <?php 
                                                 $tab_raffle_location = array(
@@ -1550,7 +1682,7 @@ class W_RafflePlayWoo_MainPage{
 
                                 
                                 <!-- test-->
-                                <div class="tab-pane fade" id="v-pills-test" role="tabpanel" aria-labelledby="v-pills-test-tab">                                 
+                                <div class="tab-pane fade d-none" id="v-pills-test" role="tabpanel" aria-labelledby="v-pills-test-tab">                                 
                             
                                     <div class='row bmp-set-row' >
                                         <div class="col-sm-5 " > 
@@ -1598,7 +1730,7 @@ class W_RafflePlayWoo_MainPage{
                                             <?php esc_html_e('Only in Premium version', 'raffle-play-woo');  RafflePlayWoo_Includes::rpwoo_premium_image(); ?> 
                                         </b>
                                     </p>
-                                            <div class='row bmp-set-row' >
+                                            <div class='row bmp-set-row d-none' >
                                                 <div class="col-sm-5 " > 
                                                     <?php esc_html_e('Shortcode Info Raffle Data', 'raffle-play-woo' );?> 
                                                 </div>
@@ -1964,11 +2096,51 @@ header='Days left until Christmas 2025']";
                                     <input type="text" id="pb_html_class" readonly style='width: 100%' value='custom-class' />
                                 </div>
                             </div>
+
+                            <div class='row bmp-set-row' >
+                                <div class="col-sm-5 " style='display: inline-block'> 
+                                    <?php esc_html_e('Custom Progress Bar Shortcode', 'raffle-play-woo' );?> <br/>
+                                    
+                                </div>                                    
+                            
+                                <div class="col-sm-7">  
+                                    <p><?php esc_html_e('You can place custom progress bar on any page with the following shortcode - if options left empty will pick the default setting set above.', 'raffle-play-woo'); ?></p>
+                                    <p> <?php esc_html_e( 'Optional settings');?></p>
+                                    <ul>
+                                        <li> <p> <b> raffle_id="0" </b>  - <?php esc_html_e('Raffle id, swap 0 to your desired raffle id', 'raffle-play-woo');?> </p></li>
+                                        <li> <p> <b> bar_color="red"</b> - <?php esc_html_e('Bar color of the progress, text, hex, rgb, and rgba accepted.', 'raffle-play-woo');?> </p></li>
+                                        <li> <p> <b> bg_color="rgba(100, 200, 100, 0.3)" </b> -
+                                                <?php esc_html_e('Background color of the progress, text, hex, rgb, and rgba accepted.', 'raffle-play-woo');?>
+                                            <p>
+                                        </li>
+                                        <li> <p> <b> text="Sold %sold% - Percentage %percentage% - Remaining %remaining% - Total %total%" </b> -
+                                            <?php esc_html_e('Text to display, for shortcode use the following text replaces', 'raffle-play-woo');?>
+                                            </p>
+                                        </li>
+                                        <li> <p> <b> html_class="custom-class" </b> - <?php esc_html_e('Custom html class', 'raffle-play-woo');?> </p> </li>
+                                        
+                                    </ul>
+                                    <code>
+                                        [RAFFLE_PROGRESSBAR raffle_id="0" bar_color="red" bg_color="rgba(100, 200, 100, 0.3)" text="Sold %sold% - Percentage %percentage% - Remaining %remaining% - Total %total%" html_class="custom-class"]  
+                                    </code>
+                                </div>
+                            </div>
                             
 
                         </div>
                         <!-- end of progress bar-->
 
+                        <!-- Generate Raffle Tickets at Checkout -->
+                        <?php include_once( 'main/W_RafflePlayWoo_Main_GenCheckout.php'); ?>
+                        <!-- end of generate raffle tickets at checkout -->
+
+                        <!-- Generate Raffle Tickets at Checkout -->
+                        <?php include_once( 'main/W_RafflePlayWoo_Main_SearchTickets.php'); ?>
+                        <!-- end of generate raffle tickets at checkout -->
+
+                        <!-- Generate Raffle Tickets at Checkout -->
+                        <?php include_once( 'main/W_RafflePlayWoo_Main_ProductTab.php'); ?>
+                        <!-- end of generate raffle tickets at checkout -->
 
 
 

@@ -24,6 +24,15 @@
   100% { transform: rotate(360deg); }
 }
 
+@font-face {
+  font-family: sohne;
+  src: url("shone.otf") format("opentype");
+}
+
+body .wrap{
+  font-family: "sohne", "Helvetica Neue", "Arial", sans-serif;
+}
+
 /* css main */
 #divViewFilter{
 position: absolute;

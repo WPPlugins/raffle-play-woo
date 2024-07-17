@@ -41,13 +41,31 @@
 
             data.show_ticket_image      = $('#show_ticket_image').prop('checked') ? 'yes' : 'no';
             data.ticket_image           = $('#select_ticket_image option:selected').val();
+
             if( data.ticket_image == 'custom'){
                 data.ticket_image = 'blue';
             }
+            
             data.acc_tab_raffle         = $('#show_acc_tab').prop('checked') ? 'yes' : 'no';
             data.check_duplicates       = $('#rdp_check_duplicates').prop('checked') ? 'yes' : 'no';
             data.raffle_woo_nonce_name  = $('#raffle_woo_nonce_name').val();
             data.show_orders_table      = $('#show_orders_table').prop('checked') ? 'yes' : 'no';
+
+            data.gen_checkout           = $('#rdp_gen_checkout').prop('checked') ? 'yes' : 'no';
+            data.cart_block             = $('#cart_block').prop('checked') ? 'yes' : 'no';
+            data.checkout_block         = $('#checkout_block').prop('checked') ? 'yes' : 'no';
+            data.gen_c_set_time         = $('#gen_c_set_time').val();
+            data.gen_c_set_countdown    = $('#gen_c_set_countdown').prop('checked') ? 'yes' : 'no';
+            data.gen_c_set_location     = $('#gen_c_set_location option:selected').val();
+            data.gen_c_set_location_block     = $('#gen_c_set_location_block option:selected').val();
+            data.gen_c_set_countdown_lbl = $('#gen_c_set_countdown_lbl').val();
+            data.gen_c_set_remove_checkout = $('#gen_c_set_remove_checkout').prop('checked') ? 'yes' : 'no';
+            data.gen_c_set_cycles          = $('#gen_c_set_cycles').val();
+            data.gen_c_msg_removed         = $('#gen_c_msg_removed').val();
+
+            data.order_status_processing    = $('#rpwoo_checkout_order_processing').prop('checked') ? 'yes' : 'no';
+            data.order_status_completed     = $('#rpwoo_checkout_order_completed').prop('checked') ? 'yes' : 'no';
+            data.order_status_onhold        = $('#rpwoo_checkout_order_onhold').prop('checked') ? 'yes' : 'no';
 
         
             if ( isNaN( data.limit_tickets_no ))
@@ -105,6 +123,10 @@
             autoclose : true          
         });
 
+        $('#rpwoo_checkout_order_processing, #rpwoo_checkout_order_completed, #rpwoo_checkout_order_onhold').on('change, input', function(){
+            check_order_status();
+        });
+
         $('#select_ticket_image').on('change', function(){
             let $value = $('#select_ticket_image option:selected').val();    
             let img_url = $('#ticket_img_show').data('src');
@@ -130,11 +152,31 @@
            selector: false,
            trigger : 'hover'
         });
-       
 
+        $('#gen_c_set_remove_checkout').on('change', function(){
+            let val = $( this ).prop('checked');
+            $('#gen_c_set_cycles').prop('disabled', ! val );
+        });
+
+        $('#gen_c_set_remove_checkout').trigger('change');
+       
+        check_order_status();
     
     //    $('[data-toggle="tooltip"]').tooltip();  
     });
+
+    function check_order_status(){
+  
+        let order_status_processing    = $('#rpwoo_checkout_order_processing').prop('checked') ? 'yes' : 'no';
+        let order_status_completed     = $('#rpwoo_checkout_order_completed').prop('checked') ? 'yes' : 'no';
+        let order_status_onhold        = $('#rpwoo_checkout_order_onhold').prop('checked') ? 'yes' : 'no';
+
+        if( order_status_processing == 'no' && order_status_completed == 'no' && order_status_onhold == 'no' ){
+            $('.alert-order-status').show();              
+        }else{
+            $('.alert-order-status').hide();
+        }
+    }
 
     function bmp_save_setting_ajax( $obj, $callback ){
         $('#drpLoaderImg').show();

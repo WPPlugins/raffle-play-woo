@@ -49,17 +49,115 @@ class RafflePlayWoo_OptionsManager {
 
     const SHOW_ORDERS_TABLE          = 'show_orders_table';
 
+    const PROMO_SETTINGS             = 'promo_settings';
+
+    const GEN_CHECKOUT               = 'gen_checkout';
+    const GEN_CHECKOUT_SET           = 'gen_checkout_set';
+    const RAFFLE_GEN_CHECKOUT        = 'raffle_gen_checkout';
+
+    const ORDER_STATUS_GEN_TICKETS   = 'order_status_gen_tickets';
+
+    // ----------------  gen checkout settings ---------------------------------------
+    protected function get_genCheckoutSettings(){        
+        $result = ( array )json_decode( $this->getOption( self::GEN_CHECKOUT_SET, '{}' ) );
+        if( ! isset( $result['time'] ) ){
+            $result[ 'time' ]           = 6;
+            $result[ 'countdown' ]      = 'no';
+            $result[ 'countdown_lbl']   = 'Raffle tickets are reserved for %d minutes at checkout';
+            $result[ 'location']        = 'woocommerce_review_order_after_order_total';
+            $result[ 'location_block']  = '.wc-block-components-panel__content';
+            $result[ 'remove_checkout'] = 'no';
+            $result[ 'cycles']          = 1;
+            $result[ 'msg_removed']     = 'Tickets are not reserved anymore, but can be purchasable and will be generated after checkout';
+            $result[ 'extra_one']   = '';
+            $result[ 'extra_two']   = '';
+            $result[ 'extra_three'] = '';
+        }
+        
+        return $result;
+    }
+
+    protected function set_genCheckoutSettings( $value ){
+        $value = wp_json_encode( $value );
+        if( ! $this->updateOption( self::GEN_CHECKOUT_SET, $value ) )
+            $this->addOption( self::GEN_CHECKOUT_SET, $value );
+    }
+
+    // ----------------  order status generate tickets ---------------------------------------
+    protected function get_orderStatusGenerateTickets(){     
+           
+        $result = ( array )json_decode( $this->getOption( self::ORDER_STATUS_GEN_TICKETS, '{}' ) );
+
+        if( ! isset( $result['woocommerce_order_status_processing'] ) ){
+            $result[ 'woocommerce_order_status_processing' ]    = 'yes';
+            $result[ 'woocommerce_order_status_completed' ]     = 'yes';
+            $result[ 'woocommerce_order_status_on-hold']        = 'no';
+        }
+        
+        return $result;
+    }
+
+    protected function set_orderStatusGenerateTickets( $value ){
+        $value = wp_json_encode( $value );
+        if( ! $this->updateOption( self::ORDER_STATUS_GEN_TICKETS, $value ) )
+            $this->addOption( self::ORDER_STATUS_GEN_TICKETS, $value );
+    }
+
+
+    // ---------------- raffle gen checkout  ---------------------------------------
+    protected function get_rafflesGenCheckout(){        
+        $result = ( array )json_decode( $this->getOption( self::RAFFLE_GEN_CHECKOUT, '{}' ) );
+        return $result;
+    }
+
+    protected function set_rafflesGenCheckout( $value, $raffle_id ){
+        
+        $res = $this->get_rafflesGenCheckout();
+        $res[ $raffle_id ] = $value;
+        $value = wp_json_encode( $res );
+
+        if( ! $this->updateOption( self::RAFFLE_GEN_CHECKOUT, $value ) )
+            $this->addOption( self::RAFFLE_GEN_CHECKOUT, $value );
+    }
+
+    //-------------- promo settings -----------------------------
+    protected function get_promoSettings(){
+        $data = $this->getOption( self::PROMO_SETTINGS, '' );
+        if( $data ){
+            return json_decode( $data );
+        }
+
+        return '{}'; 
+    }
+
+    protected function set_promoSettings( $value ){
+
+        if( ! $this->updateOption( self::PROMO_SETTINGS, $value ) )
+            $this->addOption( self::PROMO_SETTINGS, $value );
+
+    }
+
     //-------------- show ticket image -----------------------------
     protected function get_ticketImageRaffles(){
 
         $result =  ( array )json_decode( $this->getOption( self::TICKET_IMAGE_RAFFLES, 
-                                    "{}")  );                                   
+                                    "{}")  );     
+                                    
+        if( ! isset( $result['0'] ) ){
+            $default_raffle_ticket_img = array(
+                'show' => true,
+                'ticket_image' => 'blue',
+                'ticket_image_url' => ''
+            );
+            $default_raffle_ticket_img = (object) $default_raffle_ticket_img;
+            $result['0'] = $default_raffle_ticket_img;
+        }
 
         return $result;
     }
 
     protected function set_ticketImageRaffles( $value ){
-        $value = json_encode( $value );
+        $value = wp_json_encode( $value );
         if( ! $this->updateOption( self::TICKET_IMAGE_RAFFLES, $value ) )
             $this->addOption( self::TICKET_IMAGE_RAFFLES, $value );
     }
@@ -206,7 +304,7 @@ class RafflePlayWoo_OptionsManager {
 
 
     protected function getEmailHeaderLbl(){
-        return  stripslashes( esc_html( ( $this->getOption( self::EMAIL_HEADER, 'Raffle') ) ) );
+        return  stripslashes( esc_html( ( $this->getOption( self::EMAIL_HEADER, '') ) ) );
     }
     
     protected function setEmailHeaderLbl( $email_header){

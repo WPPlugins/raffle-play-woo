@@ -266,6 +266,7 @@ class RafflePlayWoo_Front{
             </div>
 
             <script>
+                
                 var s_rpr_raffle_ticket_no  = "<?php esc_html_e('Raffle Ticket No', 'raffle-play-woo');?>";
                 var s_rpr_order_no          = "<?php esc_html_e('Order No', 'raffle-play-woo');?>";
                 var s_rpr_order_total       = "<?php esc_html_e('Order Total', 'raffle-play-woo');?>";
@@ -284,7 +285,7 @@ class RafflePlayWoo_Front{
                 var custom_cols_sel         = <?php echo $settings['custom_cols'];?>;
                 var custom_cols_ava         = <?php echo $settings['custom_cols_ava'];?>;
 
-                var woo_countries           = <?php echo json_encode( $settings['countries'] );?>;     
+                var woo_countries           = <?php echo wp_json_encode( $settings['countries'] );?>;     
                                        
             </script>
 

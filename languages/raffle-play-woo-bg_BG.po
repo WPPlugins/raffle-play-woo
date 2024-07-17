@@ -1,0 +1,3551 @@
+# SOME DESCRIPTIVE TITLE.
+# Copyright (C) YEAR THE PACKAGE'S COPYRIGHT HOLDER
+# This file is distributed under the same license as the PACKAGE package.
+# FIRST AUTHOR <EMAIL@ADDRESS>, YEAR.
+msgid ""
+msgstr ""
+"Project-Id-Version: Raffle Play Woo\n"
+"Report-Msgid-Bugs-To: \n"
+"POT-Creation-Date: 2024-05-24 21:30+0000\n"
+"PO-Revision-Date: 2024-05-24 22:19+0000\n"
+"Last-Translator: \n"
+"Language-Team: Bulgarian\n"
+"Language: bg_BG\n"
+"MIME-Version: 1.0\n"
+"Content-Type: text/plain; charset=UTF-8\n"
+"Content-Transfer-Encoding: 8bit\n"
+"Plural-Forms: nplurals=2; plural=n != 1;\n"
+"X-Generator: Loco https://localise.biz/\n"
+"X-Loco-Version: 2.6.7; wp-6.5.3"
+
+#: includes/w/W_RafflePlayWoo_Promotion.php:354
+msgid " All value from Category"
+msgstr " Цялата стойност от категория"
+
+#: includes/w/W_RafflePlayWoo_Reports.php:123
+msgid " Include the rest of the Countries "
+msgstr " Включете останалите държави"
+
+#: includes/w/W_RafflePlayWoo_MainPage.php:960
+msgid ""
+" is optional, if productid is added, the raffle linked to that product will "
+"be retrieved."
+msgstr ""
+" не е задължителен, ако е добавен productid, ще се извлича томболата, "
+"свързана с този продукт."
+
+#: includes/w/W_RafflePlayWoo_MainPage.php:961
+msgid ""
+" is optional, used to filter the code, if the shortcode is present in "
+"multiple pages (Dedicated keyword. Do not use keyword \"."
+msgstr ""
+" не е задължителна, използва се за филтриране на кода, ако шорткодът "
+"присъства в няколко страници (Посветена ключова дума. Не използвайте "
+"ключовата дума \"."
+
+#: includes/w/main/W_RafflePlayWoo_Main_GenCheckout.php:68
+msgid " will be swapped with the number above"
+msgstr " ще бъде заменен с числото над"
+
+#: raffle-play-woo.php:42
+msgid " WooCommerce is not installed/active"
+msgstr " WooCommerce не е инсталиран/активен"
+
+#: includes/docs/RafflePlayWoo_Docs_Installation.php:21
+msgid "(Add Number of thickets for this raffle product)"
+msgstr "(Добавете броя на гъсталаците за този продукт от томболата)"
+
+#: includes/w/W_RafflePlayWoo_Lucky.php:354
+msgid "(at least)"
+msgstr "(поне)"
+
+#: includes/w/W_RafflePlayWoo_MainPage.php:482
+msgid ""
+"(can be found and edited (styled) under plugin folder /includes/templates )"
+msgstr ""
+"(може да бъде намерен и редактиран (стилизиран) в папката за плъгини "
+"/includes/templates )"
+
+#: includes/d/D_RafflePlayWoo_Main.php:1083
+msgid "(D)"
+msgstr "(D)"
+
+#: includes/d/D_RafflePlayWoo_Main.php:1056
+msgid "(Deleted)"
+msgstr "(Изтрито)"
+
+#: includes/docs/RafflePlayWoo_Docs_Installation.php:19
+msgid "(Enable the option)"
+msgstr "(Активирайте опцията)"
+
+#: includes/w/main/W_RafflePlayWoo_Main_GenCheckout.php:18
+msgid ""
+"(Generated tickets need to have a time limit for each order at checkout)"
+msgstr ""
+"(Генерираните билети трябва да имат ограничение във времето за всяка поръчка "
+"при плащане)"
+
+#: includes/w/W_RafflePlayWoo_Reports.php:279
+msgid "(In order to save the column changes, run this report)"
+msgstr "(За да запазите промените в колоната, стартирайте този отчет)"
+
+#: includes/w/W_RafflePlayWoo_Raffles.php:148
+msgid "(limited to 15 characters)"
+msgstr "(ограничено до 15 символа)"
+
+#: includes/w/W_RafflePlayWoo_Reports.php:32
+msgid "(live data)"
+msgstr "(данни в реално време)"
+
+#: includes/w/W_RafflePlayWoo_Reports.php:80
+msgid "(Monday to Sunday)"
+msgstr "(от понеделник до неделя)"
+
+#: includes/w/W_RafflePlayWoo_MainPage.php:422
+msgid "(PDFs are only generated for processing, invoice, and completed orders)"
+msgstr ""
+"(PDF файлове се генерират само за обработка, фактура и завършени поръчки)"
+
+#: includes/d/D_RafflePlayWoo_Main.php:1082
+msgid "(T)"
+msgstr "(T)"
+
+#: includes/d/D_RafflePlayWoo_Main.php:1055
+msgid "(Terminated)"
+msgstr "(Прекратено)"
+
+#: includes/w/W_RafflePlayWoo_Lucky.php:383
+msgid "(Winning Product)"
+msgstr "(печеливш продукт)"
+
+#: includes/w/W_RafflePlayWoo_MainPage.php:304
+msgid "(Your Message) All raffle tickets have been sold"
+msgstr "(Вашето съобщение) Всички билети за томболата са продадени"
+
+#: includes/w/W_RafflePlayWoo_MainPage.php:256
+msgid "(Your Message) The raffle has finished"
+msgstr "(Вашето съобщение) Томболата приключи"
+
+#: includes/w/W_RafflePlayWoo_MainPage.php:280
+#, php-format
+msgid "(Your Message) The raffle has finished on %s"
+msgstr "(Вашето съобщение) Томболата приключи на %s"
+
+#: includes/w/W_RafflePlayWoo_MainPage.php:292
+#, php-format
+msgid "(Your Message) The raffle will end on %s"
+msgstr "(Вашето съобщение) Томболата ще приключи на %s"
+
+#: includes/w/W_RafflePlayWoo_MainPage.php:268
+#, php-format
+msgid "(Your Message) The raffle will start on %s"
+msgstr "(Вашето съобщение) Томболата ще започне на %s"
+
+#: includes/w/W_RafflePlayWoo_MainPage.php:316
+#: includes/w/W_RafflePlayWoo_MainPage.php:328
+msgid "(Your Message) There are only %d tickets left"
+msgstr "(Вашето съобщение) Остават само %d билета"
+
+#: includes/docs/RafflePlayWoo_Docs_DefaultRaffle.php:110
+msgid "*** Leave empty not to display ***"
+msgstr "*** Оставете празно, за да не се показва ***"
+
+#: includes/docs/RafflePlayWoo_Docs_DefaultRaffle.php:111
+msgid "*** To display copy the short code and paste it into the post/page ***"
+msgstr ""
+"*** За да се покаже, копирайте краткия код и го поставете в "
+"публикацията/страницата ***"
+
+#: includes/w/W_RafflePlayWoo_MainPage.php:1032
+msgid ""
+"***IMPORTANT*** If this option is YES (Hide Cart), the position to display "
+"the countdown only works for the first 3 top positions (Before Single "
+"Product, Before Single Product Summary, Top of Single Product Summary), the "
+"other positions will be hidden by woocommerce"
+msgstr ""
+"***ВАЖНО*** Ако тази опция е ДА (Скриване на количката), позицията за "
+"показване на обратното броене работи само за първите 3 най-горни позиции "
+"(Преди единичен продукт, Преди обобщение на единичен продукт, Върхът на "
+"обобщение на единичен продукт), другите позиции ще бъдат скрити от "
+"woocommerce"
+
+#: includes/docs/RafflePlayWoo_Docs_DefaultRaffle.php:93
+msgid "***Or it can be left empty***"
+msgstr "***Или може да се остави празен***"
+
+#: includes/w/W_RafflePlayWoo_MainPage.php:966
+msgid "1. Copy the shortcode and paste it in the page/post/etc"
+msgstr "1. Копирайте краткия код и го поставете в страницата/поста/т.н"
+
+#: includes/w/W_RafflePlayWoo_MainPage.php:967
+msgid "2. In the functions.php of your child theme add following filter hook"
+msgstr ""
+"2. Във functions.php на вашата детска тема добавете следната кука за "
+"филтриране"
+
+#: includes/w/W_RafflePlayWoo_Lucky.php:458
+#: includes/w/W_RafflePlayWoo_Promotion.php:59
+#: includes/w/W_RafflePlayWoo_Promotion.php:286
+msgid "Action"
+msgstr "Действие"
+
+#: includes/w/W_RafflePlayWoo_Lucky.php:250
+#: includes/w/W_RafflePlayWoo_Lucky.php:459
+msgid "Active"
+msgstr "Активен"
+
+#: includes/w/W_RafflePlayWoo_Promotion.php:212
+msgid "Active Promotion (In use or not)"
+msgstr "Активна промоция (в употреба или не)"
+
+#: includes/w/W_RafflePlayWoo_Lucky.php:143
+#: includes/w/W_RafflePlayWoo_Reports.php:266
+msgid "Add"
+msgstr "Добавяне на"
+
+#: includes/w/W_RafflePlayWoo_Promotion.php:186
+msgid "Add / remove free raffle tickets to cart based on the rules"
+msgstr ""
+"Добавяне / премахване на безплатни билети за томбола в количката в "
+"зависимост от правилата"
+
+#: includes/w/W_RafflePlayWoo_Promotion.php:228
+msgid "Add [end] at the end to break the text into a new line"
+msgstr "Добавете [end] в края, за да прекъснете текста на нов ред"
+
+#: includes/docs/RafflePlayWoo_Docs_DefaultRaffle.php:142
+msgid "Add to Cart (exceeding tickets %d)"
+msgstr "Добавяне към количката (надвишаващо билети %d)"
+
+#: includes/w/W_RafflePlayWoo_MainPage.php:311
+msgid "Add To Cart (limit on - exceeding tickets - %d)"
+msgstr "Добавяне към количката (лимит на - надвишаващи билети - %d)"
+
+#: includes/w/W_RafflePlayWoo_MainPage.php:299
+msgid "Add To Cart (limit on - no tickets left)"
+msgstr "Добавяне към количката (има ограничение - няма останали билети)"
+
+#: includes/docs/RafflePlayWoo_Docs_DefaultRaffle.php:136
+msgid "Add to Cart (no tickets left)"
+msgstr "Добавяне към количката (няма останали билети)"
+
+#: includes/releases/RafflePlayWoo_Release_581.php:24
+msgid ""
+"Added \"View by Order\" - tickets can be grouped by order in \"View "
+"Tickets\" tab "
+msgstr ""
+"Добавено е \"Преглед по ред\" - билетите могат да се групират по ред в "
+"раздела \"Преглед на билети\""
+
+#: includes/releases/RafflePlayWoo_Release_581.php:46
+msgid "Added - Customize Progress Bar from template"
+msgstr "Добавено - Персонализиране на лентата за напредък от шаблона"
+
+#: includes/releases/RafflePlayWoo_Release_581.php:41
+msgid "Added - Customize Progress Bar tab in General Raffle."
+msgstr "Добавено е - персонализиране на раздела Progress Bar в General Raffle."
+
+#: includes/releases/RafflePlayWoo_Release_581.php:18
+msgid "Added Countdown in product card"
+msgstr "Добавено е обратно броене в картата на продукта"
+
+#: includes/releases/RafflePlayWoo_Release_581.php:21
+msgid "Added Progress bar in product card and product page"
+msgstr ""
+"Добавена е лента за прогрес в продуктовата карта и продуктовата страница"
+
+#: includes/releases/RafflePlayWoo_Release_581.php:27
+msgid "Added Raffle tab in product page"
+msgstr "Добавен е раздел Томбола в страницата на продукта"
+
+#: includes/w/W_RafflePlayWoo_Promotion.php:256
+msgid "Added to cart message"
+msgstr "Съобщение за добавяне в количката"
+
+#: includes/RafflePlayWoo_Plugin.php:302
+msgid "Address"
+msgstr "Адрес"
+
+#: includes/d/D_RafflePlayWoo_Reports.php:979
+#: includes/w/W_RafflePlayWoo_Reports.php:292
+msgid "Address One"
+msgstr "Първи адрес"
+
+#: includes/d/D_RafflePlayWoo_Reports.php:980
+#: includes/w/W_RafflePlayWoo_Reports.php:293
+msgid "Address Two"
+msgstr "Адрес две"
+
+#: includes/w/main/W_RafflePlayWoo_Main_General.php:472
+#: includes/w/main/W_RafflePlayWoo_Main_General.php:608
+msgid "After Add to Cart Button"
+msgstr "След бутона \"Добави в количката"
+
+#: includes/w/main/W_RafflePlayWoo_Main_General.php:473
+#: includes/w/main/W_RafflePlayWoo_Main_General.php:609
+msgid "After Add to Cart Form"
+msgstr "След формуляра за добавяне към количката"
+
+#: includes/w/main/W_RafflePlayWoo_Main_General.php:471
+msgid "After Add to Cart Quanitity"
+msgstr "След добавяне към количката"
+
+#: includes/w/main/W_RafflePlayWoo_Main_General.php:607
+msgid "After Add to Cart Quantity"
+msgstr "След добавяне в количката Количество"
+
+#: includes/w/W_RafflePlayWoo_MainPage.php:207
+msgid "After Billing Address"
+msgstr "След адрес за фактуриране"
+
+#: includes/w/W_RafflePlayWoo_ViewPage.php:338
+msgid "After changing ticket, resend email order details to customer."
+msgstr ""
+"След като промените билета, изпратете отново данните за поръчката по имейл "
+"на клиента."
+
+#: includes/w/main/W_RafflePlayWoo_Main_GenCheckout.php:207
+msgid ""
+"After how many Reserved Time cycles to remove the raffle products from "
+"Checkout"
+msgstr ""
+"След колко цикъла на запазено време да премахнете продуктите от томболата от "
+"касата"
+
+#: includes/w/main/W_RafflePlayWoo_Main_General.php:536
+#: includes/w/main/W_RafflePlayWoo_Main_General.php:671
+msgid "After Loop Item Title"
+msgstr "След цикъл Заглавие на елемента"
+
+#: includes/w/main/W_RafflePlayWoo_Main_General.php:537
+#: includes/w/main/W_RafflePlayWoo_Main_General.php:672
+msgid "After Price Loop Item"
+msgstr "След ценовия цикъл"
+
+#: includes/w/main/W_RafflePlayWoo_Main_General.php:474
+#: includes/w/main/W_RafflePlayWoo_Main_General.php:610
+msgid "After Single Product Summary"
+msgstr "След единично обобщение на продукта"
+
+#: includes/w/W_RafflePlayWoo_Lucky.php:462
+msgid "After Sold"
+msgstr "След продажбата"
+
+#: includes/releases/RafflePlayWoo_Release_600.php:31
+msgid ""
+"After the reserved time has passed a custom message can be displayed to "
+"notify the customer the tickets are no longer reserved but can still be "
+"purchased"
+msgstr ""
+"След изтичане на резервираното време може да се покаже персонализирано "
+"съобщение, което да уведоми клиента, че билетите вече не са резервирани, но "
+"все още могат да бъдат закупени"
+
+#: includes/w/main/W_RafflePlayWoo_Main_GenCheckout.php:182
+msgid ""
+"After the reserved time has passed removed the reserved raffle products from "
+"the checkout. When raffle tickets are generated at checkout are reserved as "
+"purchased tickets"
+msgstr ""
+"След изтичане на запазеното време премахнете запазените продукти за томбола "
+"от касата. Когато билетите за томбола се генерират в касата, се запазват "
+"като закупени билети"
+
+#: includes/w/W_RafflePlayWoo_Reports.php:102
+msgid "All"
+msgstr "Всички"
+
+#: includes/docs/RafflePlayWoo_Docs_RafflesSetup.php:17
+msgid "All new raffles cannot be deleted, but can be edited."
+msgstr ""
+"Всички нови томболи не могат да бъдат изтривани, но могат да бъдат "
+"редактирани."
+
+#: includes/docs/RafflePlayWoo_Docs_Reports.php:9
+msgid "All the report are self explanatory"
+msgstr "Всички доклади се обясняват сами"
+
+#: includes/docs/RafflePlayWoo_Docs_Reports.php:14
+msgid "Allows to export any order field"
+msgstr "Позволява експортиране на всяко поле на поръчката"
+
+#: includes/w/main/W_RafflePlayWoo_Main_Woocomerce_Info.php:25
+msgid ""
+"Also can be created using shortcodes [woocommerce_cart] and "
+"[woocommerce_checkout]"
+msgstr ""
+"Също така могат да бъдат създадени с помощта на кратките кодове "
+"[woocommerce_cart] и [woocommerce_checkout]"
+
+#: includes/releases/RafflePlayWoo_Release_590.php:23
+msgid ""
+"Also can be customized to giveaway tickets based on amount spent on specific "
+"categories"
+msgstr ""
+"Също така може да се персонализира за раздаване на билети въз основа на "
+"сумата, изразходвана за определени категории"
+
+#: includes/w/main/W_RafflePlayWoo_Main_SearchTickets.php:71
+#: includes/w/main/W_RafflePlayWoo_Main_SearchTickets.php:85
+#: includes/w/main/W_RafflePlayWoo_Main_SearchTickets.php:98
+msgid "AND"
+msgstr "И"
+
+#: includes/docs/RafflePlayWoo_Docs_DefaultRaffle.php:72
+msgid "Any fields left empty will not be displayed"
+msgstr "Всички полета, които са оставени празни, няма да бъдат показани"
+
+#: includes/d/D_RafflePlayWoo_Reports.php:500
+msgid "April"
+msgstr "Април"
+
+#: includes/w/main/W_RafflePlayWoo_Main_General.php:416
+msgid ""
+"Are you getting duplicated tickets? Enable this option, and the system will "
+"check for duplicates, and fix them after the order is created"
+msgstr ""
+"Получавате ли дублирани билети? Активирайте тази опция и системата ще "
+"проверява за дублиращи се заявки и ще ги отстранява след създаването на "
+"поръчката"
+
+#: includes/RafflePlayWoo_Plugin.php:317
+msgid "Are you sure you want to change this ticket?"
+msgstr "Сигурни ли сте, че искате да промените този билет?"
+
+#: includes/RafflePlayWoo_Plugin.php:306
+msgid "Are you sure you want to delete it?"
+msgstr "Сигурни ли сте, че искате да го изтриете?"
+
+#: includes/RafflePlayWoo_Plugin.php:309
+msgid "Are you sure you want to PERMANENTLY delete this raffle's tickets?"
+msgstr "Сигурни ли сте, че искате ТРАЙНО да изтриете билетите от тази томбола?"
+
+#: includes/w/main/W_RafflePlayWoo_Main_General.php:359
+msgid "At Checkout, do not assign raffle tickets to following orders"
+msgstr "На касата не присвоявайте билети за томбола към следните поръчки"
+
+#: includes/w/W_RafflePlayWoo_AuditPage.php:14
+msgid "Audit Info"
+msgstr "Информация за одита"
+
+#: includes/d/D_RafflePlayWoo_Reports.php:504
+msgid "August"
+msgstr "Август"
+
+#: includes/w/W_RafflePlayWoo_Reports.php:246
+msgid "Available Columns"
+msgstr "Налични колони"
+
+#: includes/w/W_RafflePlayWoo_ViewPage.php:363
+msgid "Available Tickets"
+msgstr "Налични билети"
+
+#: includes/w/W_RafflePlayWoo_MainPage.php:1038
+#: includes/w/W_RafflePlayWoo_MainPage.php:1265
+msgid "Background Color"
+msgstr "Цвят на фона"
+
+#: includes/w/W_RafflePlayWoo_MainPage.php:1297
+msgid "Background color of the progress, text, hex, rgb, and rgba accepted."
+msgstr "Цвят на фона на прогреса, текст, приема се hex, rgb и rgba."
+
+#: includes/w/W_RafflePlayWoo_Lucky.php:399
+msgid "Background Image"
+msgstr "Фоново изображение"
+
+#: includes/w/W_RafflePlayWoo_ViewPage.php:31
+msgid "Backup"
+msgstr "Резервно копие"
+
+#: includes/w/W_RafflePlayWoo_ViewPage.php:444
+msgid "Backup Actions"
+msgstr "Действия по архивиране"
+
+#: includes/w/W_RafflePlayWoo_ViewPage.php:468
+msgid "Backup All Live Data"
+msgstr "Архивиране на всички данни в реално време"
+
+#: includes/w/W_RafflePlayWoo_ViewPage.php:472
+msgid "Backup Data from Table View"
+msgstr "Архивиране на данни от изглед на таблица"
+
+#: includes/w/W_RafflePlayWoo_ViewPage.php:454
+msgid "Backup Name (max 10 characters)*"
+msgstr "Име на резервно копие (максимум 10 символа)*"
+
+#: includes/w/W_RafflePlayWoo_MainPage.php:1295
+msgid "Bar color of the progress, text, hex, rgb, and rgba accepted."
+msgstr ""
+"Цветът на лентата на прогреса, текст, шестнадесетичен, rgb и rgba се приемат."
+
+#: includes/w/W_RafflePlayWoo_MainPage.php:886
+msgid "Before Account Details"
+msgstr "Преди Детайли за сметката"
+
+#: includes/w/main/W_RafflePlayWoo_Main_General.php:467
+#: includes/w/main/W_RafflePlayWoo_Main_General.php:603
+msgid "Before Add to Cart Button"
+msgstr "Преди бутона Добави в количката"
+
+#: includes/w/main/W_RafflePlayWoo_Main_General.php:465
+#: includes/w/main/W_RafflePlayWoo_Main_General.php:601
+msgid "Before Add to Cart Form"
+msgstr "Преди формуляра за добавяне към количката"
+
+#: includes/w/main/W_RafflePlayWoo_Main_General.php:470
+msgid "Before Add to Cart Quanitity"
+msgstr "Преди Добавяне към количката"
+
+#: includes/w/main/W_RafflePlayWoo_Main_General.php:606
+msgid "Before Add to Cart Quantity"
+msgstr "Преди Добавяне към количката Количество"
+
+#: includes/w/W_RafflePlayWoo_MainPage.php:884
+msgid "Before Addresses"
+msgstr "Преди адреси"
+
+#: includes/w/W_RafflePlayWoo_MainPage.php:881
+msgid "Before Dashboard"
+msgstr "Преди информационното табло"
+
+#: includes/w/W_RafflePlayWoo_MainPage.php:883
+msgid "Before Downloads"
+msgstr "Преди изтегляния"
+
+#: includes/docs/RafflePlayWoo_Docs_DefaultRaffle.php:180
+msgid ""
+"Before going live with the raffle as a good practice is good to do a few "
+"tests, this will give you an idea how the system works"
+msgstr ""
+"Преди да стартирате на живо с томболата като добра практика, е добре да "
+"направите няколко теста, които ще ви дадат представа как работи системата"
+
+#: includes/w/W_RafflePlayWoo_MainPage.php:887
+msgid "Before Logout"
+msgstr "Преди излизане от системата"
+
+#: includes/w/main/W_RafflePlayWoo_Main_General.php:533
+#: includes/w/main/W_RafflePlayWoo_Main_General.php:668
+msgid "Before Loop Item"
+msgstr "Позиция преди цикъла"
+
+#: includes/w/main/W_RafflePlayWoo_Main_General.php:534
+#: includes/w/main/W_RafflePlayWoo_Main_General.php:669
+msgid "Before Loop Item Title"
+msgstr "Преди цикъла Заглавие на елемента"
+
+#: includes/w/W_RafflePlayWoo_MainPage.php:882
+msgid "Before Order"
+msgstr "Преди поръчката"
+
+#: includes/w/W_RafflePlayWoo_MainPage.php:197
+msgid "Before Order Info"
+msgstr "Преди информация за поръчката"
+
+#: includes/w/W_RafflePlayWoo_MainPage.php:885
+msgid "Before Payments Methods"
+msgstr "Преди методи за плащане"
+
+#: includes/w/main/W_RafflePlayWoo_Main_General.php:462
+#: includes/w/main/W_RafflePlayWoo_Main_General.php:598
+msgid "Before Single Product"
+msgstr "Преди единичен продукт"
+
+#: includes/w/main/W_RafflePlayWoo_Main_General.php:463
+#: includes/w/main/W_RafflePlayWoo_Main_General.php:599
+msgid "Before Single Product Summary"
+msgstr "Преди Обобщение на единичен продукт"
+
+#: includes/w/main/W_RafflePlayWoo_Main_General.php:468
+#: includes/w/main/W_RafflePlayWoo_Main_General.php:469
+#: includes/w/main/W_RafflePlayWoo_Main_General.php:604
+#: includes/w/main/W_RafflePlayWoo_Main_General.php:605
+msgid "Before Single Variation"
+msgstr "Преди единична вариация"
+
+#: includes/w/main/W_RafflePlayWoo_Main_General.php:466
+#: includes/w/main/W_RafflePlayWoo_Main_General.php:602
+msgid "Before Variations Form"
+msgstr "Преди формуляра за вариации"
+
+#: includes/w/W_RafflePlayWoo_MainPage.php:231
+msgid ""
+"Below messages are displayed in the raffle product page (when adding to cart)"
+", and in the cart page (when updating cart)"
+msgstr ""
+"Следните съобщения се показват на страницата на продукта за томбола (при "
+"добавяне в количката) и на страницата на количката (при актуализиране на "
+"количката)"
+
+#: includes/w/main/W_RafflePlayWoo_Main_SearchTickets.php:50
+msgid "Below selected must match the order data to show the tickets"
+msgstr ""
+"Избраното по-долу трябва да съвпада с данните на поръчката, за да се покажат "
+"билетите"
+
+#: includes/w/W_RafflePlayWoo_MainPage.php:202
+msgid "Between Order Info and Billing Address"
+msgstr "Между информация за поръчката и адрес за фактуриране"
+
+#: includes/w/main/W_RafflePlayWoo_Main_Woocomerce_Info.php:45
+#: includes/w/main/W_RafflePlayWoo_Main_Woocomerce_Info.php:73
+msgid "Block"
+msgstr "Блок"
+
+#: includes/w/W_RafflePlayWoo_Lucky.php:19
+#: includes/w/W_RafflePlayWoo_MainPage.php:723
+#: includes/w/W_RafflePlayWoo_Raffles.php:354
+msgid "Blue"
+msgstr "Синьо"
+
+#: includes/docs/RafflePlayWoo_Docs_DefaultRaffle.php:85
+#: includes/w/W_RafflePlayWoo_MainPage.php:164
+msgid "Body Tickets"
+msgstr "Билети за тяло"
+
+#: includes/w/W_RafflePlayWoo_MainPage.php:610
+msgid "Business Info Header (html)"
+msgstr "Заглавие за бизнес информация (html)"
+
+#: includes/w/W_RafflePlayWoo_Raffles.php:268
+#: includes/w/main/W_RafflePlayWoo_Main_General.php:242
+msgid "Buy Out Product "
+msgstr "Изкупуване на продукта"
+
+#: includes/RafflePlayWoo_Plugin.php:312
+msgid "Buyout"
+msgstr "Изкупуване"
+
+#: includes/RafflePlayWoo_Plugin.php:313
+msgid "Buyout Product"
+msgstr "Продукт за изкупуване"
+
+#: includes/d/D_RafflePlayWoo_Reports.php:155
+msgid "By Raffle Ticket"
+msgstr "От томболен билет"
+
+#: includes/docs/RafflePlayWoo_Docs_Reports.php:13
+msgid "By Raffle Tickets"
+msgstr "По билети за томбола"
+
+#: includes/w/W_RafflePlayWoo_Lucky.php:172
+#: includes/w/W_RafflePlayWoo_Promotion.php:449
+#: includes/w/W_RafflePlayWoo_Raffles.php:495
+#: includes/w/W_RafflePlayWoo_Reports.php:265
+#: includes/w/W_RafflePlayWoo_ViewPage.php:180
+#: includes/w/W_RafflePlayWoo_ViewPage.php:290
+#: includes/w/W_RafflePlayWoo_ViewPage.php:480
+#: includes/w/W_RafflePlayWoo_Winners.php:111
+msgid "Cancel"
+msgstr "Отмяна на"
+
+#: includes/w/main/W_RafflePlayWoo_Main_General.php:354
+msgid "Cancelled"
+msgstr "Отменен"
+
+#: includes/w/main/W_RafflePlayWoo_Main_General.php:353
+msgid "Cancelled by an admin or the customer – no further action required"
+msgstr ""
+"Отменен от администратор или клиент - не се изискват допълнителни действия"
+
+#: includes/w/W_RafflePlayWoo_Lucky.php:153
+msgid "Cannot create lucky numbers for this raffle."
+msgstr "Не можете да създадете щастливи числа за тази томбола."
+
+#: includes/w/main/W_RafflePlayWoo_Main_Woocomerce_Info.php:21
+msgid "Cart and Checkout are now built using blocks by default"
+msgstr ""
+"Количката и касата вече са изградени с помощта на блокове по подразбиране"
+
+#: includes/w/main/W_RafflePlayWoo_Main_Woocomerce_Info.php:35
+msgid "Cart page is built using:"
+msgstr "Страницата на количката е изградена с помощта на:"
+
+#: includes/w/W_RafflePlayWoo_ViewPage.php:345
+msgid "Change"
+msgstr "Промяна"
+
+#: includes/w/W_RafflePlayWoo_ViewPage.php:341
+msgid "Change Ticket Number to: "
+msgstr "Променете номера на билета на:"
+
+#: includes/w/W_RafflePlayWoo_MainPage.php:756
+msgid ""
+"Change width, height, color, text size of the raffle ticket view in Thank "
+"you / Email"
+msgstr ""
+"Промяна на ширината, височината, цвета, размера на текста на изгледа на "
+"билета за томболата в менюто Благодаря / Имейл"
+
+#: includes/w/main/W_RafflePlayWoo_Main_Woocomerce_Info.php:63
+msgid "Checkout page is built using:"
+msgstr "Страницата за поръчка е изградена с помощта на:"
+
+#: includes/RafflePlayWoo_Plugin.php:276
+#: includes/d/D_RafflePlayWoo_Reports.php:981
+#: includes/w/W_RafflePlayWoo_Reports.php:294
+msgid "City"
+msgstr "Град"
+
+#: includes/w/W_RafflePlayWoo_ViewPage.php:181
+msgid "Clear"
+msgstr "Clear"
+
+#: includes/w/W_RafflePlayWoo_Reports.php:63
+msgid "Clear Dates"
+msgstr "Ясни дати"
+
+#: includes/w/W_RafflePlayWoo_ViewPage.php:35
+msgid "Clear Filter"
+msgstr "Изчистване на филтъра"
+
+#: includes/w/W_RafflePlayWoo_Lucky.php:311
+#: includes/w/W_RafflePlayWoo_ViewPage.php:316
+#: includes/w/W_RafflePlayWoo_ViewPage.php:384
+#: includes/w/W_RafflePlayWoo_ViewPage.php:431
+msgid "Close"
+msgstr "Затвори"
+
+#: includes/w/W_RafflePlayWoo_Reports.php:251
+msgid "Col Text"
+msgstr "Col Text"
+
+#: includes/w/W_RafflePlayWoo_MainPage.php:1048
+msgid "Color"
+msgstr "Цвят"
+
+#: includes/w/main/W_RafflePlayWoo_Main_General.php:381
+msgid "Complete"
+msgstr "Завършете"
+
+#: includes/w/main/W_RafflePlayWoo_Main_General.php:302
+#: includes/w/main/W_RafflePlayWoo_Main_General.php:306
+msgid "Completed"
+msgstr "Завършен"
+
+#: includes/w/W_RafflePlayWoo_Lucky.php:197
+msgid "Concentrate Number (pool)"
+msgstr "Концентратен номер (басейн)"
+
+#: includes/w/W_RafflePlayWoo_Lucky.php:237
+msgid "Concentrate Number (Set per raffle)"
+msgstr "Номер на концентрата (комплект за томбола)"
+
+#: includes/RafflePlayWoo_Plugin.php:318
+msgid "Confirm Ticket Change"
+msgstr "Потвърждаване на промяната на билета"
+
+#: includes/w/W_RafflePlayWoo_Promotion.php:261
+msgid ""
+"Congratulations, you are now entering the free raffle draw. Complete the "
+"purchase"
+msgstr ""
+"Поздравления, сега участвате в безплатната томбола. Завършете покупката"
+
+#: includes/w/W_RafflePlayWoo_MainPage.php:902
+msgid "Content Display - Raffle Tickets"
+msgstr "Показване на съдържанието - Билети за томбола"
+
+#: includes/w/main/W_RafflePlayWoo_Main_SearchTickets.php:163
+msgid "Copy Shortcode"
+msgstr "Копиране на краткия код"
+
+#: includes/w/main/W_RafflePlayWoo_Main_SearchTickets.php:147
+msgid ""
+"Copy the shortcode and paste it in the page. (Enter unique shortcode id)"
+msgstr ""
+"Копирайте краткия код и го поставете в страницата. (Въведете уникален "
+"идентификатор на шорткода)"
+
+#: includes/w/W_RafflePlayWoo_MainPage.php:1155
+msgid ""
+"Copy the shortcode on any page or post, and change the values. Datetime can "
+"be of timestamp or format yyyy-mm-dd hh:mm:ss. Color and bgcolor can be of "
+"hex or rgb. The rest are just labels."
+msgstr ""
+"Копирайте шорткода на всяка страница или публикация и променете стойностите. "
+"Датата може да бъде времеви печат или формат yyyy-mm-dd hh:mm:ss. Цвят и "
+"bgcolor могат да бъдат шестнадесетични или rgb. Останалите стойности са "
+"просто етикети."
+
+#: includes/RafflePlayWoo_Plugin.php:316
+msgid "Could not generate Random ticket"
+msgstr "Не може да генерира билет за случаен принцип"
+
+#: includes/RafflePlayWoo_Raffles.php:415
+msgid "Could not remove products linked to this raffle"
+msgstr "Не можах да премахна продуктите, свързани с тази томбола"
+
+#: includes/RafflePlayWoo_Raffles.php:411
+msgid "Could not remove raffle data"
+msgstr "Не може да се премахнат данните от томболата"
+
+#: includes/RafflePlayWoo_Raffles.php:407
+msgid "Could not remove tickets for this raffle"
+msgstr "Не може да премахнете билети за тази томбола"
+
+#: includes/w/W_RafflePlayWoo_Raffles.php:405
+#: includes/w/W_RafflePlayWoo_Raffles.php:431
+#: includes/w/main/W_RafflePlayWoo_Main_General.php:450
+#: includes/w/main/W_RafflePlayWoo_Main_General.php:521
+msgid "Countdown Image"
+msgstr "Образец за обратно броене"
+
+#: includes/w/W_RafflePlayWoo_MainPage.php:103
+msgid "Countdown Settings"
+msgstr "Настройки за обратно броене"
+
+#: includes/RafflePlayWoo_Plugin.php:273
+#: includes/d/D_RafflePlayWoo_Reports.php:549
+#: includes/d/D_RafflePlayWoo_Reports.php:679
+#: includes/d/D_RafflePlayWoo_Reports.php:983
+#: includes/w/W_RafflePlayWoo_Reports.php:296
+msgid "Country"
+msgstr "Държава"
+
+#: includes/RafflePlayWoo_Plugin.php:274
+#: includes/d/D_RafflePlayWoo_Reports.php:550
+#: includes/d/D_RafflePlayWoo_Reports.php:680
+#: includes/d/D_RafflePlayWoo_Reports.php:984
+#: includes/w/W_RafflePlayWoo_Reports.php:297
+msgid "County"
+msgstr "Област"
+
+#: includes/w/main/W_RafflePlayWoo_Main_SearchTickets.php:17
+msgid "Create a custom shortcode and show it on a page"
+msgstr "Създаване на потребителски шорткод и показването му на дадена страница"
+
+#: includes/w/W_RafflePlayWoo_MainPage.php:410
+msgid "Create a pdf attachment with the raffle info. Attached to the email"
+msgstr ""
+"Създайте прикачен файл в pdf формат с информация за томболата. Прикачен файл "
+"към имейл"
+
+#: includes/w/W_RafflePlayWoo_Promotion.php:37
+msgid ""
+"Create a promotional raffle with free tickets to boost your sales on your "
+"shop."
+msgstr ""
+"Създайте промоционална томбола с безплатни билети, за да увеличите "
+"продажбите в магазина си."
+
+#: includes/w/W_RafflePlayWoo_Lucky.php:26
+#: includes/w/W_RafflePlayWoo_MainPage.php:730
+#: includes/w/W_RafflePlayWoo_Raffles.php:361
+msgid "Custom"
+msgstr "Потребителски"
+
+#: includes/w/W_RafflePlayWoo_Reports.php:180
+msgid "Custom Currency Symbol"
+msgstr "Персонализиран валутен символ"
+
+#: includes/docs/RafflePlayWoo_Docs_Reports.php:15
+msgid ""
+"Custom data captured at checkout. Click on the plus button, add the field "
+"META name in the db, and the column name"
+msgstr ""
+"Потребителски данни, получени при поръчка. Щракнете върху бутона плюс, "
+"добавете името на полето META в db и името на колоната"
+
+#: includes/w/W_RafflePlayWoo_MainPage.php:1304
+msgid "Custom html class"
+msgstr "Потребителски html клас"
+
+#: includes/w/W_RafflePlayWoo_MainPage.php:1275
+msgid "Custom HTML classes"
+msgstr "Потребителски HTML класове"
+
+#: includes/w/W_RafflePlayWoo_MainPage.php:1286
+msgid "Custom Progress Bar Shortcode"
+msgstr "Потребителски шорткод на лентата за напредък"
+
+#: includes/RafflePlayWoo_Plugin.php:268
+msgid "Customer Id"
+msgstr "Идентификатор на клиента"
+
+#: includes/w/W_RafflePlayWoo_MainPage.php:118
+msgid "Customer Search Tickets"
+msgstr "Търсене на билети за клиенти"
+
+#: includes/w/W_RafflePlayWoo_Promotion.php:222
+msgid ""
+"Customers are not allowed to add to cart, delete or update the promotional "
+"raffle product "
+msgstr ""
+"Клиентите нямат право да добавят в количката, да изтриват или актуализират "
+"промоционалния продукт за томбола"
+
+#: includes/w/main/W_RafflePlayWoo_Main_SearchTickets.php:11
+msgid "Customers can search for their tickets"
+msgstr "Клиентите могат да търсят своите билети"
+
+#: includes/w/W_RafflePlayWoo_MainPage.php:1012
+msgid "Customize Countdown"
+msgstr "Персонализиране на обратното броене"
+
+#: includes/w/W_RafflePlayWoo_MainPage.php:754
+msgid "Customize how raffle ticket will show in Thank you Page / Email"
+msgstr ""
+"Персонализиране на начина, по който билетът за томболата ще се показва в "
+"страницата с благодарности / имейл"
+
+#: includes/w/W_RafflePlayWoo_MainPage.php:1189
+msgid "Customize Progress Bar"
+msgstr "Персонализиране на лентата за напредък"
+
+#: includes/d/D_RafflePlayWoo_Reports.php:136
+#: includes/w/W_RafflePlayWoo_Reports.php:72
+msgid "Daily Sales"
+msgstr "Ежедневни продажби"
+
+#. Author of the plugin
+msgid "dan009"
+msgstr "дан009"
+
+#: includes/docs/RafflePlayWoo_Docs_DefaultRaffle.php:41
+msgid "Date and time when the raffle tickets are available for purchase"
+msgstr "Дата и час, когато билетите за томболата са достъпни за закупуване"
+
+#: includes/docs/RafflePlayWoo_Docs_DefaultRaffle.php:46
+msgid "Date and time when the raffle will end"
+msgstr "Дата и час на приключване на томболата"
+
+#: includes/RafflePlayWoo_Countdown.php:52
+msgid "Days"
+msgstr "Дни"
+
+#: includes/w/W_RafflePlayWoo_MainPage.php:1058
+msgid "Days Label"
+msgstr "Етикет за дни"
+
+#: includes/w/W_RafflePlayWoo_MainPage.php:1144
+#: includes/w/W_RafflePlayWoo_MainPage.php:1171
+msgid "Days left until Christmas 2025"
+msgstr "Остават дни до Коледа 2025"
+
+#: includes/w/W_RafflePlayWoo_Reports.php:256
+msgid ""
+"DB  Name  is going to be extracted from the order metadata. ( E.g Data "
+"captured at checkout)"
+msgstr ""
+"Името на БД ще бъде извлечено от метаданните на поръчката. ( напр. данни, "
+"получени по време на поръчката)"
+
+#: includes/w/W_RafflePlayWoo_Reports.php:252
+msgid "DB Meta Name"
+msgstr "Мета име на БД"
+
+#: includes/d/D_RafflePlayWoo_Reports.php:508
+msgid "December"
+msgstr "Декември"
+
+#: includes/w/W_RafflePlayWoo_MainPage.php:53
+msgid "Default Raffle (ID - 0)"
+msgstr "Томбола по подразбиране (ID - 0)"
+
+#: includes/w/main/W_RafflePlayWoo_Main_General.php:273
+msgid "Default Raffle has no products"
+msgstr "Default Raffle няма продукти"
+
+#: includes/RafflePlayWoo_Plugin.php:326
+#: includes/w/W_RafflePlayWoo_Lucky.php:485
+msgid "Delete"
+msgstr "Изтриване на"
+
+#: includes/w/W_RafflePlayWoo_ViewPage.php:38
+msgid "Delete All Raffle Tickets"
+msgstr "Изтриване на всички билети за томбола"
+
+#: includes/RafflePlayWoo_Plugin.php:333
+msgid "Delete Lucky Number?"
+msgstr "Изтриване на щастливото число?"
+
+#: includes/w/main/W_RafflePlayWoo_Main_General.php:388
+msgid "Deprecated functionality - use function above"
+msgstr "Остаряла функционалност - използвайте функцията по-горе"
+
+#: includes/w/W_RafflePlayWoo_MainPage.php:227
+msgid ""
+"Display information to user when raffle is terminated, or there are no more "
+"tickets, or raffle hasnt started etc."
+msgstr ""
+"Показвайте информация на потребителя, когато томболата е прекратена, няма "
+"повече билети или томболата не е започнала и т.н."
+
+#: includes/w/main/W_RafflePlayWoo_Main_SearchTickets.php:122
+msgid "Display message when no tickets found"
+msgstr "Показване на съобщение, когато не са намерени билети"
+
+#: includes/w/main/W_RafflePlayWoo_Main_General.php:333
+msgid "Do not generate Raffle Tickets for Orders with Status:"
+msgstr "Да не се генерират билети за томбола за поръчки със статус:"
+
+#: includes/w/W_RafflePlayWoo_MainPage.php:1124
+msgid "Do you want to display a countdown in the home page? or any other page?"
+msgstr ""
+"Искате ли да показвате обратно броене в началната страница или в някоя друга "
+"страница?"
+
+#: includes/w/W_RafflePlayWoo_Info.php:54
+msgid "Doc - Default Raffle Setup"
+msgstr "Документ - Настройка на томболата по подразбиране"
+
+#: includes/w/W_RafflePlayWoo_Info.php:70
+msgid "Doc - Email PDF Attachment"
+msgstr "Doc - PDF прикачен файл по имейл"
+
+#: includes/w/W_RafflePlayWoo_Info.php:50
+msgid "Doc - Installation"
+msgstr "Doc - Инсталация"
+
+#: includes/w/W_RafflePlayWoo_Info.php:58
+msgid "Doc - Raffles Setup"
+msgstr "Doc - Настройване на томболи"
+
+#: includes/w/W_RafflePlayWoo_Info.php:66
+msgid "Doc - Reports Page"
+msgstr "Doc - Страница с отчети"
+
+#: includes/w/W_RafflePlayWoo_Info.php:62
+msgid "Doc - Winners Page"
+msgstr "Doc - Страница на победителите"
+
+#: includes/w/W_RafflePlayWoo_Info.php:133
+msgid "Domain License"
+msgstr "Лиценз за домейн"
+
+#: includes/w/W_RafflePlayWoo_Reports.php:235
+msgid "Drag & drop to remove from Report Columns"
+msgstr "Влачете и пуснете, за да премахнете от колоните на отчета"
+
+#: includes/docs/RafflePlayWoo_Docs_Winners.php:5
+msgid "Due to lack of transparency, we do not provide random winner generator"
+msgstr ""
+"Поради липса на прозрачност не предоставяме генератор на случайни победители"
+
+#: includes/w/W_RafflePlayWoo_ViewPage.php:94
+msgid "Duplicates"
+msgstr "Дубликати"
+
+#: includes/w/W_RafflePlayWoo_ViewPage.php:397
+msgid "Duplicates found in this raffle"
+msgstr "Открити дубликати в тази томбола"
+
+#: includes/RafflePlayWoo_Plugin.php:325
+#: includes/w/W_RafflePlayWoo_Lucky.php:472
+msgid "Edit"
+msgstr "Редактиране на"
+
+#: includes/RafflePlayWoo_Plugin.php:289
+msgid "Edit Raffle"
+msgstr "Редактиране на томбола"
+
+#: includes/w/W_RafflePlayWoo_ViewPage.php:331
+msgid "Edit Ticket"
+msgstr "Редактиране на билет"
+
+#: includes/w/W_RafflePlayWoo_MainPage.php:1239
+msgid "eg: 20/100 tickets sold - 80 left"
+msgstr "например: 20/100 продадени билета - остават 80"
+
+#: includes/w/W_RafflePlayWoo_Raffles.php:134
+#: includes/w/main/W_RafflePlayWoo_Main_General.php:165
+msgid "Eg: Leading zero set to 5, prefix T-, ticket is 12 => result: T-00012"
+msgstr ""
+"Например: водещата нула е 5, префиксът T-, билетът е 12 => резултат: T-00012"
+
+#: includes/w/W_RafflePlayWoo_MainPage.php:184
+msgid "Eg: Raffle draw is on 25th of June 2021"
+msgstr "Например: тегленето на томболата е на 25 юни 2021 г"
+
+#: includes/w/W_RafflePlayWoo_MainPage.php:1216
+msgid "eg: Raffle has 1000 tickets available, the progress will show."
+msgstr "например: В томболата има 1000 налични билета, напредъкът ще покаже."
+
+#: includes/w/W_RafflePlayWoo_MainPage.php:1197
+msgid "eg: raffle is terminated, raffle hasn't started, raffle has ended"
+msgstr ""
+"например: томболата е прекратена, томболата не е започнала, томболата е "
+"приключила"
+
+#: includes/w/W_RafflePlayWoo_Raffles.php:294
+msgid "Eg: Raffle takes place on 10th of January 2021"
+msgstr "Например: Томболата се провежда на 10 януари 2021 г"
+
+#: includes/RafflePlayWoo_Plugin.php:267
+#: includes/d/D_RafflePlayWoo_Reports.php:985
+#: includes/templates/customer_search.php:15
+#: includes/w/W_RafflePlayWoo_Reports.php:298
+#: includes/w/main/W_RafflePlayWoo_Main_SearchTickets.php:61
+msgid "Email"
+msgstr "Имейл"
+
+#: includes/w/W_RafflePlayWoo_Raffles.php:291
+msgid "Email Extra Line Text"
+msgstr "Текст на допълнителен ред на имейл"
+
+#: includes/docs/RafflePlayWoo_Docs_DefaultRaffle.php:68
+#: includes/w/W_RafflePlayWoo_MainPage.php:68
+msgid "Email Template & Thank you Page"
+msgstr "Шаблон за имейл и страница \"Благодаря"
+
+#: includes/w/main/W_RafflePlayWoo_Main_General.php:414
+msgid "Enable Duplicates Fixing after Order Created"
+msgstr "Активиране на фиксирането на дубликати след създаване на поръчка"
+
+#: includes/w/W_RafflePlayWoo_MainPage.php:408
+msgid "Enable PDF Email Attachment"
+msgstr "Разрешаване на прикачването на PDF файлове към имейли"
+
+#: includes/w/W_RafflePlayWoo_MainPage.php:836
+msgid "Enable Raffle Tab in Woocommerce Account"
+msgstr "Активиране на раздела за томбола в акаунта на Woocommerce"
+
+#: includes/RafflePlayWoo_Plugin.php:296
+#: includes/w/W_RafflePlayWoo_Raffles.php:230
+msgid "End Date"
+msgstr "Крайна дата"
+
+#: includes/docs/RafflePlayWoo_Docs_DefaultRaffle.php:127
+#, php-format
+msgid "End date is set as early than today - notify user - %s as end date"
+msgstr ""
+"Крайната дата е зададена по-рано от днес - уведомете потребителя - %s като "
+"крайна дата"
+
+#: includes/w/W_RafflePlayWoo_MainPage.php:1109
+msgid "Ends In Label"
+msgstr "Завършва с етикет"
+
+#: includes/w/W_RafflePlayWoo_Info.php:88
+msgid "Enter the license number"
+msgstr "Въведете номера на лиценза"
+
+#: includes/RafflePlayWoo_Plugin.php:257
+msgid "Error Parsing Data"
+msgstr "Грешка при парсване на данни"
+
+#: includes/RafflePlayWoo_Plugin.php:319
+msgid "Error. Could not change the number. Refresh the page and try again"
+msgstr ""
+"Грешка. Не може да се промени номерът. Опреснете страницата и опитайте отново"
+
+#: raffle-play-woo.php:27
+msgid ""
+"Error: plugin \"Raffle Play\" requires a higher version of PHP to be running."
+msgstr ""
+"Грешка: плъгинът \"Raffle Play\" изисква по-висока версия на PHP, за да бъде "
+"стартиран."
+
+#: includes/w/W_RafflePlayWoo_Lucky.php:213
+msgid ""
+"Example: Concentrate number is 100, customer buys 20 tickets, and there are "
+"4 lucky numbers not won. The pool to draw one winning number is 124. Changes "
+"to win is 4/124 for each number drawn from 24 purchased. (Extremely high to "
+"win)"
+msgstr ""
+"Пример: Концентрираното число е 100, клиентът купува 20 билета и има 4 числа "
+"на късмета, които не са спечелени. Пулът за изтегляне на едно печелившо "
+"число е 124. Промените за спечелване са 4/124 за всяко изтеглено число от 24-"
+"те закупени. (Изключително висока вероятност за печалба)"
+
+#: includes/w/W_RafflePlayWoo_ViewPage.php:479
+msgid "Execute"
+msgstr "Изпълнение на"
+
+#: includes/w/W_RafflePlayWoo_Reports.php:144
+msgid "Export Columns"
+msgstr "Експортиране на колони"
+
+#: includes/RafflePlayWoo_Plugin.php:303
+#: includes/w/W_RafflePlayWoo_Winners.php:99
+msgid "Extra Info"
+msgstr "Допълнителна информация"
+
+#: includes/w/W_RafflePlayWoo_MainPage.php:179
+msgid ""
+"Extra info about raffle displayed on next table row. Leave empty to skip. Eg:"
+" Raffle draw is on 25th of June 2021. Good Luck!"
+msgstr ""
+"Допълнителна информация за томболата се показва на следващия ред на масата. "
+"Оставете празно, за да пропуснете. Напр: Тегленето на томболата е на 25 юни "
+"2021 г. Късмет!"
+
+#: includes/w/W_RafflePlayWoo_MainPage.php:624
+msgid "Extra Info Footer (html)"
+msgstr "Допълнителна информация в долния колонтитул (html)"
+
+#: includes/docs/RafflePlayWoo_Docs_DefaultRaffle.php:90
+msgid "Extra Info Line"
+msgstr "Линия за допълнителна информация"
+
+#: includes/docs/RafflePlayWoo_Docs_DefaultRaffle.php:91
+msgid ""
+"Extra information about the raffle (like when/where the draw is taking place)"
+msgstr ""
+"Допълнителна информация за томболата (например кога/къде ще се проведе "
+"тегленето)"
+
+#: includes/w/W_RafflePlayWoo_MainPage.php:177
+msgid "Extra Line Info"
+msgstr "Допълнителна информация за линията"
+
+#: includes/w/W_RafflePlayWoo_MainPage.php:88
+msgid "Extra Settings"
+msgstr "Допълнителни настройки"
+
+#: includes/w/W_RafflePlayWoo_MainPage.php:647
+msgid "Extra Style (CSS)"
+msgstr "Допълнителен стил (CSS)"
+
+#: includes/w/main/W_RafflePlayWoo_Main_General.php:349
+msgid "Failed"
+msgstr "Неуспешен"
+
+#: includes/d/D_RafflePlayWoo_Reports.php:498
+msgid "February"
+msgstr "Февруари"
+
+#: includes/w/W_RafflePlayWoo_ViewPage.php:32
+#: includes/w/W_RafflePlayWoo_ViewPage.php:130
+#: includes/w/W_RafflePlayWoo_ViewPage.php:179
+#: includes/w/W_RafflePlayWoo_ViewPage.php:305
+msgid "Filter"
+msgstr "Филтър"
+
+#: includes/docs/RafflePlayWoo_Docs_Installation.php:49
+msgid "Finish"
+msgstr "Завършете"
+
+#: includes/RafflePlayWoo_Plugin.php:265
+#: includes/d/D_RafflePlayWoo_Reports.php:977
+#: includes/templates/customer_search.php:16
+#: includes/w/W_RafflePlayWoo_Reports.php:290
+#: includes/w/main/W_RafflePlayWoo_Main_SearchTickets.php:91
+msgid "First Name"
+msgstr "Първо име"
+
+#: includes/w/W_RafflePlayWoo_MainPage.php:637
+msgid "Footer Height (px)"
+msgstr "Височина на колонтитула (px)"
+
+#: includes/docs/RafflePlayWoo_Docs_Installation.php:27
+msgid "For now your product is under the Default raffle "
+msgstr "Засега продуктът ви е в томболата по подразбиране"
+
+#: includes/docs/RafflePlayWoo_Docs_Installation.php:56
+msgid "For suggestions email me at developer@tuskcode.com"
+msgstr "За предложения ми пишете на developer@tuskcode.com"
+
+#: includes/w/main/W_RafflePlayWoo_Main_Woocomerce_Info.php:29
+msgid ""
+"For the plugin to work properly you need to correct the below based on your "
+"website"
+msgstr ""
+"За да работи правилно плъгинът, трябва да коригирате следното в зависимост "
+"от вашия уебсайт"
+
+#: includes/w/W_RafflePlayWoo_ViewPage.php:140
+msgid "From"
+msgstr "От"
+
+#: includes/w/W_RafflePlayWoo_Reports.php:53
+msgid "From Date"
+msgstr "От дата"
+
+#: includes/w/main/W_RafflePlayWoo_Main_General.php:407
+msgid ""
+"Functionality moved into \"View Tickets\" page - now checking per raffle"
+msgstr ""
+"Функционалността е преместена в страницата \"Преглед на билетите\" - сега се "
+"проверява за всяка томбола"
+
+#: includes/w/W_RafflePlayWoo_MainPage.php:62
+msgid "General"
+msgstr "Обща информация"
+
+#: includes/docs/RafflePlayWoo_Docs_DefaultRaffle.php:4
+msgid "General Settings"
+msgstr "Общи настройки"
+
+#: includes/releases/RafflePlayWoo_Release_600.php:8
+msgid "Generate and Show Raffle tickets at Checkout"
+msgstr "Генериране и показване на билети за томбола при плащане"
+
+#: includes/w/W_RafflePlayWoo_Raffles.php:183
+msgid "Generate and Show Raffle tickets at checkout"
+msgstr "Генериране и показване на билети за томбола при плащане"
+
+#: includes/w/main/W_RafflePlayWoo_Main_General.php:286
+msgid "Generate Raffle Tickets for Order Status"
+msgstr "Генериране на билети за томбола за статуса на поръчката"
+
+#: includes/w/W_RafflePlayWoo_Raffles.php:173
+#: includes/w/main/W_RafflePlayWoo_Main_General.php:112
+msgid "Generate Random Tickets "
+msgstr "Генериране на случайни билети"
+
+#: includes/w/W_RafflePlayWoo_Raffles.php:163
+#: includes/w/main/W_RafflePlayWoo_Main_General.php:103
+msgid ""
+"Generate Random Tickets within the range created by start ticket plus number "
+"of tickets. ***IMPORTANT*** Do not change the raffle ticket system from "
+"random to inline after tickets have been purchased***"
+msgstr ""
+"Генериране на случайни билети в рамките на диапазона, създаден от началния "
+"билет плюс броя на билетите. ***ВАЖНО*** Не променяйте системата за "
+"лотарийни билети от произволна на вградена, след като са закупени билети***"
+
+#: includes/w/W_RafflePlayWoo_Reports.php:157
+msgid "Generate Report"
+msgstr "Генериране на отчет"
+
+#: includes/w/main/W_RafflePlayWoo_Main_General.php:124
+msgid "Generate, Reserve, and Show Raffle tickets at checkout"
+msgstr "Генериране, резервиране и показване на билети за томбола при плащане"
+
+#: includes/w/main/W_RafflePlayWoo_Main_GenCheckout.php:11
+msgid "Generated Raffle tickets at Checkout"
+msgstr "Генерирани билети за томбола при плащане"
+
+#: includes/w/W_RafflePlayWoo_MainPage.php:113
+msgid "Generated Tickets at Checkout"
+msgstr "Генерирани билети при проверка"
+
+#: includes/w/W_RafflePlayWoo_Lucky.php:320
+msgid "Get Random"
+msgstr "Вземете случайни"
+
+#: includes/w/W_RafflePlayWoo_Reports.php:211
+msgid "Get Sale By Product"
+msgstr "Получаване на продажба по продукт"
+
+#: includes/w/W_RafflePlayWoo_ViewPage.php:349
+msgid "Give Random"
+msgstr "Дайте Random"
+
+#: includes/releases/RafflePlayWoo_Release_590.php:19
+msgid ""
+"Giveaway free raffle tickets when customers buy a certain amount at the "
+"checkout"
+msgstr ""
+"Раздаване на безплатни билети за томбола, когато клиентите купуват "
+"определена сума на касата"
+
+#: includes/docs/RafflePlayWoo_Docs_Installation.php:14
+msgid ""
+"Go to 'Products' page and create a new product. But don't leave the page yet."
+msgstr ""
+"Отидете на страницата \"Продукти\" и създайте нов продукт. Но все още не "
+"напускайте страницата."
+
+#: includes/docs/RafflePlayWoo_Docs_Installation.php:35
+msgid ""
+"Go to General Setting (Default Raffle)  and edit the 'Email Template' "
+"section."
+msgstr ""
+"Отидете в \"Общи настройки\" (томбола по подразбиране) и редактирайте "
+"раздела \"Шаблон на имейл\"."
+
+#: includes/w/W_RafflePlayWoo_Lucky.php:20
+#: includes/w/W_RafflePlayWoo_MainPage.php:724
+#: includes/w/W_RafflePlayWoo_Raffles.php:355
+msgid "Gold"
+msgstr "Злато"
+
+#: includes/w/W_RafflePlayWoo_Lucky.php:21
+#: includes/w/W_RafflePlayWoo_MainPage.php:725
+#: includes/w/W_RafflePlayWoo_Raffles.php:356
+msgid "Gold Lines"
+msgstr "Златни линии"
+
+#: includes/docs/RafflePlayWoo_Docs_Installation.php:51
+msgid "Good luck, and stay updated for new plugin changes on "
+msgstr "Успех и следете за нови промени в плъгините на"
+
+#: includes/w/W_RafflePlayWoo_Lucky.php:22
+#: includes/w/W_RafflePlayWoo_MainPage.php:726
+#: includes/w/W_RafflePlayWoo_Raffles.php:357
+msgid "Gray"
+msgstr "Сив"
+
+#: includes/w/W_RafflePlayWoo_Reports.php:149
+msgid "Group Tickets by Order"
+msgstr "Групови билети по поръчка"
+
+#: includes/RafflePlayWoo_Plugin.php:322
+msgid ""
+"Have you waited for the request to load? No Tickets Changes yet recorded"
+msgstr ""
+"Изчакахте ли заявката да се зареди? Все още няма записани промени в билетите"
+
+#: includes/w/W_RafflePlayWoo_Reports.php:217
+msgid ""
+"Having different raffle tickets in the same Order, the reports will not "
+"retrieve the correct data (choose Product)"
+msgstr ""
+"При наличие на различни билети за томбола в една и съща поръчка отчетите не "
+"извличат правилните данни (изберете продукт)"
+
+#: includes/w/W_RafflePlayWoo_MainPage.php:537
+msgid "Header Logo Image (only .jpeg)"
+msgstr "Изображение на логото на заглавието (само .jpeg)"
+
+#: includes/docs/RafflePlayWoo_Docs_DefaultRaffle.php:75
+#: includes/w/W_RafflePlayWoo_MainPage.php:139
+msgid "Header Text"
+msgstr "Текст на заглавието"
+
+#: includes/w/main/W_RafflePlayWoo_Main_SearchTickets.php:28
+msgid "HERE"
+msgstr "ТУК"
+
+#: includes/w/main/W_RafflePlayWoo_Main_General.php:488
+#: includes/w/main/W_RafflePlayWoo_Main_General.php:551
+#: includes/w/main/W_RafflePlayWoo_Main_General.php:624
+#: includes/w/main/W_RafflePlayWoo_Main_General.php:686
+msgid "Here"
+msgstr "Тук"
+
+#: includes/releases/RafflePlayWoo_Release_584.php:32
+msgid "Here are the Capabilities listed:"
+msgstr "Тук са изброени възможностите:"
+
+#: includes/w/W_RafflePlayWoo_MainPage.php:1128
+msgid ""
+"Here is an example on how to display a custom counter on any page with "
+"tuskcode countdwon"
+msgstr ""
+"Ето един пример за това как да покажете потребителски брояч на всяка "
+"страница с tuskcode countdwon"
+
+#: includes/w/W_RafflePlayWoo_MainPage.php:1020
+msgid "Hide \"Add To Cart\" Button"
+msgstr "Скриване на бутона \"Добави в количката\""
+
+#: includes/w/W_RafflePlayWoo_MainPage.php:1195
+msgid "Hide Progress Bar if the product is not purchasable"
+msgstr "Скриване на лентата за напредък, ако продуктът не може да бъде закупен"
+
+#: includes/w/W_RafflePlayWoo_MainPage.php:666
+msgid "Hide Terminated Raffles in the Product->Raffles List"
+msgstr "Скриване на прекратените томболи в списъка Продукт->Талони"
+
+#: includes/w/W_RafflePlayWoo_ViewPage.php:357
+msgid "History Changes"
+msgstr "Промени в историята"
+
+#: includes/RafflePlayWoo_Countdown.php:53
+msgid "Hours"
+msgstr "Часове"
+
+#: includes/w/W_RafflePlayWoo_MainPage.php:1068
+msgid "Hours Label"
+msgstr "Етикет на часовете"
+
+#: includes/w/W_RafflePlayWoo_MainPage.php:1151
+msgid "How it works."
+msgstr "Как работи."
+
+#. URI of the plugin
+msgid "https://tuskcode.com"
+msgstr "https://tuskcode.com"
+
+#: includes/RafflePlayWoo_Plugin.php:277
+msgid "Id"
+msgstr "Id"
+
+#: includes/w/main/W_RafflePlayWoo_Main_General.php:80
+msgid ""
+"If changing the ticket no while raffle is running, make sure is above the "
+"last used ticket."
+msgstr ""
+"Ако променяте номера на билета, докато тече томболата, уверете се, че е над "
+"последния използван билет."
+
+#: includes/w/W_RafflePlayWoo_Reports.php:182
+msgid "If empty, use woocommerce currency"
+msgstr "Ако е празен, използвайте валутата на woocommerce"
+
+#: includes/w/W_RafflePlayWoo_MainPage.php:839
+msgid ""
+"If Enabled go to Settings ->\n"
+"                                                     Permalinks and click on "
+"Save Changes for the Tab to show up in the Woocommerce Account - Do it once "
+msgstr ""
+"Ако е разрешено, отидете в Настройки ->\n"
+"                                                     Permalinks и щракнете "
+"върху Save Changes, за да се покаже табът в акаунта на Woocommerce - "
+"направете го веднъж"
+
+#: includes/w/W_RafflePlayWoo_MainPage.php:1022
+msgid "If Raffle hasn't started, it's finished or terminated"
+msgstr "Ако томболата не е започнала, тя е приключила или прекратена"
+
+#: includes/docs/RafflePlayWoo_Docs_RafflesSetup.php:5
+msgid ""
+"If you are planning to run multiple raffles, on this page you can create a "
+"new one"
+msgstr ""
+"Ако планирате да организирате няколко томболи, на тази страница можете да "
+"създадете нова"
+
+#: includes/docs/RafflePlayWoo_Docs_Installation.php:55
+msgid "If you like this plugin don't forget to rate it"
+msgstr "Ако ви харесва тази приставка, не забравяйте да я оцените"
+
+#: includes/w/W_RafflePlayWoo_Reports.php:214
+msgid ""
+"IMPORTANT - PLEASE READ IF YOU ARE RUNNING MULTIPLE RAFFLES AT THE SAME TIME "
+"(MIXED CHECKOUT RAFFLE PRODUCTS)"
+msgstr ""
+"ВАЖНО - МОЛЯ, ПРОЧЕТЕТЕ, АКО ПРОВЕЖДАТЕ НЯКОЛКО ТОМБОЛИ ЕДНОВРЕМЕННО "
+"(СМЕСЕНИ ПРОДУКТИ ЗА ТОМБОЛА НА КАСАТА)"
+
+#: includes/docs/RafflePlayWoo_Docs_DefaultRaffle.php:98
+msgid "In the email can be positioned in different places"
+msgstr "В имейла могат да бъдат разположени на различни места"
+
+#: includes/w/W_RafflePlayWoo_ViewPage.php:412
+msgid "In the next version you will be able to fix duplicates from this page."
+msgstr "В следващата версия ще можете да поправяте дубликати от тази страница."
+
+#: includes/w/W_RafflePlayWoo_MainPage.php:668
+msgid ""
+"In the product settings. Hide Terminated Raffles from the raffles list. This "
+"is convenient when you have a long list of raffles. Beaware that the product "
+"might be linked to the any of the hidden terminated raffle."
+msgstr ""
+"В настройките на продукта. Скрийте прекратените томболи от списъка с томболи."
+" Това е удобно, когато имате дълъг списък с томболи. Пазете се, че продуктът "
+"може да е свързан с някоя от скритите прекратени томболи."
+
+#: includes/w/W_RafflePlayWoo_MainPage.php:499
+msgid "Include Billing Info"
+msgstr "Включете информация за фактуриране"
+
+#: includes/w/W_RafflePlayWoo_Promotion.php:288
+#: includes/w/W_RafflePlayWoo_Promotion.php:336
+msgid "Include Category"
+msgstr "Включете категория"
+
+#: includes/w/W_RafflePlayWoo_Lucky.php:353
+msgid "Include in draw after tickets purchased"
+msgstr "Включване в тегленето след закупуване на билети"
+
+#: includes/RafflePlayWoo_Plugin.php:328
+msgid ""
+"Include in draw after tickets purchased cannot be greater than maximum limit"
+msgstr ""
+"Включването в тегленето след закупуване на билети не може да надвишава "
+"максималния лимит"
+
+#: includes/w/W_RafflePlayWoo_ViewPage.php:282
+msgid "Include Leading Zero"
+msgstr "Включване на водеща нула"
+
+#: includes/w/W_RafflePlayWoo_ViewPage.php:268
+msgid "Include Prefix"
+msgstr "Включване на префикс"
+
+#: includes/w/W_RafflePlayWoo_MainPage.php:488
+msgid "Include Product Name & Quantity"
+msgstr "Включете име на продукта и количество"
+
+#: includes/w/W_RafflePlayWoo_MainPage.php:152
+msgid "Include Raffle Name"
+msgstr "Включете името на томболата"
+
+#: includes/RafflePlayWoo_Plugin.php:286
+msgid "Info"
+msgstr "Информация"
+
+#: includes/docs/RafflePlayWoo_Docs_DefaultRaffle.php:76
+msgid "Info about the raffle"
+msgstr "Информация за томболата"
+
+#: includes/docs/RafflePlayWoo_Docs_DefaultRaffle.php:61
+msgid ""
+"Informational - Might be the case when 2 raffle tickets to have the same "
+"number (should not happen)"
+msgstr ""
+"Информационен - Възможно е 2 билета за томбола да имат еднакъв номер (не би "
+"трябвало да се случва)"
+
+#: includes/docs/RafflePlayWoo_Docs_DefaultRaffle.php:56
+msgid "Informational - Shows the raffle products linked to this raffle"
+msgstr ""
+"Информационно - Показва продуктите от томболата, свързани с тази томбола"
+
+#: includes/docs/RafflePlayWoo_Docs_DefaultRaffle.php:51
+msgid "Informational - what's the last ticket purchased"
+msgstr "Информационен - кой е последният закупен билет"
+
+#: includes/w/W_RafflePlayWoo_Raffles.php:303
+msgid "Inherit Email Format from Default Raffle"
+msgstr "Наследяване на формата на имейла от томболата по подразбиране"
+
+#: includes/w/W_RafflePlayWoo_Raffles.php:318
+msgid "Inherit Messages from Default Raffle"
+msgstr "Наследяване на съобщения от томболата по подразбиране"
+
+#: includes/w/W_RafflePlayWoo_Reports.php:257
+msgid "Invalid chars (<,>,&,%,',\")"
+msgstr "Невалидни знаци (<,>,&,%,',\")"
+
+#: includes/templates/customer_search.php:31
+msgid "Invalid Email"
+msgstr "Невалиден имейл"
+
+#: includes/RafflePlayWoo_Plugin.php:294
+msgid "Invalid Limit Number"
+msgstr "Невалиден номер на лимита"
+
+#: includes/RafflePlayWoo_Plugin.php:271
+msgid "Invalid Number"
+msgstr "Невалиден номер"
+
+#: includes/RafflePlayWoo_Plugin.php:293
+msgid "Invalid Start Ticket Number"
+msgstr "Невалиден номер на началния билет"
+
+#: includes/RafflePlayWoo_Plugin.php:304
+msgid "Invalid Ticket Number"
+msgstr "Невалиден номер на билета"
+
+#: includes/templates/customer_search.php:19
+msgid "is required field"
+msgstr "е задължително поле"
+
+#: includes/docs/RafflePlayWoo_Docs_DefaultRaffle.php:15
+msgid ""
+"It can be of type test, used for testing purposes, with special raffle "
+"numbers, and live.\n"
+"             When finishing testing dont forget to switch to live."
+msgstr ""
+"Той може да бъде от тип тест, използван за тестови цели, със специални "
+"номера за томбола и на живо.\n"
+"             Когато приключите с тестването, не забравяйте да превключите на "
+"живо."
+
+#: includes/docs/RafflePlayWoo_Docs_RafflesSetup.php:13
+msgid ""
+"It doesnt inherit the extra message from the email template as it can be "
+"custom set for the new raffle"
+msgstr ""
+"Тя не наследява допълнителното съобщение от шаблона на имейла, тъй като то "
+"може да бъде зададено по поръчка за новата томбола"
+
+#: includes/docs/RafflePlayWoo_Docs_RafflesSetup.php:9
+msgid ""
+"It inherits the other settings from the Default Raffle like (message, email "
+"temaplate)"
+msgstr ""
+"Тя наследява другите настройки от томболата по подразбиране, като например "
+"(съобщение, имейл шаблон)"
+
+#: includes/w/main/W_RafflePlayWoo_Main_General.php:335
+msgid "It wont affect the order, raffle tickets won't be created"
+msgstr ""
+"Това няма да се отрази на поръчката, няма да бъдат създадени билети за "
+"томбола"
+
+#: includes/d/D_RafflePlayWoo_Reports.php:497
+msgid "January"
+msgstr "Януари"
+
+#: includes/d/D_RafflePlayWoo_Reports.php:503
+msgid "July"
+msgstr "Юли"
+
+#: includes/d/D_RafflePlayWoo_Reports.php:502
+msgid "June"
+msgstr "Юни"
+
+#: includes/docs/RafflePlayWoo_Docs_DefaultRaffle.php:70
+msgid ""
+"Labels and info that will show in the email confirmation, and thank you page"
+msgstr ""
+"Етикети и информация, които ще се показват в страницата за потвърждение на "
+"имейла и в страницата с благодарности"
+
+#: includes/w/W_RafflePlayWoo_MainPage.php:527
+msgid "Landscape"
+msgstr "Пейзаж"
+
+#: includes/docs/RafflePlayWoo_Docs_DefaultRaffle.php:50
+msgid "Last Live Ticket"
+msgstr "Последен билет на живо"
+
+#: includes/w/main/W_RafflePlayWoo_Main_General.php:210
+msgid "Last Live Used Ticket"
+msgstr "Последен използван билет на живо"
+
+#: includes/RafflePlayWoo_Plugin.php:266
+#: includes/d/D_RafflePlayWoo_Reports.php:978
+#: includes/templates/customer_search.php:17
+#: includes/w/W_RafflePlayWoo_Reports.php:291
+#: includes/w/main/W_RafflePlayWoo_Main_SearchTickets.php:104
+msgid "Last Name"
+msgstr "Фамилия"
+
+#: includes/RafflePlayWoo_Plugin.php:299
+msgid "Last Ticket"
+msgstr "Последен билет"
+
+#: includes/w/W_RafflePlayWoo_Info.php:167
+msgid "Latest Version Available"
+msgstr "Последна налична версия"
+
+#: includes/w/main/W_RafflePlayWoo_Main_General.php:176
+msgid "Leave empty if no prefix wanted. (eg: Ticket-10024)"
+msgstr "Оставете празно, ако не желаете префикс. (например: Ticket-10024)"
+
+#: includes/w/W_RafflePlayWoo_Lucky.php:280
+msgid "Let the System pick the number randomly when tickets are generated"
+msgstr ""
+"Нека системата избере номера на случаен принцип при генерирането на билетите"
+
+#: includes/w/W_RafflePlayWoo_MainPage.php:541
+#: includes/w/W_RafflePlayWoo_MainPage.php:739
+#: includes/w/W_RafflePlayWoo_Raffles.php:369
+msgid "Library"
+msgstr "Библиотека"
+
+#: includes/w/W_RafflePlayWoo_Info.php:46
+msgid "License"
+msgstr "Лиценз"
+
+#: includes/w/W_RafflePlayWoo_Info.php:85
+msgid "License (paste it here)"
+msgstr "Лиценз (поставете го тук)"
+
+#: includes/w/W_RafflePlayWoo_Info.php:123
+msgid "License Active"
+msgstr "Лиценз Активен"
+
+#: includes/w/W_RafflePlayWoo_Info.php:187
+msgid "License Date last checked"
+msgstr "Лиценз Дата на последната проверка"
+
+#: includes/w/W_RafflePlayWoo_Info.php:201
+msgid ""
+"License is valid. Thank you for using our product. We much appreciate it."
+msgstr ""
+"Лицензът е валиден. Благодарим ви, че използвате нашия продукт. Ние сме "
+"много благодарни за това."
+
+#: includes/w/W_RafflePlayWoo_Info.php:113
+msgid "License Version"
+msgstr "Версия на лиценза"
+
+#: includes/w/W_RafflePlayWoo_Info.php:97
+#: includes/w/W_RafflePlayWoo_Info.php:100
+msgid "Licensing Server Url"
+msgstr "Урл на сървъра за лицензиране"
+
+#: includes/RafflePlayWoo_Plugin.php:285
+msgid "Limit No"
+msgstr "Ограничение Не"
+
+#: includes/docs/RafflePlayWoo_Docs_DefaultRaffle.php:30
+msgid "Limit number of tickets"
+msgstr "Ограничаване на броя на билетите"
+
+#: includes/w/main/W_RafflePlayWoo_Main_General.php:90
+msgid "Limit Number or Raffle Tickets"
+msgstr "Ограничение на броя или билети за томбола"
+
+#: includes/w/W_RafflePlayWoo_MainPage.php:360
+msgid ""
+"Limit order per raffle tickets. Avoid mixing raffle tickets per order. The "
+"check is made on add to cart event."
+msgstr ""
+"Ограничение на поръчката за лотарийни билети. Избягвайте смесването на "
+"лотарийни билети за една поръчка. Проверката се извършва при събитието "
+"\"Добавяне в количката\"."
+
+#: includes/RafflePlayWoo_Plugin.php:284
+msgid "Limited"
+msgstr "Ограничен"
+
+#: includes/w/W_RafflePlayWoo_Raffles.php:156
+msgid "Limited Tickets"
+msgstr "Ограничени билети"
+
+#: includes/w/W_RafflePlayWoo_MainPage.php:790
+#: includes/w/W_RafflePlayWoo_ViewPage.php:234
+msgid "Line Height"
+msgstr "Височина на линията"
+
+#: includes/w/W_RafflePlayWoo_Lucky.php:382
+msgid "Linked to Product"
+msgstr "Свързани с продукта"
+
+#: includes/RafflePlayWoo_Plugin.php:279
+#: includes/w/W_RafflePlayWoo_Raffles.php:87
+#: includes/w/W_RafflePlayWoo_ViewPage.php:27
+#: includes/w/main/W_RafflePlayWoo_Main_General.php:44
+#: includes/w/main/W_RafflePlayWoo_Main_General.php:45
+msgid "Live"
+msgstr "На живо"
+
+#: includes/w/main/W_RafflePlayWoo_Main_General.php:221
+msgid "Live Raffle Tickets Purchased"
+msgstr "Закупени билети за томбола на живо"
+
+#: includes/w/main/W_RafflePlayWoo_Main_General.php:72
+msgid "Live Ticket Starts At"
+msgstr "Билетът на живо започва от"
+
+#: includes/docs/RafflePlayWoo_Docs_DefaultRaffle.php:25
+msgid "Live Tickets Start At"
+msgstr "Билетите на живо започват от"
+
+#: includes/w/main/W_RafflePlayWoo_Main_GenCheckout.php:149
+msgid "Location at Checkout (if checkout is created using blocks)"
+msgstr ""
+"Местоположение при поръчка (ако поръчката е създадена с помощта на блокове)"
+
+#: includes/w/main/W_RafflePlayWoo_Main_GenCheckout.php:115
+msgid ""
+"Location at Checkout (if checkout is created with shortcode "
+"[woocommerce_checkout])"
+msgstr ""
+"Местоположение при проверка (ако проверката е създадена с шорткод "
+"[woocommerce_checkout])"
+
+#: includes/w/W_RafflePlayWoo_Lucky.php:298
+msgid "Look up Available Numbers"
+msgstr "Потърсете наличните номера"
+
+#: includes/RafflePlayWoo_Plugin.php:329
+msgid "Lucky number cannot be above the maximum limit"
+msgstr "Числото Lucky не може да надвишава максималната граница"
+
+#: includes/w/W_RafflePlayWoo_Lucky.php:259
+msgid "Lucky Number Name"
+msgstr "Име на щастливия номер"
+
+#: includes/w/W_RafflePlayWoo_Lucky.php:99
+msgid "Lucky Numbers (Instant Wins)"
+msgstr "Късметлийски числа (незабавни печалби)"
+
+#: includes/w/W_RafflePlayWoo_Lucky.php:274
+msgid "Lukcy Number"
+msgstr "Номер на Lukcy"
+
+#: includes/d/D_RafflePlayWoo_Reports.php:499
+msgid "March"
+msgstr "Март"
+
+#: includes/w/W_RafflePlayWoo_Winners.php:102
+msgid "Maximum 200 characters"
+msgstr "Максимум 200 символа"
+
+#: includes/d/D_RafflePlayWoo_Reports.php:501
+msgid "May"
+msgstr "Май"
+
+#: includes/w/main/W_RafflePlayWoo_Main_GenCheckout.php:82
+msgid "Message after reserved time has passed!"
+msgstr "Съобщение след изтичане на запазеното време!"
+
+#: includes/docs/RafflePlayWoo_Docs_DefaultRaffle.php:109
+msgid ""
+"Messages are connected to general settings like terminated, start/end dates "
+"etc"
+msgstr ""
+"Съобщенията са свързани с общи настройки като прекратени, начални/крайни "
+"дати и т.н"
+
+#: includes/w/W_RafflePlayWoo_MainPage.php:336
+msgid "Messages Shortcode"
+msgstr "Съобщения Shortcode"
+
+#: raffle-play-woo.php:28
+msgid "Minimal version of PHP required: "
+msgstr "Необходима е минимална версия на PHP:"
+
+#: includes/RafflePlayWoo_Countdown.php:54
+msgid "Minutes"
+msgstr "Протоколи"
+
+#: includes/w/main/W_RafflePlayWoo_Main_GenCheckout.php:39
+msgid "minutes"
+msgstr "минути"
+
+#: includes/w/W_RafflePlayWoo_MainPage.php:1078
+msgid "Minutes Label"
+msgstr "Етикет за минути"
+
+#: includes/d/D_RafflePlayWoo_Reports.php:484
+msgid "Month"
+msgstr "Месец"
+
+#: includes/d/D_RafflePlayWoo_Reports.php:143
+#: includes/w/W_RafflePlayWoo_Reports.php:86
+msgid "Monthly Sales"
+msgstr "Месечни продажби"
+
+#: includes/docs/RafflePlayWoo_Docs_DefaultRaffle.php:10
+msgid "Most of the settings found on this page are self explanatory."
+msgstr "Повечето от настройките на тази страница се обясняват сами."
+
+#: includes/docs/RafflePlayWoo_Docs_DefaultRaffle.php:157
+#: includes/w/W_RafflePlayWoo_MainPage.php:78
+msgid "Multiple Raffles"
+msgstr "Множество томболи"
+
+#: includes/w/W_RafflePlayWoo_Lucky.php:460
+#: includes/w/W_RafflePlayWoo_Promotion.php:198
+msgid "Name"
+msgstr "Име"
+
+#: includes/RafflePlayWoo_Plugin.php:324
+msgid "New"
+msgstr "Нов"
+
+#: includes/w/W_RafflePlayWoo_Raffles.php:190
+#: includes/w/main/W_RafflePlayWoo_Main_General.php:131
+msgid "New feature"
+msgstr "Нова функция"
+
+#: includes/w/W_RafflePlayWoo_MainPage.php:119
+msgid "new in 6.2"
+msgstr "ново в 6.2"
+
+#: includes/RafflePlayWoo_Plugin.php:288
+msgid "New Raffle"
+msgstr "Нова томбола"
+
+#: includes/RafflePlayWoo_Plugin.php:282 includes/w/W_RafflePlayWoo_Info.php:13
+#: includes/w/W_RafflePlayWoo_MainPage.php:157
+#: includes/w/W_RafflePlayWoo_MainPage.php:368
+#: includes/w/W_RafflePlayWoo_MainPage.php:421
+#: includes/w/W_RafflePlayWoo_MainPage.php:493
+#: includes/w/W_RafflePlayWoo_MainPage.php:504
+#: includes/w/W_RafflePlayWoo_MainPage.php:676
+#: includes/w/W_RafflePlayWoo_MainPage.php:692
+#: includes/w/W_RafflePlayWoo_MainPage.php:709
+#: includes/w/W_RafflePlayWoo_MainPage.php:848
+#: includes/w/W_RafflePlayWoo_MainPage.php:1030
+#: includes/w/W_RafflePlayWoo_MainPage.php:1208
+#: includes/w/W_RafflePlayWoo_MainPage.php:1223
+#: includes/w/W_RafflePlayWoo_Raffles.php:92
+#: includes/w/W_RafflePlayWoo_Raffles.php:105
+#: includes/w/W_RafflePlayWoo_Raffles.php:169
+#: includes/w/W_RafflePlayWoo_Raffles.php:177
+#: includes/w/W_RafflePlayWoo_Raffles.php:198
+#: includes/w/W_RafflePlayWoo_Raffles.php:265
+#: includes/w/W_RafflePlayWoo_Raffles.php:308
+#: includes/w/W_RafflePlayWoo_Raffles.php:323
+#: includes/w/W_RafflePlayWoo_Raffles.php:342
+#: includes/w/W_RafflePlayWoo_Raffles.php:400
+#: includes/w/W_RafflePlayWoo_Raffles.php:426
+#: includes/w/W_RafflePlayWoo_Raffles.php:453
+#: includes/w/W_RafflePlayWoo_Raffles.php:479
+#: includes/w/main/W_RafflePlayWoo_Main_GenCheckout.php:58
+#: includes/w/main/W_RafflePlayWoo_Main_GenCheckout.php:195
+#: includes/w/main/W_RafflePlayWoo_Main_General.php:63
+#: includes/w/main/W_RafflePlayWoo_Main_General.php:108
+#: includes/w/main/W_RafflePlayWoo_Main_General.php:117
+#: includes/w/main/W_RafflePlayWoo_Main_General.php:139
+#: includes/w/main/W_RafflePlayWoo_Main_General.php:239
+#: includes/w/main/W_RafflePlayWoo_Main_General.php:425
+#: includes/w/main/W_RafflePlayWoo_Main_General.php:445
+#: includes/w/main/W_RafflePlayWoo_Main_General.php:516
+#: includes/w/main/W_RafflePlayWoo_Main_General.php:581
+#: includes/w/main/W_RafflePlayWoo_Main_General.php:651
+msgid "No"
+msgstr "Не"
+
+#: includes/RafflePlayWoo_Plugin.php:321
+msgid ""
+"No available tickets found, increase the number of available raffle tickets."
+msgstr ""
+"Не са открити налични билети, увеличете броя на наличните билети за "
+"томболата."
+
+#: includes/w/main/W_RafflePlayWoo_Main_General.php:55
+msgid "No raffle products will be available at checkout while disabled."
+msgstr ""
+"Докато играта е деактивирана, на касата няма да се предлагат продукти за "
+"томбола."
+
+#: includes/RafflePlayWoo_Plugin.php:291
+msgid "No Raffle Selected"
+msgstr "Няма избрана томбола"
+
+#: includes/w/main/W_RafflePlayWoo_Main_SearchTickets.php:132
+msgid "No Raffle Tickets found on this search"
+msgstr "Няма намерени билети за томбола при това търсене"
+
+#: includes/w/W_RafflePlayWoo_MainPage.php:926
+msgid "No Raffle Tickets to display - message"
+msgstr "Няма билети за томбола за показване - съобщение"
+
+#: includes/w/main/W_RafflePlayWoo_Main_General.php:326
+msgid ""
+"No raffle tickets will be generated. You need to select at least one order "
+"status to generate tickets. Recommending to enable Processing and Completed"
+msgstr ""
+"Няма да се генерират билети за томбола. За да се генерират билети, трябва да "
+"изберете поне един статус на поръчката. Препоръчваме да активирате функциите "
+"Обработка и Завършена"
+
+#: includes/w/W_RafflePlayWoo_MainPage.php:439
+msgid "No Restrict"
+msgstr "Няма ограничение"
+
+#: includes/RafflePlayWoo_Plugin.php:290
+msgid "No Row Selected"
+msgstr "Няма избран ред"
+
+#: includes/RafflePlayWoo_Plugin.php:262
+msgid "No Tickets"
+msgstr "Без билети"
+
+#: includes/w/main/W_RafflePlayWoo_Main_SearchTickets.php:116
+msgid "No tickets found message"
+msgstr "Няма намерени билети съобщение"
+
+#: includes/d/D_RafflePlayWoo_Reports.php:496
+#: includes/w/W_RafflePlayWoo_Lucky.php:14
+msgid "None"
+msgstr "Няма"
+
+#: includes/RafflePlayWoo_Plugin.php:323
+msgid "Not Found"
+msgstr "Не е намерен"
+
+#: includes/d/D_RafflePlayWoo_Reports.php:507
+msgid "November"
+msgstr "Ноември"
+
+#: includes/releases/RafflePlayWoo_Release_584.php:20
+msgid ""
+"Now you can delegate some of the work to different users thanks to the new "
+"update on User Access."
+msgstr ""
+"Сега можете да делегирате част от работата на различни потребители "
+"благодарение на новата актуализация на User Access."
+
+#: includes/w/W_RafflePlayWoo_Lucky.php:461
+msgid "Number"
+msgstr "Номер"
+
+#: includes/d/D_RafflePlayWoo_Reports.php:506
+msgid "October"
+msgstr "Октомври"
+
+#: includes/docs/RafflePlayWoo_Docs_DefaultRaffle.php:167
+msgid "Off as Default"
+msgstr "Изключено по подразбиране"
+
+#: includes/w/W_RafflePlayWoo_Reports.php:278
+msgid "OK"
+msgstr "ОК"
+
+#: includes/w/main/W_RafflePlayWoo_Main_General.php:310
+#: includes/w/main/W_RafflePlayWoo_Main_General.php:314
+msgid "On Hold"
+msgstr "В режим на задържане"
+
+#: includes/w/W_RafflePlayWoo_MainPage.php:478
+msgid "One"
+msgstr "Един"
+
+#: includes/docs/RafflePlayWoo_Docs_DefaultRaffle.php:162
+msgid "One Raffle Tickets at checkout"
+msgstr "Един билет за томбола при поръчка"
+
+#: includes/w/W_RafflePlayWoo_MainPage.php:358
+msgid "One Raffle tickets at checkout."
+msgstr "Един билет за томбола при поръчка."
+
+#: includes/w/W_RafflePlayWoo_Lucky.php:23
+#: includes/w/W_RafflePlayWoo_MainPage.php:727
+#: includes/w/W_RafflePlayWoo_Raffles.php:358
+msgid "Orange"
+msgstr "Orange"
+
+#: includes/w/W_RafflePlayWoo_MainPage.php:910
+#: includes/w/W_RafflePlayWoo_Reports.php:210
+msgid "Order"
+msgstr "Поръчка"
+
+#: includes/w/W_RafflePlayWoo_Reports.php:236
+msgid "Order can be changed by dragging to desired position number"
+msgstr "Редът може да бъде променен чрез плъзгане до желания номер на позиция"
+
+#: includes/d/D_RafflePlayWoo_Reports.php:240
+#: includes/d/D_RafflePlayWoo_Reports.php:989
+#: includes/w/W_RafflePlayWoo_Reports.php:301
+msgid "Order Date"
+msgstr "Дата на поръчката"
+
+#: includes/RafflePlayWoo_Plugin.php:269
+msgid "Order Date/Time"
+msgstr "Дата/час на поръчката"
+
+#: includes/w/W_RafflePlayWoo_Reports.php:207
+msgid "Order has mixed raffle products"
+msgstr "Поръчката съдържа смесени продукти за томбола"
+
+#: includes/RafflePlayWoo_Plugin.php:258
+#: includes/w/W_RafflePlayWoo_ViewPage.php:339
+#: includes/w/main/W_RafflePlayWoo_Main_SearchTickets.php:77
+msgid "Order Id"
+msgstr "Идентификатор на поръчката"
+
+#: includes/templates/customer_search.php:14
+msgid "Order id"
+msgstr "Идентификатор на поръчката"
+
+#: includes/w/W_RafflePlayWoo_MainPage.php:463
+msgid ""
+"Order Id + Customer First Name + Customer Last Name (eg: 5_John_Silva.pdf)"
+msgstr ""
+"Идентификатор на поръчката + Име на клиента + Фамилия на клиента (например: "
+"5_John_Silva.pdf)"
+
+#: includes/w/W_RafflePlayWoo_MainPage.php:455
+msgid ""
+"Order Id + GUID (eg: 5_ADFE2345ADEFEF-42ADFG-34TERE.pdf) ***RECOMMENDED***"
+msgstr ""
+"Идентификатор на поръчката + GUID (напр.: 5_ADFE2345ADEFEF-42ADFG-34TERE.pdf)"
+" ***ПРЕПОРЪЧВАМЕ***"
+
+#: includes/w/W_RafflePlayWoo_ViewPage.php:47
+msgid "Order in Modal"
+msgstr "Поръчка в Modal"
+
+#: includes/d/D_RafflePlayWoo_Reports.php:976
+#: includes/w/W_RafflePlayWoo_Reports.php:288
+msgid "Order No"
+msgstr "Номер на поръчката"
+
+#: includes/RafflePlayWoo_Plugin.php:264
+msgid "Order Sale"
+msgstr "Продажба на поръчки"
+
+#: includes/RafflePlayWoo_Plugin.php:314
+#: includes/d/D_RafflePlayWoo_Reports.php:988
+#: includes/w/W_RafflePlayWoo_Reports.php:300
+msgid "Order Status"
+msgstr "Статус на поръчката"
+
+#: includes/w/W_RafflePlayWoo_Reports.php:188
+#: includes/w/W_RafflePlayWoo_ViewPage.php:72
+msgid "Order Status "
+msgstr "Статус на поръчката"
+
+#: includes/d/D_RafflePlayWoo_Reports.php:987
+#: includes/w/W_RafflePlayWoo_Reports.php:289
+msgid "Order Total"
+msgstr "Поръчка Общо"
+
+#: includes/w/W_RafflePlayWoo_ViewPage.php:420
+msgid "Orders"
+msgstr "Поръчки"
+
+#: includes/w/W_RafflePlayWoo_MainPage.php:511
+msgid "Page Orientation"
+msgstr "Ориентация на страницата"
+
+#: includes/w/main/W_RafflePlayWoo_Main_General.php:348
+msgid "Payment failed or was declined (unpaid)"
+msgstr "Плащането е неуспешно или е отказано (неплатено)"
+
+#: includes/docs/RafflePlayWoo_Docs_Pdf_Attachment.php:3
+#: includes/w/W_RafflePlayWoo_MainPage.php:83
+msgid "PDF Email Attachment"
+msgstr "PDF прикачен файл към имейл"
+
+#: includes/w/W_RafflePlayWoo_MainPage.php:447
+msgid "PDF Filename"
+msgstr "Име на файла PDF"
+
+#: includes/w/W_RafflePlayWoo_MainPage.php:472
+msgid "PDF Template"
+msgstr "PDF шаблон"
+
+#: includes/RafflePlayWoo_Plugin.php:275
+#: includes/d/D_RafflePlayWoo_Reports.php:986
+#: includes/w/W_RafflePlayWoo_Reports.php:299
+msgid "Phone"
+msgstr "Телефон"
+
+#: includes/w/W_RafflePlayWoo_Lucky.php:288
+msgid "Pick the number manually"
+msgstr "Изберете номера ръчно"
+
+#: includes/RafflePlayWoo_Plugin.php:315
+#: includes/w/W_RafflePlayWoo_ViewPage.php:372
+msgid "Please Wait."
+msgstr "Моля, изчакайте."
+
+#: includes/w/W_RafflePlayWoo_MainPage.php:519
+msgid "Portrait"
+msgstr "Портрет"
+
+#: includes/w/main/W_RafflePlayWoo_Main_General.php:527
+#: includes/w/main/W_RafflePlayWoo_Main_General.php:662
+msgid "Position on Grid Card"
+msgstr "Позиция на картата с решетка"
+
+#: includes/w/main/W_RafflePlayWoo_Main_General.php:456
+#: includes/w/main/W_RafflePlayWoo_Main_General.php:592
+msgid "Position on Product page"
+msgstr "Позиция на продуктовата страница"
+
+#: includes/d/D_RafflePlayWoo_Reports.php:982
+#: includes/w/W_RafflePlayWoo_Reports.php:295
+msgid "Post Code"
+msgstr "Пощенски код"
+
+#: includes/RafflePlayWoo_Plugin.php:297
+msgid "Prefix"
+msgstr "Префикс"
+
+#: includes/w/W_RafflePlayWoo_ViewPage.php:291
+msgid "Print"
+msgstr "Отпечатване"
+
+#: includes/w/W_RafflePlayWoo_ViewPage.php:196
+msgid "Print Options"
+msgstr "Опции за печат"
+
+#: includes/w/W_RafflePlayWoo_ViewPage.php:89
+msgid "Print Tickets"
+msgstr "Отпечатване на билети"
+
+#: includes/RafflePlayWoo_Plugin.php:305
+#: includes/w/W_RafflePlayWoo_Winners.php:64
+msgid "Prize"
+msgstr "Награда"
+
+#: includes/w/W_RafflePlayWoo_Winners.php:67
+msgid "Prize Name"
+msgstr "Име на наградата"
+
+#: includes/w/main/W_RafflePlayWoo_Main_General.php:294
+#: includes/w/main/W_RafflePlayWoo_Main_General.php:298
+#: includes/w/main/W_RafflePlayWoo_Main_General.php:372
+msgid "Processing"
+msgstr "Обработка"
+
+#: includes/w/W_RafflePlayWoo_Lucky.php:463
+#: includes/w/W_RafflePlayWoo_Reports.php:210
+msgid "Product"
+msgstr "Продукт"
+
+#: includes/w/W_RafflePlayWoo_Promotion.php:370
+msgid "Product from Category"
+msgstr "Продукт от категория"
+
+#: includes/d/D_RafflePlayWoo_Reports.php:855
+msgid "Product Name"
+msgstr "Име на продукта"
+
+#: includes/RafflePlayWoo_Plugin.php:283
+msgid "Products"
+msgstr "Продукти"
+
+#: includes/w/W_RafflePlayWoo_MainPage.php:1255
+msgid "Progress Bar Color"
+msgstr "Цвят на лентата за напредък"
+
+#: includes/w/W_RafflePlayWoo_Raffles.php:458
+#: includes/w/W_RafflePlayWoo_Raffles.php:484
+#: includes/w/main/W_RafflePlayWoo_Main_General.php:656
+msgid "Progress Bar Image"
+msgstr "Изображение на лентата за напредък"
+
+#: includes/w/W_RafflePlayWoo_MainPage.php:108
+msgid "Progress Bar Settings"
+msgstr "Настройки на лентата за напредък"
+
+#: includes/w/W_RafflePlayWoo_MainPage.php:1200
+msgid "Progress Bar would be hidden if the raffle not running."
+msgstr "Лентата за напредъка ще бъде скрита, ако томболата не се провежда."
+
+#: includes/w/main/W_RafflePlayWoo_Main_General.php:586
+msgid "Progressbar Image"
+msgstr "Изображение на лентата за напредък"
+
+#: includes/w/W_RafflePlayWoo_Promotion.php:171
+msgid "Promotion"
+msgstr "Промоция"
+
+#: includes/w/W_RafflePlayWoo_Promotion.php:60
+#: includes/w/W_RafflePlayWoo_Promotion.php:192
+msgid "Promotion Name"
+msgstr "Име на промоцията"
+
+#: includes/releases/RafflePlayWoo_Release_590.php:8
+#: includes/w/W_RafflePlayWoo_Promotion.php:34
+msgid "Promotional Raffle"
+msgstr "Промоционална томбола"
+
+#: includes/w/W_RafflePlayWoo_Lucky.php:24
+#: includes/w/W_RafflePlayWoo_MainPage.php:728
+#: includes/w/W_RafflePlayWoo_Raffles.php:359
+msgid "Purple"
+msgstr "Лилаво"
+
+#: includes/w/W_RafflePlayWoo_Raffles.php:117
+#: includes/w/main/W_RafflePlayWoo_Main_General.php:149
+msgid "Put leading zeros to the number, the prefix will be included"
+msgstr "Поставете начални нули към числото, префиксът ще бъде включен"
+
+#: includes/w/W_RafflePlayWoo_MainPage.php:684
+msgid "Quick view of the raffle tickets in the Orders Table View"
+msgstr "Бърз преглед на билетите за томбола в таблицата за поръчки"
+
+#: includes/RafflePlayWoo_Plugin.php:308
+#: includes/w/W_RafflePlayWoo_MainPage.php:438
+#: includes/w/W_RafflePlayWoo_MainPage.php:911
+#: includes/w/W_RafflePlayWoo_Promotion.php:241
+#: includes/w/W_RafflePlayWoo_Reports.php:42
+#: includes/w/W_RafflePlayWoo_ViewPage.php:58
+#: includes/w/W_RafflePlayWoo_Winners.php:75
+msgid "Raffle"
+msgstr "Томбола"
+
+#: includes/w/W_RafflePlayWoo_Raffles.php:56
+msgid "Raffle Action"
+msgstr "Действие на томболата"
+
+#: includes/docs/RafflePlayWoo_Docs_DefaultRaffle.php:60
+#: includes/w/main/W_RafflePlayWoo_Main_General.php:399
+msgid "Raffle Duplicate Tickets"
+msgstr "Дубликати на билети за томбола"
+
+#: includes/w/main/W_RafflePlayWoo_Main_General.php:199
+msgid "Raffle End Date Time"
+msgstr "Дата на приключване на томболата Време"
+
+#: includes/docs/RafflePlayWoo_Docs_DefaultRaffle.php:132
+#, php-format
+msgid "Raffle has an ending date - notify user - %s as end date"
+msgstr ""
+"Лотарията има крайна дата - уведомете потребителя - %s като крайна дата"
+
+#: includes/docs/RafflePlayWoo_Docs_DefaultRaffle.php:126
+msgid "Raffle has ended"
+msgstr "Томболата приключи"
+
+#: includes/w/W_RafflePlayWoo_MainPage.php:275
+#, php-format
+msgid "Raffle has ended (end date - %s)"
+msgstr "Томболата приключи (крайна дата - %s)"
+
+#: includes/w/W_RafflePlayWoo_MainPage.php:263
+#, php-format
+msgid "Raffle hasn't started (start date - %s)"
+msgstr "Томболата не е започнала (начална дата - %s)"
+
+#: includes/docs/RafflePlayWoo_Docs_DefaultRaffle.php:121
+msgid "Raffle hasn't started yet"
+msgstr "Томболата все още не е започнала"
+
+#: includes/w/W_RafflePlayWoo_MainPage.php:1294
+msgid "Raffle id, swap 0 to your desired raffle id"
+msgstr ""
+"Идентификатор на томболата, заменете 0 с желания идентификатор на томболата"
+
+#: includes/w/W_RafflePlayWoo_MainPage.php:701
+#: includes/w/W_RafflePlayWoo_Raffles.php:334
+msgid ""
+"Raffle image will be placed in the background of the ticket number. Custom "
+"images can be used, or customized in the template"
+msgstr ""
+"Изображението на томболата ще бъде поставено на фона на номера на билета. "
+"Могат да се използват персонализирани изображения или да се персонализират в "
+"шаблона"
+
+#: includes/w/W_RafflePlayWoo_MainPage.php:38
+#: includes/w/W_RafflePlayWoo_MainPage.php:251
+msgid "Raffle is Terminated"
+msgstr "Томболата е прекратена"
+
+#: includes/docs/RafflePlayWoo_Docs_DefaultRaffle.php:116
+msgid "Raffle is Termindated"
+msgstr "Томболата е прекратена"
+
+#: includes/RafflePlayWoo_Plugin.php:278
+#: includes/docs/RafflePlayWoo_Docs_DefaultRaffle.php:80
+#: includes/w/W_RafflePlayWoo_Raffles.php:67
+#: includes/w/main/W_RafflePlayWoo_Main_General.php:27
+msgid "Raffle Name"
+msgstr "Име на томболата"
+
+#: includes/RafflePlayWoo_Plugin.php:292
+msgid "Raffle Name Required"
+msgstr "Задължително име на томболата"
+
+#: includes/docs/RafflePlayWoo_Docs_Installation.php:21
+msgid "Raffle Number or Tickets"
+msgstr "Номер или билети за томбола"
+
+#: includes/docs/RafflePlayWoo_Docs_Installation.php:19
+msgid "Raffle Play Product"
+msgstr "Томбола Играйте продукт"
+
+#. Name of the plugin
+#: raffle-play-woo.php:35 raffle-play-woo.php:41 raffle-play-woo.php:47
+msgid "Raffle Play Woo"
+msgstr "Томбола Играйте Woo"
+
+#. Description of the plugin
+msgid "Raffle Play Woo - Premium"
+msgstr "Томбола Играйте Woo - Premium"
+
+#: includes/docs/RafflePlayWoo_Docs_DefaultRaffle.php:55
+#: includes/w/main/W_RafflePlayWoo_Main_General.php:268
+msgid "Raffle Products"
+msgstr "Продукти за томбола"
+
+#: includes/docs/RafflePlayWoo_Docs_DefaultRaffle.php:40
+#: includes/docs/RafflePlayWoo_Docs_DefaultRaffle.php:45
+#: includes/w/main/W_RafflePlayWoo_Main_General.php:188
+msgid "Raffle Start Date Time"
+msgstr "Начална дата на томболата Час"
+
+#: includes/docs/RafflePlayWoo_Docs_DefaultRaffle.php:14
+#: includes/w/main/W_RafflePlayWoo_Main_General.php:37
+msgid "Raffle Status"
+msgstr "Статус на томболата"
+
+#: includes/RafflePlayWoo_Plugin.php:270
+msgid "Raffle Ticket"
+msgstr "Билет за томбола"
+
+#: includes/d/D_RafflePlayWoo_Reports.php:975
+#: includes/w/W_RafflePlayWoo_Reports.php:287
+msgid "Raffle Ticket No"
+msgstr "Билет за томбола №"
+
+#: includes/w/W_RafflePlayWoo_Promotion.php:289
+msgid "Raffle Tickets"
+msgstr "Билети за томбола"
+
+#: includes/RafflePlayWoo_Plugin.php:330
+msgid "Raffle tickets are Generated and Displayed at Checkout - Turn Off"
+msgstr "Билетите за томбола се генерират и показват при касиране - Изключете"
+
+#: includes/w/W_RafflePlayWoo_MainPage.php:145
+msgid "Raffle Tickets Info"
+msgstr "Информация за билетите за томбола"
+
+#: includes/w/main/W_RafflePlayWoo_Main_General.php:288
+msgid "Raffle Tickets will only be generated for these statuses"
+msgstr "Билети за томбола ще бъдат генерирани само за тези статуси"
+
+#: includes/w/main/W_RafflePlayWoo_Main_General.php:339
+msgid "Raffle tickets wont be generated if ticked on"
+msgstr "Лотарийните билети няма да се генерират, ако е маркирано"
+
+#: includes/docs/RafflePlayWoo_Docs_DefaultRaffle.php:131
+msgid "Raffle will end"
+msgstr "Приключване на томболата"
+
+#: includes/w/W_RafflePlayWoo_MainPage.php:287
+#, php-format
+msgid "Raffle will end (end date - %s)"
+msgstr "Томболата ще приключи (крайна дата - %s)"
+
+#: includes/w/W_RafflePlayWoo_Raffles.php:13
+msgid "Raffles"
+msgstr "Рафълс"
+
+#: includes/docs/RafflePlayWoo_Docs_RafflesSetup.php:3
+msgid "Raffles Setup"
+msgstr "Настройване на томболи"
+
+#: includes/w/W_RafflePlayWoo_ViewPage.php:348
+msgid "Random from available tickets"
+msgstr "Случайно от наличните билети"
+
+#: includes/w/main/W_RafflePlayWoo_Main_SearchTickets.php:42
+msgid "Recommended to have at least search on by email and order id"
+msgstr ""
+"Препоръчително е да имате поне търсене по имейл и идентификатор на поръчка"
+
+#: includes/RafflePlayWoo_Plugin.php:310
+msgid "Records Deleted"
+msgstr "Изтрити записи"
+
+#: includes/w/W_RafflePlayWoo_Lucky.php:25
+#: includes/w/W_RafflePlayWoo_MainPage.php:729
+#: includes/w/W_RafflePlayWoo_Raffles.php:360
+msgid "Red"
+msgstr "Червено"
+
+#: includes/releases/RafflePlayWoo_Release_581.php:7
+msgid "Release 5.8.1  - 2023-December-05"
+msgstr "Издание 5.8.1 - 2023-December-05"
+
+#: includes/releases/RafflePlayWoo_Release_584.php:7
+msgid "Release 5.8.4  - 2024-Jan-4"
+msgstr "Издание 5.8.4 - 2024-Jan-4"
+
+#: includes/releases/RafflePlayWoo_Release_590.php:7
+msgid "Release 5.9.0  - 2024-Feb-18"
+msgstr "Версия 5.9.0 - 2024-Feb-18"
+
+#: includes/releases/RafflePlayWoo_Release_600.php:7
+msgid "Release 6.0.0  - 2024-Mar-23"
+msgstr "Версия 6.0.0 - 2024-Mar-23"
+
+#: includes/w/W_RafflePlayWoo_Releases.php:13
+msgid "Release Notes"
+msgstr "Бележки към изданието"
+
+#: includes/w/W_RafflePlayWoo_Releases.php:21
+msgid "Releases"
+msgstr "Освобождава"
+
+#: includes/w/W_RafflePlayWoo_Reports.php:239
+msgid "Report Columns"
+msgstr "Колони на отчета"
+
+#: includes/w/W_RafflePlayWoo_Reports.php:172
+msgid "Report Settings"
+msgstr "Настройки на отчета"
+
+#: includes/docs/RafflePlayWoo_Docs_Reports.php:3
+#: includes/w/W_RafflePlayWoo_Reports.php:31
+msgid "Reports"
+msgstr "Доклади"
+
+#: includes/w/main/W_RafflePlayWoo_Main_SearchTickets.php:64
+msgid "Required"
+msgstr "Изисква се"
+
+#: includes/w/main/W_RafflePlayWoo_Main_GenCheckout.php:65
+msgid "Reserve time message"
+msgstr "Съобщение за резервно време"
+
+#: includes/w/main/W_RafflePlayWoo_Main_GenCheckout.php:17
+msgid "Reserved Time - Cycle"
+msgstr "Запазено време - цикъл"
+
+#: includes/w/main/W_RafflePlayWoo_Main_GenCheckout.php:28
+msgid "Reserved time for the raffle tickets at checkout"
+msgstr "Запазено време за билетите за томболата при поръчка"
+
+#: includes/w/main/W_RafflePlayWoo_Main_GenCheckout.php:48
+msgid "Reserved time for tickets at checkout, show countdown."
+msgstr "Запазено време за билетите на касата, обратно броене на шоуто."
+
+#: includes/w/W_RafflePlayWoo_MainPage.php:430
+msgid ""
+"Restrict attachement only for Order with raffle products, or let all orders "
+"to have pdf attachment"
+msgstr ""
+"Ограничете прикачването само за поръчки с продукти за томбола или позволете "
+"на всички поръчки да имат прикачен файл в pdf формат"
+
+#: includes/w/W_RafflePlayWoo_MainPage.php:428
+msgid "Restrict attachment only for Orders with: "
+msgstr "Ограничаване на прикачването само за поръчки с:"
+
+#: includes/docs/RafflePlayWoo_Docs_DefaultRaffle.php:163
+msgid ""
+"Restrict the user of adding mixed raffle tickets at checkout. Some customers "
+"want only one raffle tickets at checkout"
+msgstr ""
+"Ограничаване на добавянето на смесени билети за томбола при поръчка. Някои "
+"клиенти искат само един билет за томбола при плащане"
+
+#: includes/w/W_RafflePlayWoo_Promotion.php:42
+msgid "Reward customers with free raffle tickets for each purchase they make"
+msgstr ""
+"Награждаване на клиентите с безплатни билети за томбола за всяка направена "
+"от тях покупка"
+
+#: includes/w/W_RafflePlayWoo_Promotion.php:61
+#: includes/w/W_RafflePlayWoo_Promotion.php:101
+#: includes/w/W_RafflePlayWoo_Promotion.php:269
+msgid "Rules"
+msgstr "Правила"
+
+#: includes/w/main/W_RafflePlayWoo_Main_General.php:19
+msgid "Run Fix"
+msgstr "Поправка на изпълнението"
+
+#: includes/w/W_RafflePlayWoo_Reports.php:205
+msgid "Running Multiple Raffles at the same time"
+msgstr "Провеждане на няколко томболи едновременно"
+
+#: includes/d/D_RafflePlayWoo_Reports.php:149
+msgid "Sales by Country and County"
+msgstr "Продажби по държави и окръзи"
+
+#: includes/w/W_RafflePlayWoo_Reports.php:99
+msgid "Sales by Country&County"
+msgstr "Продажби по държави и окръзи"
+
+#: includes/d/D_RafflePlayWoo_Reports.php:152
+#: includes/w/W_RafflePlayWoo_Reports.php:135
+msgid "Sales by Product"
+msgstr "Продажби по продукти"
+
+#: includes/w/W_RafflePlayWoo_Reports.php:216
+msgid ""
+"Sales by Product will retrieve the sale based on the product price and "
+"quantity. When used coupons, the sale price is not retrieved correctly"
+msgstr ""
+"Продажби по продукт ще извлече продажбата въз основа на цената и "
+"количеството на продукта. Когато се използват купони, продажната цена не се "
+"извлича правилно"
+
+#: includes/d/D_RafflePlayWoo_Reports.php:146
+#: includes/w/W_RafflePlayWoo_Reports.php:92
+msgid "Sales by Region/County"
+msgstr "Продажби по региони/окръзи"
+
+#: includes/docs/RafflePlayWoo_Docs_DefaultRaffle.php:148
+msgid "Same as the above one. The check is done on update cart"
+msgstr ""
+"Същото като в горния случай. Проверката се извършва при актуализиране на "
+"количката"
+
+#: includes/w/W_RafflePlayWoo_Lucky.php:161
+#: includes/w/W_RafflePlayWoo_MainPage.php:49
+#: includes/w/W_RafflePlayWoo_MainPage.php:1331
+#: includes/w/W_RafflePlayWoo_Promotion.php:456
+#: includes/w/W_RafflePlayWoo_Raffles.php:496
+#: includes/w/W_RafflePlayWoo_Winners.php:112
+msgid "Save"
+msgstr "Запазете"
+
+#: includes/RafflePlayWoo_Plugin.php:256
+msgid "Saved"
+msgstr "Запазено"
+
+#: includes/RafflePlayWoo_Plugin.php:327
+msgid "Saving ..."
+msgstr "Спестяване на ..."
+
+#: includes/templates/customer_search.php:18
+msgid "Search"
+msgstr "Търсене"
+
+#: includes/w/main/W_RafflePlayWoo_Main_SearchTickets.php:36
+msgid "Search By"
+msgstr "Търсене по"
+
+#: includes/RafflePlayWoo_Countdown.php:55
+msgid "Seconds"
+msgstr "Секунди"
+
+#: includes/w/W_RafflePlayWoo_MainPage.php:1088
+msgid "Seconds Label"
+msgstr "Етикет за секунди"
+
+#: includes/w/W_RafflePlayWoo_Lucky.php:403
+#: includes/w/W_RafflePlayWoo_MainPage.php:721
+#: includes/w/W_RafflePlayWoo_Raffles.php:352
+msgid "Select image for background ticket. (Select custom to add your own)"
+msgstr ""
+"Изберете изображение за фонов билет. (Изберете персонализирано, за да "
+"добавите свое)"
+
+#: includes/d/D_RafflePlayWoo_Reports.php:505
+msgid "September"
+msgstr "Септември"
+
+#: includes/docs/RafflePlayWoo_Docs_DefaultRaffle.php:159
+msgid "Setting when running multiple raffless at the same time"
+msgstr "Настройване при едновременно използване на няколко устройства raffless"
+
+#: includes/w/main/W_RafflePlayWoo_Main_General.php:535
+#: includes/w/main/W_RafflePlayWoo_Main_General.php:670
+msgid "Shop Loop Item Title"
+msgstr "Заглавие на артикул от магазинния цикъл"
+
+#: includes/RafflePlayWoo_Plugin.php:301
+#: includes/w/main/W_RafflePlayWoo_Main_Woocomerce_Info.php:54
+#: includes/w/main/W_RafflePlayWoo_Main_Woocomerce_Info.php:82
+msgid "Shortcode"
+msgstr "Кратък код"
+
+#: includes/w/main/W_RafflePlayWoo_Main_SearchTickets.php:141
+msgid "Shortcode Generated"
+msgstr "Генериран шорткод"
+
+#: includes/w/main/W_RafflePlayWoo_Main_SearchTickets.php:167
+msgid "Shortcode Id - Enter unique id for this shortcode before copy"
+msgstr "Shortcode Id - Въведете уникален id за този shortcode преди копиране"
+
+#: includes/w/W_RafflePlayWoo_MainPage.php:98
+msgid "Shortcode Info Raffle"
+msgstr "Информация за томбола с кратки кодове"
+
+#: includes/w/W_RafflePlayWoo_MainPage.php:946
+msgid "Shortcode Info Raffle Data"
+msgstr "Данни за томболата в краткия код за информация"
+
+#: includes/w/W_RafflePlayWoo_Lucky.php:184
+msgid "Shortcode to display Lucky Numbers"
+msgstr "Шорткод за показване на щастливи числа"
+
+#: includes/RafflePlayWoo_Plugin.php:272
+msgid "Should be greater than zero"
+msgstr "Трябва да е по-голямо от нула"
+
+#: includes/w/W_RafflePlayWoo_Promotion.php:224
+msgid "Show a message to explain in case someone will try."
+msgstr "Покажете съобщение, за да обясните, в случай че някой се опита."
+
+#: includes/w/main/W_RafflePlayWoo_Main_GenCheckout.php:45
+msgid "Show Countdown for Reserved time"
+msgstr "Показване на обратно броене за запазено време"
+
+#: includes/w/W_RafflePlayWoo_Raffles.php:389
+#: includes/w/W_RafflePlayWoo_Raffles.php:417
+msgid ""
+"Show Countdown if Raffle has start date or end date set for the products "
+"linked to this raffle"
+msgstr ""
+"Показване на обратно броене, ако за продуктите, свързани с тази томбола, е "
+"зададена начална или крайна дата"
+
+#: includes/w/main/W_RafflePlayWoo_Main_General.php:434
+#: includes/w/main/W_RafflePlayWoo_Main_General.php:504
+msgid ""
+"Show Countdown if Raffle has start date or end date set for the products "
+"linked to this raffle."
+msgstr ""
+"Показване на обратно броене, ако за продуктите, свързани с тази томбола, е "
+"зададена начална или крайна дата на томболата."
+
+#: includes/w/W_RafflePlayWoo_Raffles.php:413
+msgid "Show Countdown on Card Product"
+msgstr "Показване на обратното броене в продукта на картата"
+
+#: includes/w/W_RafflePlayWoo_Raffles.php:385
+#: includes/w/main/W_RafflePlayWoo_Main_General.php:432
+msgid "Show Countdown on Product Page"
+msgstr "Показване на обратното броене на страницата на продукта"
+
+#: includes/w/main/W_RafflePlayWoo_Main_General.php:502
+msgid "Show Countdown on Shop Grid Cards"
+msgstr "Показване на обратното броене на картите на магазинната мрежа"
+
+#: includes/w/main/W_RafflePlayWoo_Main_General.php:640
+msgid "Show Progress bar if the raffle has limited number of tickets."
+msgstr ""
+"Покажете лентата за напредък, ако броят на билетите за томболата е ограничен."
+
+#: includes/w/W_RafflePlayWoo_Raffles.php:444
+msgid ""
+"Show Progress Bar in the product page. Position is set in the Main Settings"
+msgstr ""
+"Показване на лентата за напредък в страницата на продукта. Позицията се "
+"задава в Главните настройки"
+
+#: includes/w/W_RafflePlayWoo_Raffles.php:466
+msgid "Show Progress Bar on Card Product"
+msgstr "Показване на лентата за напредък на продукта на картата"
+
+#: includes/w/W_RafflePlayWoo_Raffles.php:470
+msgid ""
+"Show Progress Bar on Loop Card (eg: shop page). Position is set in the Main "
+"Settings"
+msgstr ""
+"Показване на лентата за напредъка на картата на цикъла (например: страница "
+"на магазина). Позицията се задава в Главните настройки"
+
+#: includes/w/W_RafflePlayWoo_Raffles.php:440
+#: includes/w/main/W_RafflePlayWoo_Main_General.php:566
+msgid "Show Progress Bar on Product Page"
+msgstr "Показване на лентата за напредък на страницата на продукта"
+
+#: includes/w/main/W_RafflePlayWoo_Main_General.php:638
+msgid "Show Progress Bar on Shop Grid Cards"
+msgstr "Показване на лентата за напредъка в картите на магазинната мрежа"
+
+#: includes/w/W_RafflePlayWoo_MainPage.php:1214
+msgid "Show Progress Bar only for limited raffle tickets"
+msgstr "Покажете лентата за напредък само за ограничени билети за томбола"
+
+#: includes/w/main/W_RafflePlayWoo_Main_General.php:568
+msgid "Show Progress Bar, if the raffle has limited number of tickets"
+msgstr ""
+"Показване на лентата за напредъка, ако томболата има ограничен брой билети"
+
+#: includes/docs/RafflePlayWoo_Docs_DefaultRaffle.php:81
+msgid "Show raffle name"
+msgstr "Покажете името на томболата"
+
+#: includes/w/W_RafflePlayWoo_MainPage.php:682
+msgid "Show Raffle Tickets in Woocommerce Orders Table View"
+msgstr "Показване на билети за томбола в таблицата с поръчки на Woocommerce"
+
+#: includes/w/W_RafflePlayWoo_MainPage.php:906
+msgid "Show Tickets Grouped by:"
+msgstr "Покажете билети, групирани по:"
+
+#: includes/w/W_RafflePlayWoo_MainPage.php:699
+#: includes/w/W_RafflePlayWoo_Raffles.php:332
+msgid ""
+"Show Tickets Number with Raffle image in background (Thank you Page / Email )"
+msgstr ""
+"Показване на броя на билетите с изображение на томболата във фонов режим "
+"(Благодарствена страница / имейл)"
+
+#: includes/w/W_RafflePlayWoo_Lucky.php:367
+msgid "Sold"
+msgstr "Продава се"
+
+#: includes/RafflePlayWoo_Plugin.php:300
+msgid "Sold Tickets"
+msgstr "Продадени билети"
+
+#: includes/w/main/W_RafflePlayWoo_Main_General.php:555
+#: includes/w/main/W_RafflePlayWoo_Main_General.php:690
+msgid ""
+"Some themes change the position of hooks with different style or html "
+"applied to the page."
+msgstr ""
+"Някои теми променят позицията на кукичките с различен стил или html, "
+"приложен към страницата."
+
+#: includes/RafflePlayWoo_Plugin.php:295
+#: includes/w/W_RafflePlayWoo_Raffles.php:206
+msgid "Start Date"
+msgstr "Начална дата"
+
+#: includes/docs/RafflePlayWoo_Docs_DefaultRaffle.php:122
+#, php-format
+msgid "Start date is later than today - notify user - %s as start date"
+msgstr ""
+"Началната дата е по-късна от днес - уведомете потребителя - %s като начална "
+"дата"
+
+#: includes/RafflePlayWoo_Plugin.php:287
+#: includes/w/W_RafflePlayWoo_Raffles.php:78
+msgid "Start Ticket"
+msgstr "Начален билет"
+
+#: includes/w/W_RafflePlayWoo_MainPage.php:1099
+msgid "Starts In Label"
+msgstr "Започва с етикет"
+
+#: includes/docs/RafflePlayWoo_Docs_Installation.php:3
+msgid "Step One - Install the Plugin"
+msgstr "Първа стъпка - Инсталиране на плъгина"
+
+#: includes/docs/RafflePlayWoo_Docs_Installation.php:33
+msgid "Step Three - Configure Email Raffle Labels"
+msgstr "Трета стъпка - Конфигуриране на етикетите на имейл томболата"
+
+#: includes/docs/RafflePlayWoo_Docs_Installation.php:12
+msgid "Step Two - Create Raffle Product"
+msgstr "Втора стъпка - Създаване на продукт за томбола"
+
+#: includes/w/main/W_RafflePlayWoo_Main_GenCheckout.php:179
+msgid "Stop Reserving Tickets after the Time Cycles have passed"
+msgstr "Спиране на резервирането на билети след изтичане на времевите цикли"
+
+#: includes/w/W_RafflePlayWoo_Info.php:156
+msgid "Support & Updates End Date"
+msgstr "Дата на приключване на поддръжката и актуализациите"
+
+#: includes/w/W_RafflePlayWoo_MainPage.php:873
+msgid "Tab Location"
+msgstr "Местоположение на раздела"
+
+#: includes/w/W_RafflePlayWoo_MainPage.php:861
+msgid "Tab Name"
+msgstr "Име на раздела"
+
+#: includes/docs/RafflePlayWoo_Docs_DefaultRaffle.php:20
+msgid "Terminate Raffle"
+msgstr "Прекратяване на томболата"
+
+#: includes/w/main/W_RafflePlayWoo_Main_General.php:53
+msgid "Terminate Raffle Now"
+msgstr "Прекратяване на томболата сега"
+
+#: includes/w/W_RafflePlayWoo_Raffles.php:256
+#: includes/w/main/W_RafflePlayWoo_Main_General.php:231
+msgid "Terminate Raffle on Buy Out Product"
+msgstr "Прекратяване на томболата за изкупуване на продукта"
+
+#: includes/RafflePlayWoo_Plugin.php:280
+#: includes/w/W_RafflePlayWoo_Raffles.php:100
+msgid "Terminated"
+msgstr "Прекратен"
+
+#: includes/RafflePlayWoo_Plugin.php:298
+#: includes/w/W_RafflePlayWoo_ViewPage.php:28
+msgid "Test"
+msgstr "Тест"
+
+#: includes/docs/RafflePlayWoo_Docs_DefaultRaffle.php:174
+msgid "Test Info"
+msgstr "Информация за теста"
+
+#: includes/w/W_RafflePlayWoo_MainPage.php:814
+#: includes/w/W_RafflePlayWoo_MainPage.php:1245
+#: includes/w/W_RafflePlayWoo_ViewPage.php:253
+msgid "Text Color"
+msgstr "Цвят на текста"
+
+#: includes/w/W_RafflePlayWoo_MainPage.php:802
+#: includes/w/W_RafflePlayWoo_ViewPage.php:243
+msgid "Text Size"
+msgstr "Размер на текста"
+
+#: includes/w/W_RafflePlayWoo_MainPage.php:1229
+msgid "Text to display"
+msgstr "Текст за показване"
+
+#: includes/w/W_RafflePlayWoo_MainPage.php:1301
+msgid "Text to display, for shortcode use the following text replaces"
+msgstr ""
+"Текст за показване, за шорткод използвайте следния текст, който замества"
+
+#: includes/docs/RafflePlayWoo_Docs_DefaultRaffle.php:26
+msgid "That's the starting point of the raffle tickets."
+msgstr "Това е началната точка на билетите за томболата."
+
+#: includes/w/W_RafflePlayWoo_MainPage.php:1120
+msgid ""
+"The above settings are used to display the raffle countdown in the product "
+"page"
+msgstr ""
+"Горните настройки се използват за показване на обратното броене на томболата "
+"в страницата на продукта"
+
+#: includes/w/W_RafflePlayWoo_MainPage.php:965
+msgid "The code with other plugin integration is found "
+msgstr "Намерен е кодът с интеграция на други плъгини"
+
+#: includes/w/main/W_RafflePlayWoo_Main_General.php:492
+msgid ""
+"The countdown does not show in the position you have selected? Some themes "
+"change the position of hooks with different style or html applied to the "
+"page."
+msgstr ""
+"Обратното броене не се показва в позицията, която сте избрали? Някои теми "
+"променят позицията на куките с различен стил или html, приложен към "
+"страницата."
+
+#: includes/w/main/W_RafflePlayWoo_Main_GenCheckout.php:88
+msgid ""
+"The customer can still buy the tickets, but will be generated at thank you "
+"page"
+msgstr ""
+"Клиентът все още може да закупи билетите, но ще бъде генерирана страница с "
+"благодарности"
+
+#: includes/docs/RafflePlayWoo_Docs_DefaultRaffle.php:6
+msgid ""
+"The Default Raffle is the main raffle, and all other raffles created inherit "
+"some of the settings from it"
+msgstr ""
+"Томболата по подразбиране е основната томбола и всички други създадени "
+"томболи наследяват някои от настройките от нея"
+
+#: includes/w/W_RafflePlayWoo_MainPage.php:1238
+msgid "The keywords will be replaced with the numbers when displayed"
+msgstr "Ключовите думи ще бъдат заменени с цифри, когато се показват"
+
+#: raffle-play-woo.php:36
+msgid "The plugin is not licensed"
+msgstr "Плъгинът не е лицензиран"
+
+#: includes/docs/RafflePlayWoo_Docs_Installation.php:5
+msgid ""
+"The Plugin requires no special installation, just as any regular plugin "
+"proceed with instalation, and activation."
+msgstr ""
+"Плъгинът не изисква специална инсталация, както всеки обикновен плъгин, "
+"който се инсталира и активира."
+
+#: includes/w/main/W_RafflePlayWoo_Main_General.php:628
+msgid ""
+"The Progress bar does not show in the position you have selected? Some "
+"themes change the position of hooks with different style or html applied to "
+"the page."
+msgstr ""
+"Лентата за напредък не се показва в избраната от вас позиция? Някои теми "
+"променят позицията на кукичките с различен стил или html, приложен към "
+"страницата."
+
+#: includes/RafflePlayWoo_Plugin.php:332
+msgid ""
+"The Raffle does not generate tickets randomly - Change to random generated"
+msgstr ""
+"Томболата не генерира билети на случаен принцип - променете на генерирани на "
+"случаен принцип"
+
+#: includes/RafflePlayWoo_Plugin.php:331
+msgid "The Raffle does not have limited tickets - Put a limit"
+msgstr "Томболата няма ограничени билети - поставете лимит"
+
+#: includes/docs/RafflePlayWoo_Docs_DefaultRaffle.php:143
+msgid ""
+"The raffle has limited tickets - notify user - eg: 3 tickets left, user "
+"wants to buy 5, exceeds with 2 - show message"
+msgstr ""
+"Томболата е с ограничен брой билети - уведомете потребителя - например: "
+"остават 3 билета, потребителят иска да купи 5, надвишава с 2 - покажете "
+"съобщение"
+
+#: includes/docs/RafflePlayWoo_Docs_DefaultRaffle.php:137
+msgid ""
+"The raffle has limited tickets - Upon adding to cart, the system checks if "
+"any tickets left, if not show message "
+msgstr ""
+"Томболата е с ограничен брой билети - При добавяне в количката системата "
+"проверява дали има останали билети, ако няма, показва съобщение"
+
+#: includes/docs/RafflePlayWoo_Docs_DefaultRaffle.php:117
+msgid "The raffle is set as terminated"
+msgstr "Томболата е определена като прекратена"
+
+#: includes/w/W_RafflePlayWoo_Raffles.php:258
+msgid ""
+"The raffle will be set to terminated if the \"Buyout Product\" is out of "
+"stock."
+msgstr "Томболата ще бъде прекратена, ако продуктът \"Изкупуване\" е изчерпан."
+
+#: includes/w/main/W_RafflePlayWoo_Main_General.php:233
+msgid ""
+"The raffle will be set to terminated if the \"Buyout Product\" is sold (out "
+"of stock). Terminate Raffle by selling a single not raffle product."
+msgstr ""
+"Томболата ще бъде прекратена, ако продуктът \"Изкупуване\" е продаден "
+"(изчерпан). Прекратете томболата, като продадете единичен продукт, който не "
+"е предмет на томболата."
+
+#: includes/docs/RafflePlayWoo_Docs_DefaultRaffle.php:21
+msgid ""
+"The raffle will be terminated. No raffle tickets will be available for sale."
+msgstr "Томболата ще бъде прекратена. Няма да се продават билети за томболата."
+
+#: includes/docs/RafflePlayWoo_Docs_DefaultRaffle.php:31
+msgid "The raffle will have a limited number of tickets"
+msgstr "Томболата ще има ограничен брой билети"
+
+#: includes/w/W_RafflePlayWoo_Promotion.php:223
+msgid "The system will do it automatically based on the rules"
+msgstr "Системата ще направи това автоматично въз основа на правилата"
+
+#: includes/w/W_RafflePlayWoo_Raffles.php:185
+#: includes/w/main/W_RafflePlayWoo_Main_General.php:126
+msgid "The tickets will be generated and shown at checkout page"
+msgstr "Билетите ще бъдат генерирани и показани на страницата за плащане"
+
+#: includes/w/main/W_RafflePlayWoo_Main_General.php:15
+msgid "There are issues with the DB Tables"
+msgstr "Има проблеми с таблиците на БД"
+
+#: includes/releases/RafflePlayWoo_Release_600.php:27
+msgid "There is a custom reserved time in minutes"
+msgstr "Има персонализирано запазено време в минути"
+
+#: includes/docs/RafflePlayWoo_Docs_Installation.php:37
+msgid ""
+"These labels will show in the 'Thank you page' and the 'Confirmation Email' "
+msgstr ""
+"Тези етикети ще се появят в \"Страницата с благодарности\" и в \"Имейла за "
+"потвърждение\""
+
+#: includes/w/main/W_RafflePlayWoo_Main_GenCheckout.php:23
+msgid ""
+"These tickets are counted as purchased because are reserved for the customer "
+"for a specific time"
+msgstr ""
+"Тези билети се отчитат като закупени, тъй като са запазени за клиента за "
+"определен период от време"
+
+#: includes/w/W_RafflePlayWoo_Promotion.php:230
+msgid ""
+"This is a promotional raffle, based on your cart value we award free entry "
+"tickets to raffle."
+msgstr ""
+"Това е промоционална томбола, като въз основа на стойността на количката ви "
+"предоставяме безплатни билети за участие в томболата."
+
+#: includes/RafflePlayWoo_Plugin.php:334
+msgid "This is a won ticket, are you sure?"
+msgstr "Това е спечелен билет, сигурен ли сте?"
+
+#: includes/docs/RafflePlayWoo_Docs_Installation.php:50
+msgid "This is the minimal setup to have a raffle running"
+msgstr "Това е минималната настройка за провеждане на томбола"
+
+#: includes/docs/RafflePlayWoo_Docs_Winners.php:9
+msgid ""
+"This page is set only to keep track of the winning tickets, and the "
+"customers associated"
+msgstr ""
+"Тази страница е създадена само за проследяване на печелившите билети и "
+"свързаните с тях клиенти"
+
+#: includes/RafflePlayWoo_Plugin.php:259
+#: includes/w/W_RafflePlayWoo_ViewPage.php:419
+#: includes/w/W_RafflePlayWoo_Winners.php:88
+msgid "Ticket"
+msgstr "Билет"
+
+#: includes/RafflePlayWoo_Plugin.php:320
+msgid "Ticket Changed Successfully"
+msgstr "Билетът е променен успешно"
+
+#: includes/RafflePlayWoo_Plugin.php:260
+msgid "Ticket From"
+msgstr "Билет от"
+
+#: includes/w/W_RafflePlayWoo_MainPage.php:778
+#: includes/w/W_RafflePlayWoo_ViewPage.php:225
+msgid "Ticket Height"
+msgstr "Височина на билета"
+
+#: includes/docs/RafflePlayWoo_Docs_DefaultRaffle.php:97
+#: includes/w/W_RafflePlayWoo_MainPage.php:191
+msgid "Ticket Info Position"
+msgstr "Информация за билета Позиция"
+
+#: includes/w/W_RafflePlayWoo_Winners.php:91
+msgid "Ticket Number"
+msgstr "Номер на билета"
+
+#: includes/w/W_RafflePlayWoo_Raffles.php:114
+#: includes/w/main/W_RafflePlayWoo_Main_General.php:147
+msgid "Ticket Number Leading Zeros"
+msgstr "Водещи нули в номера на билета"
+
+#: includes/docs/RafflePlayWoo_Docs_DefaultRaffle.php:35
+#: includes/w/W_RafflePlayWoo_Raffles.php:145
+#: includes/w/main/W_RafflePlayWoo_Main_General.php:174
+msgid "Ticket Prefix"
+msgstr "Префикс на билета"
+
+#: includes/RafflePlayWoo_Plugin.php:261
+msgid "Ticket To"
+msgstr "Билет за"
+
+#: includes/w/W_RafflePlayWoo_MainPage.php:765
+#: includes/w/W_RafflePlayWoo_ViewPage.php:215
+msgid "Ticket Width"
+msgstr "Ширина на билета"
+
+#: includes/w/main/W_RafflePlayWoo_Main_General.php:181
+msgid "Ticket-"
+msgstr "Билет -"
+
+#: includes/releases/RafflePlayWoo_Release_600.php:23
+msgid ""
+"Tickets are generated and displayed per raffle, you need to enable the "
+"option for each raffle"
+msgstr ""
+"Билетите се генерират и показват за всяка томбола, трябва да активирате "
+"опцията за всяка томбола"
+
+#: includes/releases/RafflePlayWoo_Release_600.php:19
+msgid ""
+"Tickets can now be generated and displayed at checkout before the order is "
+"placed"
+msgstr ""
+"Билетите вече могат да бъдат генерирани и показвани при поръчка, преди тя да "
+"бъде направена"
+
+#: includes/docs/RafflePlayWoo_Docs_DefaultRaffle.php:86
+msgid "Tickets Info"
+msgstr "Информация за билетите"
+
+#: includes/w/W_RafflePlayWoo_MainPage.php:170
+msgid "Tickets Purchased"
+msgstr "Закупени билети"
+
+#: includes/w/main/W_RafflePlayWoo_Main_GenCheckout.php:96
+msgid "Tickets will not be visible at checkout anymore"
+msgstr "Билетите вече няма да се виждат при плащане"
+
+#: includes/w/main/W_RafflePlayWoo_Main_General.php:319
+msgid "Tickets will only be generated for these order statuses"
+msgstr "Билети ще бъдат генерирани само за тези статуси на поръчките"
+
+#: includes/w/W_RafflePlayWoo_Reports.php:58
+#: includes/w/W_RafflePlayWoo_ViewPage.php:160
+msgid "To"
+msgstr "За"
+
+#: includes/w/W_RafflePlayWoo_Lucky.php:437
+msgid "to display link to product (Thank you page / Email)"
+msgstr "за показване на връзка към продукта (страница \"Благодаря\" / имейл)"
+
+#: includes/w/W_RafflePlayWoo_MainPage.php:338
+msgid ""
+"To display messages in custom page, copy the shortcode, change the it to "
+"match the raffle id and paste it in custom page"
+msgstr ""
+"За да покажете съобщенията в потребителската страница, копирайте шорткода, "
+"променете го, за да съответства на идентификатора на томболата, и го "
+"поставете в потребителската страница"
+
+#: includes/RafflePlayWoo_Plugin.php:307
+msgid "To display the raffle name add show_raffle_name in the shortcode"
+msgstr ""
+"За да покажете името на томболата, добавете show_raffle_name в шорткода"
+
+#: includes/w/W_RafflePlayWoo_MainPage.php:344
+msgid "To show raffle name add (show_raffle_name='1') in the shortcode"
+msgstr ""
+"За да покажете името на томболата, добавете (show_raffle_name='1') в шорткода"
+
+#: includes/w/main/W_RafflePlayWoo_Main_General.php:464
+#: includes/w/main/W_RafflePlayWoo_Main_General.php:600
+msgid "Top of Single Product Summary"
+msgstr "Върхът на единичното резюме на продукта"
+
+#: includes/d/D_RafflePlayWoo_Reports.php:241
+#: includes/d/D_RafflePlayWoo_Reports.php:361
+#: includes/d/D_RafflePlayWoo_Reports.php:485
+#: includes/d/D_RafflePlayWoo_Reports.php:551
+#: includes/d/D_RafflePlayWoo_Reports.php:681
+#: includes/d/D_RafflePlayWoo_Reports.php:856
+msgid "Total"
+msgstr "Общо"
+
+#: includes/RafflePlayWoo_Plugin.php:263
+msgid "Total Tickets"
+msgstr "Общо билети"
+
+#: includes/w/W_RafflePlayWoo_MainPage.php:479
+msgid "Two"
+msgstr "Две"
+
+#: includes/w/main/W_RafflePlayWoo_Main_General.php:401
+msgid ""
+"Two customers buying raffle products at the same time, might cause the db to "
+"overlap the orders, and create duplicate tickets. Chances are minimal. But "
+"the system will spot any malfunctions "
+msgstr ""
+"Двама клиенти, които купуват продукти за томбола по едно и също време, могат "
+"да накарат db да припокрие поръчките и да създаде дублиращи се билети. "
+"Вероятността е минимална. Но системата ще забележи всяка неизправност"
+
+#: includes/docs/RafflePlayWoo_Docs_Installation.php:17
+msgid ""
+"Under 'Product' page go to 'General' tab and you should see two extra "
+"options "
+msgstr ""
+"В страницата \"Продукт\" отидете на раздела \"Общи\" и трябва да видите две "
+"допълнителни опции"
+
+#: includes/templates/progressbar_info.php:55
+#: includes/templates/progressbar_info.php:56
+msgid "unlimited"
+msgstr "неограничен"
+
+#: includes/w/W_RafflePlayWoo_Lucky.php:303
+msgid "Up to 1000 random numbers displayed. Want more? Use filter "
+msgstr "Показва до 1000 случайни числа. Искате повече? Използвайте филтър"
+
+#: includes/w/W_RafflePlayWoo_ViewPage.php:365
+msgid ""
+"up to 1000 random tickets will be displayed, can be increased, use filter "
+msgstr ""
+"ще бъдат показани до 1000 случайни билета, броят им може да бъде увеличен, "
+"използвайте филтър"
+
+#: includes/w/W_RafflePlayWoo_Promotion.php:221
+msgid "Update / Delete / Add to Cart Promotional Product message"
+msgstr ""
+"Актуализиране / изтриване / добавяне в кошницата на съобщение за "
+"промоционален продукт"
+
+#: includes/docs/RafflePlayWoo_Docs_DefaultRaffle.php:147
+msgid "Update Cart (exceeding tickets %d)"
+msgstr "Актуализиране на количката (надвишаване на билети %d)"
+
+#: includes/w/W_RafflePlayWoo_MainPage.php:323
+msgid "Update Cart (limit on - exceeding tickets - %d)"
+msgstr "Актуализиране на количката (лимит на - превишаване на билетите - %d)"
+
+#: includes/releases/RafflePlayWoo_Release_581.php:33
+msgid "Updated - Compatible with new HPOS, and legacy order storage "
+msgstr ""
+"Актуализиран - съвместим с новия HPOS и с наследеното съхранение на поръчки"
+
+#: includes/w/W_RafflePlayWoo_Lucky.php:435
+msgid "Use"
+msgstr "Използвайте"
+
+#: includes/w/W_RafflePlayWoo_MainPage.php:1276
+msgid "Use spaces as delimiter"
+msgstr "Използване на интервали като разделител"
+
+#: includes/docs/RafflePlayWoo_Docs_DefaultRaffle.php:176
+msgid "Used with 'Test' option in the settings"
+msgstr "Използва се с опцията \"Тест\" в настройките"
+
+#: includes/docs/RafflePlayWoo_Docs_DefaultRaffle.php:36
+msgid ""
+"Used with ticket number as Tkt-1001, Tkt-1002, etc. Instead of display a "
+"dull number as 1001, 1002"
+msgstr ""
+"Използва се с номера на билета като Tkt-1001, Tkt-1002 и др. Вместо да "
+"показвате тъп номер като 1001, 1002"
+
+#: includes/docs/RafflePlayWoo_Docs_DefaultRaffle.php:107
+msgid ""
+"User Message are very effective on showing the tickets status to the users"
+msgstr ""
+"Съобщенията за потребителите са много ефективни за показване на статуса на "
+"билетите на потребителите"
+
+#: includes/docs/RafflePlayWoo_Docs_DefaultRaffle.php:105
+#: includes/w/W_RafflePlayWoo_MainPage.php:73
+msgid "User Messages"
+msgstr "Съобщения на потребителите"
+
+#: includes/w/W_RafflePlayWoo_Info.php:212
+msgid "Validate License"
+msgstr "Потвърждаване на лиценза"
+
+#: includes/w/W_RafflePlayWoo_Promotion.php:287
+msgid "Value Above"
+msgstr "Стойност над"
+
+#: includes/w/W_RafflePlayWoo_MainPage.php:30
+msgid "Version"
+msgstr "Версия"
+
+#: includes/w/W_RafflePlayWoo_MainPage.php:223
+msgid "Very IMPORTANT to setup messages"
+msgstr "Много ВАЖНО за настройката на съобщенията"
+
+#: includes/releases/RafflePlayWoo_Release_581.php:10
+#: includes/releases/RafflePlayWoo_Release_584.php:10
+#: includes/releases/RafflePlayWoo_Release_590.php:11
+#: includes/releases/RafflePlayWoo_Release_600.php:11
+msgid "Video available"
+msgstr "Налично видео"
+
+#: includes/w/W_RafflePlayWoo_Info.php:175
+msgid "View"
+msgstr "Вижте"
+
+#: includes/w/W_RafflePlayWoo_MainPage.php:400
+msgid "View PDF Attachment Documentation "
+msgstr "Преглед на документацията за прикачване в PDF формат"
+
+#: includes/w/main/W_RafflePlayWoo_Main_General.php:487
+#: includes/w/main/W_RafflePlayWoo_Main_General.php:550
+#: includes/w/main/W_RafflePlayWoo_Main_General.php:623
+#: includes/w/main/W_RafflePlayWoo_Main_General.php:685
+#, php-format
+msgid "View Positions %s"
+msgstr "Преглед на позициите %s"
+
+#: includes/w/W_RafflePlayWoo_ViewPage.php:17
+msgid "View Tickets"
+msgstr "Вижте билети"
+
+#: includes/w/W_RafflePlayWoo_ViewPage.php:51
+msgid "View Tickets by Order"
+msgstr "Преглед на билети по поръчка"
+
+#: includes/docs/RafflePlayWoo_Docs_Reports.php:5
+msgid "View your sale by raffle"
+msgstr "Преглед на продажбата от томбола"
+
+#: includes/w/W_RafflePlayWoo_ViewPage.php:75
+msgid "wait to load after changing status"
+msgstr "изчакване за зареждане след промяна на състоянието"
+
+#: includes/RafflePlayWoo_Plugin.php:311
+msgid "Warning. There is another column with same DB Meta Name"
+msgstr "Предупреждение. Има друга колона със същото име DB Meta Name"
+
+#: includes/w/W_RafflePlayWoo_MainPage.php:962
+#, php-format
+msgid "Watch explanation %s and %s on this youtube videos I made"
+msgstr ""
+"Гледайте обяснението на %s и %s в този видеоклип в youtube, който направих"
+
+#: includes/w/W_RafflePlayWoo_Promotion.php:49
+msgid "Watch promotional raffle setup video here"
+msgstr "Гледайте промоционалния видеоклип за настройка на томболата тук"
+
+#: includes/w/main/W_RafflePlayWoo_Main_SearchTickets.php:23
+msgid "Watch setup video"
+msgstr "Гледайте видеоклип за настройка"
+
+#: includes/w/W_RafflePlayWoo_Lucky.php:116
+msgid "Watch setup video here"
+msgstr "Гледайте видеоклипа за настройка тук"
+
+#: includes/releases/RafflePlayWoo_Release_584.php:25
+msgid "Watch the video on the right for better understanding."
+msgstr "Гледайте видеото вдясно за по-добро разбиране."
+
+#: includes/d/D_RafflePlayWoo_Reports.php:360
+msgid "Week"
+msgstr "Седмица"
+
+#: includes/d/D_RafflePlayWoo_Reports.php:140
+#: includes/w/W_RafflePlayWoo_Reports.php:78
+msgid "Weekly Sales"
+msgstr "Седмични продажби"
+
+#: includes/releases/RafflePlayWoo_Release_581.php:35
+msgid "What is HPOS? Read more about it here"
+msgstr "Какво е HPOS? Прочетете повече за нея тук"
+
+#: includes/w/W_RafflePlayWoo_ViewPage.php:207
+msgid ""
+"When printing if the background image is not visible, go to print page -> "
+"More Settings and select \"Background graphics\" from the options."
+msgstr ""
+"Когато отпечатвате, ако фоновото изображение не се вижда, отидете на "
+"страницата за печат -> Още настройки и изберете \"Фонова графика\" от "
+"опциите."
+
+#: includes/w/W_RafflePlayWoo_Lucky.php:103
+msgid ""
+"While running a raffle reward your customers with smaller prizes as instant "
+"wins"
+msgstr ""
+"Докато провеждате томбола, награждавайте клиентите си с по-малки награди "
+"като незабавни печалби"
+
+#: includes/w/W_RafflePlayWoo_ViewPage.php:409
+msgid ""
+"Why Duplicates? Slow hosting, too many order requests at the same time "
+"(server cannot cope), caching issues."
+msgstr ""
+"Защо дубликати? Бавен хостинг, твърде много заявки за поръчки едновременно "
+"(сървърът не може да се справи), проблеми с кеширането."
+
+#: includes/w/W_RafflePlayWoo_Winners.php:53
+msgid "Winner"
+msgstr "Победител"
+
+#: includes/docs/RafflePlayWoo_Docs_Winners.php:3
+#: includes/w/W_RafflePlayWoo_Winners.php:16
+msgid "Winners"
+msgstr "Победители"
+
+#: includes/w/W_RafflePlayWoo_Lucky.php:433
+msgid "Winning Message"
+msgstr "Послание за победа"
+
+#: includes/w/W_RafflePlayWoo_MainPage.php:957
+msgid ""
+"With this shortcode you can retrieve the primary attributes of any raffle. \n"
+"                                                            It can be used "
+"to display raffle information or integrate it with other plugins. Check the "
+"link below to the youtube video."
+msgstr ""
+"С този шорткод можете да извлечете основните атрибути на всяка томбола.\n"
+"                                                            Тя може да се "
+"използва за показване на информация за томболата или за интегриране с други "
+"плъгини. Вижте връзката по-долу към видеото в youtube."
+
+#: includes/w/W_RafflePlayWoo_Lucky.php:464
+msgid "Won"
+msgstr "Уон"
+
+#: includes/w/W_RafflePlayWoo_Lucky.php:227
+msgid "Won Ticket"
+msgstr "Спечелен билет"
+
+#: includes/w/W_RafflePlayWoo_MainPage.php:93
+msgid "Woocommerce Account"
+msgstr "Акаунт на Woocommerce"
+
+#: includes/w/main/W_RafflePlayWoo_Main_Woocomerce_Info.php:17
+msgid "Woocommerce has made changes to cart and checkout pages recently."
+msgstr ""
+"Наскоро Woocommerce направи промени в страниците за колички и касиране."
+
+#: includes/w/main/W_RafflePlayWoo_Main_Woocomerce_Info.php:11
+msgid "Woocommerce Info"
+msgstr "Информация за Woocommerce"
+
+#: includes/w/W_RafflePlayWoo_MainPage.php:386
+msgid "Works only with PHP version 7.1, and above"
+msgstr "Работи само с PHP версия 7.1 и по-висока"
+
+#: includes/RafflePlayWoo_Plugin.php:281 includes/w/W_RafflePlayWoo_Info.php:20
+#: includes/w/W_RafflePlayWoo_MainPage.php:157
+#: includes/w/W_RafflePlayWoo_MainPage.php:367
+#: includes/w/W_RafflePlayWoo_MainPage.php:420
+#: includes/w/W_RafflePlayWoo_MainPage.php:492
+#: includes/w/W_RafflePlayWoo_MainPage.php:503
+#: includes/w/W_RafflePlayWoo_MainPage.php:675
+#: includes/w/W_RafflePlayWoo_MainPage.php:691
+#: includes/w/W_RafflePlayWoo_MainPage.php:708
+#: includes/w/W_RafflePlayWoo_MainPage.php:847
+#: includes/w/W_RafflePlayWoo_MainPage.php:1029
+#: includes/w/W_RafflePlayWoo_MainPage.php:1207
+#: includes/w/W_RafflePlayWoo_MainPage.php:1222
+#: includes/w/W_RafflePlayWoo_Raffles.php:91
+#: includes/w/W_RafflePlayWoo_Raffles.php:104
+#: includes/w/W_RafflePlayWoo_Raffles.php:159
+#: includes/w/W_RafflePlayWoo_Raffles.php:168
+#: includes/w/W_RafflePlayWoo_Raffles.php:197
+#: includes/w/W_RafflePlayWoo_Raffles.php:264
+#: includes/w/W_RafflePlayWoo_Raffles.php:307
+#: includes/w/W_RafflePlayWoo_Raffles.php:322
+#: includes/w/W_RafflePlayWoo_Raffles.php:341
+#: includes/w/W_RafflePlayWoo_Raffles.php:399
+#: includes/w/W_RafflePlayWoo_Raffles.php:425
+#: includes/w/W_RafflePlayWoo_Raffles.php:452
+#: includes/w/W_RafflePlayWoo_Raffles.php:478
+#: includes/w/main/W_RafflePlayWoo_Main_GenCheckout.php:57
+#: includes/w/main/W_RafflePlayWoo_Main_GenCheckout.php:194
+#: includes/w/main/W_RafflePlayWoo_Main_General.php:63
+#: includes/w/main/W_RafflePlayWoo_Main_General.php:96
+#: includes/w/main/W_RafflePlayWoo_Main_General.php:108
+#: includes/w/main/W_RafflePlayWoo_Main_General.php:138
+#: includes/w/main/W_RafflePlayWoo_Main_General.php:239
+#: includes/w/main/W_RafflePlayWoo_Main_General.php:424
+#: includes/w/main/W_RafflePlayWoo_Main_General.php:444
+#: includes/w/main/W_RafflePlayWoo_Main_General.php:515
+#: includes/w/main/W_RafflePlayWoo_Main_General.php:580
+#: includes/w/main/W_RafflePlayWoo_Main_General.php:650
+msgid "Yes"
+msgstr "Да"
+
+#: includes/w/W_RafflePlayWoo_Lucky.php:109
+msgid ""
+"You can define a winning number or let the system pick one. It only works "
+"with Random Tickets"
+msgstr ""
+"Можете да определите печеливш номер или да оставите системата да го избере. "
+"Функцията работи само с билети на случаен принцип"
+
+#: includes/w/W_RafflePlayWoo_MainPage.php:1291
+msgid ""
+"You can place custom progress bar on any page with the following shortcode - "
+"if options left empty will pick the default setting set above."
+msgstr ""
+"Можете да поставите персонализирана лента за напредък на всяка страница със "
+"следния шорткод - ако опциите останат празни, ще се избере настройката по "
+"подразбиране, зададена по-горе."
+
+#: raffle-play-woo.php:48
+msgid "Your license is not valid"
+msgstr "Лицензът ви не е валиден"
+
+#: includes/w/W_RafflePlayWoo_MainPage.php:391
+msgid "Your PHP version is less than 7.1, therefore this feature wont work"
+msgstr "Версията на PHP е по-малка от 7.1, поради което тази функция не работи"
+
+#: raffle-play-woo.php:29
+msgid "Your server's PHP version: "
+msgstr "Версия на PHP на вашия сървър:"

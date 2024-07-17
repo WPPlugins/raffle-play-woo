@@ -76,13 +76,14 @@ if($email_header !== ''){
                 $ticket_image_sel = '';
 
                 if( $ticket_image_obj->ticket_image == 'custom' )
-                    $ticket_image_sel = $ticket_image_obj->ticket_image_url;
+                    $ticket_image_sel = esc_url( $ticket_image_obj->ticket_image_url );
                 else
-                    $ticket_image_sel = RAFFLE_PLAY_WOO_URL . '/images/ticket-image-' . $ticket_image_obj->ticket_image . '.png';
+                    $ticket_image_sel = esc_url( RAFFLE_PLAY_WOO_URL . '/images/ticket-image-' . $ticket_image_obj->ticket_image . '.png' );    
                 
                 
                 if( is_array( $tickets_row['tickets'] ) ){
                     foreach( $tickets_row['tickets'] as $ticket_no ){
+                        $ticket_no = esc_html( $ticket_no );
                         $tickets_str .= "<div class='div-ticket-wrapper'" . 
                                                 " style=\"background-image: url('{$ticket_image_sel}');\" >" .
                                                 "<div class='ticket-image-container'> {$ticket_no} </div>" .
@@ -107,19 +108,22 @@ if($email_header !== ''){
 
         <?php if( $email_body != '' ){ ?>
             <tr>
-                <td style="font-weight: 600; color:#636363;border:1px solid #e5e5e5;vertical-align:middle;padding:12px;text-align:center;"><?php echo esc_html( $email_body) ; ?></td>
+                <td style="font-weight: 600; color:#636363;border:1px solid #e5e5e5;vertical-align:middle;padding:12px;text-align:center;"><?php echo $email_body; ?></td>
             </tr>
         <?php } ?>  
 
         <tr>
-            <td style="color:#636363;border:1px solid #e5e5e5;vertical-align:middle;padding:12px;text-align:center" > <?php echo $tickets_str; ?> </td>                          
+            <td style="color:#636363;border:1px solid #e5e5e5;vertical-align:middle;padding:12px;text-align:center" > 
+                <?php echo $tickets_str; ?> 
+            </td>                          
         </tr>
 
         <?php 
 
             if( $extra_row_email !== '' ){ ?>
                 <tr>                             
-                    <td style="color:#636363;border:1px solid #e5e5e5;vertical-align:middle;padding:12px;text-align:center;" colspan='<?php echo $col_span; ?>'> 
+                    <td style="color:#636363;border:1px solid #e5e5e5;vertical-align:middle;padding:12px;text-align:center;" 
+                        colspan='<?php echo esc_html( $col_span ); ?>'> 
                     <?php echo esc_html( $extra_row_email ); ?> </td>                                                       
                 </tr>  
 

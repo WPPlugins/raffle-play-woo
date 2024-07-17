@@ -9,14 +9,14 @@
         <p>
             <?php
                 $link_documentation = sprintf( __("Each Setting explained for PDF Attachment. View %s "), "<a href='https://tuskcode.com/setup-pdf-attachment-raffle-play-woo-premium/' target='_blank'> HERE </a>");    
-                _e( $link_documentation );
+                esc_html_e( $link_documentation );
             ?>
         </p>
 
         <p>
             <?php
                 $link_documentation = sprintf( __("Documentation - How to add custom data to pdf. View %s "), "<a href='https://tuskcode.com/pdf-attachment-custom-hooks/' target='_blank'> HERE </a>");    
-                _e( $link_documentation );
+                esc_html_e( $link_documentation );
             ?>
         </p>
 

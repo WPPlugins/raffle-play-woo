@@ -130,7 +130,7 @@ class W_RafflePlayWoo_MainPage{
                                 </a>
 
                                 <a class="nav-link" id="v-pills-email-tab" data-toggle="pill" href="#v-pills-email" role="tab" aria-controls="v-pills-email" aria-selected="false">
-                                    <?php esc_html_e('Email Template',  'raffle-play-woo' ); ?>
+                                    <?php esc_html_e('Email Template / Thank you page',  'raffle-play-woo' ); ?>
                                 </a>
 
                                 <a class="nav-link" id="v-pills-messages-tab" data-toggle="pill" href="#v-pills-messages" role="tab" aria-controls="v-pills-messages" aria-selected="false">
@@ -161,7 +161,7 @@ class W_RafflePlayWoo_MainPage{
                                     <?php esc_html_e('Test Info',  'raffle-play-woo' ); ?>
                                 </a>
 
-                                <a class="nav-link" id="v-pills-shortinfo-tab" data-toggle="pill" href="#v-pills-shortinfo" 
+                                <a class="nav-link d-none" id="v-pills-shortinfo-tab" data-toggle="pill" href="#v-pills-shortinfo" 
                                     role="tab" aria-controls="v-pills-shortinfo" aria-selected="false">
                                     <?php esc_html_e('Shortcode Info Raffle',  'raffle-play-woo' ); ?>
                                 </a>
@@ -179,6 +179,17 @@ class W_RafflePlayWoo_MainPage{
                                 <a class="nav-link" id="v-pills-gencheckout-tab" data-toggle="pill" href="#v-pills-gencheckout" 
                                     role="tab" aria-controls="v-pills-gencheckout" aria-selected="false">
                                     <?php esc_html_e('Generated Tickets at Checkout',  'raffle-play-woo' ); ?>
+                                </a>
+
+                                <a class="nav-link" id="v-pills-user_search-tab" data-toggle="pill" href="#v-pills-user_search" 
+                                    role="tab" aria-controls="v-pills-user_search" aria-selected="false">
+                                    <?php esc_html_e('Customer Search Tickets',  'raffle-play-woo' ); ?>                                
+                                </a>
+
+                                <a class="nav-link" id="v-pills-producttab-tab" data-toggle="pill" href="#v-pills-producttab"                                  
+                                    role="tab" aria-controls="v-pills-producttab" aria-selected="false">
+                                    <?php esc_html_e('Product Raffle Tab (Last Tickets Sold)',  'raffle-play-woo' ); ?>  
+                           
                                 </a>
 
 
@@ -310,7 +321,7 @@ class W_RafflePlayWoo_MainPage{
                                         </div>
                                     </div>
 
-                                    <div class='row bmp-set-row border border-success' style='background-color: rgba(144, 238, 144, 0.4);' >
+                                    <div class='row bmp-set-row border border-success' >
                                         <div class="col-sm-5 " style='display: inline-block'> 
                                                 <?php esc_html_e('Generate, Reserve, and Show Raffle tickets at checkout', 'raffle-play-woo' );?> 
                                             <span data-toggle='tooltip' 
@@ -318,9 +329,6 @@ class W_RafflePlayWoo_MainPage{
                                                 <i class="fa fa-info-circle text-info"></i> 
 
                                             </span>
-                                            <p class='text-success badge badge-primary'>
-                                                <?php esc_html_e('New feature', 'raffle-play-woo' );?> 
-                                            </p>
                                         </div>
                                     
                                         <div class="col-sm-7" style=''>                               
@@ -1722,7 +1730,7 @@ class W_RafflePlayWoo_MainPage{
                                             <?php esc_html_e('Only in Premium version', 'raffle-play-woo');  RafflePlayWoo_Includes::rpwoo_premium_image(); ?> 
                                         </b>
                                     </p>
-                                            <div class='row bmp-set-row' >
+                                            <div class='row bmp-set-row d-none' >
                                                 <div class="col-sm-5 " > 
                                                     <?php esc_html_e('Shortcode Info Raffle Data', 'raffle-play-woo' );?> 
                                                 </div>
@@ -2124,6 +2132,14 @@ header='Days left until Christmas 2025']";
 
                         <!-- Generate Raffle Tickets at Checkout -->
                         <?php include_once( 'main/W_RafflePlayWoo_Main_GenCheckout.php'); ?>
+                        <!-- end of generate raffle tickets at checkout -->
+
+                        <!-- Generate Raffle Tickets at Checkout -->
+                        <?php include_once( 'main/W_RafflePlayWoo_Main_SearchTickets.php'); ?>
+                        <!-- end of generate raffle tickets at checkout -->
+
+                        <!-- Generate Raffle Tickets at Checkout -->
+                        <?php include_once( 'main/W_RafflePlayWoo_Main_ProductTab.php'); ?>
                         <!-- end of generate raffle tickets at checkout -->
 
 

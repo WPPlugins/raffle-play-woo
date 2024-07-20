@@ -91,7 +91,7 @@ class RafflePlayWoo_OptionsManager {
         if( ! isset( $result['woocommerce_order_status_processing'] ) ){
             $result[ 'woocommerce_order_status_processing' ]    = 'yes';
             $result[ 'woocommerce_order_status_completed' ]     = 'yes';
-            $result[ 'woocommerce_order_status_on-hold']        = 'no';
+            $result[ 'woocommerce_order_status_on-hold']        = 'yes';
         }
         
         return $result;
@@ -217,7 +217,7 @@ class RafflePlayWoo_OptionsManager {
 
     //-------------- raffle_name -----------------------------
     protected function get_raffle_name(){
-        return stripslashes( esc_html__( $this->getOption( self::RAFFLE_NAME, 'Default') ) );
+        return stripslashes( esc_html__( $this->getOption( self::RAFFLE_NAME, 'Raffle') ) );
     }
 
     protected function set_raffle_name( $value ){
@@ -285,7 +285,7 @@ class RafflePlayWoo_OptionsManager {
     }
 
     protected function getFilterStatusView(){
-        return ( $this->getOption( self::FILTER_STATUS, 'wc-processing,wc-completed' ) );
+        return ( $this->getOption( self::FILTER_STATUS, 'wc-processing,wc-completed,wc-on-hold' ) );
     }
 
     protected function setFilterStatusView( $new_status ){
@@ -304,7 +304,7 @@ class RafflePlayWoo_OptionsManager {
 
 
     protected function getEmailHeaderLbl(){
-        return  stripslashes( esc_html( ( $this->getOption( self::EMAIL_HEADER, '') ) ) );
+        return  stripslashes( esc_html( ( $this->getOption( self::EMAIL_HEADER, esc_html__('Raffle', 'raffle-play-woo') ) ) ) );
     }
     
     protected function setEmailHeaderLbl( $email_header){
@@ -313,7 +313,7 @@ class RafflePlayWoo_OptionsManager {
     }
 
     protected function getEmailBodyLbl(){
-        return stripslashes( esc_html( $this->getOption( self::EMAIL_BODY, '') ) );
+        return stripslashes( esc_html( $this->getOption( self::EMAIL_BODY, esc_html__('Tickets', 'raffle-play-woo') ) ) );
     }
     
     protected function setEmailBodyLbl( $email_body){

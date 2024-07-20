@@ -69,7 +69,7 @@ class W_RafflePlayWoo_ViewPage{
                                 ?>
                             </div>
 
-                            <div id='div_filter_status' class=''>
+                            <div id='div_filter_status' class='bmp-set-row'>
                                     
                                     <?php
                                     // to be implemented

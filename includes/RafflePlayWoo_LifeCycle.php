@@ -905,12 +905,14 @@ class RafflePlayWoo_LifeCycle extends RafflePlayWoo_InstallIndicator{
 
                 if( ! isset( $result[ $product_id ] )){
                     $result[ $product_id ] = array();
+                    $result[ $product_id ]['q']  = $item['quantity'];
+                }else{
+                    $result[ $product_id ]['q'] += (int) $item['quantity']; 
                 }
                  
                 $result[ $product_id ]['product_id']   = $item['product_id'];
                 $result[ $product_id ]['variation_id'] = $variation_id;
-                $result[ $product_id ]['name']      = $product->get_name();
-                $result[ $product_id ]['q']         = $item['quantity'];
+                $result[ $product_id ]['name']      = $product->get_name();           
                 $result[ $product_id ]['cat']       = $cat_ids;
                 $result[ $product_id ]['is_raffle'] = $is_raffle_product ? 'yes' : 'no';
                 $result[ $product_id ]['is_promo']  = $is_promo_product ? 'yes' : 'no';

@@ -3,7 +3,7 @@ msgstr ""
 "Project-Id-Version: Raffle Play Woo\n"
 "Report-Msgid-Bugs-To: \n"
 "POT-Creation-Date: 2023-02-08 09:54+0000\n"
-"PO-Revision-Date: 2024-05-24 21:53+0000\n"
+"PO-Revision-Date: 2024-07-19 18:39+0000\n"
 "Last-Translator: \n"
 "Language-Team: Portuguese (Brazil)\n"
 "Language: pt_BR\n"
@@ -15,15 +15,15 @@ msgstr ""
 "X-Loco-Version: 2.6.3; wp-6.1.1\n"
 "X-Domain: raffle-play-woo"
 
-#: includes/w/W_RafflePlayWoo_Promotion.php:354
+#: includes/w/W_RafflePlayWoo_Promotion.php:359
 msgid " All value from Category"
 msgstr " Todo o valor da categoria"
 
-#: includes/w/W_RafflePlayWoo_Reports.php:123
+#: includes/w/W_RafflePlayWoo_Reports.php:133
 msgid " Include the rest of the Countries "
 msgstr " Incluir o resto dos países"
 
-#: includes/w/W_RafflePlayWoo_MainPage.php:960
+#: includes/w/W_RafflePlayWoo_MainPage.php:969
 msgid ""
 " is optional, if productid is added, the raffle linked to that product will "
 "be retrieved."
@@ -31,13 +31,29 @@ msgstr ""
 " é opcional; se producttid for adicionado, o sorteio vinculado a esse "
 "produto será recuperado."
 
-#: includes/w/W_RafflePlayWoo_MainPage.php:961
+#: includes/w/W_RafflePlayWoo_MainPage.php:970
 msgid ""
 " is optional, used to filter the code, if the shortcode is present in "
 "multiple pages (Dedicated keyword. Do not use keyword \"."
 msgstr ""
 " é opcional, usado para filtrar o código, se o shortcode estiver presente em "
 "várias páginas (palavra-chave dedicada. Não use a palavra-chave \"."
+
+#: includes/w/W_RafflePlayWoo_MainPage.php:1246
+msgid " keyword for percentage sold"
+msgstr " palavra-chave para porcentagem vendida"
+
+#: includes/w/W_RafflePlayWoo_MainPage.php:1245
+msgid " keyword for remaining tickets"
+msgstr " palavra-chave para ingressos restantes"
+
+#: includes/w/W_RafflePlayWoo_MainPage.php:1244
+msgid " keyword for total number of tickets"
+msgstr " palavra-chave para o número total de tíquetes"
+
+#: includes/w/W_RafflePlayWoo_MainPage.php:1243
+msgid " keyword to display sold tickets"
+msgstr " palavra-chave para exibir ingressos vendidos"
 
 #: includes/w/main/W_RafflePlayWoo_Main_GenCheckout.php:68
 msgid " will be swapped with the number above"
@@ -47,28 +63,47 @@ msgstr " será trocado pelo número acima"
 msgid " WooCommerce is not installed/active"
 msgstr " O WooCommerce não está instalado/ativo"
 
+#: includes/w/W_RafflePlayWoo_MainPage.php:254
+#, php-format
+msgid ""
+"%s - 2, 3 uses date replacer; %d - 5, 6 uses numeric replacer; If deleted "
+"won't replace the values"
+msgstr ""
+"%s - 2, 3 usa o substituto de data; %d - 5, 6 usa o substituto numérico; Se "
+"for excluído, não substituirá os valores"
+
+#: includes/templates/product_raffle_tab.php:187
+#, php-format
+msgid "%s entries per page"
+msgstr "%s entradas por página"
+
+#: includes/RafflePlayWoo_LifeCycle.php:4896
+#, php-format
+msgid "%s- Order Id %d has ticket number %d"
+msgstr "%s- Order Id %d tem o número do tíquete %d"
+
 #: includes/docs/RafflePlayWoo_Docs_Installation.php:21
 msgid "(Add Number of thickets for this raffle product)"
 msgstr "(Adicionar número de espessuras para este produto de sorteio)"
 
-#: includes/w/W_RafflePlayWoo_Lucky.php:354
+#: includes/w/W_RafflePlayWoo_Lucky.php:359
 #, fuzzy
 #| msgid "At least"
 msgid "(at least)"
 msgstr "Pelo menos"
 
-#: includes/w/W_RafflePlayWoo_MainPage.php:482
+#: includes/w/W_RafflePlayWoo_MainPage.php:491
 msgid ""
 "(can be found and edited (styled) under plugin folder /includes/templates )"
 msgstr ""
 "(pode ser encontrado e editado (estilizado) em pasta plugin "
 "/includes/templates )"
 
-#: includes/d/D_RafflePlayWoo_Main.php:1083
+#: includes/d/D_RafflePlayWoo_Main.php:1148
 msgid "(D)"
 msgstr "(D)"
 
-#: includes/d/D_RafflePlayWoo_Main.php:1056
+#: includes/d/D_RafflePlayWoo_Main.php:1121
 msgid "(Deleted)"
 msgstr "(Eliminado)"
 
@@ -83,64 +118,73 @@ msgstr ""
 "(Os tíquetes gerados precisam ter um limite de tempo para cada pedido no "
 "checkout)"
 
-#: includes/w/W_RafflePlayWoo_Reports.php:279
+#: includes/w/W_RafflePlayWoo_Reports.php:137
+msgid "(grouped by country)"
+msgstr "(agrupados por país)"
+
+#: includes/w/W_RafflePlayWoo_Reports.php:292
 msgid "(In order to save the column changes, run this report)"
 msgstr "(A fim de salvar as mudanças de coluna, execute este relatório)"
 
-#: includes/w/W_RafflePlayWoo_Raffles.php:148
+#: includes/w/W_RafflePlayWoo_Raffles.php:152
 msgid "(limited to 15 characters)"
 msgstr "(limitado a 15 caracteres)"
 
-#: includes/w/W_RafflePlayWoo_Reports.php:32
+#: includes/w/W_RafflePlayWoo_Reports.php:42
 msgid "(live data)"
 msgstr "(dados ao vivo)"
 
-#: includes/w/W_RafflePlayWoo_Reports.php:80
+#: includes/w/W_RafflePlayWoo_Reports.php:90
 msgid "(Monday to Sunday)"
 msgstr "(segunda a domingo)"
 
-#: includes/w/W_RafflePlayWoo_MainPage.php:422
+#: includes/w/W_RafflePlayWoo_MainPage.php:431
 msgid "(PDFs are only generated for processing, invoice, and completed orders)"
 msgstr ""
 "(PDFs são gerados apenas para processamento, fatura e pedidos concluídos)"
 
-#: includes/d/D_RafflePlayWoo_Main.php:1082
+#: includes/d/D_RafflePlayWoo_Main.php:1147
 msgid "(T)"
 msgstr "(T)"
 
-#: includes/d/D_RafflePlayWoo_Main.php:1055
+#: includes/d/D_RafflePlayWoo_Main.php:1120
 msgid "(Terminated)"
 msgstr "(Encerrado)"
 
-#: includes/w/W_RafflePlayWoo_Lucky.php:383
+#: includes/w/main/W_RafflePlayWoo_Main_ProductTab.php:86
+msgid "(use -1 for unlimited)"
+msgstr "(use -1 para ilimitado)"
+
+#: includes/w/W_RafflePlayWoo_Lucky.php:388
 msgid "(Winning Product)"
 msgstr "(Produto vencedor)"
 
-#: includes/w/W_RafflePlayWoo_MainPage.php:304
+#: includes/w/W_RafflePlayWoo_MainPage.php:313
 msgid "(Your Message) All raffle tickets have been sold"
 msgstr "(Sua mensagem) Todos os bilhetes de sorteio foram vendidos"
 
-#: includes/w/W_RafflePlayWoo_MainPage.php:256
+#: includes/w/W_RafflePlayWoo_MainPage.php:265
 msgid "(Your Message) The raffle has finished"
 msgstr "(Sua mensagem) A rifa terminou"
 
-#: includes/w/W_RafflePlayWoo_MainPage.php:280
+#: includes/w/W_RafflePlayWoo_MainPage.php:289
 #, php-format
 msgid "(Your Message) The raffle has finished on %s"
 msgstr "(Sua mensagem) A rifa terminou em %s"
 
-#: includes/w/W_RafflePlayWoo_MainPage.php:292
+#: includes/w/W_RafflePlayWoo_MainPage.php:301
 #, php-format
 msgid "(Your Message) The raffle will end on %s"
 msgstr "(Sua mensagem) A rifa terminará em %s"
 
-#: includes/w/W_RafflePlayWoo_MainPage.php:268
+#: includes/w/W_RafflePlayWoo_MainPage.php:277
 #, php-format
 msgid "(Your Message) The raffle will start on %s"
 msgstr "(Sua mensagem) A rifa começará em %s"
 
-#: includes/w/W_RafflePlayWoo_MainPage.php:316
-#: includes/w/W_RafflePlayWoo_MainPage.php:328
+#: includes/w/W_RafflePlayWoo_MainPage.php:325
+#: includes/w/W_RafflePlayWoo_MainPage.php:337
+#, php-format
 msgid "(Your Message) There are only %d tickets left"
 msgstr "(Sua mensagem) Só restam bilhetes %d"
 
@@ -152,7 +196,7 @@ msgstr "*** Deixar vazio para não exibir ***"
 msgid "*** To display copy the short code and paste it into the post/page ***"
 msgstr "*** Para exibir copiar o código curto e colá-lo no correio/página ***"
 
-#: includes/w/W_RafflePlayWoo_MainPage.php:1032
+#: includes/w/W_RafflePlayWoo_MainPage.php:1041
 msgid ""
 "***IMPORTANT*** If this option is YES (Hide Cart), the position to display "
 "the countdown only works for the first 3 top positions (Before Single "
@@ -169,54 +213,66 @@ msgstr ""
 msgid "***Or it can be left empty***"
 msgstr "***Or pode ser deixado vazio****"
 
-#: includes/w/W_RafflePlayWoo_MainPage.php:966
+#: includes/external/dompdf/lib/php-css-parser/tests/Sabberworm/CSS/RuleSet/DeclarationBlockTest.php:215
+msgid "-10px"
+msgstr "-10px"
+
+#: includes/w/W_RafflePlayWoo_MainPage.php:975
 msgid "1. Copy the shortcode and paste it in the page/post/etc"
 msgstr "1. Copie o shortcode e cole-o na página/post/etc"
 
-#: includes/w/W_RafflePlayWoo_MainPage.php:967
+#: includes/w/W_RafflePlayWoo_MainPage.php:976
 msgid "2. In the functions.php of your child theme add following filter hook"
 msgstr ""
 "2. No functions.php de seu tema filho, adicione o seguinte gancho de filtro"
 
-#: includes/w/W_RafflePlayWoo_Lucky.php:458
-#: includes/w/W_RafflePlayWoo_Promotion.php:59
-#: includes/w/W_RafflePlayWoo_Promotion.php:286
+#: includes/w/W_RafflePlayWoo_Lucky.php:463
+#: includes/w/W_RafflePlayWoo_Promotion.php:64
+#: includes/w/W_RafflePlayWoo_Promotion.php:291
 msgid "Action"
 msgstr "Ação"
 
-#: includes/w/W_RafflePlayWoo_Lucky.php:250
-#: includes/w/W_RafflePlayWoo_Lucky.php:459
+#: includes/w/W_RafflePlayWoo_Lucky.php:255
+#: includes/w/W_RafflePlayWoo_Lucky.php:464
 msgid "Active"
 msgstr "Ativo"
 
-#: includes/w/W_RafflePlayWoo_Promotion.php:212
+#: includes/w/W_RafflePlayWoo_Promotion.php:217
 msgid "Active Promotion (In use or not)"
 msgstr "Promoção ativa (em uso ou não)"
 
-#: includes/w/W_RafflePlayWoo_Lucky.php:143
-#: includes/w/W_RafflePlayWoo_Reports.php:266
+#: includes/w/W_RafflePlayWoo_Lucky.php:148
+#: includes/w/W_RafflePlayWoo_Reports.php:279
 msgid "Add"
 msgstr "Adicione"
 
-#: includes/w/W_RafflePlayWoo_Promotion.php:186
+#: includes/w/W_RafflePlayWoo_Promotion.php:191
 msgid "Add / remove free raffle tickets to cart based on the rules"
 msgstr ""
 "Adicionar / remover bilhetes de rifa gratuitos ao carrinho com base nas "
 "regras"
 
-#: includes/w/W_RafflePlayWoo_Promotion.php:228
+#: includes/w/W_RafflePlayWoo_Promotion.php:233
 msgid "Add [end] at the end to break the text into a new line"
 msgstr "Adicione [end] no final para quebrar o texto em uma nova linha"
 
+#: includes/w/main/W_RafflePlayWoo_Main_ProductTab.php:250
+msgid "Add raffle id, only to display tickets sold for that raffle"
+msgstr ""
+"Adicionar o ID da rifa, apenas para exibir os bilhetes vendidos para essa "
+"rifa"
+
 #: includes/docs/RafflePlayWoo_Docs_DefaultRaffle.php:142
+#, php-format
 msgid "Add to Cart (exceeding tickets %d)"
 msgstr "Adicionar ao carrinho de compras (excedendo os bilhetes %d)"
 
-#: includes/w/W_RafflePlayWoo_MainPage.php:311
+#: includes/w/W_RafflePlayWoo_MainPage.php:320
+#, php-format
 msgid "Add To Cart (limit on - exceeding tickets - %d)"
 msgstr "Adicionar ao carrinho (limite de - exceder bilhetes - %d)"
 
-#: includes/w/W_RafflePlayWoo_MainPage.php:299
+#: includes/w/W_RafflePlayWoo_MainPage.php:308
 msgid "Add To Cart (limit on - no tickets left)"
 msgstr "Adicionar ao carrinho de compras (limite de - não há mais ingressos)"
 
@@ -232,6 +288,10 @@ msgstr ""
 "Adição de \"View by Order\" (Exibir por ordem) - os tíquetes podem ser "
 "agrupados por ordem na guia \"View Tickets\" (Exibir tíquetes)"
 
+#: includes/releases/RafflePlayWoo_Release_62.php:23
+msgid "Added - Custom shortcode for progress bar"
+msgstr "Adicionado - Código curto personalizado para a barra de progresso"
+
 #: includes/releases/RafflePlayWoo_Release_581.php:46
 msgid "Added - Customize Progress Bar from template"
 msgstr "Adicionado - Personalização da barra de progresso a partir do modelo"
@@ -239,6 +299,10 @@ msgstr "Adicionado - Personalização da barra de progresso a partir do modelo"
 #: includes/releases/RafflePlayWoo_Release_581.php:41
 msgid "Added - Customize Progress Bar tab in General Raffle."
 msgstr "Adição - Guia Personalizar barra de progresso no sorteio geral."
+
+#: includes/releases/RafflePlayWoo_Release_62.php:19
+msgid "Added - Lucky Numbers"
+msgstr "Adicionado - Números da sorte"
 
 #: includes/releases/RafflePlayWoo_Release_581.php:18
 msgid "Added Countdown in product card"
@@ -253,7 +317,7 @@ msgstr ""
 msgid "Added Raffle tab in product page"
 msgstr "Adição da guia Sorteio na página do produto"
 
-#: includes/w/W_RafflePlayWoo_Promotion.php:256
+#: includes/w/W_RafflePlayWoo_Promotion.php:261
 msgid "Added to cart message"
 msgstr "Mensagem de adição ao carrinho"
 
@@ -262,12 +326,12 @@ msgid "Address"
 msgstr "Endereço"
 
 #: includes/d/D_RafflePlayWoo_Reports.php:979
-#: includes/w/W_RafflePlayWoo_Reports.php:292
+#: includes/w/W_RafflePlayWoo_Reports.php:305
 msgid "Address One"
 msgstr "Endereço Um"
 
 #: includes/d/D_RafflePlayWoo_Reports.php:980
-#: includes/w/W_RafflePlayWoo_Reports.php:293
+#: includes/w/W_RafflePlayWoo_Reports.php:306
 msgid "Address Two"
 msgstr "Endereço Dois"
 
@@ -289,11 +353,11 @@ msgstr "Após adicionar ao carrinho Quantidade"
 msgid "After Add to Cart Quantity"
 msgstr "Após adicionar ao carrinho Quantidade"
 
-#: includes/w/W_RafflePlayWoo_MainPage.php:207
+#: includes/w/W_RafflePlayWoo_MainPage.php:216
 msgid "After Billing Address"
 msgstr "Após o Endereço para Faturamento"
 
-#: includes/w/W_RafflePlayWoo_ViewPage.php:338
+#: includes/w/W_RafflePlayWoo_ViewPage.php:341
 msgid "After changing ticket, resend email order details to customer."
 msgstr ""
 "Depois de alterar o tíquete, reenvie os detalhes do pedido por e-mail ao "
@@ -322,7 +386,7 @@ msgstr "Após o preço do item do loop"
 msgid "After Single Product Summary"
 msgstr "Após o resumo do produto único"
 
-#: includes/w/W_RafflePlayWoo_Lucky.php:462
+#: includes/w/W_RafflePlayWoo_Lucky.php:467
 msgid "After Sold"
 msgstr "Após a venda"
 
@@ -346,7 +410,7 @@ msgstr ""
 "reservados do checkout. Quando os bilhetes de rifa são gerados no checkout, "
 "eles são reservados como bilhetes comprados"
 
-#: includes/w/W_RafflePlayWoo_Reports.php:102
+#: includes/w/W_RafflePlayWoo_Reports.php:112
 msgid "All"
 msgstr "Todos"
 
@@ -378,11 +442,15 @@ msgstr ""
 "Também pode ser personalizado para oferecer ingressos com base no valor "
 "gasto em categorias específicas"
 
-#: includes/w/main/W_RafflePlayWoo_Main_SearchTickets.php:71
 #: includes/w/main/W_RafflePlayWoo_Main_SearchTickets.php:85
-#: includes/w/main/W_RafflePlayWoo_Main_SearchTickets.php:98
+#: includes/w/main/W_RafflePlayWoo_Main_SearchTickets.php:99
+#: includes/w/main/W_RafflePlayWoo_Main_SearchTickets.php:112
 msgid "AND"
 msgstr "E"
+
+#: includes/w/promotion/W_RafflePlayWoo_Promotion_Tabs.php:16
+msgid "Anonymous Users"
+msgstr "Usuários anônimos"
 
 #: includes/docs/RafflePlayWoo_Docs_DefaultRaffle.php:72
 msgid "Any fields left empty will not be displayed"
@@ -400,7 +468,7 @@ msgstr ""
 "Você está recebendo tíquetes duplicados? Ative essa opção e o sistema "
 "verificará se há duplicatas e as corrigirá depois que o pedido for criado"
 
-#: includes/RafflePlayWoo_Plugin.php:317
+#: includes/RafflePlayWoo_Plugin.php:318
 msgid "Are you sure you want to change this ticket?"
 msgstr "Tem certeza de que deseja alterar esse tíquete?"
 
@@ -416,6 +484,14 @@ msgstr "Você tem certeza de que quer apagar PERMANENTE os bilhetes de loteria?"
 msgid "At Checkout, do not assign raffle tickets to following orders"
 msgstr "No Checkout, não atribuir rifas aos seguintes pedidos"
 
+#: includes/w/W_RafflePlayWoo_Promotion.php:369
+msgid "At least"
+msgstr "Pelo menos"
+
+#: includes/RafflePlayWoo_LifeCycle.php:415
+msgid "Audit"
+msgstr "Auditoria"
+
 #: includes/w/W_RafflePlayWoo_AuditPage.php:14
 msgid "Audit Info"
 msgstr "Informações de Auditoria"
@@ -424,52 +500,61 @@ msgstr "Informações de Auditoria"
 msgid "August"
 msgstr "Agosto"
 
-#: includes/w/W_RafflePlayWoo_Reports.php:246
+#: includes/w/W_RafflePlayWoo_Reports.php:256
 msgid "Available Columns"
 msgstr "Colunas disponíveis"
 
-#: includes/w/W_RafflePlayWoo_ViewPage.php:363
+#: includes/w/W_RafflePlayWoo_ViewPage.php:366
 msgid "Available Tickets"
 msgstr "Ingressos disponíveis"
 
-#: includes/w/W_RafflePlayWoo_MainPage.php:1038
-#: includes/w/W_RafflePlayWoo_MainPage.php:1265
+#: includes/w/W_RafflePlayWoo_MainPage.php:1047
+#: includes/w/W_RafflePlayWoo_MainPage.php:1274
 msgid "Background Color"
 msgstr "Cor de fundo"
 
-#: includes/w/W_RafflePlayWoo_MainPage.php:1297
+#: includes/w/W_RafflePlayWoo_MainPage.php:1306
 msgid "Background color of the progress, text, hex, rgb, and rgba accepted."
 msgstr "Cor de fundo do progresso, texto, hexadecimal, rgb e rgba aceitos."
 
-#: includes/w/W_RafflePlayWoo_Lucky.php:399
+#: includes/w/W_RafflePlayWoo_Lucky.php:404
 msgid "Background Image"
 msgstr "Imagem de fundo"
 
-#: includes/w/W_RafflePlayWoo_ViewPage.php:31
+#: includes/w/W_RafflePlayWoo_ViewPage.php:34
 msgid "Backup"
 msgstr "Cópia de segurança"
 
-#: includes/w/W_RafflePlayWoo_ViewPage.php:444
+#: includes/w/W_RafflePlayWoo_ViewPage.php:447
 msgid "Backup Actions"
 msgstr "Ações de backup"
 
-#: includes/w/W_RafflePlayWoo_ViewPage.php:468
+#: includes/w/W_RafflePlayWoo_ViewPage.php:471
 msgid "Backup All Live Data"
 msgstr "Backup de todos os dados ao vivo"
 
-#: includes/w/W_RafflePlayWoo_ViewPage.php:472
+#: includes/w/W_RafflePlayWoo_ViewPage.php:475
 msgid "Backup Data from Table View"
 msgstr "Dados de Backup da Vista da Tabela"
 
-#: includes/w/W_RafflePlayWoo_ViewPage.php:454
+#: includes/w/W_RafflePlayWoo_ViewPage.php:457
 msgid "Backup Name (max 10 characters)*"
 msgstr "Nome do backup (máximo 10 caracteres)*"
 
-#: includes/w/W_RafflePlayWoo_MainPage.php:1295
+#: includes/w/W_RafflePlayWoo_MainPage.php:1304
 msgid "Bar color of the progress, text, hex, rgb, and rgba accepted."
 msgstr "Cor da barra de progresso, texto, hexadecimal, rgb e rgba aceitos."
 
-#: includes/w/W_RafflePlayWoo_MainPage.php:886
+#: includes/w/W_RafflePlayWoo_MainPage.php:657
+msgid "Be aware: inproper css manipulation will break the pdf file"
+msgstr "Atenção: a manipulação inadequada do css quebrará o arquivo pdf"
+
+#: includes/w/W_RafflePlayWoo_MainPage.php:620
+#: includes/w/W_RafflePlayWoo_MainPage.php:634
+msgid "Be aware: inproper html manipulation will break the pdf file"
+msgstr "Atenção: a manipulação inadequada de html quebrará o arquivo PDF"
+
+#: includes/w/W_RafflePlayWoo_MainPage.php:895
 msgid "Before Account Details"
 msgstr "Antes dos detalhes da conta"
 
@@ -491,15 +576,15 @@ msgstr "Antes de Adicionar ao carrinho Quantidade"
 msgid "Before Add to Cart Quantity"
 msgstr "Antes de adicionar ao carrinho Quantidade"
 
-#: includes/w/W_RafflePlayWoo_MainPage.php:884
+#: includes/w/W_RafflePlayWoo_MainPage.php:893
 msgid "Before Addresses"
 msgstr "Antes dos endereços"
 
-#: includes/w/W_RafflePlayWoo_MainPage.php:881
+#: includes/w/W_RafflePlayWoo_MainPage.php:890
 msgid "Before Dashboard"
 msgstr "Antes do Dashboard"
 
-#: includes/w/W_RafflePlayWoo_MainPage.php:883
+#: includes/w/W_RafflePlayWoo_MainPage.php:892
 msgid "Before Downloads"
 msgstr "Antes dos downloads"
 
@@ -511,7 +596,7 @@ msgstr ""
 "Antes de ir viver com a rifa como uma boa prática é bom fazer alguns testes, "
 "isto lhe dará uma idéia de como o sistema funciona"
 
-#: includes/w/W_RafflePlayWoo_MainPage.php:887
+#: includes/w/W_RafflePlayWoo_MainPage.php:896
 msgid "Before Logout"
 msgstr "Antes do logout"
 
@@ -525,15 +610,15 @@ msgstr "Antes do item do loop"
 msgid "Before Loop Item Title"
 msgstr "Título do item antes do loop"
 
-#: includes/w/W_RafflePlayWoo_MainPage.php:882
+#: includes/w/W_RafflePlayWoo_MainPage.php:891
 msgid "Before Order"
 msgstr "Antes do pedido"
 
-#: includes/w/W_RafflePlayWoo_MainPage.php:197
+#: includes/w/W_RafflePlayWoo_MainPage.php:206
 msgid "Before Order Info"
 msgstr "Antes de pedir informações"
 
-#: includes/w/W_RafflePlayWoo_MainPage.php:885
+#: includes/w/W_RafflePlayWoo_MainPage.php:894
 msgid "Before Payments Methods"
 msgstr "Antes dos métodos de pagamento"
 
@@ -559,7 +644,7 @@ msgstr "Antes da variação única"
 msgid "Before Variations Form"
 msgstr "Antes do formulário de variações"
 
-#: includes/w/W_RafflePlayWoo_MainPage.php:231
+#: includes/w/W_RafflePlayWoo_MainPage.php:240
 msgid ""
 "Below messages are displayed in the raffle product page (when adding to cart)"
 ", and in the cart page (when updating cart)"
@@ -573,7 +658,7 @@ msgstr ""
 "Os dados abaixo selecionados devem corresponder aos dados do pedido para "
 "mostrar os tíquetes"
 
-#: includes/w/W_RafflePlayWoo_MainPage.php:202
+#: includes/w/W_RafflePlayWoo_MainPage.php:211
 msgid "Between Order Info and Billing Address"
 msgstr "Entre a informação do pedido e o endereço para faturamento"
 
@@ -583,21 +668,21 @@ msgid "Block"
 msgstr "Bloqueio"
 
 #: includes/w/W_RafflePlayWoo_Lucky.php:19
-#: includes/w/W_RafflePlayWoo_MainPage.php:723
-#: includes/w/W_RafflePlayWoo_Raffles.php:354
+#: includes/w/W_RafflePlayWoo_MainPage.php:732
+#: includes/w/W_RafflePlayWoo_Raffles.php:358
 msgid "Blue"
 msgstr "Azul"
 
 #: includes/docs/RafflePlayWoo_Docs_DefaultRaffle.php:85
-#: includes/w/W_RafflePlayWoo_MainPage.php:164
+#: includes/w/W_RafflePlayWoo_MainPage.php:173
 msgid "Body Tickets"
 msgstr "Ingressos corporais"
 
-#: includes/w/W_RafflePlayWoo_MainPage.php:610
+#: includes/w/W_RafflePlayWoo_MainPage.php:619
 msgid "Business Info Header (html)"
 msgstr "Cabeçalho de informações comerciais (html)"
 
-#: includes/w/W_RafflePlayWoo_Raffles.php:268
+#: includes/w/W_RafflePlayWoo_Raffles.php:272
 #: includes/w/main/W_RafflePlayWoo_Main_General.php:242
 msgid "Buy Out Product "
 msgstr "Comprar Produto"
@@ -614,18 +699,22 @@ msgstr "Produto de Compra"
 msgid "By Raffle Ticket"
 msgstr "Por bilhete de loteria"
 
+#: includes/w/W_RafflePlayWoo_Reports.php:153
+msgid "By Raffle Ticket "
+msgstr "Por Raffle Ticket"
+
 #: includes/docs/RafflePlayWoo_Docs_Reports.php:13
 msgid "By Raffle Tickets"
 msgstr "Por Sorteio de bilhetes"
 
-#: includes/w/W_RafflePlayWoo_Lucky.php:172
-#: includes/w/W_RafflePlayWoo_Promotion.php:449
-#: includes/w/W_RafflePlayWoo_Raffles.php:495
-#: includes/w/W_RafflePlayWoo_Reports.php:265
-#: includes/w/W_RafflePlayWoo_ViewPage.php:180
-#: includes/w/W_RafflePlayWoo_ViewPage.php:290
-#: includes/w/W_RafflePlayWoo_ViewPage.php:480
-#: includes/w/W_RafflePlayWoo_Winners.php:111
+#: includes/w/W_RafflePlayWoo_Lucky.php:177
+#: includes/w/W_RafflePlayWoo_Promotion.php:454
+#: includes/w/W_RafflePlayWoo_Raffles.php:499
+#: includes/w/W_RafflePlayWoo_Reports.php:278
+#: includes/w/W_RafflePlayWoo_ViewPage.php:183
+#: includes/w/W_RafflePlayWoo_ViewPage.php:293
+#: includes/w/W_RafflePlayWoo_ViewPage.php:483
+#: includes/w/W_RafflePlayWoo_Winners.php:115
 msgid "Cancel"
 msgstr "Cancelar"
 
@@ -639,7 +728,11 @@ msgstr ""
 "Cancelado por um administrador ou pelo cliente - não é necessária nenhuma "
 "outra ação"
 
-#: includes/w/W_RafflePlayWoo_Lucky.php:153
+#: includes/RafflePlayWoo_LifeCycle.php:2027
+msgid "Cannot be added to cart"
+msgstr "Não pode ser adicionado ao carrinho"
+
+#: includes/w/W_RafflePlayWoo_Lucky.php:158
 msgid "Cannot create lucky numbers for this raffle."
 msgstr "Não é possível criar números da sorte para esse sorteio."
 
@@ -651,15 +744,15 @@ msgstr "O carrinho e o checkout agora são criados usando blocos por padrão"
 msgid "Cart page is built using:"
 msgstr "A página do carrinho foi criada usando:"
 
-#: includes/w/W_RafflePlayWoo_ViewPage.php:345
+#: includes/w/W_RafflePlayWoo_ViewPage.php:348
 msgid "Change"
 msgstr "Mudança"
 
-#: includes/w/W_RafflePlayWoo_ViewPage.php:341
+#: includes/w/W_RafflePlayWoo_ViewPage.php:344
 msgid "Change Ticket Number to: "
 msgstr "Alterar o número do bilhete para:"
 
-#: includes/w/W_RafflePlayWoo_MainPage.php:756
+#: includes/w/W_RafflePlayWoo_MainPage.php:765
 msgid ""
 "Change width, height, color, text size of the raffle ticket view in Thank "
 "you / Email"
@@ -673,34 +766,34 @@ msgstr "A página de checkout é criada usando:"
 
 #: includes/RafflePlayWoo_Plugin.php:276
 #: includes/d/D_RafflePlayWoo_Reports.php:981
-#: includes/w/W_RafflePlayWoo_Reports.php:294
+#: includes/w/W_RafflePlayWoo_Reports.php:307
 msgid "City"
 msgstr "Cidade"
 
-#: includes/w/W_RafflePlayWoo_ViewPage.php:181
+#: includes/w/W_RafflePlayWoo_ViewPage.php:184
 msgid "Clear"
 msgstr "Limpar"
 
-#: includes/w/W_RafflePlayWoo_Reports.php:63
+#: includes/w/W_RafflePlayWoo_Reports.php:73
 msgid "Clear Dates"
 msgstr "Datas claras"
 
-#: includes/w/W_RafflePlayWoo_ViewPage.php:35
+#: includes/w/W_RafflePlayWoo_ViewPage.php:38
 msgid "Clear Filter"
 msgstr "Filtro transparente"
 
-#: includes/w/W_RafflePlayWoo_Lucky.php:311
-#: includes/w/W_RafflePlayWoo_ViewPage.php:316
-#: includes/w/W_RafflePlayWoo_ViewPage.php:384
-#: includes/w/W_RafflePlayWoo_ViewPage.php:431
+#: includes/w/W_RafflePlayWoo_Lucky.php:316
+#: includes/w/W_RafflePlayWoo_ViewPage.php:319
+#: includes/w/W_RafflePlayWoo_ViewPage.php:387
+#: includes/w/W_RafflePlayWoo_ViewPage.php:434
 msgid "Close"
 msgstr "Fechar"
 
-#: includes/w/W_RafflePlayWoo_Reports.php:251
+#: includes/w/W_RafflePlayWoo_Reports.php:261
 msgid "Col Text"
 msgstr "Texto Col"
 
-#: includes/w/W_RafflePlayWoo_MainPage.php:1048
+#: includes/w/W_RafflePlayWoo_MainPage.php:1057
 msgid "Color"
 msgstr "Cor"
 
@@ -713,19 +806,19 @@ msgstr "Completo"
 msgid "Completed"
 msgstr "Concluído"
 
-#: includes/w/W_RafflePlayWoo_Lucky.php:197
+#: includes/w/W_RafflePlayWoo_Lucky.php:202
 msgid "Concentrate Number (pool)"
 msgstr "Número do concentrado (pool)"
 
-#: includes/w/W_RafflePlayWoo_Lucky.php:237
+#: includes/w/W_RafflePlayWoo_Lucky.php:242
 msgid "Concentrate Number (Set per raffle)"
 msgstr "Número do concentrado (conjunto por sorteio)"
 
-#: includes/RafflePlayWoo_Plugin.php:318
+#: includes/RafflePlayWoo_Plugin.php:319
 msgid "Confirm Ticket Change"
 msgstr "Confirmar alteração de bilhete"
 
-#: includes/w/W_RafflePlayWoo_Promotion.php:261
+#: includes/w/W_RafflePlayWoo_Promotion.php:266
 msgid ""
 "Congratulations, you are now entering the free raffle draw. Complete the "
 "purchase"
@@ -733,21 +826,26 @@ msgstr ""
 "Parabéns, você está participando do sorteio da rifa gratuita. Conclua a "
 "compra"
 
-#: includes/w/W_RafflePlayWoo_MainPage.php:902
+#: includes/w/W_RafflePlayWoo_MainPage.php:911
 msgid "Content Display - Raffle Tickets"
 msgstr "Exibição de conteúdo - Bilhetes de rifa"
 
-#: includes/w/main/W_RafflePlayWoo_Main_SearchTickets.php:163
+#: includes/w/promotion/W_RafflePlayWoo_Promotion_Tabs.php:39
+#: includes/w/promotion/W_RafflePlayWoo_Promotion_Tabs.php:72
+msgid "Copy and paste image url here"
+msgstr "Copie e cole o URL da imagem aqui"
+
+#: includes/w/main/W_RafflePlayWoo_Main_SearchTickets.php:176
 msgid "Copy Shortcode"
 msgstr "Copiar código curto"
 
-#: includes/w/main/W_RafflePlayWoo_Main_SearchTickets.php:147
+#: includes/w/main/W_RafflePlayWoo_Main_SearchTickets.php:160
 msgid ""
 "Copy the shortcode and paste it in the page. (Enter unique shortcode id)"
 msgstr ""
 "Copie o shortcode e cole-o na página. (Digite o ID exclusivo do shortcode)"
 
-#: includes/w/W_RafflePlayWoo_MainPage.php:1155
+#: includes/w/W_RafflePlayWoo_MainPage.php:1164
 msgid ""
 "Copy the shortcode on any page or post, and change the values. Datetime can "
 "be of timestamp or format yyyy-mm-dd hh:mm:ss. Color and bgcolor can be of "
@@ -758,7 +856,7 @@ msgstr ""
 "ss. Color e bgcolor podem ser hexadecimais ou rgb. O restante são apenas "
 "rótulos."
 
-#: includes/RafflePlayWoo_Plugin.php:316
+#: includes/RafflePlayWoo_Plugin.php:317
 msgid "Could not generate Random ticket"
 msgstr "Não foi possível gerar um tíquete aleatório"
 
@@ -774,14 +872,14 @@ msgstr "Não foi possível remover os dados do sorteio"
 msgid "Could not remove tickets for this raffle"
 msgstr "Não foi possível remover bilhetes para esta rifa"
 
-#: includes/w/W_RafflePlayWoo_Raffles.php:405
-#: includes/w/W_RafflePlayWoo_Raffles.php:431
+#: includes/w/W_RafflePlayWoo_Raffles.php:409
+#: includes/w/W_RafflePlayWoo_Raffles.php:435
 #: includes/w/main/W_RafflePlayWoo_Main_General.php:450
 #: includes/w/main/W_RafflePlayWoo_Main_General.php:521
 msgid "Countdown Image"
 msgstr "Imagem da contagem regressiva"
 
-#: includes/w/W_RafflePlayWoo_MainPage.php:103
+#: includes/w/W_RafflePlayWoo_MainPage.php:106
 msgid "Countdown Settings"
 msgstr "Configurações de contagem regressiva"
 
@@ -789,7 +887,7 @@ msgstr "Configurações de contagem regressiva"
 #: includes/d/D_RafflePlayWoo_Reports.php:549
 #: includes/d/D_RafflePlayWoo_Reports.php:679
 #: includes/d/D_RafflePlayWoo_Reports.php:983
-#: includes/w/W_RafflePlayWoo_Reports.php:296
+#: includes/w/W_RafflePlayWoo_Reports.php:309
 msgid "Country"
 msgstr "País"
 
@@ -797,7 +895,7 @@ msgstr "País"
 #: includes/d/D_RafflePlayWoo_Reports.php:550
 #: includes/d/D_RafflePlayWoo_Reports.php:680
 #: includes/d/D_RafflePlayWoo_Reports.php:984
-#: includes/w/W_RafflePlayWoo_Reports.php:297
+#: includes/w/W_RafflePlayWoo_Reports.php:310
 msgid "County"
 msgstr "Condado"
 
@@ -805,11 +903,11 @@ msgstr "Condado"
 msgid "Create a custom shortcode and show it on a page"
 msgstr "Criar um shortcode personalizado e exibi-lo em uma página"
 
-#: includes/w/W_RafflePlayWoo_MainPage.php:410
+#: includes/w/W_RafflePlayWoo_MainPage.php:419
 msgid "Create a pdf attachment with the raffle info. Attached to the email"
 msgstr "Criar um anexo pdf com as informações da rifa. Anexado ao e-mail"
 
-#: includes/w/W_RafflePlayWoo_Promotion.php:37
+#: includes/w/W_RafflePlayWoo_Promotion.php:42
 msgid ""
 "Create a promotional raffle with free tickets to boost your sales on your "
 "shop."
@@ -818,12 +916,12 @@ msgstr ""
 "em sua loja."
 
 #: includes/w/W_RafflePlayWoo_Lucky.php:26
-#: includes/w/W_RafflePlayWoo_MainPage.php:730
-#: includes/w/W_RafflePlayWoo_Raffles.php:361
+#: includes/w/W_RafflePlayWoo_MainPage.php:739
+#: includes/w/W_RafflePlayWoo_Raffles.php:365
 msgid "Custom"
 msgstr "Personalizado"
 
-#: includes/w/W_RafflePlayWoo_Reports.php:180
+#: includes/w/W_RafflePlayWoo_Reports.php:190
 msgid "Custom Currency Symbol"
 msgstr "Símbolo de moeda personalizada"
 
@@ -835,15 +933,21 @@ msgstr ""
 "Dados personalizados capturados no checkout. Clique no botão mais, adicione "
 "o campo nome META no db, e o nome da coluna"
 
-#: includes/w/W_RafflePlayWoo_MainPage.php:1304
+#: includes/w/main/W_RafflePlayWoo_Main_ProductTab.php:240
+msgid "Custom display on any page the latest raffle tickets sold"
+msgstr ""
+"Exibição personalizada em qualquer página dos últimos bilhetes de rifa "
+"vendidos"
+
+#: includes/w/W_RafflePlayWoo_MainPage.php:1313
 msgid "Custom html class"
 msgstr "Classe html personalizada"
 
-#: includes/w/W_RafflePlayWoo_MainPage.php:1275
+#: includes/w/W_RafflePlayWoo_MainPage.php:1284
 msgid "Custom HTML classes"
 msgstr "Classes HTML personalizadas"
 
-#: includes/w/W_RafflePlayWoo_MainPage.php:1286
+#: includes/w/W_RafflePlayWoo_MainPage.php:1295
 msgid "Custom Progress Bar Shortcode"
 msgstr "Shortcode da barra de progresso personalizada"
 
@@ -851,11 +955,11 @@ msgstr "Shortcode da barra de progresso personalizada"
 msgid "Customer Id"
 msgstr "Identificação do cliente"
 
-#: includes/w/W_RafflePlayWoo_MainPage.php:118
+#: includes/w/W_RafflePlayWoo_MainPage.php:121
 msgid "Customer Search Tickets"
 msgstr "Tickets de pesquisa de clientes"
 
-#: includes/w/W_RafflePlayWoo_Promotion.php:222
+#: includes/w/W_RafflePlayWoo_Promotion.php:227
 msgid ""
 "Customers are not allowed to add to cart, delete or update the promotional "
 "raffle product "
@@ -867,28 +971,39 @@ msgstr ""
 msgid "Customers can search for their tickets"
 msgstr "Os clientes podem pesquisar seus bilhetes"
 
-#: includes/w/W_RafflePlayWoo_MainPage.php:1012
+#: includes/w/W_RafflePlayWoo_MainPage.php:1021
 msgid "Customize Countdown"
 msgstr "Personalizar a contagem regressiva"
 
-#: includes/w/W_RafflePlayWoo_MainPage.php:754
+#: includes/w/W_RafflePlayWoo_MainPage.php:763
 msgid "Customize how raffle ticket will show in Thank you Page / Email"
 msgstr ""
 "Personalize como o bilhete da rifa será exibido na página de agradecimento/e-"
 "mail"
 
-#: includes/w/W_RafflePlayWoo_MainPage.php:1189
+#: includes/w/W_RafflePlayWoo_MainPage.php:1198
 msgid "Customize Progress Bar"
 msgstr "Personalizar a barra de progresso"
 
 #: includes/d/D_RafflePlayWoo_Reports.php:136
-#: includes/w/W_RafflePlayWoo_Reports.php:72
+#: includes/w/W_RafflePlayWoo_Reports.php:82
 msgid "Daily Sales"
 msgstr "Vendas diárias"
 
-#. Author of the plugin
-msgid "dan009"
-msgstr "dan009"
+#: includes/RafflePlayWoo_LifeCycle.php:6114
+#: includes/RafflePlayWoo_LifeCycle.php:6240
+msgid "Data is not set"
+msgstr "Os dados não estão definidos"
+
+#: includes/RafflePlayWoo_LifeCycle.php:6228
+msgid "Data Saved"
+msgstr "Dados salvos"
+
+#: includes/w/main/W_RafflePlayWoo_Main_ProductTab.php:33
+msgid "Data Table is displayed with search, column sorting, pagination"
+msgstr ""
+"A tabela de dados é exibida com pesquisa, classificação de colunas e "
+"paginação"
 
 #: includes/docs/RafflePlayWoo_Docs_DefaultRaffle.php:41
 msgid "Date and time when the raffle tickets are available for purchase"
@@ -903,16 +1018,16 @@ msgstr "Data e hora em que a rifa vai terminar"
 msgid "Days"
 msgstr "Dias"
 
-#: includes/w/W_RafflePlayWoo_MainPage.php:1058
+#: includes/w/W_RafflePlayWoo_MainPage.php:1067
 msgid "Days Label"
 msgstr "Etiqueta de dias"
 
-#: includes/w/W_RafflePlayWoo_MainPage.php:1144
-#: includes/w/W_RafflePlayWoo_MainPage.php:1171
+#: includes/w/W_RafflePlayWoo_MainPage.php:1153
+#: includes/w/W_RafflePlayWoo_MainPage.php:1180
 msgid "Days left until Christmas 2025"
 msgstr "Faltam dias para o Natal de 2025"
 
-#: includes/w/W_RafflePlayWoo_Reports.php:256
+#: includes/w/W_RafflePlayWoo_Reports.php:266
 msgid ""
 "DB  Name  is going to be extracted from the order metadata. ( E.g Data "
 "captured at checkout)"
@@ -920,7 +1035,7 @@ msgstr ""
 "DB Name vai ser extraído dos metadados do pedido. ( Por exemplo, dados "
 "capturados no checkout)"
 
-#: includes/w/W_RafflePlayWoo_Reports.php:252
+#: includes/w/W_RafflePlayWoo_Reports.php:262
 msgid "DB Meta Name"
 msgstr "Nome DB Meta"
 
@@ -928,7 +1043,7 @@ msgstr "Nome DB Meta"
 msgid "December"
 msgstr "Dezembro"
 
-#: includes/w/W_RafflePlayWoo_MainPage.php:53
+#: includes/w/W_RafflePlayWoo_MainPage.php:56
 msgid "Default Raffle (ID - 0)"
 msgstr "Sorteio padrão (ID - 0)"
 
@@ -936,18 +1051,18 @@ msgstr "Sorteio padrão (ID - 0)"
 msgid "Default Raffle has no products"
 msgstr "O Default Raffle não tem produtos"
 
-#: includes/RafflePlayWoo_Plugin.php:326
-#: includes/w/W_RafflePlayWoo_Lucky.php:485
+#: includes/RafflePlayWoo_Plugin.php:327
+#: includes/w/W_RafflePlayWoo_Lucky.php:490
 msgid "Delete"
 msgstr "Excluir"
 
-#: includes/w/W_RafflePlayWoo_ViewPage.php:38
+#: includes/w/W_RafflePlayWoo_ViewPage.php:41
 #, fuzzy
 #| msgid "Delete Raffle Tickets"
 msgid "Delete All Raffle Tickets"
 msgstr "Eliminar bilhetes de loteria"
 
-#: includes/RafflePlayWoo_Plugin.php:333
+#: includes/RafflePlayWoo_Plugin.php:334
 msgid "Delete Lucky Number?"
 msgstr "Excluir número da sorte?"
 
@@ -955,7 +1070,12 @@ msgstr "Excluir número da sorte?"
 msgid "Deprecated functionality - use function above"
 msgstr "Funcionalidade obsoleta - use a função acima"
 
-#: includes/w/W_RafflePlayWoo_MainPage.php:227
+#: includes/w/promotion/W_RafflePlayWoo_Promotion_Tabs.php:37
+#: includes/w/promotion/W_RafflePlayWoo_Promotion_Tabs.php:70
+msgid "Display image instead of the crossword"
+msgstr "Exibir imagem em vez de palavras cruzadas"
+
+#: includes/w/W_RafflePlayWoo_MainPage.php:236
 msgid ""
 "Display information to user when raffle is terminated, or there are no more "
 "tickets, or raffle hasnt started etc."
@@ -963,49 +1083,58 @@ msgstr ""
 "Exibir informações para o usuário quando o sorteio for encerrado, ou quando "
 "não houver mais bilhetes, ou quando o sorteio não tiver começado etc."
 
-#: includes/w/main/W_RafflePlayWoo_Main_SearchTickets.php:122
+#: includes/w/main/W_RafflePlayWoo_Main_SearchTickets.php:135
 msgid "Display message when no tickets found"
 msgstr "Exibir mensagem quando nenhum tíquete for encontrado"
+
+#: includes/w/main/W_RafflePlayWoo_Main_ProductTab.php:256
+msgid "display table as data table"
+msgstr "exibir tabela como tabela de dados"
 
 #: includes/w/main/W_RafflePlayWoo_Main_General.php:333
 msgid "Do not generate Raffle Tickets for Orders with Status:"
 msgstr "Não gere bilhetes de rifa para pedidos com status:"
 
-#: includes/w/W_RafflePlayWoo_MainPage.php:1124
+#: includes/w/W_RafflePlayWoo_MainPage.php:1133
 msgid "Do you want to display a countdown in the home page? or any other page?"
 msgstr ""
 "Você deseja exibir uma contagem regressiva na página inicial ou em qualquer "
 "outra página?"
 
-#: includes/w/W_RafflePlayWoo_Info.php:54
+#: includes/w/W_RafflePlayWoo_Info.php:56
 msgid "Doc - Default Raffle Setup"
 msgstr "Doc - Configuração do sorteio padrão"
 
-#: includes/w/W_RafflePlayWoo_Info.php:70
+#: includes/w/W_RafflePlayWoo_Info.php:72
 msgid "Doc - Email PDF Attachment"
 msgstr "Doc - Email PDF Anexo"
 
-#: includes/w/W_RafflePlayWoo_Info.php:50
+#: includes/w/W_RafflePlayWoo_Info.php:52
 msgid "Doc - Installation"
 msgstr "Doc - Instalação"
 
-#: includes/w/W_RafflePlayWoo_Info.php:58
+#: includes/w/W_RafflePlayWoo_Info.php:60
 msgid "Doc - Raffles Setup"
 msgstr "Doc - Configuração de rifas"
 
-#: includes/w/W_RafflePlayWoo_Info.php:66
+#: includes/w/W_RafflePlayWoo_Info.php:68
 msgid "Doc - Reports Page"
 msgstr "Doc - Página de relatórios"
 
-#: includes/w/W_RafflePlayWoo_Info.php:62
+#: includes/w/W_RafflePlayWoo_Info.php:64
 msgid "Doc - Winners Page"
 msgstr "Doc - Página dos Vencedores"
 
-#: includes/w/W_RafflePlayWoo_Info.php:133
+#: includes/docs/RafflePlayWoo_Docs_Pdf_Attachment.php:14
+#, php-format
+msgid "Documentation - How to add custom data to pdf. View %s "
+msgstr "Documentação - Como adicionar dados personalizados ao pdf. Exibir %s"
+
+#: includes/w/W_RafflePlayWoo_Info.php:134
 msgid "Domain License"
 msgstr "Licença de domínio"
 
-#: includes/w/W_RafflePlayWoo_Reports.php:235
+#: includes/w/W_RafflePlayWoo_Reports.php:245
 msgid "Drag & drop to remove from Report Columns"
 msgstr "Arrastar e soltar para remover das colunas de relatório"
 
@@ -1014,16 +1143,21 @@ msgid "Due to lack of transparency, we do not provide random winner generator"
 msgstr ""
 "Devido à falta de transparência, não fornecemos um gerador vencedor aleatório"
 
-#: includes/w/W_RafflePlayWoo_ViewPage.php:94
+#: includes/w/W_RafflePlayWoo_ViewPage.php:97
 msgid "Duplicates"
 msgstr "Duplicatas"
 
-#: includes/w/W_RafflePlayWoo_ViewPage.php:397
+#: includes/w/W_RafflePlayWoo_ViewPage.php:400
 msgid "Duplicates found in this raffle"
 msgstr "Duplicatas encontradas nesta rifa"
 
-#: includes/RafflePlayWoo_Plugin.php:325
-#: includes/w/W_RafflePlayWoo_Lucky.php:472
+#: includes/docs/RafflePlayWoo_Docs_Pdf_Attachment.php:7
+#, php-format
+msgid "Each Setting explained for PDF Attachment. View %s "
+msgstr "Cada configuração explicada para o anexo PDF. Exibir %s"
+
+#: includes/RafflePlayWoo_Plugin.php:326
+#: includes/w/W_RafflePlayWoo_Lucky.php:477
 msgid "Edit"
 msgstr "Editar"
 
@@ -1031,54 +1165,58 @@ msgstr "Editar"
 msgid "Edit Raffle"
 msgstr "Editar Sorteio"
 
-#: includes/w/W_RafflePlayWoo_ViewPage.php:331
+#: includes/w/W_RafflePlayWoo_ViewPage.php:334
 msgid "Edit Ticket"
 msgstr "Editar bilhete"
 
-#: includes/w/W_RafflePlayWoo_MainPage.php:1239
+#: includes/w/W_RafflePlayWoo_MainPage.php:1248
 msgid "eg: 20/100 tickets sold - 80 left"
 msgstr "por exemplo: 20/100 ingressos vendidos - 80 restantes"
 
-#: includes/w/W_RafflePlayWoo_Raffles.php:134
+#: includes/w/W_RafflePlayWoo_Raffles.php:138
 #: includes/w/main/W_RafflePlayWoo_Main_General.php:165
 msgid "Eg: Leading zero set to 5, prefix T-, ticket is 12 => result: T-00012"
 msgstr ""
 "Por exemplo: zero à esquerda definido como 5, prefixo T-, tíquete é 12 => "
 "resultado: T-00012"
 
-#: includes/w/W_RafflePlayWoo_MainPage.php:184
+#: includes/w/W_RafflePlayWoo_MainPage.php:193
 msgid "Eg: Raffle draw is on 25th of June 2021"
 msgstr "Ex: Sorteio de rifa é em 25 de junho de 2021"
 
-#: includes/w/W_RafflePlayWoo_MainPage.php:1216
+#: includes/w/W_RafflePlayWoo_MainPage.php:1225
 msgid "eg: Raffle has 1000 tickets available, the progress will show."
 msgstr ""
 "por exemplo: A rifa tem 1000 bilhetes disponíveis, o progresso será exibido."
 
-#: includes/w/W_RafflePlayWoo_MainPage.php:1197
+#: includes/w/W_RafflePlayWoo_MainPage.php:1206
 msgid "eg: raffle is terminated, raffle hasn't started, raffle has ended"
 msgstr ""
 "por exemplo: o sorteio foi encerrado, o sorteio não começou, o sorteio "
 "terminou"
 
-#: includes/w/W_RafflePlayWoo_Raffles.php:294
+#: includes/w/W_RafflePlayWoo_Raffles.php:298
 msgid "Eg: Raffle takes place on 10th of January 2021"
 msgstr "Ex: Sorteio acontece em 10 de janeiro de 2021"
 
 #: includes/RafflePlayWoo_Plugin.php:267
 #: includes/d/D_RafflePlayWoo_Reports.php:985
 #: includes/templates/customer_search.php:15
-#: includes/w/W_RafflePlayWoo_Reports.php:298
+#: includes/w/W_RafflePlayWoo_Reports.php:311
 #: includes/w/main/W_RafflePlayWoo_Main_SearchTickets.php:61
 msgid "Email"
 msgstr "Email"
 
-#: includes/w/W_RafflePlayWoo_Raffles.php:291
+#: includes/w/W_RafflePlayWoo_Raffles.php:295
 msgid "Email Extra Line Text"
 msgstr "Texto da linha extra por e-mail"
 
+#: includes/RafflePlayWoo_LifeCycle.php:1636
+msgid "Email or phone number not provided"
+msgstr "E-mail ou número de telefone não fornecidos"
+
 #: includes/docs/RafflePlayWoo_Docs_DefaultRaffle.php:68
-#: includes/w/W_RafflePlayWoo_MainPage.php:68
+#: includes/w/W_RafflePlayWoo_MainPage.php:71
 msgid "Email Template & Thank you Page"
 msgstr "Modelo de e-mail e página de agradecimento"
 
@@ -1086,16 +1224,16 @@ msgstr "Modelo de e-mail e página de agradecimento"
 msgid "Enable Duplicates Fixing after Order Created"
 msgstr "Ativar a correção de duplicatas após a criação do pedido"
 
-#: includes/w/W_RafflePlayWoo_MainPage.php:408
+#: includes/w/W_RafflePlayWoo_MainPage.php:417
 msgid "Enable PDF Email Attachment"
 msgstr "Habilitar anexo de e-mail em PDF"
 
-#: includes/w/W_RafflePlayWoo_MainPage.php:836
+#: includes/w/W_RafflePlayWoo_MainPage.php:845
 msgid "Enable Raffle Tab in Woocommerce Account"
 msgstr "Ativar a guia Sorteio na conta do Woocommerce"
 
 #: includes/RafflePlayWoo_Plugin.php:296
-#: includes/w/W_RafflePlayWoo_Raffles.php:230
+#: includes/w/W_RafflePlayWoo_Raffles.php:234
 msgid "End Date"
 msgstr "Data final"
 
@@ -1106,19 +1244,35 @@ msgstr ""
 "A data de término é definida com antecedência em relação a hoje - notificar "
 "o usuário - %s como data de término"
 
-#: includes/w/W_RafflePlayWoo_MainPage.php:1109
+#: includes/w/W_RafflePlayWoo_MainPage.php:1118
 msgid "Ends In Label"
 msgstr "Termina em rótulo"
 
-#: includes/w/W_RafflePlayWoo_Info.php:88
+#: includes/RafflePlayWoo_LifeCycle.php:2549
+#: includes/RafflePlayWoo_LifeCycle.php:4870
+msgid "Enter Raffle Tickets Number in the Variations"
+msgstr "Insira o número do bilhete de rifa nas variações"
+
+#: includes/w/W_RafflePlayWoo_Info.php:91
 msgid "Enter the license number"
 msgstr "Digite o número da licença"
+
+#: includes/RafflePlayWoo_LifeCycle.php:2521
+#: includes/RafflePlayWoo_LifeCycle.php:4844
+msgid ""
+"Enter the number or raffle tickets you want for this product. If you have "
+"Raffle Variable Product set the number of raffle tickets in the Variation "
+"product"
+msgstr ""
+"Digite o número de bilhetes de rifa que você deseja para esse produto. Se "
+"você tiver um produto variável de rifa, defina o número de bilhetes de rifa "
+"no produto de variação"
 
 #: includes/RafflePlayWoo_Plugin.php:257
 msgid "Error Parsing Data"
 msgstr "Dados de erros de análise"
 
-#: includes/RafflePlayWoo_Plugin.php:319
+#: includes/RafflePlayWoo_Plugin.php:320
 msgid "Error. Could not change the number. Refresh the page and try again"
 msgstr ""
 "Erro. Não foi possível alterar o número. Atualize a página e tente novamente"
@@ -1130,7 +1284,7 @@ msgstr ""
 "Erro: o plugin \"Raffle Play\" requer uma versão superior do PHP para ser "
 "executada."
 
-#: includes/w/W_RafflePlayWoo_Lucky.php:213
+#: includes/w/W_RafflePlayWoo_Lucky.php:218
 msgid ""
 "Example: Concentrate number is 100, customer buys 20 tickets, and there are "
 "4 lucky numbers not won. The pool to draw one winning number is 124. Changes "
@@ -1142,20 +1296,20 @@ msgstr ""
 "vencedor é 124. A probabilidade de ganhar é de 4/124 para cada número "
 "sorteado entre os 24 comprados. (Muito alto para ganhar)"
 
-#: includes/w/W_RafflePlayWoo_ViewPage.php:479
+#: includes/w/W_RafflePlayWoo_ViewPage.php:482
 msgid "Execute"
 msgstr "Executar"
 
-#: includes/w/W_RafflePlayWoo_Reports.php:144
+#: includes/w/W_RafflePlayWoo_Reports.php:154
 msgid "Export Columns"
 msgstr "Colunas de exportação"
 
 #: includes/RafflePlayWoo_Plugin.php:303
-#: includes/w/W_RafflePlayWoo_Winners.php:99
+#: includes/w/W_RafflePlayWoo_Winners.php:103
 msgid "Extra Info"
 msgstr "Informações extras"
 
-#: includes/w/W_RafflePlayWoo_MainPage.php:179
+#: includes/w/W_RafflePlayWoo_MainPage.php:188
 msgid ""
 "Extra info about raffle displayed on next table row. Leave empty to skip. Eg:"
 " Raffle draw is on 25th of June 2021. Good Luck!"
@@ -1164,7 +1318,7 @@ msgstr ""
 "vazio para pular. Ex: O sorteio da rifa é no dia 25 de junho de 2021. Boa "
 "Sorte!"
 
-#: includes/w/W_RafflePlayWoo_MainPage.php:624
+#: includes/w/W_RafflePlayWoo_MainPage.php:633
 msgid "Extra Info Footer (html)"
 msgstr "Rodapé de informação extra (html)"
 
@@ -1179,17 +1333,25 @@ msgstr ""
 "Informações extras sobre a rifa (como quando/onde o sorteio está sendo "
 "realizado)"
 
-#: includes/w/W_RafflePlayWoo_MainPage.php:177
+#: includes/w/W_RafflePlayWoo_MainPage.php:186
 msgid "Extra Line Info"
 msgstr "Informações sobre a linha extra"
 
-#: includes/w/W_RafflePlayWoo_MainPage.php:88
+#: includes/w/W_RafflePlayWoo_MainPage.php:91
 msgid "Extra Settings"
 msgstr "Configurações extras"
 
-#: includes/w/W_RafflePlayWoo_MainPage.php:647
+#: includes/w/W_RafflePlayWoo_MainPage.php:656
 msgid "Extra Style (CSS)"
 msgstr "Estilo Extra (CSS)"
+
+#: includes/w/W_RafflePlayWoo_Reports.php:265
+msgid ""
+"Extract custom fields captured at checkout. Custom fields saved in order can "
+"be extracted in this report."
+msgstr ""
+"Extrair campos personalizados capturados no checkout. Os campos "
+"personalizados salvos no pedido podem ser extraídos nesse relatório."
 
 #: includes/w/main/W_RafflePlayWoo_Main_General.php:349
 msgid "Failed"
@@ -1199,10 +1361,10 @@ msgstr "Falha"
 msgid "February"
 msgstr "Fevereiro"
 
-#: includes/w/W_RafflePlayWoo_ViewPage.php:32
-#: includes/w/W_RafflePlayWoo_ViewPage.php:130
-#: includes/w/W_RafflePlayWoo_ViewPage.php:179
-#: includes/w/W_RafflePlayWoo_ViewPage.php:305
+#: includes/w/W_RafflePlayWoo_ViewPage.php:35
+#: includes/w/W_RafflePlayWoo_ViewPage.php:133
+#: includes/w/W_RafflePlayWoo_ViewPage.php:182
+#: includes/w/W_RafflePlayWoo_ViewPage.php:308
 msgid "Filter"
 msgstr "Filtro"
 
@@ -1213,12 +1375,30 @@ msgstr "Terminar"
 #: includes/RafflePlayWoo_Plugin.php:265
 #: includes/d/D_RafflePlayWoo_Reports.php:977
 #: includes/templates/customer_search.php:16
-#: includes/w/W_RafflePlayWoo_Reports.php:290
-#: includes/w/main/W_RafflePlayWoo_Main_SearchTickets.php:91
+#: includes/w/W_RafflePlayWoo_Reports.php:303
+#: includes/w/main/W_RafflePlayWoo_Main_SearchTickets.php:105
 msgid "First Name"
 msgstr "Primeiro nome"
 
-#: includes/w/W_RafflePlayWoo_MainPage.php:637
+#: includes/releases/RafflePlayWoo_Release_62.php:27
+msgid ""
+"Fixed - Changing customer in the order, will update the raffle tickets in My "
+"Account page"
+msgstr ""
+"Corrigido - A alteração do cliente no pedido atualizará os bilhetes de rifa "
+"na página My Account"
+
+#: includes/releases/RafflePlayWoo_Release_62.php:31
+msgid "Fixed - Removed expired reserved tickets after time expired"
+msgstr ""
+"Corrigido - Remoção de tíquetes reservados expirados após o término do tempo"
+
+#: includes/releases/RafflePlayWoo_Release_62.php:35
+msgid "Fixed - Removed raffle tickets limit for variation tickets"
+msgstr ""
+"Corrigido - Removido o limite de bilhetes de rifa para bilhetes de variação"
+
+#: includes/w/W_RafflePlayWoo_MainPage.php:646
 msgid "Footer Height (px)"
 msgstr "Altura do Rodapé (px)"
 
@@ -1230,6 +1410,10 @@ msgstr "Por enquanto, seu produto está sob o sorteio por defeito"
 msgid "For suggestions email me at developer@tuskcode.com"
 msgstr "Para sugestões, envie-me um e-mail para developer@tuskcode.com"
 
+#: includes/RafflePlayWoo_Includes.php:33
+msgid "For suggestions or support contact here"
+msgstr "Para sugestões ou suporte, entre em contato aqui"
+
 #: includes/w/main/W_RafflePlayWoo_Main_Woocomerce_Info.php:29
 msgid ""
 "For the plugin to work properly you need to correct the below based on your "
@@ -1238,11 +1422,11 @@ msgstr ""
 "Para que o plug-in funcione corretamente, é necessário corrigir os itens "
 "abaixo com base no seu site"
 
-#: includes/w/W_RafflePlayWoo_ViewPage.php:140
+#: includes/w/W_RafflePlayWoo_ViewPage.php:143
 msgid "From"
 msgstr "De"
 
-#: includes/w/W_RafflePlayWoo_Reports.php:53
+#: includes/w/W_RafflePlayWoo_Reports.php:63
 msgid "From Date"
 msgstr "A partir de Data"
 
@@ -1253,7 +1437,7 @@ msgstr ""
 "A funcionalidade foi movida para a página \"Exibir ingressos\" - agora "
 "verificando por sorteio"
 
-#: includes/w/W_RafflePlayWoo_MainPage.php:62
+#: includes/w/W_RafflePlayWoo_MainPage.php:65
 msgid "General"
 msgstr "Geral"
 
@@ -1265,20 +1449,24 @@ msgstr "Configurações gerais"
 msgid "Generate and Show Raffle tickets at Checkout"
 msgstr "Gerar e exibir bilhetes de rifa no checkout"
 
-#: includes/w/W_RafflePlayWoo_Raffles.php:183
+#: includes/w/W_RafflePlayWoo_Raffles.php:187
 msgid "Generate and Show Raffle tickets at checkout"
 msgstr "Gerar e mostrar bilhetes de rifa no checkout"
+
+#: includes/RafflePlayWoo_LifeCycle.php:3601
+msgid "Generate New PDF"
+msgstr "Gerar novo PDF"
 
 #: includes/w/main/W_RafflePlayWoo_Main_General.php:286
 msgid "Generate Raffle Tickets for Order Status"
 msgstr "Gerar bilhetes de rifa para o status do pedido"
 
-#: includes/w/W_RafflePlayWoo_Raffles.php:173
+#: includes/w/W_RafflePlayWoo_Raffles.php:177
 #: includes/w/main/W_RafflePlayWoo_Main_General.php:112
 msgid "Generate Random Tickets "
 msgstr "Gerar Bilhetes Aleatórios"
 
-#: includes/w/W_RafflePlayWoo_Raffles.php:163
+#: includes/w/W_RafflePlayWoo_Raffles.php:167
 #: includes/w/main/W_RafflePlayWoo_Main_General.php:103
 msgid ""
 "Generate Random Tickets within the range created by start ticket plus number "
@@ -1289,7 +1477,7 @@ msgstr ""
 "número de bilhetes. ***IMPORTANTE*** Não altere o sistema de bilhetes de "
 "rifa de aleatório para inline após a compra dos bilhetes*****"
 
-#: includes/w/W_RafflePlayWoo_Reports.php:157
+#: includes/w/W_RafflePlayWoo_Reports.php:167
 msgid "Generate Report"
 msgstr "Gerar relatório"
 
@@ -1301,19 +1489,19 @@ msgstr "Gerar, reservar e exibir bilhetes de rifa no checkout"
 msgid "Generated Raffle tickets at Checkout"
 msgstr "Geração de bilhetes de rifa no checkout"
 
-#: includes/w/W_RafflePlayWoo_MainPage.php:113
+#: includes/w/W_RafflePlayWoo_MainPage.php:116
 msgid "Generated Tickets at Checkout"
 msgstr "Tickets gerados no checkout"
 
-#: includes/w/W_RafflePlayWoo_Lucky.php:320
+#: includes/w/W_RafflePlayWoo_Lucky.php:325
 msgid "Get Random"
 msgstr "Obter aleatório"
 
-#: includes/w/W_RafflePlayWoo_Reports.php:211
+#: includes/w/W_RafflePlayWoo_Reports.php:221
 msgid "Get Sale By Product"
 msgstr "Obter venda por produto"
 
-#: includes/w/W_RafflePlayWoo_ViewPage.php:349
+#: includes/w/W_RafflePlayWoo_ViewPage.php:352
 msgid "Give Random"
 msgstr "Dar aleatório"
 
@@ -1341,14 +1529,14 @@ msgstr ""
 "(Modelo de e-mail)."
 
 #: includes/w/W_RafflePlayWoo_Lucky.php:20
-#: includes/w/W_RafflePlayWoo_MainPage.php:724
-#: includes/w/W_RafflePlayWoo_Raffles.php:355
+#: includes/w/W_RafflePlayWoo_MainPage.php:733
+#: includes/w/W_RafflePlayWoo_Raffles.php:359
 msgid "Gold"
 msgstr "Ouro"
 
 #: includes/w/W_RafflePlayWoo_Lucky.php:21
-#: includes/w/W_RafflePlayWoo_MainPage.php:725
-#: includes/w/W_RafflePlayWoo_Raffles.php:356
+#: includes/w/W_RafflePlayWoo_MainPage.php:734
+#: includes/w/W_RafflePlayWoo_Raffles.php:360
 msgid "Gold Lines"
 msgstr "Linhas de Ouro"
 
@@ -1357,23 +1545,23 @@ msgid "Good luck, and stay updated for new plugin changes on "
 msgstr "Boa sorte, e mantenha-se atualizado para novas mudanças de plugins em"
 
 #: includes/w/W_RafflePlayWoo_Lucky.php:22
-#: includes/w/W_RafflePlayWoo_MainPage.php:726
-#: includes/w/W_RafflePlayWoo_Raffles.php:357
+#: includes/w/W_RafflePlayWoo_MainPage.php:735
+#: includes/w/W_RafflePlayWoo_Raffles.php:361
 msgid "Gray"
 msgstr "Cinza"
 
-#: includes/w/W_RafflePlayWoo_Reports.php:149
+#: includes/w/W_RafflePlayWoo_Reports.php:159
 msgid "Group Tickets by Order"
 msgstr "Ingressos para grupos por pedido"
 
-#: includes/RafflePlayWoo_Plugin.php:322
+#: includes/RafflePlayWoo_Plugin.php:323
 msgid ""
 "Have you waited for the request to load? No Tickets Changes yet recorded"
 msgstr ""
 "Você esperou o carregamento da solicitação? Ainda não foram registradas "
 "alterações nos tickets"
 
-#: includes/w/W_RafflePlayWoo_Reports.php:217
+#: includes/w/W_RafflePlayWoo_Reports.php:227
 msgid ""
 "Having different raffle tickets in the same Order, the reports will not "
 "retrieve the correct data (choose Product)"
@@ -1381,12 +1569,12 @@ msgstr ""
 "Se houver bilhetes de rifa diferentes no mesmo pedido, os relatórios não "
 "recuperarão os dados corretos (selecione Produto)"
 
-#: includes/w/W_RafflePlayWoo_MainPage.php:537
+#: includes/w/W_RafflePlayWoo_MainPage.php:546
 msgid "Header Logo Image (only .jpeg)"
 msgstr "Imagem do logotipo do cabeçalho (somente .jpeg)"
 
 #: includes/docs/RafflePlayWoo_Docs_DefaultRaffle.php:75
-#: includes/w/W_RafflePlayWoo_MainPage.php:139
+#: includes/w/W_RafflePlayWoo_MainPage.php:148
 msgid "Header Text"
 msgstr "Texto do cabeçalho"
 
@@ -1405,7 +1593,7 @@ msgstr "Aqui"
 msgid "Here are the Capabilities listed:"
 msgstr "Aqui estão os recursos listados:"
 
-#: includes/w/W_RafflePlayWoo_MainPage.php:1128
+#: includes/w/W_RafflePlayWoo_MainPage.php:1137
 msgid ""
 "Here is an example on how to display a custom counter on any page with "
 "tuskcode countdwon"
@@ -1413,19 +1601,19 @@ msgstr ""
 "Aqui está um exemplo de como exibir um contador personalizado em qualquer "
 "página com o tuskcode countdwon"
 
-#: includes/w/W_RafflePlayWoo_MainPage.php:1020
+#: includes/w/W_RafflePlayWoo_MainPage.php:1029
 msgid "Hide \"Add To Cart\" Button"
 msgstr "Ocultar o botão \"Adicionar ao carrinho"
 
-#: includes/w/W_RafflePlayWoo_MainPage.php:1195
+#: includes/w/W_RafflePlayWoo_MainPage.php:1204
 msgid "Hide Progress Bar if the product is not purchasable"
 msgstr "Ocultar a barra de progresso se o produto não puder ser comprado"
 
-#: includes/w/W_RafflePlayWoo_MainPage.php:666
+#: includes/w/W_RafflePlayWoo_MainPage.php:675
 msgid "Hide Terminated Raffles in the Product->Raffles List"
 msgstr "Esconder rifas terminadas na lista de produtos->Raffles"
 
-#: includes/w/W_RafflePlayWoo_ViewPage.php:357
+#: includes/w/W_RafflePlayWoo_ViewPage.php:360
 msgid "History Changes"
 msgstr "Mudanças no histórico"
 
@@ -1433,17 +1621,13 @@ msgstr "Mudanças no histórico"
 msgid "Hours"
 msgstr "Horas"
 
-#: includes/w/W_RafflePlayWoo_MainPage.php:1068
+#: includes/w/W_RafflePlayWoo_MainPage.php:1077
 msgid "Hours Label"
 msgstr "Etiqueta de horas"
 
-#: includes/w/W_RafflePlayWoo_MainPage.php:1151
+#: includes/w/W_RafflePlayWoo_MainPage.php:1160
 msgid "How it works."
 msgstr "Como funciona."
-
-#. URI of the plugin
-msgid "https://tuskcode.com"
-msgstr "https://tuskcode.com"
 
 #: includes/RafflePlayWoo_Plugin.php:277
 msgid "Id"
@@ -1457,11 +1641,11 @@ msgstr ""
 "Se a troca do bilhete não enquanto o sorteio estiver em andamento, "
 "certifique-se de que esteja acima do último bilhete usado."
 
-#: includes/w/W_RafflePlayWoo_Reports.php:182
+#: includes/w/W_RafflePlayWoo_Reports.php:192
 msgid "If empty, use woocommerce currency"
 msgstr "Se estiver vazio, use a moeda do woocommerce"
 
-#: includes/w/W_RafflePlayWoo_MainPage.php:839
+#: includes/w/W_RafflePlayWoo_MainPage.php:848
 msgid ""
 "If Enabled go to Settings ->\n"
 "                                                     Permalinks and click on "
@@ -1472,7 +1656,21 @@ msgstr ""
 "Salvar alterações para que a guia apareça na conta do Woocommerce - Faça "
 "isso uma vez"
 
-#: includes/w/W_RafflePlayWoo_MainPage.php:1022
+#: includes/w/promotion/W_RafflePlayWoo_Promotion_Tabs.php:34
+#: includes/w/promotion/W_RafflePlayWoo_Promotion_Tabs.php:67
+msgid "If not allowed to play the crossword based on the rules"
+msgstr "Se não for permitido jogar as palavras cruzadas com base nas regras"
+
+#: includes/RafflePlayWoo_LifeCycle.php:2512
+msgid ""
+"If product is raffle and this option is enabled, save product, and go to "
+"Variations to set the raffle tickets number for each variation"
+msgstr ""
+"Se o produto for uma rifa e essa opção estiver ativada, salve o produto e vá "
+"para Variations (Variações) para definir o número de bilhetes de rifa para "
+"cada variação"
+
+#: includes/w/W_RafflePlayWoo_MainPage.php:1031
 msgid "If Raffle hasn't started, it's finished or terminated"
 msgstr "Se a rifa não tiver sido iniciada, ela foi concluída ou encerrada"
 
@@ -1488,7 +1686,7 @@ msgstr ""
 msgid "If you like this plugin don't forget to rate it"
 msgstr "Se você gosta deste plugin, não se esqueça de classificá-lo"
 
-#: includes/w/W_RafflePlayWoo_Reports.php:214
+#: includes/w/W_RafflePlayWoo_Reports.php:224
 msgid ""
 "IMPORTANT - PLEASE READ IF YOU ARE RUNNING MULTIPLE RAFFLES AT THE SAME TIME "
 "(MIXED CHECKOUT RAFFLE PRODUCTS)"
@@ -1500,11 +1698,11 @@ msgstr ""
 msgid "In the email can be positioned in different places"
 msgstr "No e-mail pode ser posicionado em diferentes lugares"
 
-#: includes/w/W_RafflePlayWoo_ViewPage.php:412
+#: includes/w/W_RafflePlayWoo_ViewPage.php:415
 msgid "In the next version you will be able to fix duplicates from this page."
 msgstr "Na próxima versão, você poderá corrigir duplicatas nessa página."
 
-#: includes/w/W_RafflePlayWoo_MainPage.php:668
+#: includes/w/W_RafflePlayWoo_MainPage.php:677
 msgid ""
 "In the product settings. Hide Terminated Raffles from the raffles list. This "
 "is convenient when you have a long list of raffles. Beaware that the product "
@@ -1515,39 +1713,39 @@ msgstr ""
 "que o produto pode estar vinculado a qualquer uma das rifas encerradas "
 "ocultas."
 
-#: includes/w/W_RafflePlayWoo_MainPage.php:499
+#: includes/w/W_RafflePlayWoo_MainPage.php:508
 msgid "Include Billing Info"
 msgstr "Incluir Informações de Faturamento"
 
-#: includes/w/W_RafflePlayWoo_Promotion.php:288
-#: includes/w/W_RafflePlayWoo_Promotion.php:336
+#: includes/w/W_RafflePlayWoo_Promotion.php:293
+#: includes/w/W_RafflePlayWoo_Promotion.php:341
 msgid "Include Category"
 msgstr "Incluir categoria"
 
-#: includes/w/W_RafflePlayWoo_Lucky.php:353
+#: includes/w/W_RafflePlayWoo_Lucky.php:358
 msgid "Include in draw after tickets purchased"
 msgstr "Incluir no sorteio após a compra dos bilhetes"
 
-#: includes/RafflePlayWoo_Plugin.php:328
+#: includes/RafflePlayWoo_Plugin.php:329
 msgid ""
 "Include in draw after tickets purchased cannot be greater than maximum limit"
 msgstr ""
 "A inclusão no sorteio após a compra dos bilhetes não pode ser maior do que o "
 "limite máximo"
 
-#: includes/w/W_RafflePlayWoo_ViewPage.php:282
+#: includes/w/W_RafflePlayWoo_ViewPage.php:285
 msgid "Include Leading Zero"
 msgstr "Incluir zero à esquerda"
 
-#: includes/w/W_RafflePlayWoo_ViewPage.php:268
+#: includes/w/W_RafflePlayWoo_ViewPage.php:271
 msgid "Include Prefix"
 msgstr "Incluir prefixo"
 
-#: includes/w/W_RafflePlayWoo_MainPage.php:488
+#: includes/w/W_RafflePlayWoo_MainPage.php:497
 msgid "Include Product Name & Quantity"
 msgstr "Incluir nome e quantidade do produto"
 
-#: includes/w/W_RafflePlayWoo_MainPage.php:152
+#: includes/w/W_RafflePlayWoo_MainPage.php:161
 msgid "Include Raffle Name"
 msgstr "Incluir o nome da rifa"
 
@@ -1575,20 +1773,28 @@ msgstr "Informativo - Mostra os produtos da rifa ligados a esta rifa"
 msgid "Informational - what's the last ticket purchased"
 msgstr "Informativo - qual é o último bilhete adquirido"
 
-#: includes/w/W_RafflePlayWoo_Raffles.php:303
+#: includes/w/W_RafflePlayWoo_Raffles.php:307
 msgid "Inherit Email Format from Default Raffle"
 msgstr "Herdar o formato de e-mail da rifa padrão"
 
-#: includes/w/W_RafflePlayWoo_Raffles.php:318
+#: includes/w/W_RafflePlayWoo_Raffles.php:322
 msgid "Inherit Messages from Default Raffle"
 msgstr "Mensagens Herdadas do Sorteio por Padrão"
 
-#: includes/w/W_RafflePlayWoo_Reports.php:257
+#: includes/RafflePlayWoo_LifeCycle.php:470
+msgid "Installation Info"
+msgstr "Informações sobre a instalação"
+
+#: includes/w/W_RafflePlayWoo_Reports.php:267
 msgid "Invalid chars (<,>,&,%,',\")"
 msgstr "Carvões inválidos (<,>,&,%,',\")"
 
-#: includes/templates/customer_search.php:31
+#: includes/templates/customer_search.php:33
 msgid "Invalid Email"
+msgstr "E-mail inválido"
+
+#: includes/RafflePlayWoo_LifeCycle.php:1609
+msgid "Invalid email"
 msgstr "E-mail inválido"
 
 #: includes/RafflePlayWoo_Plugin.php:294
@@ -1607,7 +1813,7 @@ msgstr "Número de bilhete inicial inválido"
 msgid "Invalid Ticket Number"
 msgstr "Número de bilhete inválido"
 
-#: includes/templates/customer_search.php:19
+#: includes/templates/customer_search.php:20
 msgid "is required field"
 msgstr "é um campo obrigatório"
 
@@ -1653,6 +1859,26 @@ msgstr "Julho"
 msgid "June"
 msgstr "Junho"
 
+#: includes/w/main/W_RafflePlayWoo_Main_ProductTab.php:179
+msgid "Label Customer City"
+msgstr "Etiqueta Cidade do cliente"
+
+#: includes/w/main/W_RafflePlayWoo_Main_ProductTab.php:191
+msgid "Label Customer Country"
+msgstr "Etiqueta País do cliente"
+
+#: includes/w/main/W_RafflePlayWoo_Main_ProductTab.php:167
+msgid "Label Customer Name"
+msgstr "Etiqueta Nome do cliente"
+
+#: includes/w/main/W_RafflePlayWoo_Main_ProductTab.php:203
+msgid "Label Purchased"
+msgstr "Etiqueta adquirida"
+
+#: includes/w/main/W_RafflePlayWoo_Main_ProductTab.php:155
+msgid "Label Tickets"
+msgstr "Ingressos de etiqueta"
+
 #: includes/docs/RafflePlayWoo_Docs_DefaultRaffle.php:70
 msgid ""
 "Labels and info that will show in the email confirmation, and thank you page"
@@ -1660,7 +1886,7 @@ msgstr ""
 "Etiquetas e informações que aparecerão no e-mail de confirmação, e página de "
 "agradecimento"
 
-#: includes/w/W_RafflePlayWoo_MainPage.php:527
+#: includes/w/W_RafflePlayWoo_MainPage.php:536
 msgid "Landscape"
 msgstr "Paisagem"
 
@@ -1675,8 +1901,8 @@ msgstr "Último ingresso usado ao vivo"
 #: includes/RafflePlayWoo_Plugin.php:266
 #: includes/d/D_RafflePlayWoo_Reports.php:978
 #: includes/templates/customer_search.php:17
-#: includes/w/W_RafflePlayWoo_Reports.php:291
-#: includes/w/main/W_RafflePlayWoo_Main_SearchTickets.php:104
+#: includes/w/W_RafflePlayWoo_Reports.php:304
+#: includes/w/main/W_RafflePlayWoo_Main_SearchTickets.php:118
 msgid "Last Name"
 msgstr "Sobrenome"
 
@@ -1684,7 +1910,7 @@ msgstr "Sobrenome"
 msgid "Last Ticket"
 msgstr "Último bilhete"
 
-#: includes/w/W_RafflePlayWoo_Info.php:167
+#: includes/w/W_RafflePlayWoo_Info.php:168
 msgid "Latest Version Available"
 msgstr "Versão mais recente disponível"
 
@@ -1692,47 +1918,51 @@ msgstr "Versão mais recente disponível"
 msgid "Leave empty if no prefix wanted. (eg: Ticket-10024)"
 msgstr "Deixar vazio se nenhum prefixo for desejado. (ex.: Ticket-10024)"
 
-#: includes/w/W_RafflePlayWoo_Lucky.php:280
+#: includes/w/W_RafflePlayWoo_Lucky.php:285
 msgid "Let the System pick the number randomly when tickets are generated"
 msgstr ""
 "Permitir que o sistema escolha o número aleatoriamente quando os tíquetes "
 "forem gerados"
 
-#: includes/w/W_RafflePlayWoo_MainPage.php:541
-#: includes/w/W_RafflePlayWoo_MainPage.php:739
-#: includes/w/W_RafflePlayWoo_Raffles.php:369
+#: includes/w/W_RafflePlayWoo_MainPage.php:550
+#: includes/w/W_RafflePlayWoo_MainPage.php:748
+#: includes/w/W_RafflePlayWoo_Raffles.php:373
 msgid "Library"
 msgstr "Biblioteca"
 
-#: includes/w/W_RafflePlayWoo_Info.php:46
+#: includes/w/W_RafflePlayWoo_Info.php:48
 msgid "License"
 msgstr "Licença"
 
-#: includes/w/W_RafflePlayWoo_Info.php:85
+#: includes/RafflePlayWoo_LifeCycle.php:381
+msgid "License & Documentation"
+msgstr "Licença e documentação"
+
+#: includes/w/W_RafflePlayWoo_Info.php:88
 msgid "License (paste it here)"
 msgstr "Licença (cole-a aqui)"
 
-#: includes/w/W_RafflePlayWoo_Info.php:123
+#: includes/w/W_RafflePlayWoo_Info.php:124
 msgid "License Active"
 msgstr "Licença Ativa"
 
-#: includes/w/W_RafflePlayWoo_Info.php:187
+#: includes/w/W_RafflePlayWoo_Info.php:188
 msgid "License Date last checked"
 msgstr "Data da licença verificada pela última vez"
 
-#: includes/w/W_RafflePlayWoo_Info.php:201
+#: includes/w/W_RafflePlayWoo_Info.php:202
 msgid ""
 "License is valid. Thank you for using our product. We much appreciate it."
 msgstr ""
 "A licença é válida. Obrigado por utilizar nosso produto. Agradecemos muito "
 "por isso."
 
-#: includes/w/W_RafflePlayWoo_Info.php:113
+#: includes/w/W_RafflePlayWoo_Info.php:114
 msgid "License Version"
 msgstr "Versão da licença"
 
-#: includes/w/W_RafflePlayWoo_Info.php:97
-#: includes/w/W_RafflePlayWoo_Info.php:100
+#: includes/w/W_RafflePlayWoo_Info.php:98
+#: includes/w/W_RafflePlayWoo_Info.php:101
 msgid "Licensing Server Url"
 msgstr "URL do servidor de licenciamento"
 
@@ -1748,7 +1978,11 @@ msgstr "Número limite de ingressos"
 msgid "Limit Number or Raffle Tickets"
 msgstr "Número Limite ou Bilhetes de Rifa"
 
-#: includes/w/W_RafflePlayWoo_MainPage.php:360
+#: includes/w/main/W_RafflePlayWoo_Main_ProductTab.php:253
+msgid "Limit or rows to display (use -1 for unlimited rows)"
+msgstr "Limite de linhas a serem exibidas (use -1 para linhas ilimitadas)"
+
+#: includes/w/W_RafflePlayWoo_MainPage.php:369
 msgid ""
 "Limit order per raffle tickets. Avoid mixing raffle tickets per order. The "
 "check is made on add to cart event."
@@ -1760,22 +1994,22 @@ msgstr ""
 msgid "Limited"
 msgstr "Limitado"
 
-#: includes/w/W_RafflePlayWoo_Raffles.php:156
+#: includes/w/W_RafflePlayWoo_Raffles.php:160
 msgid "Limited Tickets"
 msgstr "Ingressos limitados"
 
-#: includes/w/W_RafflePlayWoo_MainPage.php:790
-#: includes/w/W_RafflePlayWoo_ViewPage.php:234
+#: includes/w/W_RafflePlayWoo_MainPage.php:799
+#: includes/w/W_RafflePlayWoo_ViewPage.php:237
 msgid "Line Height"
 msgstr "Altura da linha"
 
-#: includes/w/W_RafflePlayWoo_Lucky.php:382
+#: includes/w/W_RafflePlayWoo_Lucky.php:387
 msgid "Linked to Product"
 msgstr "Vinculado ao produto"
 
 #: includes/RafflePlayWoo_Plugin.php:279
-#: includes/w/W_RafflePlayWoo_Raffles.php:87
-#: includes/w/W_RafflePlayWoo_ViewPage.php:27
+#: includes/w/W_RafflePlayWoo_Raffles.php:91
+#: includes/w/W_RafflePlayWoo_ViewPage.php:30
 #: includes/w/main/W_RafflePlayWoo_Main_General.php:44
 #: includes/w/main/W_RafflePlayWoo_Main_General.php:45
 msgid "Live"
@@ -1805,31 +2039,44 @@ msgstr ""
 "Localização no checkout (se o checkout for criado com o shortcode "
 "[woocommerce_checkout])"
 
-#: includes/w/W_RafflePlayWoo_Lucky.php:298
+#: includes/w/promotion/W_RafflePlayWoo_Promotion_Tabs.php:22
+msgid "Logged In Users"
+msgstr "Usuários conectados"
+
+#: includes/w/promotion/W_RafflePlayWoo_Promotion_Tabs.php:46
+msgid "Login url (or product url)"
+msgstr "URL de login (ou URL do produto)"
+
+#: includes/w/W_RafflePlayWoo_Lucky.php:303
 msgid "Look up Available Numbers"
 msgstr "Procurar números disponíveis"
 
-#: includes/RafflePlayWoo_Plugin.php:329
+#: includes/RafflePlayWoo_Plugin.php:330
 msgid "Lucky number cannot be above the maximum limit"
 msgstr "O número da sorte não pode estar acima do limite máximo"
 
-#: includes/w/W_RafflePlayWoo_Lucky.php:259
+#: includes/w/W_RafflePlayWoo_Lucky.php:264
 msgid "Lucky Number Name"
 msgstr "Nome do número da sorte"
 
-#: includes/w/W_RafflePlayWoo_Lucky.php:99
+#: includes/RafflePlayWoo_LifeCycle.php:445
+#: includes/w/W_RafflePlayWoo_Lucky.php:104
 msgid "Lucky Numbers (Instant Wins)"
 msgstr "Números da Sorte (Ganhos Instantâneos)"
 
-#: includes/w/W_RafflePlayWoo_Lucky.php:274
+#: includes/w/W_RafflePlayWoo_Lucky.php:279
 msgid "Lukcy Number"
 msgstr "Número de telefone"
+
+#: includes/releases/RafflePlayWoo_Release_62.php:8
+msgid "Main update - Lucky Numbers, Instant wins"
+msgstr "Atualização principal - Números da sorte, prêmios instantâneos"
 
 #: includes/d/D_RafflePlayWoo_Reports.php:499
 msgid "March"
 msgstr "Março"
 
-#: includes/w/W_RafflePlayWoo_Winners.php:102
+#: includes/w/W_RafflePlayWoo_Winners.php:106
 msgid "Maximum 200 characters"
 msgstr "Máximo 200 caracteres"
 
@@ -1849,7 +2096,7 @@ msgstr ""
 "As mensagens são conectadas a configurações gerais, como datas de término, "
 "início/fim, etc"
 
-#: includes/w/W_RafflePlayWoo_MainPage.php:336
+#: includes/w/W_RafflePlayWoo_MainPage.php:345
 msgid "Messages Shortcode"
 msgstr "Mensagens Código curto"
 
@@ -1865,7 +2112,7 @@ msgstr "Minutos"
 msgid "minutes"
 msgstr "minutos"
 
-#: includes/w/W_RafflePlayWoo_MainPage.php:1078
+#: includes/w/W_RafflePlayWoo_MainPage.php:1087
 msgid "Minutes Label"
 msgstr "Etiqueta de minutos"
 
@@ -1874,7 +2121,7 @@ msgid "Month"
 msgstr "Mês"
 
 #: includes/d/D_RafflePlayWoo_Reports.php:143
-#: includes/w/W_RafflePlayWoo_Reports.php:86
+#: includes/w/W_RafflePlayWoo_Reports.php:96
 msgid "Monthly Sales"
 msgstr "Vendas mensais"
 
@@ -1884,58 +2131,58 @@ msgstr ""
 "A maioria das configurações encontradas nesta página são auto-explicativas."
 
 #: includes/docs/RafflePlayWoo_Docs_DefaultRaffle.php:157
-#: includes/w/W_RafflePlayWoo_MainPage.php:78
+#: includes/w/W_RafflePlayWoo_MainPage.php:81
 msgid "Multiple Raffles"
 msgstr "Sorteios múltiplos"
 
-#: includes/w/W_RafflePlayWoo_Lucky.php:460
-#: includes/w/W_RafflePlayWoo_Promotion.php:198
+#: includes/w/W_RafflePlayWoo_Lucky.php:465
+#: includes/w/W_RafflePlayWoo_Promotion.php:203
 msgid "Name"
 msgstr "Nome"
 
-#: includes/RafflePlayWoo_Plugin.php:324
+#: includes/RafflePlayWoo_Plugin.php:325
 msgid "New"
 msgstr "Novo"
 
-#: includes/w/W_RafflePlayWoo_Raffles.php:190
+#: includes/w/W_RafflePlayWoo_Raffles.php:194
 #: includes/w/main/W_RafflePlayWoo_Main_General.php:131
 msgid "New feature"
 msgstr "Novo recurso"
-
-#: includes/w/W_RafflePlayWoo_MainPage.php:119
-msgid "new in 6.2"
-msgstr "novo na versão 6.2"
 
 #: includes/RafflePlayWoo_Plugin.php:288
 msgid "New Raffle"
 msgstr "Novo sorteio"
 
-#: includes/RafflePlayWoo_Plugin.php:282 includes/w/W_RafflePlayWoo_Info.php:13
-#: includes/w/W_RafflePlayWoo_MainPage.php:157
-#: includes/w/W_RafflePlayWoo_MainPage.php:368
-#: includes/w/W_RafflePlayWoo_MainPage.php:421
-#: includes/w/W_RafflePlayWoo_MainPage.php:493
-#: includes/w/W_RafflePlayWoo_MainPage.php:504
-#: includes/w/W_RafflePlayWoo_MainPage.php:676
-#: includes/w/W_RafflePlayWoo_MainPage.php:692
-#: includes/w/W_RafflePlayWoo_MainPage.php:709
-#: includes/w/W_RafflePlayWoo_MainPage.php:848
-#: includes/w/W_RafflePlayWoo_MainPage.php:1030
-#: includes/w/W_RafflePlayWoo_MainPage.php:1208
-#: includes/w/W_RafflePlayWoo_MainPage.php:1223
-#: includes/w/W_RafflePlayWoo_Raffles.php:92
-#: includes/w/W_RafflePlayWoo_Raffles.php:105
-#: includes/w/W_RafflePlayWoo_Raffles.php:169
-#: includes/w/W_RafflePlayWoo_Raffles.php:177
-#: includes/w/W_RafflePlayWoo_Raffles.php:198
-#: includes/w/W_RafflePlayWoo_Raffles.php:265
-#: includes/w/W_RafflePlayWoo_Raffles.php:308
-#: includes/w/W_RafflePlayWoo_Raffles.php:323
-#: includes/w/W_RafflePlayWoo_Raffles.php:342
-#: includes/w/W_RafflePlayWoo_Raffles.php:400
-#: includes/w/W_RafflePlayWoo_Raffles.php:426
-#: includes/w/W_RafflePlayWoo_Raffles.php:453
-#: includes/w/W_RafflePlayWoo_Raffles.php:479
+#: includes/RafflePlayWoo_LifeCycle.php:5626
+msgid "New Ticket "
+msgstr "Novo bilhete"
+
+#: includes/RafflePlayWoo_Plugin.php:282 includes/w/W_RafflePlayWoo_Info.php:15
+#: includes/w/W_RafflePlayWoo_MainPage.php:166
+#: includes/w/W_RafflePlayWoo_MainPage.php:377
+#: includes/w/W_RafflePlayWoo_MainPage.php:430
+#: includes/w/W_RafflePlayWoo_MainPage.php:502
+#: includes/w/W_RafflePlayWoo_MainPage.php:513
+#: includes/w/W_RafflePlayWoo_MainPage.php:685
+#: includes/w/W_RafflePlayWoo_MainPage.php:701
+#: includes/w/W_RafflePlayWoo_MainPage.php:718
+#: includes/w/W_RafflePlayWoo_MainPage.php:857
+#: includes/w/W_RafflePlayWoo_MainPage.php:1039
+#: includes/w/W_RafflePlayWoo_MainPage.php:1217
+#: includes/w/W_RafflePlayWoo_MainPage.php:1232
+#: includes/w/W_RafflePlayWoo_Raffles.php:96
+#: includes/w/W_RafflePlayWoo_Raffles.php:109
+#: includes/w/W_RafflePlayWoo_Raffles.php:173
+#: includes/w/W_RafflePlayWoo_Raffles.php:181
+#: includes/w/W_RafflePlayWoo_Raffles.php:202
+#: includes/w/W_RafflePlayWoo_Raffles.php:269
+#: includes/w/W_RafflePlayWoo_Raffles.php:312
+#: includes/w/W_RafflePlayWoo_Raffles.php:327
+#: includes/w/W_RafflePlayWoo_Raffles.php:346
+#: includes/w/W_RafflePlayWoo_Raffles.php:404
+#: includes/w/W_RafflePlayWoo_Raffles.php:430
+#: includes/w/W_RafflePlayWoo_Raffles.php:457
+#: includes/w/W_RafflePlayWoo_Raffles.php:483
 #: includes/w/main/W_RafflePlayWoo_Main_GenCheckout.php:58
 #: includes/w/main/W_RafflePlayWoo_Main_GenCheckout.php:195
 #: includes/w/main/W_RafflePlayWoo_Main_General.php:63
@@ -1948,15 +2195,25 @@ msgstr "Novo sorteio"
 #: includes/w/main/W_RafflePlayWoo_Main_General.php:516
 #: includes/w/main/W_RafflePlayWoo_Main_General.php:581
 #: includes/w/main/W_RafflePlayWoo_Main_General.php:651
+#: includes/w/main/W_RafflePlayWoo_Main_ProductTab.php:24
+#: includes/w/main/W_RafflePlayWoo_Main_ProductTab.php:46
+#: includes/w/main/W_RafflePlayWoo_Main_ProductTab.php:106
+#: includes/w/main/W_RafflePlayWoo_Main_ProductTab.php:120
+#: includes/w/main/W_RafflePlayWoo_Main_ProductTab.php:134
+#: includes/w/main/W_RafflePlayWoo_Main_ProductTab.php:148
 msgid "No"
 msgstr "Não"
 
-#: includes/RafflePlayWoo_Plugin.php:321
+#: includes/RafflePlayWoo_Plugin.php:322
 msgid ""
 "No available tickets found, increase the number of available raffle tickets."
 msgstr ""
 "Nenhum bilhete disponível encontrado, aumente o número de bilhetes de rifa "
 "disponíveis."
+
+#: includes/RafflePlayWoo_LifeCycle.php:561
+msgid "No raffle id provided"
+msgstr "Não há identificação de rifa fornecida"
 
 #: includes/w/main/W_RafflePlayWoo_Main_General.php:55
 msgid "No raffle products will be available at checkout while disabled."
@@ -1968,11 +2225,11 @@ msgstr ""
 msgid "No Raffle Selected"
 msgstr "Sem sorteio selecionado"
 
-#: includes/w/main/W_RafflePlayWoo_Main_SearchTickets.php:132
+#: includes/w/main/W_RafflePlayWoo_Main_SearchTickets.php:145
 msgid "No Raffle Tickets found on this search"
 msgstr "Nenhum bilhete de rifa encontrado nesta pesquisa"
 
-#: includes/w/W_RafflePlayWoo_MainPage.php:926
+#: includes/w/W_RafflePlayWoo_MainPage.php:935
 msgid "No Raffle Tickets to display - message"
 msgstr "Nenhum bilhete de rifa para exibir - mensagem"
 
@@ -1985,7 +2242,11 @@ msgstr ""
 "status de pedido para gerar bilhetes. Recomendação para ativar Processamento "
 "e Concluído"
 
-#: includes/w/W_RafflePlayWoo_MainPage.php:439
+#: includes/templates/product_raffle_tab.php:186
+msgid "No records found"
+msgstr "Nenhum registro encontrado"
+
+#: includes/w/W_RafflePlayWoo_MainPage.php:448
 msgid "No Restrict"
 msgstr "Sem Restringir"
 
@@ -1997,7 +2258,7 @@ msgstr "Nenhuma linha selecionada"
 msgid "No Tickets"
 msgstr "Sem ingressos"
 
-#: includes/w/main/W_RafflePlayWoo_Main_SearchTickets.php:116
+#: includes/w/main/W_RafflePlayWoo_Main_SearchTickets.php:129
 msgid "No tickets found message"
 msgstr "Nenhuma mensagem de bilhetes encontrada"
 
@@ -2006,9 +2267,14 @@ msgstr "Nenhuma mensagem de bilhetes encontrada"
 msgid "None"
 msgstr "Nenhum"
 
-#: includes/RafflePlayWoo_Plugin.php:323
+#: includes/RafflePlayWoo_Plugin.php:324
 msgid "Not Found"
 msgstr "Não encontrado"
+
+#: includes/templates/pdf_template_one.php:306
+#: includes/templates/pdf_template_two.php:305
+msgid "Note:"
+msgstr "Observação:"
 
 #: includes/d/D_RafflePlayWoo_Reports.php:507
 msgid "November"
@@ -2022,7 +2288,7 @@ msgstr ""
 "Agora você pode delegar parte do trabalho a diferentes usuários graças à "
 "nova atualização do User Access."
 
-#: includes/w/W_RafflePlayWoo_Lucky.php:461
+#: includes/w/W_RafflePlayWoo_Lucky.php:466
 msgid "Number"
 msgstr "Número"
 
@@ -2034,16 +2300,20 @@ msgstr "Outubro"
 msgid "Off as Default"
 msgstr "Fora como padrão"
 
-#: includes/w/W_RafflePlayWoo_Reports.php:278
+#: includes/w/W_RafflePlayWoo_Reports.php:291
 msgid "OK"
 msgstr "OK"
+
+#: includes/RafflePlayWoo_LifeCycle.php:5625
+msgid "Old Ticket"
+msgstr "Bilhete antigo"
 
 #: includes/w/main/W_RafflePlayWoo_Main_General.php:310
 #: includes/w/main/W_RafflePlayWoo_Main_General.php:314
 msgid "On Hold"
 msgstr "Em espera"
 
-#: includes/w/W_RafflePlayWoo_MainPage.php:478
+#: includes/w/W_RafflePlayWoo_MainPage.php:487
 msgid "One"
 msgstr "Um"
 
@@ -2051,29 +2321,38 @@ msgstr "Um"
 msgid "One Raffle Tickets at checkout"
 msgstr "Um Bilhete de Rifa no checkout"
 
-#: includes/w/W_RafflePlayWoo_MainPage.php:358
+#: includes/w/W_RafflePlayWoo_MainPage.php:367
 msgid "One Raffle tickets at checkout."
 msgstr "Um bilhete de rifa na saída da caixa."
 
+#: includes/w/W_RafflePlayWoo_MainPage.php:1301
+msgid "Optional settings"
+msgstr "Configurações opcionais"
+
+#: includes/w/main/W_RafflePlayWoo_Main_SearchTickets.php:69
+msgid "OR"
+msgstr "OU"
+
 #: includes/w/W_RafflePlayWoo_Lucky.php:23
-#: includes/w/W_RafflePlayWoo_MainPage.php:727
-#: includes/w/W_RafflePlayWoo_Raffles.php:358
+#: includes/w/W_RafflePlayWoo_MainPage.php:736
+#: includes/w/W_RafflePlayWoo_Raffles.php:362
 msgid "Orange"
 msgstr "Laranja"
 
-#: includes/w/W_RafflePlayWoo_MainPage.php:910
-#: includes/w/W_RafflePlayWoo_Reports.php:210
+#: includes/RafflePlayWoo_LifeCycle.php:1055
+#: includes/w/W_RafflePlayWoo_MainPage.php:919
+#: includes/w/W_RafflePlayWoo_Reports.php:220
 msgid "Order"
 msgstr "Ordem"
 
-#: includes/w/W_RafflePlayWoo_Reports.php:236
+#: includes/w/W_RafflePlayWoo_Reports.php:246
 msgid "Order can be changed by dragging to desired position number"
 msgstr ""
 "O pedido pode ser alterado arrastando para o número de posição desejado"
 
 #: includes/d/D_RafflePlayWoo_Reports.php:240
 #: includes/d/D_RafflePlayWoo_Reports.php:989
-#: includes/w/W_RafflePlayWoo_Reports.php:301
+#: includes/w/W_RafflePlayWoo_Reports.php:314
 msgid "Order Date"
 msgstr "Data do pedido"
 
@@ -2081,13 +2360,15 @@ msgstr "Data do pedido"
 msgid "Order Date/Time"
 msgstr "Data/Hora do pedido"
 
-#: includes/w/W_RafflePlayWoo_Reports.php:207
+#: includes/w/W_RafflePlayWoo_Reports.php:217
 msgid "Order has mixed raffle products"
 msgstr "O pedido tem produtos mistos de sorteio"
 
+#: includes/RafflePlayWoo_LifeCycle.php:3386
+#: includes/RafflePlayWoo_LifeCycle.php:5627
 #: includes/RafflePlayWoo_Plugin.php:258
-#: includes/w/W_RafflePlayWoo_ViewPage.php:339
-#: includes/w/main/W_RafflePlayWoo_Main_SearchTickets.php:77
+#: includes/w/W_RafflePlayWoo_ViewPage.php:342
+#: includes/w/main/W_RafflePlayWoo_Main_SearchTickets.php:91
 msgid "Order Id"
 msgstr "Identificação do pedido"
 
@@ -2095,52 +2376,64 @@ msgstr "Identificação do pedido"
 msgid "Order id"
 msgstr "ID do pedido"
 
-#: includes/w/W_RafflePlayWoo_MainPage.php:463
+#: includes/w/W_RafflePlayWoo_MainPage.php:472
 msgid ""
 "Order Id + Customer First Name + Customer Last Name (eg: 5_John_Silva.pdf)"
 msgstr ""
 "Id do pedido + Nome do cliente + Sobrenome do cliente (ex: 5_John_Silva.pdf)"
 
-#: includes/w/W_RafflePlayWoo_MainPage.php:455
+#: includes/w/W_RafflePlayWoo_MainPage.php:464
 msgid ""
 "Order Id + GUID (eg: 5_ADFE2345ADEFEF-42ADFG-34TERE.pdf) ***RECOMMENDED***"
 msgstr ""
 "Order Id + GUID (ex: 5_ADFE2345ADEFEF-42ADFG-34TERE.pdf) ***RECOMENDADADO****"
 
-#: includes/w/W_RafflePlayWoo_ViewPage.php:47
+#: includes/w/W_RafflePlayWoo_ViewPage.php:50
 msgid "Order in Modal"
 msgstr "Pedido em Modal"
 
 #: includes/d/D_RafflePlayWoo_Reports.php:976
-#: includes/w/W_RafflePlayWoo_Reports.php:288
+#: includes/w/W_RafflePlayWoo_Reports.php:301
 msgid "Order No"
 msgstr "Número do pedido"
+
+#: includes/w/main/W_RafflePlayWoo_Main_ProductTab.php:70
+msgid ""
+"Order of the tab, 5 will be the first tab shown, 15 will be second, and so on"
+msgstr ""
+"Ordem da guia: 5 será a primeira guia exibida, 15 será a segunda, e assim "
+"por diante"
 
 #: includes/RafflePlayWoo_Plugin.php:264
 msgid "Order Sale"
 msgstr "Venda de pedidos"
 
-#: includes/RafflePlayWoo_Plugin.php:314
+#: includes/RafflePlayWoo_Plugin.php:315
 #: includes/d/D_RafflePlayWoo_Reports.php:988
-#: includes/w/W_RafflePlayWoo_Reports.php:300
+#: includes/w/W_RafflePlayWoo_Reports.php:313
 msgid "Order Status"
 msgstr "Status do pedido"
 
-#: includes/w/W_RafflePlayWoo_Reports.php:188
-#: includes/w/W_RafflePlayWoo_ViewPage.php:72
+#: includes/w/W_RafflePlayWoo_Reports.php:198
+#: includes/w/W_RafflePlayWoo_ViewPage.php:75
 msgid "Order Status "
 msgstr "Status do pedido"
 
 #: includes/d/D_RafflePlayWoo_Reports.php:987
-#: includes/w/W_RafflePlayWoo_Reports.php:289
+#: includes/w/W_RafflePlayWoo_Reports.php:302
 msgid "Order Total"
 msgstr "Total do pedido"
 
-#: includes/w/W_RafflePlayWoo_ViewPage.php:420
+#: includes/w/W_RafflePlayWoo_ViewPage.php:423
 msgid "Orders"
 msgstr "Pedidos"
 
-#: includes/w/W_RafflePlayWoo_MainPage.php:511
+#: includes/RafflePlayWoo_LifeCycle.php:1581
+#: includes/RafflePlayWoo_LifeCycle.php:6204
+msgid "Page did not verify"
+msgstr "A página não verificou"
+
+#: includes/w/W_RafflePlayWoo_MainPage.php:520
 msgid "Page Orientation"
 msgstr "Orientação de página"
 
@@ -2149,34 +2442,39 @@ msgid "Payment failed or was declined (unpaid)"
 msgstr "O pagamento falhou ou foi recusado (não pago)"
 
 #: includes/docs/RafflePlayWoo_Docs_Pdf_Attachment.php:3
-#: includes/w/W_RafflePlayWoo_MainPage.php:83
+#: includes/w/W_RafflePlayWoo_MainPage.php:86
 msgid "PDF Email Attachment"
 msgstr "PDF Anexo de e-mail"
 
-#: includes/w/W_RafflePlayWoo_MainPage.php:447
+#: includes/w/W_RafflePlayWoo_MainPage.php:456
 msgid "PDF Filename"
 msgstr "Nome do arquivo PDF"
 
-#: includes/w/W_RafflePlayWoo_MainPage.php:472
+#: includes/w/W_RafflePlayWoo_MainPage.php:481
 msgid "PDF Template"
 msgstr "Modelo em PDF"
 
 #: includes/RafflePlayWoo_Plugin.php:275
 #: includes/d/D_RafflePlayWoo_Reports.php:986
-#: includes/w/W_RafflePlayWoo_Reports.php:299
+#: includes/w/W_RafflePlayWoo_Reports.php:312
 msgid "Phone"
 msgstr "Telefone"
 
-#: includes/w/W_RafflePlayWoo_Lucky.php:288
+#: includes/templates/customer_search.php:18
+#: includes/w/main/W_RafflePlayWoo_Main_SearchTickets.php:75
+msgid "Phone Number"
+msgstr "Número de telefone"
+
+#: includes/w/W_RafflePlayWoo_Lucky.php:293
 msgid "Pick the number manually"
 msgstr "Escolha o número manualmente"
 
-#: includes/RafflePlayWoo_Plugin.php:315
-#: includes/w/W_RafflePlayWoo_ViewPage.php:372
+#: includes/RafflePlayWoo_Plugin.php:316
+#: includes/w/W_RafflePlayWoo_ViewPage.php:375
 msgid "Please Wait."
 msgstr "Aguarde."
 
-#: includes/w/W_RafflePlayWoo_MainPage.php:519
+#: includes/w/W_RafflePlayWoo_MainPage.php:528
 msgid "Portrait"
 msgstr "Retrato"
 
@@ -2191,7 +2489,7 @@ msgid "Position on Product page"
 msgstr "Posição na página do produto"
 
 #: includes/d/D_RafflePlayWoo_Reports.php:982
-#: includes/w/W_RafflePlayWoo_Reports.php:295
+#: includes/w/W_RafflePlayWoo_Reports.php:308
 msgid "Post Code"
 msgstr "Código Postal"
 
@@ -2199,24 +2497,33 @@ msgstr "Código Postal"
 msgid "Prefix"
 msgstr "Prefixo"
 
-#: includes/w/W_RafflePlayWoo_ViewPage.php:291
+#: includes/templates/pdf_template_one.php:264
+#: includes/templates/pdf_template_two.php:263
+msgid "Price"
+msgstr "Preço"
+
+#: includes/w/W_RafflePlayWoo_ViewPage.php:294
 msgid "Print"
 msgstr "Imprimir"
 
-#: includes/w/W_RafflePlayWoo_ViewPage.php:196
+#: includes/w/W_RafflePlayWoo_ViewPage.php:199
 msgid "Print Options"
 msgstr "Opções de impressão"
 
-#: includes/w/W_RafflePlayWoo_ViewPage.php:89
+#: includes/w/W_RafflePlayWoo_ViewPage.php:92
 msgid "Print Tickets"
 msgstr "Imprimir ingressos"
 
+#: includes/w/main/W_RafflePlayWoo_Main_ProductTab.php:65
+msgid "Priority"
+msgstr "Prioridade"
+
 #: includes/RafflePlayWoo_Plugin.php:305
-#: includes/w/W_RafflePlayWoo_Winners.php:64
+#: includes/w/W_RafflePlayWoo_Winners.php:68
 msgid "Prize"
 msgstr "Prêmio"
 
-#: includes/w/W_RafflePlayWoo_Winners.php:67
+#: includes/w/W_RafflePlayWoo_Winners.php:71
 msgid "Prize Name"
 msgstr "Nome do Prêmio"
 
@@ -2226,12 +2533,15 @@ msgstr "Nome do Prêmio"
 msgid "Processing"
 msgstr "Processamento"
 
-#: includes/w/W_RafflePlayWoo_Lucky.php:463
-#: includes/w/W_RafflePlayWoo_Reports.php:210
+#: includes/RafflePlayWoo_Plugin.php:314
+#: includes/templates/pdf_template_one.php:262
+#: includes/templates/pdf_template_two.php:261
+#: includes/w/W_RafflePlayWoo_Lucky.php:468
+#: includes/w/W_RafflePlayWoo_Reports.php:220
 msgid "Product"
 msgstr "Produto"
 
-#: includes/w/W_RafflePlayWoo_Promotion.php:370
+#: includes/w/W_RafflePlayWoo_Promotion.php:375
 msgid "Product from Category"
 msgstr "Produto da categoria"
 
@@ -2239,25 +2549,36 @@ msgstr "Produto da categoria"
 msgid "Product Name"
 msgstr "Nome do produto"
 
+#: includes/w/W_RafflePlayWoo_MainPage.php:127
+msgid "Product Raffle Tab (Last Tickets Sold)"
+msgstr "Guia da rifa de produtos (últimos bilhetes vendidos)"
+
+#: includes/w/main/W_RafflePlayWoo_Main_ProductTab.php:11
+msgid ""
+"Product Raffle Tab - Show last orders with sold tickets and customer info"
+msgstr ""
+"Guia Product Raffle (Sorteio de produtos) - Mostre os últimos pedidos com "
+"bilhetes vendidos e informações do cliente"
+
 #: includes/RafflePlayWoo_Plugin.php:283
 msgid "Products"
 msgstr "Produtos"
 
-#: includes/w/W_RafflePlayWoo_MainPage.php:1255
+#: includes/w/W_RafflePlayWoo_MainPage.php:1264
 msgid "Progress Bar Color"
 msgstr "Cor da barra de progresso"
 
-#: includes/w/W_RafflePlayWoo_Raffles.php:458
-#: includes/w/W_RafflePlayWoo_Raffles.php:484
+#: includes/w/W_RafflePlayWoo_Raffles.php:462
+#: includes/w/W_RafflePlayWoo_Raffles.php:488
 #: includes/w/main/W_RafflePlayWoo_Main_General.php:656
 msgid "Progress Bar Image"
 msgstr "Imagem da barra de progresso"
 
-#: includes/w/W_RafflePlayWoo_MainPage.php:108
+#: includes/w/W_RafflePlayWoo_MainPage.php:111
 msgid "Progress Bar Settings"
 msgstr "Configurações da barra de progresso"
 
-#: includes/w/W_RafflePlayWoo_MainPage.php:1200
+#: includes/w/W_RafflePlayWoo_MainPage.php:1209
 msgid "Progress Bar would be hidden if the raffle not running."
 msgstr ""
 "A barra de progresso ficaria oculta se a rifa não estivesse sendo realizada."
@@ -2266,47 +2587,66 @@ msgstr ""
 msgid "Progressbar Image"
 msgstr "Imagem da barra de progresso"
 
-#: includes/w/W_RafflePlayWoo_Promotion.php:171
+#: includes/RafflePlayWoo_LifeCycle.php:429
+#: includes/w/W_RafflePlayWoo_Promotion.php:176
 msgid "Promotion"
 msgstr "Promoção"
 
-#: includes/w/W_RafflePlayWoo_Promotion.php:60
-#: includes/w/W_RafflePlayWoo_Promotion.php:192
+#: includes/w/W_RafflePlayWoo_Promotion.php:65
+#: includes/w/W_RafflePlayWoo_Promotion.php:197
 msgid "Promotion Name"
 msgstr "Nome da promoção"
 
 #: includes/releases/RafflePlayWoo_Release_590.php:8
-#: includes/w/W_RafflePlayWoo_Promotion.php:34
+#: includes/w/W_RafflePlayWoo_Promotion.php:39
 msgid "Promotional Raffle"
 msgstr "Sorteio promocional"
 
+#: includes/RafflePlayWoo_LifeCycle.php:2492
+msgid ""
+"Promotional Raffle Product (watch video on how to setup promotional raffle)"
+msgstr ""
+"Produto de rifa promocional (assista ao vídeo sobre como configurar a rifa "
+"promocional)"
+
 #: includes/w/W_RafflePlayWoo_Lucky.php:24
-#: includes/w/W_RafflePlayWoo_MainPage.php:728
-#: includes/w/W_RafflePlayWoo_Raffles.php:359
+#: includes/w/W_RafflePlayWoo_MainPage.php:737
+#: includes/w/W_RafflePlayWoo_Raffles.php:363
 msgid "Purple"
 msgstr "Púrpura"
 
-#: includes/w/W_RafflePlayWoo_Raffles.php:117
+#: includes/w/W_RafflePlayWoo_Raffles.php:121
 #: includes/w/main/W_RafflePlayWoo_Main_General.php:149
 msgid "Put leading zeros to the number, the prefix will be included"
 msgstr "Coloque zeros à esquerda no número, o prefixo será incluído"
 
-#: includes/w/W_RafflePlayWoo_MainPage.php:684
+#: includes/templates/pdf_template_one.php:263
+#: includes/templates/pdf_template_two.php:262
+msgid "Quantity"
+msgstr "Quantidade"
+
+#: includes/w/W_RafflePlayWoo_MainPage.php:693
 msgid "Quick view of the raffle tickets in the Orders Table View"
 msgstr ""
 "Visualização rápida dos bilhetes de rifa na exibição de tabela de pedidos"
 
+#: includes/RafflePlayWoo_LifeCycle.php:3711
+#: includes/RafflePlayWoo_LifeCycle.php:4655
 #: includes/RafflePlayWoo_Plugin.php:308
-#: includes/w/W_RafflePlayWoo_MainPage.php:438
-#: includes/w/W_RafflePlayWoo_MainPage.php:911
-#: includes/w/W_RafflePlayWoo_Promotion.php:241
-#: includes/w/W_RafflePlayWoo_Reports.php:42
-#: includes/w/W_RafflePlayWoo_ViewPage.php:58
-#: includes/w/W_RafflePlayWoo_Winners.php:75
+#: includes/w/W_RafflePlayWoo_MainPage.php:447
+#: includes/w/W_RafflePlayWoo_MainPage.php:920
+#: includes/w/W_RafflePlayWoo_Promotion.php:246
+#: includes/w/W_RafflePlayWoo_Reports.php:52
+#: includes/w/W_RafflePlayWoo_ViewPage.php:61
+#: includes/w/W_RafflePlayWoo_Winners.php:79
 msgid "Raffle"
 msgstr "Sorteio"
 
-#: includes/w/W_RafflePlayWoo_Raffles.php:56
+#: includes/RafflePlayWoo_LifeCycle.php:793
+msgid "Raffle - Number of Tickets for this Variation"
+msgstr "Sorteio - Número de bilhetes para essa variação"
+
+#: includes/w/W_RafflePlayWoo_Raffles.php:60
 msgid "Raffle Action"
 msgstr "Ação de rifa"
 
@@ -2328,12 +2668,12 @@ msgstr "Sorteio tem uma data final - notificar usuário - %s como data final"
 msgid "Raffle has ended"
 msgstr "O sorteio terminou"
 
-#: includes/w/W_RafflePlayWoo_MainPage.php:275
+#: includes/w/W_RafflePlayWoo_MainPage.php:284
 #, php-format
 msgid "Raffle has ended (end date - %s)"
 msgstr "O sorteio terminou (data final - %s)"
 
-#: includes/w/W_RafflePlayWoo_MainPage.php:263
+#: includes/w/W_RafflePlayWoo_MainPage.php:272
 #, php-format
 msgid "Raffle hasn't started (start date - %s)"
 msgstr "O sorteio ainda não começou (data de início - %s)"
@@ -2342,12 +2682,12 @@ msgstr "O sorteio ainda não começou (data de início - %s)"
 msgid "Raffle hasn't started yet"
 msgstr "O sorteio ainda não começou"
 
-#: includes/w/W_RafflePlayWoo_MainPage.php:1294
+#: includes/w/W_RafflePlayWoo_MainPage.php:1303
 msgid "Raffle id, swap 0 to your desired raffle id"
 msgstr "ID da rifa, troque 0 pelo ID da rifa desejada"
 
-#: includes/w/W_RafflePlayWoo_MainPage.php:701
-#: includes/w/W_RafflePlayWoo_Raffles.php:334
+#: includes/w/W_RafflePlayWoo_MainPage.php:710
+#: includes/w/W_RafflePlayWoo_Raffles.php:338
 msgid ""
 "Raffle image will be placed in the background of the ticket number. Custom "
 "images can be used, or customized in the template"
@@ -2355,8 +2695,8 @@ msgstr ""
 "A imagem da rifa será colocada no fundo do número do bilhete. Imagens "
 "personalizadas podem ser usadas, ou personalizadas no modelo"
 
-#: includes/w/W_RafflePlayWoo_MainPage.php:38
-#: includes/w/W_RafflePlayWoo_MainPage.php:251
+#: includes/w/W_RafflePlayWoo_MainPage.php:41
+#: includes/w/W_RafflePlayWoo_MainPage.php:260
 msgid "Raffle is Terminated"
 msgstr "A rifa é encerrada"
 
@@ -2366,7 +2706,7 @@ msgstr "A rifa é rescindida"
 
 #: includes/RafflePlayWoo_Plugin.php:278
 #: includes/docs/RafflePlayWoo_Docs_DefaultRaffle.php:80
-#: includes/w/W_RafflePlayWoo_Raffles.php:67
+#: includes/w/W_RafflePlayWoo_Raffles.php:71
 #: includes/w/main/W_RafflePlayWoo_Main_General.php:27
 msgid "Raffle Name"
 msgstr "Nome da rifa"
@@ -2375,27 +2715,39 @@ msgstr "Nome da rifa"
 msgid "Raffle Name Required"
 msgstr "Nome da rifa Obrigatório"
 
+#: includes/RafflePlayWoo_LifeCycle.php:2519
+#: includes/RafflePlayWoo_LifeCycle.php:4842
+msgid "Raffle Number of tickets"
+msgstr "Sorteio Número de bilhetes"
+
 #: includes/docs/RafflePlayWoo_Docs_Installation.php:21
 msgid "Raffle Number or Tickets"
 msgstr "Número do sorteio ou bilhetes de loteria"
 
+#: includes/RafflePlayWoo_LifeCycle.php:2548
+#: includes/RafflePlayWoo_LifeCycle.php:4815
+#: includes/RafflePlayWoo_LifeCycle.php:4869
 #: includes/docs/RafflePlayWoo_Docs_Installation.php:19
 msgid "Raffle Play Product"
 msgstr "Produto de jogo de rifa"
 
-#. Name of the plugin
 #: raffle-play-woo.php:35 raffle-play-woo.php:41 raffle-play-woo.php:47
+#: includes/RafflePlayWoo_LifeCycle.php:4652
 msgid "Raffle Play Woo"
 msgstr "Sorteio Woo"
 
-#. Description of the plugin
-msgid "Raffle Play Woo - Premium"
-msgstr "Sorteio Play Woo - Premium"
+#: includes/RafflePlayWoo_LifeCycle.php:2480
+msgid "Raffle Product"
+msgstr "Produto da rifa"
 
 #: includes/docs/RafflePlayWoo_Docs_DefaultRaffle.php:55
 #: includes/w/main/W_RafflePlayWoo_Main_General.php:268
 msgid "Raffle Products"
 msgstr "Produtos de rifas"
+
+#: includes/RafflePlayWoo_LifeCycle.php:2455
+msgid "Raffle Settings"
+msgstr "Configurações da rifa"
 
 #: includes/docs/RafflePlayWoo_Docs_DefaultRaffle.php:40
 #: includes/docs/RafflePlayWoo_Docs_DefaultRaffle.php:45
@@ -2413,19 +2765,20 @@ msgid "Raffle Ticket"
 msgstr "Bilhete de rifa"
 
 #: includes/d/D_RafflePlayWoo_Reports.php:975
-#: includes/w/W_RafflePlayWoo_Reports.php:287
+#: includes/w/W_RafflePlayWoo_Reports.php:300
 msgid "Raffle Ticket No"
 msgstr "Bilhete de Rifa No"
 
-#: includes/w/W_RafflePlayWoo_Promotion.php:289
+#: includes/RafflePlayWoo_LifeCycle.php:2570
+#: includes/w/W_RafflePlayWoo_Promotion.php:294
 msgid "Raffle Tickets"
 msgstr "Bilhetes de rifa"
 
-#: includes/RafflePlayWoo_Plugin.php:330
+#: includes/RafflePlayWoo_Plugin.php:331
 msgid "Raffle tickets are Generated and Displayed at Checkout - Turn Off"
 msgstr "Os bilhetes de rifa são gerados e exibidos no checkout - Desativar"
 
-#: includes/w/W_RafflePlayWoo_MainPage.php:145
+#: includes/w/W_RafflePlayWoo_MainPage.php:154
 msgid "Raffle Tickets Info"
 msgstr "Informações sobre os bilhetes de loteria"
 
@@ -2441,20 +2794,26 @@ msgstr "Os bilhetes de rifa não serão gerados se estiverem marcados"
 msgid "Raffle will end"
 msgstr "O sorteio terminará"
 
-#: includes/w/W_RafflePlayWoo_MainPage.php:287
+#: includes/w/W_RafflePlayWoo_MainPage.php:296
 #, php-format
 msgid "Raffle will end (end date - %s)"
 msgstr "O sorteio terminará (data final - %s)"
 
-#: includes/w/W_RafflePlayWoo_Raffles.php:13
+#: includes/RafflePlayWoo_LifeCycle.php:316
+#: includes/w/W_RafflePlayWoo_Raffles.php:17
 msgid "Raffles"
 msgstr "Rifas"
+
+#: includes/RafflePlayWoo_LifeCycle.php:2537
+#: includes/RafflePlayWoo_LifeCycle.php:4858
+msgid "Raffles List"
+msgstr "Lista de rifas"
 
 #: includes/docs/RafflePlayWoo_Docs_RafflesSetup.php:3
 msgid "Raffles Setup"
 msgstr "Sorteios"
 
-#: includes/w/W_RafflePlayWoo_ViewPage.php:348
+#: includes/w/W_RafflePlayWoo_ViewPage.php:351
 msgid "Random from available tickets"
 msgstr "Aleatório entre os ingressos disponíveis"
 
@@ -2467,8 +2826,8 @@ msgid "Records Deleted"
 msgstr "Registros Eliminados"
 
 #: includes/w/W_RafflePlayWoo_Lucky.php:25
-#: includes/w/W_RafflePlayWoo_MainPage.php:729
-#: includes/w/W_RafflePlayWoo_Raffles.php:360
+#: includes/w/W_RafflePlayWoo_MainPage.php:738
+#: includes/w/W_RafflePlayWoo_Raffles.php:364
 msgid "Red"
 msgstr "Vermelho"
 
@@ -2488,30 +2847,32 @@ msgstr "Versão 5.9.0 - 2024-Fev-18"
 msgid "Release 6.0.0  - 2024-Mar-23"
 msgstr "Versão 6.0.0 - 2024-Mar-23"
 
+#: includes/releases/RafflePlayWoo_Release_62.php:7
+msgid "Release 6.2  - 2024-Apr-25"
+msgstr "Versão 6.2 - 2024-Abr-25"
+
 #: includes/w/W_RafflePlayWoo_Releases.php:13
 msgid "Release Notes"
 msgstr "Notas de lançamento"
 
+#: includes/RafflePlayWoo_LifeCycle.php:398
 #: includes/w/W_RafflePlayWoo_Releases.php:21
 msgid "Releases"
 msgstr "Lançamentos"
 
-#: includes/w/W_RafflePlayWoo_Reports.php:239
+#: includes/w/W_RafflePlayWoo_Reports.php:249
 msgid "Report Columns"
 msgstr "Colunas de relatório"
 
-#: includes/w/W_RafflePlayWoo_Reports.php:172
+#: includes/w/W_RafflePlayWoo_Reports.php:182
 msgid "Report Settings"
 msgstr "Configurações do relatório"
 
+#: includes/RafflePlayWoo_LifeCycle.php:364
 #: includes/docs/RafflePlayWoo_Docs_Reports.php:3
-#: includes/w/W_RafflePlayWoo_Reports.php:31
+#: includes/w/W_RafflePlayWoo_Reports.php:41
 msgid "Reports"
 msgstr "Relatórios"
-
-#: includes/w/main/W_RafflePlayWoo_Main_SearchTickets.php:64
-msgid "Required"
-msgstr "Necessário"
 
 #: includes/w/main/W_RafflePlayWoo_Main_GenCheckout.php:65
 msgid "Reserve time message"
@@ -2530,7 +2891,7 @@ msgid "Reserved time for tickets at checkout, show countdown."
 msgstr ""
 "Tempo reservado para os ingressos no checkout, contagem regressiva do show."
 
-#: includes/w/W_RafflePlayWoo_MainPage.php:430
+#: includes/w/W_RafflePlayWoo_MainPage.php:439
 msgid ""
 "Restrict attachement only for Order with raffle products, or let all orders "
 "to have pdf attachment"
@@ -2538,7 +2899,7 @@ msgstr ""
 "Restringir anexo somente para Pedidos com produtos de rifa, ou deixar que "
 "todos os pedidos tenham anexo em pdf"
 
-#: includes/w/W_RafflePlayWoo_MainPage.php:428
+#: includes/w/W_RafflePlayWoo_MainPage.php:437
 msgid "Restrict attachment only for Orders with: "
 msgstr "Restringir a fixação somente para pedidos com:"
 
@@ -2550,15 +2911,15 @@ msgstr ""
 "Restringir o usuário de acrescentar rifas mistas no checkout. Alguns "
 "clientes querem apenas um bilhete de rifa no checkout"
 
-#: includes/w/W_RafflePlayWoo_Promotion.php:42
+#: includes/w/W_RafflePlayWoo_Promotion.php:47
 msgid "Reward customers with free raffle tickets for each purchase they make"
 msgstr ""
 "Recompense os clientes com bilhetes de rifa gratuitos para cada compra que "
 "fizerem"
 
-#: includes/w/W_RafflePlayWoo_Promotion.php:61
-#: includes/w/W_RafflePlayWoo_Promotion.php:101
-#: includes/w/W_RafflePlayWoo_Promotion.php:269
+#: includes/w/W_RafflePlayWoo_Promotion.php:66
+#: includes/w/W_RafflePlayWoo_Promotion.php:106
+#: includes/w/W_RafflePlayWoo_Promotion.php:274
 msgid "Rules"
 msgstr "Regras"
 
@@ -2566,7 +2927,7 @@ msgstr "Regras"
 msgid "Run Fix"
 msgstr "Correção"
 
-#: includes/w/W_RafflePlayWoo_Reports.php:205
+#: includes/w/W_RafflePlayWoo_Reports.php:215
 msgid "Running Multiple Raffles at the same time"
 msgstr "Realização de rifas múltiplas ao mesmo tempo"
 
@@ -2574,16 +2935,16 @@ msgstr "Realização de rifas múltiplas ao mesmo tempo"
 msgid "Sales by Country and County"
 msgstr "Vendas por país e região"
 
-#: includes/w/W_RafflePlayWoo_Reports.php:99
+#: includes/w/W_RafflePlayWoo_Reports.php:109
 msgid "Sales by Country&County"
 msgstr "Vendas por país e país"
 
 #: includes/d/D_RafflePlayWoo_Reports.php:152
-#: includes/w/W_RafflePlayWoo_Reports.php:135
+#: includes/w/W_RafflePlayWoo_Reports.php:145
 msgid "Sales by Product"
 msgstr "Vendas por produto"
 
-#: includes/w/W_RafflePlayWoo_Reports.php:216
+#: includes/w/W_RafflePlayWoo_Reports.php:226
 msgid ""
 "Sales by Product will retrieve the sale based on the product price and "
 "quantity. When used coupons, the sale price is not retrieved correctly"
@@ -2593,7 +2954,7 @@ msgstr ""
 "corretamente"
 
 #: includes/d/D_RafflePlayWoo_Reports.php:146
-#: includes/w/W_RafflePlayWoo_Reports.php:92
+#: includes/w/W_RafflePlayWoo_Reports.php:102
 msgid "Sales by Region/County"
 msgstr "Vendas por região/país"
 
@@ -2602,12 +2963,13 @@ msgid "Same as the above one. The check is done on update cart"
 msgstr ""
 "O mesmo que o anterior. A verificação é feita no carrinho de atualização"
 
-#: includes/w/W_RafflePlayWoo_Lucky.php:161
-#: includes/w/W_RafflePlayWoo_MainPage.php:49
-#: includes/w/W_RafflePlayWoo_MainPage.php:1331
-#: includes/w/W_RafflePlayWoo_Promotion.php:456
-#: includes/w/W_RafflePlayWoo_Raffles.php:496
-#: includes/w/W_RafflePlayWoo_Winners.php:112
+#: includes/w/W_RafflePlayWoo_Lucky.php:166
+#: includes/w/W_RafflePlayWoo_MainPage.php:52
+#: includes/w/W_RafflePlayWoo_MainPage.php:1344
+#: includes/w/W_RafflePlayWoo_Promotion.php:461
+#: includes/w/W_RafflePlayWoo_Raffles.php:500
+#: includes/w/W_RafflePlayWoo_Winners.php:116
+#: includes/w/promotion/W_RafflePlayWoo_Promotion_Tabs.php:116
 msgid "Save"
 msgstr "Salvar"
 
@@ -2615,11 +2977,13 @@ msgstr "Salvar"
 msgid "Saved"
 msgstr "Salvo"
 
-#: includes/RafflePlayWoo_Plugin.php:327
+#: includes/RafflePlayWoo_Plugin.php:328
+#: includes/w/promotion/W_RafflePlayWoo_Promotion_Tabs.php:120
 msgid "Saving ..."
 msgstr "Salvando ..."
 
-#: includes/templates/customer_search.php:18
+#: includes/templates/customer_search.php:19
+#: includes/templates/product_raffle_tab.php:185
 msgid "Search"
 msgstr "Pesquisa"
 
@@ -2631,13 +2995,18 @@ msgstr "Pesquisar por"
 msgid "Seconds"
 msgstr "Segundos"
 
-#: includes/w/W_RafflePlayWoo_MainPage.php:1088
+#: includes/w/W_RafflePlayWoo_MainPage.php:1097
 msgid "Seconds Label"
 msgstr "Etiqueta de segundos"
 
-#: includes/w/W_RafflePlayWoo_Lucky.php:403
-#: includes/w/W_RafflePlayWoo_MainPage.php:721
-#: includes/w/W_RafflePlayWoo_Raffles.php:352
+#: includes/RafflePlayWoo_LifeCycle.php:2539
+#: includes/RafflePlayWoo_LifeCycle.php:4860
+msgid "Select a raffle for this product"
+msgstr "Selecione uma rifa para este produto"
+
+#: includes/w/W_RafflePlayWoo_Lucky.php:408
+#: includes/w/W_RafflePlayWoo_MainPage.php:730
+#: includes/w/W_RafflePlayWoo_Raffles.php:356
 msgid "Select image for background ticket. (Select custom to add your own)"
 msgstr ""
 "Selecione a imagem para o tíquete de fundo. (Selecione personalizado para "
@@ -2662,24 +3031,32 @@ msgstr "Loop da loja Título do item"
 msgid "Shortcode"
 msgstr "Código de atalho"
 
-#: includes/w/main/W_RafflePlayWoo_Main_SearchTickets.php:141
+#: includes/w/main/W_RafflePlayWoo_Main_SearchTickets.php:154
 msgid "Shortcode Generated"
 msgstr "Código curto gerado"
 
-#: includes/w/main/W_RafflePlayWoo_Main_SearchTickets.php:167
+#: includes/w/main/W_RafflePlayWoo_Main_SearchTickets.php:180
 msgid "Shortcode Id - Enter unique id for this shortcode before copy"
 msgstr ""
 "Shortcode Id - Insira um ID exclusivo para esse shortcode antes de copiar"
 
-#: includes/w/W_RafflePlayWoo_MainPage.php:98
+#: includes/RafflePlayWoo_LifeCycle.php:1623
+msgid "Shortcode id not matching"
+msgstr "O ID do código curto não está correspondendo"
+
+#: includes/w/W_RafflePlayWoo_MainPage.php:101
 msgid "Shortcode Info Raffle"
 msgstr "Shortcode Info Raffle"
 
-#: includes/w/W_RafflePlayWoo_MainPage.php:946
+#: includes/w/W_RafflePlayWoo_MainPage.php:955
 msgid "Shortcode Info Raffle Data"
 msgstr "Shortcode Info Raffle Data"
 
-#: includes/w/W_RafflePlayWoo_Lucky.php:184
+#: includes/RafflePlayWoo_LifeCycle.php:1617
+msgid "Shortcode not found"
+msgstr "Código curto não encontrado"
+
+#: includes/w/W_RafflePlayWoo_Lucky.php:189
 msgid "Shortcode to display Lucky Numbers"
 msgstr "Shortcode para exibir números da sorte"
 
@@ -2687,7 +3064,7 @@ msgstr "Shortcode para exibir números da sorte"
 msgid "Should be greater than zero"
 msgstr "Deve ser maior que zero"
 
-#: includes/w/W_RafflePlayWoo_Promotion.php:224
+#: includes/w/W_RafflePlayWoo_Promotion.php:229
 msgid "Show a message to explain in case someone will try."
 msgstr "Mostre uma mensagem para explicar, caso alguém tente."
 
@@ -2695,8 +3072,8 @@ msgstr "Mostre uma mensagem para explicar, caso alguém tente."
 msgid "Show Countdown for Reserved time"
 msgstr "Mostrar contagem regressiva para o tempo reservado"
 
-#: includes/w/W_RafflePlayWoo_Raffles.php:389
-#: includes/w/W_RafflePlayWoo_Raffles.php:417
+#: includes/w/W_RafflePlayWoo_Raffles.php:393
+#: includes/w/W_RafflePlayWoo_Raffles.php:421
 msgid ""
 "Show Countdown if Raffle has start date or end date set for the products "
 "linked to this raffle"
@@ -2713,11 +3090,11 @@ msgstr ""
 "Mostrar contagem regressiva se a rifa tiver data de início ou data de "
 "término definida para os produtos vinculados a essa rifa."
 
-#: includes/w/W_RafflePlayWoo_Raffles.php:413
+#: includes/w/W_RafflePlayWoo_Raffles.php:417
 msgid "Show Countdown on Card Product"
 msgstr "Mostrar contagem regressiva no produto do cartão"
 
-#: includes/w/W_RafflePlayWoo_Raffles.php:385
+#: includes/w/W_RafflePlayWoo_Raffles.php:389
 #: includes/w/main/W_RafflePlayWoo_Main_General.php:432
 msgid "Show Countdown on Product Page"
 msgstr "Mostrar contagem regressiva na página do produto"
@@ -2726,23 +3103,43 @@ msgstr "Mostrar contagem regressiva na página do produto"
 msgid "Show Countdown on Shop Grid Cards"
 msgstr "Mostrar contagem regressiva nos cartões de grade da loja"
 
+#: includes/w/main/W_RafflePlayWoo_Main_ProductTab.php:113
+msgid "Show Customer City"
+msgstr "Mostrar cidade do cliente"
+
+#: includes/w/main/W_RafflePlayWoo_Main_ProductTab.php:127
+msgid "Show Customer Country"
+msgstr "Mostrar país do cliente"
+
+#: includes/w/main/W_RafflePlayWoo_Main_ProductTab.php:99
+msgid "Show Customer Name"
+msgstr "Mostrar nome do cliente"
+
+#: includes/w/main/W_RafflePlayWoo_Main_ProductTab.php:85
+msgid "Show Last Orders (limit)"
+msgstr "Mostrar últimos pedidos (limite)"
+
+#: includes/w/main/W_RafflePlayWoo_Main_ProductTab.php:17
+msgid "Show Product Raffle Tab"
+msgstr "Mostrar a guia Sorteio de produtos"
+
 #: includes/w/main/W_RafflePlayWoo_Main_General.php:640
 msgid "Show Progress bar if the raffle has limited number of tickets."
 msgstr ""
 "Mostrar barra de progresso se a rifa tiver um número limitado de bilhetes."
 
-#: includes/w/W_RafflePlayWoo_Raffles.php:444
+#: includes/w/W_RafflePlayWoo_Raffles.php:448
 msgid ""
 "Show Progress Bar in the product page. Position is set in the Main Settings"
 msgstr ""
 "Mostrar barra de progresso na página do produto. A posição é definida nas "
 "Configurações principais"
 
-#: includes/w/W_RafflePlayWoo_Raffles.php:466
+#: includes/w/W_RafflePlayWoo_Raffles.php:470
 msgid "Show Progress Bar on Card Product"
 msgstr "Mostrar barra de progresso no produto do cartão"
 
-#: includes/w/W_RafflePlayWoo_Raffles.php:470
+#: includes/w/W_RafflePlayWoo_Raffles.php:474
 msgid ""
 "Show Progress Bar on Loop Card (eg: shop page). Position is set in the Main "
 "Settings"
@@ -2750,7 +3147,7 @@ msgstr ""
 "Mostrar barra de progresso no cartão de loop (por exemplo, página da loja). "
 "A posição é definida nas Configurações principais"
 
-#: includes/w/W_RafflePlayWoo_Raffles.php:440
+#: includes/w/W_RafflePlayWoo_Raffles.php:444
 #: includes/w/main/W_RafflePlayWoo_Main_General.php:566
 msgid "Show Progress Bar on Product Page"
 msgstr "Mostrar barra de progresso na página do produto"
@@ -2759,7 +3156,7 @@ msgstr "Mostrar barra de progresso na página do produto"
 msgid "Show Progress Bar on Shop Grid Cards"
 msgstr "Mostrar barra de progresso nos cartões de grade da loja"
 
-#: includes/w/W_RafflePlayWoo_MainPage.php:1214
+#: includes/w/W_RafflePlayWoo_MainPage.php:1223
 msgid "Show Progress Bar only for limited raffle tickets"
 msgstr "Mostrar barra de progresso somente para bilhetes de rifa limitados"
 
@@ -2768,34 +3165,59 @@ msgid "Show Progress Bar, if the raffle has limited number of tickets"
 msgstr ""
 "Mostrar barra de progresso, se a rifa tiver um número limitado de bilhetes"
 
+#: includes/w/main/W_RafflePlayWoo_Main_ProductTab.php:141
+msgid "Show Purchased at"
+msgstr "Show Comprado em"
+
 #: includes/docs/RafflePlayWoo_Docs_DefaultRaffle.php:81
 msgid "Show raffle name"
 msgstr "Mostrar o nome da rifa"
 
-#: includes/w/W_RafflePlayWoo_MainPage.php:682
+#: includes/w/W_RafflePlayWoo_MainPage.php:691
 msgid "Show Raffle Tickets in Woocommerce Orders Table View"
 msgstr ""
 "Mostrar bilhetes de rifa na exibição de tabela de pedidos do Woocommerce"
 
-#: includes/w/W_RafflePlayWoo_MainPage.php:906
+#: includes/w/main/W_RafflePlayWoo_Main_ProductTab.php:31
+msgid "Show Table as Data Table"
+msgstr "Mostrar tabela como tabela de dados"
+
+#: includes/w/W_RafflePlayWoo_MainPage.php:915
 msgid "Show Tickets Grouped by:"
 msgstr "Ingressos de shows agrupados por:"
 
-#: includes/w/W_RafflePlayWoo_MainPage.php:699
-#: includes/w/W_RafflePlayWoo_Raffles.php:332
+#: includes/w/W_RafflePlayWoo_MainPage.php:708
+#: includes/w/W_RafflePlayWoo_Raffles.php:336
 msgid ""
 "Show Tickets Number with Raffle image in background (Thank you Page / Email )"
 msgstr ""
 "Mostrar número de ingressos com a imagem da rifa em fundo (Página de "
 "agradecimento / Email )"
 
-#: includes/w/W_RafflePlayWoo_Lucky.php:367
+#: includes/templates/product_raffle_tab.php:184
+#, php-format
+msgid "Showing page %s of %s"
+msgstr "Exibindo a página %s de %s"
+
+#: includes/w/W_RafflePlayWoo_Lucky.php:372
 msgid "Sold"
 msgstr "Vendido"
 
 #: includes/RafflePlayWoo_Plugin.php:300
 msgid "Sold Tickets"
 msgstr "Bilhetes vendidos"
+
+#: includes/w/main/W_RafflePlayWoo_Main_ProductTab.php:215
+msgid "Sold Time Hours ago (less than 24 hours)"
+msgstr "Tempo de venda Horas atrás (menos de 24 horas)"
+
+#: includes/w/main/W_RafflePlayWoo_Main_ProductTab.php:227
+msgid "Sold Time Minutes ago (less than 1 hour)"
+msgstr "Tempo de venda Minutos atrás (menos de 1 hora)"
+
+#: includes/RafflePlayWoo_LifeCycle.php:795
+msgid "Some data to display for this variation."
+msgstr "Alguns dados a serem exibidos para essa variação."
 
 #: includes/w/main/W_RafflePlayWoo_Main_General.php:555
 #: includes/w/main/W_RafflePlayWoo_Main_General.php:690
@@ -2807,7 +3229,7 @@ msgstr ""
 "aplicados à página."
 
 #: includes/RafflePlayWoo_Plugin.php:295
-#: includes/w/W_RafflePlayWoo_Raffles.php:206
+#: includes/w/W_RafflePlayWoo_Raffles.php:210
 msgid "Start Date"
 msgstr "Data de início"
 
@@ -2819,11 +3241,11 @@ msgstr ""
 "início"
 
 #: includes/RafflePlayWoo_Plugin.php:287
-#: includes/w/W_RafflePlayWoo_Raffles.php:78
+#: includes/w/W_RafflePlayWoo_Raffles.php:82
 msgid "Start Ticket"
 msgstr "Inicio Ticket"
 
-#: includes/w/W_RafflePlayWoo_MainPage.php:1099
+#: includes/w/W_RafflePlayWoo_MainPage.php:1108
 msgid "Starts In Label"
 msgstr "Começa no rótulo"
 
@@ -2844,15 +3266,16 @@ msgid "Stop Reserving Tickets after the Time Cycles have passed"
 msgstr ""
 "Parar de reservar bilhetes depois que os ciclos de tempo tiverem passado"
 
-#: includes/w/W_RafflePlayWoo_Info.php:156
+#: includes/w/W_RafflePlayWoo_Info.php:157
 msgid "Support & Updates End Date"
 msgstr "Suporte & Atualizações Data final"
 
-#: includes/w/W_RafflePlayWoo_MainPage.php:873
+#: includes/w/W_RafflePlayWoo_MainPage.php:882
 msgid "Tab Location"
 msgstr "Localização da guia"
 
-#: includes/w/W_RafflePlayWoo_MainPage.php:861
+#: includes/w/W_RafflePlayWoo_MainPage.php:870
+#: includes/w/main/W_RafflePlayWoo_Main_ProductTab.php:53
 msgid "Tab Name"
 msgstr "Nome da guia"
 
@@ -2864,18 +3287,19 @@ msgstr "Término da rifa"
 msgid "Terminate Raffle Now"
 msgstr "Terminar a rifa agora"
 
-#: includes/w/W_RafflePlayWoo_Raffles.php:256
+#: includes/w/W_RafflePlayWoo_Raffles.php:260
 #: includes/w/main/W_RafflePlayWoo_Main_General.php:231
 msgid "Terminate Raffle on Buy Out Product"
 msgstr "Encerrar a rifa na compra do produto"
 
+#: includes/RafflePlayWoo_LifeCycle.php:5760
 #: includes/RafflePlayWoo_Plugin.php:280
-#: includes/w/W_RafflePlayWoo_Raffles.php:100
+#: includes/w/W_RafflePlayWoo_Raffles.php:104
 msgid "Terminated"
 msgstr "Encerrado"
 
 #: includes/RafflePlayWoo_Plugin.php:298
-#: includes/w/W_RafflePlayWoo_ViewPage.php:28
+#: includes/w/W_RafflePlayWoo_ViewPage.php:31
 msgid "Test"
 msgstr "Teste"
 
@@ -2883,22 +3307,27 @@ msgstr "Teste"
 msgid "Test Info"
 msgstr "Informações de teste"
 
-#: includes/w/W_RafflePlayWoo_MainPage.php:814
-#: includes/w/W_RafflePlayWoo_MainPage.php:1245
-#: includes/w/W_RafflePlayWoo_ViewPage.php:253
+#: includes/w/W_RafflePlayWoo_MainPage.php:823
+#: includes/w/W_RafflePlayWoo_MainPage.php:1254
+#: includes/w/W_RafflePlayWoo_ViewPage.php:256
 msgid "Text Color"
 msgstr "Cor do texto"
 
-#: includes/w/W_RafflePlayWoo_MainPage.php:802
-#: includes/w/W_RafflePlayWoo_ViewPage.php:243
+#: includes/w/promotion/W_RafflePlayWoo_Promotion_Tabs.php:53
+#: includes/w/promotion/W_RafflePlayWoo_Promotion_Tabs.php:92
+msgid "Text over image (html accepted)"
+msgstr "Texto sobre imagem (html aceito)"
+
+#: includes/w/W_RafflePlayWoo_MainPage.php:811
+#: includes/w/W_RafflePlayWoo_ViewPage.php:246
 msgid "Text Size"
 msgstr "Tamanho do texto"
 
-#: includes/w/W_RafflePlayWoo_MainPage.php:1229
+#: includes/w/W_RafflePlayWoo_MainPage.php:1238
 msgid "Text to display"
 msgstr "Texto a ser exibido"
 
-#: includes/w/W_RafflePlayWoo_MainPage.php:1301
+#: includes/w/W_RafflePlayWoo_MainPage.php:1310
 msgid "Text to display, for shortcode use the following text replaces"
 msgstr ""
 "Texto a ser exibido; para o shortcode, use o seguinte texto como substituto"
@@ -2907,7 +3336,7 @@ msgstr ""
 msgid "That's the starting point of the raffle tickets."
 msgstr "Esse é o ponto de partida da rifa."
 
-#: includes/w/W_RafflePlayWoo_MainPage.php:1120
+#: includes/w/W_RafflePlayWoo_MainPage.php:1129
 msgid ""
 "The above settings are used to display the raffle countdown in the product "
 "page"
@@ -2915,7 +3344,7 @@ msgstr ""
 "As configurações acima são usadas para exibir a contagem regressiva do "
 "sorteio na página do produto"
 
-#: includes/w/W_RafflePlayWoo_MainPage.php:965
+#: includes/w/W_RafflePlayWoo_MainPage.php:974
 msgid "The code with other plugin integration is found "
 msgstr "O código com outra integração de plug-in é encontrado"
 
@@ -2945,7 +3374,7 @@ msgstr ""
 "O Sorteio Padrão é o sorteio principal, e todos os outros sorteios criados "
 "herdam algumas das configurações do mesmo"
 
-#: includes/w/W_RafflePlayWoo_MainPage.php:1238
+#: includes/w/W_RafflePlayWoo_MainPage.php:1247
 msgid "The keywords will be replaced with the numbers when displayed"
 msgstr "As palavras-chave serão substituídas pelos números quando exibidas"
 
@@ -2971,14 +3400,14 @@ msgstr ""
 "temas alteram a posição dos ganchos com estilo diferente ou html aplicado à "
 "página."
 
-#: includes/RafflePlayWoo_Plugin.php:332
+#: includes/RafflePlayWoo_Plugin.php:333
 msgid ""
 "The Raffle does not generate tickets randomly - Change to random generated"
 msgstr ""
 "O sorteio não gera bilhetes aleatoriamente - Altere para gerados "
 "aleatoriamente"
 
-#: includes/RafflePlayWoo_Plugin.php:331
+#: includes/RafflePlayWoo_Plugin.php:332
 msgid "The Raffle does not have limited tickets - Put a limit"
 msgstr "A rifa não tem bilhetes limitados - Coloque um limite"
 
@@ -3002,7 +3431,7 @@ msgstr ""
 msgid "The raffle is set as terminated"
 msgstr "A rifa é definida como terminada"
 
-#: includes/w/W_RafflePlayWoo_Raffles.php:258
+#: includes/w/W_RafflePlayWoo_Raffles.php:262
 msgid ""
 "The raffle will be set to terminated if the \"Buyout Product\" is out of "
 "stock."
@@ -3029,11 +3458,11 @@ msgstr ""
 msgid "The raffle will have a limited number of tickets"
 msgstr "A rifa terá um número limitado de bilhetes"
 
-#: includes/w/W_RafflePlayWoo_Promotion.php:223
+#: includes/w/W_RafflePlayWoo_Promotion.php:228
 msgid "The system will do it automatically based on the rules"
 msgstr "O sistema fará isso automaticamente com base nas regras"
 
-#: includes/w/W_RafflePlayWoo_Raffles.php:185
+#: includes/w/W_RafflePlayWoo_Raffles.php:189
 #: includes/w/main/W_RafflePlayWoo_Main_General.php:126
 msgid "The tickets will be generated and shown at checkout page"
 msgstr "Os tíquetes serão gerados e exibidos na página de checkout"
@@ -3061,7 +3490,7 @@ msgstr ""
 "Esses tíquetes são contados como comprados porque estão reservados para o "
 "cliente por um período específico"
 
-#: includes/w/W_RafflePlayWoo_Promotion.php:230
+#: includes/w/W_RafflePlayWoo_Promotion.php:235
 msgid ""
 "This is a promotional raffle, based on your cart value we award free entry "
 "tickets to raffle."
@@ -3069,7 +3498,7 @@ msgstr ""
 "Esta é uma rifa promocional. Com base no valor do seu carrinho, concedemos "
 "bilhetes de entrada gratuitos para a rifa."
 
-#: includes/RafflePlayWoo_Plugin.php:334
+#: includes/RafflePlayWoo_Plugin.php:335
 msgid "This is a won ticket, are you sure?"
 msgstr "Este é um bilhete ganho, tem certeza?"
 
@@ -3086,12 +3515,12 @@ msgstr ""
 "clientes associados"
 
 #: includes/RafflePlayWoo_Plugin.php:259
-#: includes/w/W_RafflePlayWoo_ViewPage.php:419
-#: includes/w/W_RafflePlayWoo_Winners.php:88
+#: includes/w/W_RafflePlayWoo_ViewPage.php:422
+#: includes/w/W_RafflePlayWoo_Winners.php:92
 msgid "Ticket"
 msgstr "Bilhete"
 
-#: includes/RafflePlayWoo_Plugin.php:320
+#: includes/RafflePlayWoo_Plugin.php:321
 msgid "Ticket Changed Successfully"
 msgstr "Ticket alterado com sucesso"
 
@@ -3099,27 +3528,31 @@ msgstr "Ticket alterado com sucesso"
 msgid "Ticket From"
 msgstr "Bilhete de"
 
-#: includes/w/W_RafflePlayWoo_MainPage.php:778
-#: includes/w/W_RafflePlayWoo_ViewPage.php:225
+#: includes/w/W_RafflePlayWoo_MainPage.php:787
+#: includes/w/W_RafflePlayWoo_ViewPage.php:228
 msgid "Ticket Height"
 msgstr "Altura do bilhete"
 
 #: includes/docs/RafflePlayWoo_Docs_DefaultRaffle.php:97
-#: includes/w/W_RafflePlayWoo_MainPage.php:191
+#: includes/w/W_RafflePlayWoo_MainPage.php:200
 msgid "Ticket Info Position"
 msgstr "Posição das informações do bilhete"
 
-#: includes/w/W_RafflePlayWoo_Winners.php:91
+#: includes/w/W_RafflePlayWoo_Winners.php:95
 msgid "Ticket Number"
 msgstr "Número do bilhete"
 
-#: includes/w/W_RafflePlayWoo_Raffles.php:114
+#: includes/RafflePlayWoo_LifeCycle.php:5953
+msgid "Ticket Number does not exist"
+msgstr "O número do bilhete não existe"
+
+#: includes/w/W_RafflePlayWoo_Raffles.php:118
 #: includes/w/main/W_RafflePlayWoo_Main_General.php:147
 msgid "Ticket Number Leading Zeros"
 msgstr "Número do bilhete Zeros à esquerda"
 
 #: includes/docs/RafflePlayWoo_Docs_DefaultRaffle.php:35
-#: includes/w/W_RafflePlayWoo_Raffles.php:145
+#: includes/w/W_RafflePlayWoo_Raffles.php:149
 #: includes/w/main/W_RafflePlayWoo_Main_General.php:174
 msgid "Ticket Prefix"
 msgstr "Prefixo do bilhete"
@@ -3128,8 +3561,8 @@ msgstr "Prefixo do bilhete"
 msgid "Ticket To"
 msgstr "Bilhete para"
 
-#: includes/w/W_RafflePlayWoo_MainPage.php:765
-#: includes/w/W_RafflePlayWoo_ViewPage.php:215
+#: includes/w/W_RafflePlayWoo_MainPage.php:774
+#: includes/w/W_RafflePlayWoo_ViewPage.php:218
 msgid "Ticket Width"
 msgstr "Largura do tíquete"
 
@@ -3157,7 +3590,7 @@ msgstr ""
 msgid "Tickets Info"
 msgstr "Informações sobre ingressos"
 
-#: includes/w/W_RafflePlayWoo_MainPage.php:170
+#: includes/w/W_RafflePlayWoo_MainPage.php:179
 msgid "Tickets Purchased"
 msgstr "Ingressos Comprados"
 
@@ -3169,16 +3602,16 @@ msgstr "Os tíquetes não estarão mais visíveis no checkout"
 msgid "Tickets will only be generated for these order statuses"
 msgstr "Os tíquetes só serão gerados para esses status de pedido"
 
-#: includes/w/W_RafflePlayWoo_Reports.php:58
-#: includes/w/W_RafflePlayWoo_ViewPage.php:160
+#: includes/w/W_RafflePlayWoo_Reports.php:68
+#: includes/w/W_RafflePlayWoo_ViewPage.php:163
 msgid "To"
 msgstr "Para"
 
-#: includes/w/W_RafflePlayWoo_Lucky.php:437
+#: includes/w/W_RafflePlayWoo_Lucky.php:442
 msgid "to display link to product (Thank you page / Email)"
 msgstr "para exibir o link para o produto (página de agradecimento/e-mail)"
 
-#: includes/w/W_RafflePlayWoo_MainPage.php:338
+#: includes/w/W_RafflePlayWoo_MainPage.php:347
 msgid ""
 "To display messages in custom page, copy the shortcode, change the it to "
 "match the raffle id and paste it in custom page"
@@ -3191,7 +3624,7 @@ msgid "To display the raffle name add show_raffle_name in the shortcode"
 msgstr ""
 "Para exibir o nome do sorteio, adicionar show_raffle_name no código de atalho"
 
-#: includes/w/W_RafflePlayWoo_MainPage.php:344
+#: includes/w/W_RafflePlayWoo_MainPage.php:353
 msgid "To show raffle name add (show_raffle_name='1') in the shortcode"
 msgstr ""
 "Para mostrar o nome do sorteio, adicionar (show_raffle_name='1') no código "
@@ -3215,7 +3648,7 @@ msgstr "Total"
 msgid "Total Tickets"
 msgstr "Total de ingressos"
 
-#: includes/w/W_RafflePlayWoo_MainPage.php:479
+#: includes/w/W_RafflePlayWoo_MainPage.php:488
 msgid "Two"
 msgstr "Dois"
 
@@ -3236,33 +3669,39 @@ msgid ""
 msgstr ""
 "Na página 'Produto' vá para a guia 'Geral' e você deve ver duas opções extras"
 
+#: includes/w/main/W_RafflePlayWoo_Main_ProductTab.php:259
+msgid "Unique identifier for the shortcode"
+msgstr "Identificador exclusivo para o shortcode"
+
 #: includes/templates/progressbar_info.php:55
 #: includes/templates/progressbar_info.php:56
 msgid "unlimited"
 msgstr "ilimitado"
 
-#: includes/w/W_RafflePlayWoo_Lucky.php:303
+#: includes/w/W_RafflePlayWoo_Lucky.php:308
 msgid "Up to 1000 random numbers displayed. Want more? Use filter "
 msgstr "Até 1.000 números aleatórios exibidos. Quer mais? Use o filtro"
 
-#: includes/w/W_RafflePlayWoo_ViewPage.php:365
+#: includes/w/W_RafflePlayWoo_ViewPage.php:368
 msgid ""
 "up to 1000 random tickets will be displayed, can be increased, use filter "
 msgstr ""
 "serão exibidos até 1.000 tíquetes aleatórios, que podem ser aumentados, use "
 "o filtro"
 
-#: includes/w/W_RafflePlayWoo_Promotion.php:221
+#: includes/w/W_RafflePlayWoo_Promotion.php:226
 msgid "Update / Delete / Add to Cart Promotional Product message"
 msgstr ""
 "Mensagem de atualização / exclusão / adição ao carrinho de compras de "
 "produtos promocionais"
 
 #: includes/docs/RafflePlayWoo_Docs_DefaultRaffle.php:147
+#, php-format
 msgid "Update Cart (exceeding tickets %d)"
 msgstr "Carrinho de atualização (excedendo bilhetes %d)"
 
-#: includes/w/W_RafflePlayWoo_MainPage.php:323
+#: includes/w/W_RafflePlayWoo_MainPage.php:332
+#, php-format
 msgid "Update Cart (limit on - exceeding tickets - %d)"
 msgstr "Carrinho de atualização (limite de - exceder ingressos - %d)"
 
@@ -3272,13 +3711,23 @@ msgstr ""
 "Atualizado - Compatível com o novo HPOS e com o armazenamento de pedidos "
 "antigos"
 
-#: includes/w/W_RafflePlayWoo_Lucky.php:435
+#: includes/w/promotion/W_RafflePlayWoo_Promotion_Tabs.php:82
+msgid "Url redirect when clicking on image (like url to product)"
+msgstr ""
+"Redirecionamento de URL ao clicar em uma imagem (como o URL do produto)"
+
+#: includes/w/W_RafflePlayWoo_Lucky.php:440
 msgid "Use"
 msgstr "Uso"
 
-#: includes/w/W_RafflePlayWoo_MainPage.php:1276
+#: includes/w/W_RafflePlayWoo_MainPage.php:1285
 msgid "Use spaces as delimiter"
 msgstr "Usar espaços como delimitador"
+
+#: includes/RafflePlayWoo_LifeCycle.php:2504
+#: includes/RafflePlayWoo_LifeCycle.php:4827
+msgid "Use Variation Product Raffle"
+msgstr "Use Variation Product Raffle"
 
 #: includes/docs/RafflePlayWoo_Docs_DefaultRaffle.php:176
 msgid "Used with 'Test' option in the settings"
@@ -3300,23 +3749,27 @@ msgstr ""
 "bilhetes aos usuários"
 
 #: includes/docs/RafflePlayWoo_Docs_DefaultRaffle.php:105
-#: includes/w/W_RafflePlayWoo_MainPage.php:73
+#: includes/w/W_RafflePlayWoo_MainPage.php:76
 msgid "User Messages"
 msgstr "Mensagens do usuário"
 
-#: includes/w/W_RafflePlayWoo_Info.php:212
+#: includes/w/W_RafflePlayWoo_Info.php:223
 msgid "Validate License"
 msgstr "Validar a licença"
 
-#: includes/w/W_RafflePlayWoo_Promotion.php:287
+#: includes/w/W_RafflePlayWoo_Promotion.php:292
 msgid "Value Above"
 msgstr "Valor acima"
+
+#: includes/RafflePlayWoo_LifeCycle.php:3753
+msgid "Variable"
+msgstr "Variável"
 
 #: includes/w/W_RafflePlayWoo_MainPage.php:30
 msgid "Version"
 msgstr "Versão"
 
-#: includes/w/W_RafflePlayWoo_MainPage.php:223
+#: includes/w/W_RafflePlayWoo_MainPage.php:232
 msgid "Very IMPORTANT to setup messages"
 msgstr "Muito IMPORTANTE para configurar as mensagens"
 
@@ -3324,14 +3777,23 @@ msgstr "Muito IMPORTANTE para configurar as mensagens"
 #: includes/releases/RafflePlayWoo_Release_584.php:10
 #: includes/releases/RafflePlayWoo_Release_590.php:11
 #: includes/releases/RafflePlayWoo_Release_600.php:11
+#: includes/releases/RafflePlayWoo_Release_62.php:11
 msgid "Video available"
 msgstr "Vídeo disponível"
 
-#: includes/w/W_RafflePlayWoo_Info.php:175
+#: includes/w/W_RafflePlayWoo_Info.php:176
 msgid "View"
 msgstr "Ver"
 
-#: includes/w/W_RafflePlayWoo_MainPage.php:400
+#: includes/w/main/W_RafflePlayWoo_Main_ProductTab.php:37
+msgid "View more here"
+msgstr "Veja mais aqui"
+
+#: includes/RafflePlayWoo_LifeCycle.php:3597
+msgid "View PDF"
+msgstr "Ver PDF"
+
+#: includes/w/W_RafflePlayWoo_MainPage.php:409
 #, fuzzy
 #| msgid "View PDF Attachment Documentation %s "
 msgid "View PDF Attachment Documentation "
@@ -3345,11 +3807,12 @@ msgstr "Exibir documentação do anexo em PDF %s"
 msgid "View Positions %s"
 msgstr "Exibir posições %s"
 
-#: includes/w/W_RafflePlayWoo_ViewPage.php:17
+#: includes/RafflePlayWoo_LifeCycle.php:332
+#: includes/w/W_RafflePlayWoo_ViewPage.php:20
 msgid "View Tickets"
 msgstr "Ver ingressos"
 
-#: includes/w/W_RafflePlayWoo_ViewPage.php:51
+#: includes/w/W_RafflePlayWoo_ViewPage.php:54
 msgid "View Tickets by Order"
 msgstr "Exibir ingressos por pedido"
 
@@ -3357,7 +3820,7 @@ msgstr "Exibir ingressos por pedido"
 msgid "View your sale by raffle"
 msgstr "Veja sua venda por sorteio"
 
-#: includes/w/W_RafflePlayWoo_ViewPage.php:75
+#: includes/w/W_RafflePlayWoo_ViewPage.php:78
 msgid "wait to load after changing status"
 msgstr "esperar para carregar depois de mudar de status"
 
@@ -3365,13 +3828,13 @@ msgstr "esperar para carregar depois de mudar de status"
 msgid "Warning. There is another column with same DB Meta Name"
 msgstr "Advertência. Há outra coluna com o mesmo nome DB Meta"
 
-#: includes/w/W_RafflePlayWoo_MainPage.php:962
+#: includes/w/W_RafflePlayWoo_MainPage.php:971
 #, fuzzy, php-format
 #| msgid "Watch explanation %s on this youtube video I made"
 msgid "Watch explanation %s and %s on this youtube videos I made"
 msgstr "Assista à explicação %s neste vídeo que fiz no YouTube"
 
-#: includes/w/W_RafflePlayWoo_Promotion.php:49
+#: includes/w/W_RafflePlayWoo_Promotion.php:54
 msgid "Watch promotional raffle setup video here"
 msgstr "Assista ao vídeo de preparação da rifa promocional aqui"
 
@@ -3379,7 +3842,7 @@ msgstr "Assista ao vídeo de preparação da rifa promocional aqui"
 msgid "Watch setup video"
 msgstr "Assista ao vídeo de configuração"
 
-#: includes/w/W_RafflePlayWoo_Lucky.php:116
+#: includes/w/W_RafflePlayWoo_Lucky.php:121
 msgid "Watch setup video here"
 msgstr "Assista ao vídeo de configuração aqui"
 
@@ -3387,12 +3850,18 @@ msgstr "Assista ao vídeo de configuração aqui"
 msgid "Watch the video on the right for better understanding."
 msgstr "Assista ao vídeo à direita para entender melhor."
 
+#: includes/RafflePlayWoo_LifeCycle.php:2500
+msgid "Watch video before proceding. How to promote shop with free raffle"
+msgstr ""
+"Assista ao vídeo antes de prosseguir. Como promover uma loja com sorteio "
+"gratuito"
+
 #: includes/d/D_RafflePlayWoo_Reports.php:360
 msgid "Week"
 msgstr "Semana"
 
 #: includes/d/D_RafflePlayWoo_Reports.php:140
-#: includes/w/W_RafflePlayWoo_Reports.php:78
+#: includes/w/W_RafflePlayWoo_Reports.php:88
 msgid "Weekly Sales"
 msgstr "Vendas semanais"
 
@@ -3400,7 +3869,7 @@ msgstr "Vendas semanais"
 msgid "What is HPOS? Read more about it here"
 msgstr "O que é o HPOS? Leia mais sobre ele aqui"
 
-#: includes/w/W_RafflePlayWoo_ViewPage.php:207
+#: includes/w/W_RafflePlayWoo_ViewPage.php:210
 msgid ""
 "When printing if the background image is not visible, go to print page -> "
 "More Settings and select \"Background graphics\" from the options."
@@ -3408,7 +3877,7 @@ msgstr ""
 "Ao imprimir, se a imagem de fundo não estiver visível, vá para a página de "
 "impressão -> Mais configurações e selecione \"Gráficos de fundo\" nas opções."
 
-#: includes/w/W_RafflePlayWoo_Lucky.php:103
+#: includes/w/W_RafflePlayWoo_Lucky.php:108
 msgid ""
 "While running a raffle reward your customers with smaller prizes as instant "
 "wins"
@@ -3416,7 +3885,7 @@ msgstr ""
 "Ao fazer um sorteio, recompense seus clientes com prêmios menores como "
 "prêmios instantâneos"
 
-#: includes/w/W_RafflePlayWoo_ViewPage.php:409
+#: includes/w/W_RafflePlayWoo_ViewPage.php:412
 msgid ""
 "Why Duplicates? Slow hosting, too many order requests at the same time "
 "(server cannot cope), caching issues."
@@ -3424,20 +3893,21 @@ msgstr ""
 "Por que duplicatas? Hospedagem lenta, muitas solicitações de pedidos ao "
 "mesmo tempo (o servidor não consegue lidar com isso), problemas de cache."
 
-#: includes/w/W_RafflePlayWoo_Winners.php:53
+#: includes/w/W_RafflePlayWoo_Winners.php:57
 msgid "Winner"
 msgstr "Vencedor"
 
+#: includes/RafflePlayWoo_LifeCycle.php:348
 #: includes/docs/RafflePlayWoo_Docs_Winners.php:3
-#: includes/w/W_RafflePlayWoo_Winners.php:16
+#: includes/w/W_RafflePlayWoo_Winners.php:20
 msgid "Winners"
 msgstr "Vencedores"
 
-#: includes/w/W_RafflePlayWoo_Lucky.php:433
+#: includes/w/W_RafflePlayWoo_Lucky.php:438
 msgid "Winning Message"
 msgstr "Mensagem vencedora"
 
-#: includes/w/W_RafflePlayWoo_MainPage.php:957
+#: includes/w/W_RafflePlayWoo_MainPage.php:966
 msgid ""
 "With this shortcode you can retrieve the primary attributes of any raffle. \n"
 "                                                            It can be used "
@@ -3450,17 +3920,17 @@ msgstr ""
 "usado para exibir informações da rifa ou integrá-lo a outros plug-ins. "
 "Confira o link abaixo para o vídeo do YouTube."
 
-#: includes/w/W_RafflePlayWoo_Lucky.php:464
+#: includes/w/W_RafflePlayWoo_Lucky.php:469
 msgid "Won"
 msgstr "Ganhou"
 
-#: includes/w/W_RafflePlayWoo_Lucky.php:227
+#: includes/w/W_RafflePlayWoo_Lucky.php:232
 #, fuzzy
 #| msgid "Old Ticket"
 msgid "Won Ticket"
 msgstr "Bilhete antigo"
 
-#: includes/w/W_RafflePlayWoo_MainPage.php:93
+#: includes/w/W_RafflePlayWoo_MainPage.php:96
 msgid "Woocommerce Account"
 msgstr "Conta do Woocommerce"
 
@@ -3473,36 +3943,36 @@ msgstr ""
 msgid "Woocommerce Info"
 msgstr "Informações sobre o Woocommerce"
 
-#: includes/w/W_RafflePlayWoo_MainPage.php:386
+#: includes/w/W_RafflePlayWoo_MainPage.php:395
 msgid "Works only with PHP version 7.1, and above"
 msgstr "Funciona apenas com PHP versão 7.1, e acima"
 
-#: includes/RafflePlayWoo_Plugin.php:281 includes/w/W_RafflePlayWoo_Info.php:20
-#: includes/w/W_RafflePlayWoo_MainPage.php:157
-#: includes/w/W_RafflePlayWoo_MainPage.php:367
-#: includes/w/W_RafflePlayWoo_MainPage.php:420
-#: includes/w/W_RafflePlayWoo_MainPage.php:492
-#: includes/w/W_RafflePlayWoo_MainPage.php:503
-#: includes/w/W_RafflePlayWoo_MainPage.php:675
-#: includes/w/W_RafflePlayWoo_MainPage.php:691
-#: includes/w/W_RafflePlayWoo_MainPage.php:708
-#: includes/w/W_RafflePlayWoo_MainPage.php:847
-#: includes/w/W_RafflePlayWoo_MainPage.php:1029
-#: includes/w/W_RafflePlayWoo_MainPage.php:1207
-#: includes/w/W_RafflePlayWoo_MainPage.php:1222
-#: includes/w/W_RafflePlayWoo_Raffles.php:91
-#: includes/w/W_RafflePlayWoo_Raffles.php:104
-#: includes/w/W_RafflePlayWoo_Raffles.php:159
-#: includes/w/W_RafflePlayWoo_Raffles.php:168
-#: includes/w/W_RafflePlayWoo_Raffles.php:197
-#: includes/w/W_RafflePlayWoo_Raffles.php:264
-#: includes/w/W_RafflePlayWoo_Raffles.php:307
-#: includes/w/W_RafflePlayWoo_Raffles.php:322
-#: includes/w/W_RafflePlayWoo_Raffles.php:341
-#: includes/w/W_RafflePlayWoo_Raffles.php:399
-#: includes/w/W_RafflePlayWoo_Raffles.php:425
-#: includes/w/W_RafflePlayWoo_Raffles.php:452
-#: includes/w/W_RafflePlayWoo_Raffles.php:478
+#: includes/RafflePlayWoo_Plugin.php:281 includes/w/W_RafflePlayWoo_Info.php:22
+#: includes/w/W_RafflePlayWoo_MainPage.php:166
+#: includes/w/W_RafflePlayWoo_MainPage.php:376
+#: includes/w/W_RafflePlayWoo_MainPage.php:429
+#: includes/w/W_RafflePlayWoo_MainPage.php:501
+#: includes/w/W_RafflePlayWoo_MainPage.php:512
+#: includes/w/W_RafflePlayWoo_MainPage.php:684
+#: includes/w/W_RafflePlayWoo_MainPage.php:700
+#: includes/w/W_RafflePlayWoo_MainPage.php:717
+#: includes/w/W_RafflePlayWoo_MainPage.php:856
+#: includes/w/W_RafflePlayWoo_MainPage.php:1038
+#: includes/w/W_RafflePlayWoo_MainPage.php:1216
+#: includes/w/W_RafflePlayWoo_MainPage.php:1231
+#: includes/w/W_RafflePlayWoo_Raffles.php:95
+#: includes/w/W_RafflePlayWoo_Raffles.php:108
+#: includes/w/W_RafflePlayWoo_Raffles.php:163
+#: includes/w/W_RafflePlayWoo_Raffles.php:172
+#: includes/w/W_RafflePlayWoo_Raffles.php:201
+#: includes/w/W_RafflePlayWoo_Raffles.php:268
+#: includes/w/W_RafflePlayWoo_Raffles.php:311
+#: includes/w/W_RafflePlayWoo_Raffles.php:326
+#: includes/w/W_RafflePlayWoo_Raffles.php:345
+#: includes/w/W_RafflePlayWoo_Raffles.php:403
+#: includes/w/W_RafflePlayWoo_Raffles.php:429
+#: includes/w/W_RafflePlayWoo_Raffles.php:456
+#: includes/w/W_RafflePlayWoo_Raffles.php:482
 #: includes/w/main/W_RafflePlayWoo_Main_GenCheckout.php:57
 #: includes/w/main/W_RafflePlayWoo_Main_GenCheckout.php:194
 #: includes/w/main/W_RafflePlayWoo_Main_General.php:63
@@ -3515,10 +3985,16 @@ msgstr "Funciona apenas com PHP versão 7.1, e acima"
 #: includes/w/main/W_RafflePlayWoo_Main_General.php:515
 #: includes/w/main/W_RafflePlayWoo_Main_General.php:580
 #: includes/w/main/W_RafflePlayWoo_Main_General.php:650
+#: includes/w/main/W_RafflePlayWoo_Main_ProductTab.php:23
+#: includes/w/main/W_RafflePlayWoo_Main_ProductTab.php:45
+#: includes/w/main/W_RafflePlayWoo_Main_ProductTab.php:105
+#: includes/w/main/W_RafflePlayWoo_Main_ProductTab.php:119
+#: includes/w/main/W_RafflePlayWoo_Main_ProductTab.php:133
+#: includes/w/main/W_RafflePlayWoo_Main_ProductTab.php:147
 msgid "Yes"
 msgstr "Sim"
 
-#: includes/w/W_RafflePlayWoo_Lucky.php:109
+#: includes/w/W_RafflePlayWoo_Lucky.php:114
 msgid ""
 "You can define a winning number or let the system pick one. It only works "
 "with Random Tickets"
@@ -3526,7 +4002,7 @@ msgstr ""
 "Você pode definir um número vencedor ou deixar que o sistema escolha um. "
 "Isso só funciona com bilhetes aleatórios"
 
-#: includes/w/W_RafflePlayWoo_MainPage.php:1291
+#: includes/w/W_RafflePlayWoo_MainPage.php:1300
 msgid ""
 "You can place custom progress bar on any page with the following shortcode - "
 "if options left empty will pick the default setting set above."
@@ -3535,11 +4011,16 @@ msgstr ""
 "com o seguinte shortcode - se as opções forem deixadas em branco, será "
 "escolhida a configuração padrão definida acima."
 
+#: includes/RafflePlayWoo_LifeCycle.php:6124
+#: includes/RafflePlayWoo_LifeCycle.php:6250
+msgid "You dont have access"
+msgstr "Você não tem acesso"
+
 #: raffle-play-woo.php:48
 msgid "Your license is not valid"
 msgstr "Sua licença não é válida"
 
-#: includes/w/W_RafflePlayWoo_MainPage.php:391
+#: includes/w/W_RafflePlayWoo_MainPage.php:400
 msgid "Your PHP version is less than 7.1, therefore this feature wont work"
 msgstr ""
 "Sua versão PHP é inferior a 7.1, portanto esta característica não funcionará"

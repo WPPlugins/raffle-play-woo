@@ -83,23 +83,23 @@ try {
 		delete_post_meta( $product_id, $rpwoo_raffle_type );		          
 	}
 } catch (\Throwable $th) {
-	error_log( $th->getMessage() );
+	RafflePlayWoo_error_log( $th->getMessage() );
 }
 
 try{	
 	
-	$wpdb->query("DROP TABLE IF EXISTS $rpwoo_main_tbl" );
+	$wpdb->query( $wpdb->prepare("DROP TABLE IF EXISTS %i", $rpwoo_main_tbl ) );
 
-	$wpdb->query("DROP TABLE IF EXISTS $rpwoo_main_tbl_bk" );
+	$wpdb->query( $wpdb->prepare("DROP TABLE IF EXISTS %i", $rpwoo_main_tbl_bk ));
 
-	$wpdb->query("DROP TABLE IF EXISTS $rpwoo_audit_tbl" );
+	$wpdb->query( $wpdb->prepare("DROP TABLE IF EXISTS %i", $rpwoo_audit_tbl ) );
 
-	$wpdb->query("DROP TABLE IF EXISTS $rpwoo_raffle_tbl" );
+	$wpdb->query( $wpdb->prepare("DROP TABLE IF EXISTS %i", $rpwoo_raffle_tbl ) );
 
-	$wpdb->query("DROP TABLE IF EXISTS $rpwoo_products_tbl" );
+	$wpdb->query( $wpdb->prepare("DROP TABLE IF EXISTS %i", $rpwoo_products_tbl ) );
 
-	$wpdb->query("DROP TABLE IF EXISTS $rpwoo_winners_tbl" );
+	$wpdb->query( $wpdb->prepare("DROP TABLE IF EXISTS %i", $rpwoo_winners_tbl ) );
 
 }catch( Exception $d ){
-    error_log( $d->getMessage() );
+    RafflePlayWoo_error_log( $d->getMessage() );
 }

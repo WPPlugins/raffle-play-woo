@@ -189,6 +189,39 @@ class W_RafflePlayWoo_Raffles{
                     </div>
 
                     <p></p>
+
+                    <div class='row bmp-set-row border border-success'  >
+                        <div class="col-sm-5 " style='display: inline-block'> 
+                                <?php esc_html_e('Let customers pick tickets at checkout', 'raffle-play-woo' );?> 
+                            <span data-toggle='tooltip' 
+                                title="<?php esc_html_e('This feature only works if tickets are generated at checkout. The customer can change the raffle tickets to the desired ones', 'raffle-play-woo' ); ?>" > 
+                                <i class="fa fa-info-circle text-info"></i> 
+
+                            </span>
+                            <span class='text-success badge badge-primary'>
+                                <?php esc_html_e('Enable Generate and Display tickets at checkout and add background image for ticket', 'raffle-play-woo' );?> 
+                            </span>
+                            <br/>
+                            <span>
+                                <i>
+                                    <a href="https://youtu.be/34FZ7mUxUy0" target='_blank'>
+                                        <?php esc_html_e('Watch setup video here', 'raffle-play-woo'); ?> 
+                                    </a>
+                                </i> 
+                            </span>
+                        </div>
+                    
+                        <div class="col-sm-7" style=''>                               
+                            <input type="checkbox"  data-toggle="toggle" data-size='small' 
+                                id='rdp_user_pick_tickets'
+                                data-on="<?php esc_html_e('Yes', 'raffle-play-woo');?>"  
+                                data-off="<?php esc_html_e('No', 'raffle-play-woo');?>"                                               
+                            />  
+                            <?php RafflePlayWoo_Includes::rpwoo_premium_image(); ?>      
+                        </div>
+                    </div>
+
+                    <p></p>
                 
                     <div class="row bmp-set-row">
                         <div class="col-sm-5">

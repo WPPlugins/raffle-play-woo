@@ -20,6 +20,7 @@ include_once('d/D_RafflePlayWoo_Reports.php');
 include_once('RafflePlayWoo_Includes.php');
 include_once('w/W_RafflePlayWoo_Promotion.php');
 include_once('w/W_RafflePlayWoo_Lucky.php');
+include_once('w/W_RafflePlayWoo_Logs.php');
 
 use RafflePlayWoo_InstallIndicator\RafflePlayWoo_InstallIndicator as RafflePlayWoo_InstallIndicator;
 use RafflePlayWoo_MainTbl;
@@ -36,6 +37,7 @@ use W_RafflePlayWoo_AuditPage\W_RafflePlayWoo_AuditPage as W_RafflePlayWoo_Audit
 use W_RafflePlayWoo_Releases\W_RafflePlayWoo_Releases as Releases;
 use W_RafflePlayWoo_Promotion\W_RafflePlayWoo_Promotion as Promotion;
 use W_RafflePlayWoo_Lucky\W_RafflePlayWoo_Lucky as Lucky;
+use W_RafflePlayWoo_Logs\W_RafflePlayWoo_Logs as Logs;
 
 class RafflePlayWoo_LifeCycle extends RafflePlayWoo_InstallIndicator{
     private $db_obj     = null; 
@@ -149,7 +151,7 @@ class RafflePlayWoo_LifeCycle extends RafflePlayWoo_InstallIndicator{
                }
 
             }catch( \Exception $e ){
-                error_log( $e->getMessage() );
+                RafflePlayWoo_error_log( $e->getMessage() );
             }
         
         }else{
@@ -185,7 +187,8 @@ class RafflePlayWoo_LifeCycle extends RafflePlayWoo_InstallIndicator{
         $this->addRaffleLuckyPage();  
         $this->addRaffleReportsPage(); 
         $this->addRaffleInstructionsPage();    
-        $this->addRaffleReleasesPage();                 
+        $this->addRaffleReleasesPage();   
+        $this->addRaffleLogsPage();                 
     }
     
     protected function requireExtraPluginFiles() { 
@@ -211,6 +214,10 @@ class RafflePlayWoo_LifeCycle extends RafflePlayWoo_InstallIndicator{
 
     protected function getPluginPromotionSlug(){
         return  'raffle_play_promotion';
+    }
+
+    protected function getPluginLogsSlug(){
+        return  'raffle_play_logs';
     }
 
     protected function getPluginLuckySlug(){
@@ -379,6 +386,23 @@ class RafflePlayWoo_LifeCycle extends RafflePlayWoo_InstallIndicator{
                                           array( &$this, 'drp_audit_page'),
                                           122 
                         );
+    }
+
+    public function addRaffleLogsPage() {
+        global $rpwoo_logs_page;   
+        $displayName = esc_html__('Logs', 'raffle-play-woo' );  
+        
+        $capab = 'manage_options';
+
+        $rpwoo_logs_page = add_submenu_page( 
+                                            $this->getPluginSlug(),
+                                            $displayName,
+                                            $displayName,
+                                            $capab,
+                                            $this->getPluginLogsSlug(),
+                                            array( &$this, 'drp_logs_page'),                                          
+                                            208
+                        );                  
     }
     
 
@@ -561,7 +585,7 @@ class RafflePlayWoo_LifeCycle extends RafflePlayWoo_InstallIndicator{
                         "</b><img style='position: relative; top:8px;' src='".RAFFLE_PLAY_WOO_URL."/images/icons/plugin-icon.png' alt='raffle' /> - " . $raffle_name . " </span>";  
                                         
                 } catch (\Throwable $th) {
-                    error_log('Issues displaying the raffle names in columns');
+                    RafflePlayWoo_error_log('Issues displaying the raffle names in columns');
                 }
 
             }else{
@@ -925,7 +949,7 @@ class RafflePlayWoo_LifeCycle extends RafflePlayWoo_InstallIndicator{
 
             
         } catch (\Throwable $th) {
-            error_log( 'get_cart_data - ' . $th->getMessage());      
+            RafflePlayWoo_error_log( 'get_cart_data - ' . $th->getMessage());      
         }
 
         return $result;        
@@ -1028,7 +1052,7 @@ class RafflePlayWoo_LifeCycle extends RafflePlayWoo_InstallIndicator{
            try {
                $order = wc_get_order( $order_id );
            } catch (\Throwable $th) {
-               error_log('Cannot process order ' . $th->getMessage() ); 
+               RafflePlayWoo_error_log('Cannot process order ' . $th->getMessage() ); 
                return;
            }
            
@@ -1048,7 +1072,7 @@ class RafflePlayWoo_LifeCycle extends RafflePlayWoo_InstallIndicator{
                 WC()->session->set( self::SESSION_TICKETS_GEN, 'no' ); 
             }
         } catch (\Throwable $th) {
-            error_log( $th->getMessage() );
+            RafflePlayWoo_error_log( $th->getMessage() );
         }
 
     }
@@ -1178,7 +1202,7 @@ class RafflePlayWoo_LifeCycle extends RafflePlayWoo_InstallIndicator{
                                             $updated = $this->db_obj->changeTicket( $order_id, $raffle_id, $ticket_dup, $last_ticket_no );
     
                                             try { 
-                                                error_log( sprintf('Duplicated Ticket Fixed: Raffle id %d, order id %d, duplicated ticket %d, changed to %d, updated %s',
+                                                RafflePlayWoo_error_log( sprintf('Duplicated Ticket Fixed: Raffle id %d, order id %d, duplicated ticket %d, changed to %d, updated %s',
                                                      $raffle_id, $order_id, $ticket_dup, $last_ticket_no, ( ($updated == 1 ) ? 'yes' : 'no' )
                                                 ));
                                             } catch (\Throwable $th) {
@@ -1191,8 +1215,8 @@ class RafflePlayWoo_LifeCycle extends RafflePlayWoo_InstallIndicator{
                                     }
                                 }
                             } catch (\Throwable $th) {
-                                error_log( $th->getMessage() );
-                                error_log( 'Could not fix duplicates');
+                                RafflePlayWoo_error_log( $th->getMessage() );
+                                RafflePlayWoo_error_log( 'Could not fix duplicates');
                             }
 
                             
@@ -1212,7 +1236,7 @@ class RafflePlayWoo_LifeCycle extends RafflePlayWoo_InstallIndicator{
             try {
                 $order = wc_get_order( $order_id );
             } catch (\Throwable $th) {
-                error_log('Cannot process order (update_ticketsFromCheckout) ' . $th->getMessage() ); 
+                RafflePlayWoo_error_log('Cannot process order (update_ticketsFromCheckout) ' . $th->getMessage() ); 
                 return;
             }
 
@@ -1222,7 +1246,7 @@ class RafflePlayWoo_LifeCycle extends RafflePlayWoo_InstallIndicator{
     
                 $this->db_obj->updateTicketsFromCheckout( $order_id, $customer_id, $session_id );
             } catch (\Throwable $th) {
-                error_log('Cannot get customer info (update_ticketsFromCheckout) ' . $th->getMessage() ); 
+                RafflePlayWoo_error_log('Cannot get customer info (update_ticketsFromCheckout) ' . $th->getMessage() ); 
                 return;
             }
 
@@ -1232,7 +1256,7 @@ class RafflePlayWoo_LifeCycle extends RafflePlayWoo_InstallIndicator{
         try {
             $this->db_obj->updateTicketsFromCheckout( $order_id, $customer_id, $session_id );
         } catch (\Throwable $th) {
-            error_log('Cannot update tickets (update_ticketsFromCheckout) ' . $th->getMessage() ); 
+            RafflePlayWoo_error_log('Cannot update tickets (update_ticketsFromCheckout) ' . $th->getMessage() ); 
         }
 
     }
@@ -1654,7 +1678,7 @@ class RafflePlayWoo_LifeCycle extends RafflePlayWoo_InstallIndicator{
             }
 
         } catch (\Throwable $th) {
-            error_log( 'drp_update_order_customer_id - ' . $th->getMessage() );
+            RafflePlayWoo_error_log( 'drp_update_order_customer_id - ' . $th->getMessage() );
         }
     }
 
@@ -1996,8 +2020,6 @@ class RafflePlayWoo_LifeCycle extends RafflePlayWoo_InstallIndicator{
 
     }
 
-    
-
 
     public function drp_info_page(){
 
@@ -2025,6 +2047,43 @@ class RafflePlayWoo_LifeCycle extends RafflePlayWoo_InstallIndicator{
 
                 Lucky::drp_luckyPage( $settings );  
                 
+        }
+    }
+
+    public function drp_logs_page(){
+        if ( is_user_logged_in() && 
+            current_user_can( 'manage_options' ) && 
+            is_admin() ) {
+                
+
+            try {
+                $logfilecontent = '';
+                if( file_exists( RAFFLE_PLAY_WOO_LOG_FILE ) ){
+                    $logfilecontent = substr( file_get_contents( RAFFLE_PLAY_WOO_LOG_FILE ), -30000 );
+                    $logfilecontent = str_replace(PHP_EOL, 'new_line', $logfilecontent);
+                }
+
+            } catch (\Throwable $th) {
+                RafflePlayWoo_error_log( $th->getMessage() );
+            }
+
+            try {
+                $debug_log_content = '';
+                $debug_file_loc = WP_CONTENT_DIR .'/debug.log';               
+                if( file_exists( $debug_file_loc ) ){                
+                    $debug_log_content = substr( file_get_contents( $debug_file_loc ), -30000 );
+                    $debug_log_content = str_replace(PHP_EOL, 'new_line', $debug_log_content);
+                }
+            } catch (\Throwable $th) {
+                RafflePlayWoo_error_log( $th->getMessage() );
+            }
+
+            $settings = array(
+                'logfilecontent'    => esc_html( str_replace('\\', '/', $logfilecontent ) ),
+                'debug_log_content' => esc_html( str_replace( '\\', '/', $debug_log_content ) )
+            );
+            
+            Logs::drp_logsPage( $settings );  
         }
     }
 

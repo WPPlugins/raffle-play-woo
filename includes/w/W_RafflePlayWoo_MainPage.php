@@ -69,6 +69,8 @@ class W_RafflePlayWoo_MainPage{
                         <iframe width="100%" height="380" src="https://www.youtube.com/embed/IznIClpeBzM" title="How to Setup Raffle Play Woo - Wordpress Plugin - Free Version" 
                             frameborder="0" allow="accelerometer; autoplay; clipboard-write; encrypted-media; gyroscope; picture-in-picture; web-share" referrerpolicy="strict-origin-when-cross-origin" allowfullscreen></iframe>
                     </div>
+
+                    
                 </div>
 
             <?php } ?>
@@ -78,15 +80,11 @@ class W_RafflePlayWoo_MainPage{
                 <div class="row">
                     <div class="col-12">
                         <div class="alert alert-warning" id='alert_no_products' role="alert">
-                            <p>
+                            <h5>
                                 <b>
-                                    <?php esc_html_e('No raffle tickets generated yet.', 'raffle-play-woo'); ?> <br/>
-                                    <?php esc_html_e('Raffle tickets are only generated for "Processing" and "Completed" Orders', 'raffle-play-woo'); ?> <br/>
-                                    <?php esc_html_e('If order is "On Hold", upon receiving payment, change status to "Processing" or "Completed" in the admin page and the Raffle Tickets will be generated.', 'raffle-play-woo'); ?> <br/>
-                                    <?php esc_html_e('At checkout after purchasing the raffle product, the raffle system will generate the tickets only if the order is "Processing" or "Completed", meaning it has been paid.', 'raffle-play-woo'); ?> <br/>
-                                    <?php esc_html_e('The Raffle will also generate tickets if you change in the Admin section, the order from any status to "Processing" or "Completed".', 'raffle-play-woo'); ?> <br/>
+                                    <?php esc_html_e('No raffle tickets generated yet.', 'raffle-play-woo'); ?> <br/>                                  
                                 </b>
-                            </p>
+                            </h5>
                         </div> 
                     </div>
 
@@ -190,6 +188,11 @@ class W_RafflePlayWoo_MainPage{
                                     role="tab" aria-controls="v-pills-producttab" aria-selected="false">
                                     <?php esc_html_e('Product Raffle Tab (Last Tickets Sold)',  'raffle-play-woo' ); ?>  
                            
+                                </a>
+
+                                <a class="nav-link" id="v-pills-userpickstab-tab" data-toggle="pill" href="#v-pills-userpickstab"                                  
+                                    role="tab" aria-controls="v-pills-userpickstab" aria-selected="false">
+                                    <?php esc_html_e('User Picks Tickets at Checkout',  'raffle-play-woo' ); ?>                                                                 
                                 </a>
 
 
@@ -338,6 +341,37 @@ class W_RafflePlayWoo_MainPage{
                                                 data-off="<?php esc_html_e('No', 'raffle-play-woo');?>" 
                                                 <?php if( isset(  $settings['gen_checkout'][0]) && $settings['gen_checkout'][0] == 'yes' ) echo 'checked'; ?>
                                             />       
+                                        </div>
+                                    </div>
+
+                                    <div class='row bmp-set-row border border-success'  >
+                                        <div class="col-sm-5 " style='display: inline-block'> 
+                                                <?php esc_html_e('Let customers pick tickets at checkout', 'raffle-play-woo' );?> 
+                                            <span data-toggle='tooltip' 
+                                                title="<?php esc_html_e('This feature only works if tickets are generated at checkout. The customer can change the raffle tickets to the desired ones', 'raffle-play-woo' ); ?>" > 
+                                                <i class="fa fa-info-circle text-info"></i> 
+
+                                            </span>
+                                            <span class='text-success badge badge-primary'>
+                                                <?php esc_html_e('Enable Generate and Display tickets at checkout and add background image for ticket', 'raffle-play-woo' );?> 
+                                            </span>
+                                            <br/>
+                                            <span>
+                                                <i>
+                                                    <a href="https://youtu.be/34FZ7mUxUy0" target='_blank'>
+                                                        <?php esc_html_e('Watch setup video here', 'raffle-play-woo'); ?> 
+                                                    </a>
+                                                </i> 
+                                            </span>
+                                        </div>
+                                    
+                                        <div class="col-sm-7" style=''>                               
+                                            <input type="checkbox"  data-toggle="toggle" data-size='small' 
+                                                id='rdp_user_pick_tickets'
+                                                data-on="<?php esc_html_e('Yes', 'raffle-play-woo');?>"  
+                                                data-off="<?php esc_html_e('No', 'raffle-play-woo');?>"                                               
+                                            />  
+                                            <?php RafflePlayWoo_Includes::rpwoo_premium_image(); ?>      
                                         </div>
                                     </div>
 
@@ -2142,6 +2176,9 @@ header='Days left until Christmas 2025']";
                         <?php include_once( 'main/W_RafflePlayWoo_Main_ProductTab.php'); ?>
                         <!-- end of generate raffle tickets at checkout -->
 
+                        <!-- User Picks tickets at checkout -->
+                        <?php include_once( 'main/W_RafflePlayWoo_Main_UserPicks.php'); ?>
+                        <!-- end of User Picks tickets at checkout -->
 
 
                             </div>

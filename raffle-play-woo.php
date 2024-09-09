@@ -2,9 +2,9 @@
 /*
 * Plugin Name: Raffle Play Woo
 * Plugin URI: https://tuskcode.com
-* Version: 2.3.3
+* Version: 2.4.0
 * Author: dan009
-* Description: Raffle Play Woo is the next raffle plugin for your website. Adds raffle tickets to your woocommerce products. Embeds the raffle ticket numbers in the order email and admin view. It offers a complete workflow of managing raffle tickets from the admin view to the user experience.
+* Description: Raffle Play Woo is the next raffle plugin for your website. It offers a complete workflow of managing raffle tickets from the admin view to the user experience.
 * Text Domain: raffle-play-woo
 * License: GPLv3
 */
@@ -13,10 +13,11 @@ if( ! defined('ABSPATH') )
     die('No Access to this page');
 
 $RafflePlayWoo_MinimalRequiredPhpVersion = '5.2';
-if( ! defined('RAFFLE_PLAY_WOO_VERSION')) define('RAFFLE_PLAY_WOO_VERSION', '2.3.3');
+if( ! defined('RAFFLE_PLAY_WOO_VERSION')) define('RAFFLE_PLAY_WOO_VERSION', '2.4.0');
 if( ! defined('RAFFLE_PLAY_WOO_WP_TESTED')) define('RAFFLE_PLAY_WOO_WP_TESTED', '6.6');
 if( ! defined('RAFFLE_PLAY_WOO_URL')) define( 'RAFFLE_PLAY_WOO_URL', esc_url( plugins_url( '', __FILE__ ) ) );
 if( ! defined('RAFFLE_PLAY_WOO_DIR_PATH') ) define('RAFFLE_PLAY_WOO_DIR_PATH', plugin_dir_path( __FILE__ ));
+if( ! defined('RAFFLE_PLAY_WOO_LOG_FILE')) define( 'RAFFLE_PLAY_WOO_LOG_FILE', RAFFLE_PLAY_WOO_DIR_PATH . 'logs/RafflePlayWoo_error.log' );
 
 /* Check the php version, and display a message if the running version is lower than the required on */
 
@@ -44,6 +45,10 @@ function RafflePlayWoo_InvalidLicense(){
     echo '<div class="notice notice-warning is-dismissible"><p><strong>' .
     esc_html__( 'Raffle Play Woo', 'raffle-play-woo' ). ' - ' .
     esc_html__( 'Your license is not valid', 'raffle-play-woo' ) .' </strong></p></div>';  
+}
+
+function RafflePlayWoo_error_log( $message ){
+    error_log( date( 'Y-m-d H:i:s' ) . ' - ' . esc_html( $message ) . PHP_EOL, 3, RAFFLE_PLAY_WOO_LOG_FILE, 3 );
 }
 
 function RafflePlayWoo_PhpVersionCheck(){

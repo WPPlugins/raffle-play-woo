@@ -1065,23 +1065,24 @@ class RafflePlayWoo_LifeCycle extends RafflePlayWoo_InstallIndicator{
        }
 
        if( $type != 'checkout'){
-        try {  
-            if( WC() !==  null && WC()->session !== null ){             
-                WC()->session->set( self::SESSION_CHECKOUT_CYCLE, 0 ); 
-                WC()->session->set( self::SESSION_DATA, '' ); 
-                WC()->session->set( self::SESSION_TICKETS_GEN, 'no' ); 
+            try {  
+                if( WC() !==  null && WC()->session !== null ){             
+                    WC()->session->set( self::SESSION_CHECKOUT_CYCLE, 0 ); 
+                    WC()->session->set( self::SESSION_DATA, '' ); 
+                    WC()->session->set( self::SESSION_TICKETS_GEN, 'no' ); 
+                }
+            } catch (\Throwable $th) {
+                RafflePlayWoo_error_log( $th->getMessage() );
             }
-        } catch (\Throwable $th) {
-            RafflePlayWoo_error_log( $th->getMessage() );
-        }
 
-    }
+        }
 
        //get raffles settings for generated tickets 
        $raffles_gen_tickets_checkout = $this->get_rafflesGenCheckout();
 
         //process the products from the order
         $last_ticket_no = '';
+        $updated_checkout_tickets       = array();      
 
         foreach( $items as $item ){
 
@@ -1109,15 +1110,29 @@ class RafflePlayWoo_LifeCycle extends RafflePlayWoo_InstallIndicator{
                     }
 
                     //processing order for checkout tickets
-                    if( $type != 'checkout' && isset( $raffles_gen_tickets_checkout[ $raffle_id ] ) && $raffles_gen_tickets_checkout[ $raffle_id ] == 'yes' ){                    
+                    if( $type != 'checkout' && isset( $raffles_gen_tickets_checkout[ $raffle_id ] ) && $raffles_gen_tickets_checkout[ $raffle_id ] == 'yes' ){   
+
                         if( WC() !==  null  && WC()->session !==  null ){
-                            if( $order_id != -1 ){
-                                $sess_id = WC()->session->get_customer_id();
+
+                            $sess_id = WC()->session->get_customer_id();
+
+                            if( $order_id != -1 && $this->db_obj->session_hasTickets( $sess_id) ){                              
+                                $updated_checkout_tickets[] = $raffle_id;                            
                                 $this->update_ticketsFromCheckout( $order_id, $customer_id, $sess_id );
+                                continue;
                             }
-                            continue;
+
+                            if( $order_id != -1 &&  in_array( $raffle_id, $updated_checkout_tickets ) ){                                                             
+                                continue;  
+                            }
+                            
                         }
                     }
+
+                    if( $type == 'checkout' &&                        
+                        isset( $raffles_gen_tickets_checkout[ $raffle_id ] ) && $raffles_gen_tickets_checkout[ $raffle_id ] == 'no' ){
+                            continue;
+                    } 
 
                     //get raffle object
                     

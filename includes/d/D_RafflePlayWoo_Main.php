@@ -206,6 +206,22 @@ class RafflePlayWoo_MainTbl{
         return $query; 
     }
 
+    public function session_hasTickets( $session_id ){
+        $result = false;
+
+        if( $session_id != '' ){
+            $query = $this->db->get_col( 
+                            $this->db->prepare("SELECT order_id 
+                                                FROM {$this->main_tbl} 
+                                                WHERE woo_session_id = %s", $session_id ) );
+            if( $query && ( $query != null) && count( $query ) > 0 ){
+                $result = true;
+            }                                                
+        }   
+
+        return $result;
+    }
+
 
     public function getTicketsBySessionId( $session_id, $inc_time_limit = false ){
 

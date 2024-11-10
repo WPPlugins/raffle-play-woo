@@ -643,7 +643,7 @@ class RafflePlayWoo_LifeCycle extends RafflePlayWoo_InstallIndicator{
             unset( $items[ self::RAFFLE_ITEM_ENDPOINT ]);
             foreach( $items as $key=>$item ){
                 if( $key == 'customer-logout'){
-                    $new_array[ self::RAFFLE_ITEM_ENDPOINT ] = __('Raffle', 'raffle-play-woo');                    
+                    $new_array[ self::RAFFLE_ITEM_ENDPOINT ] = esc_html__('Raffle', 'raffle-play-woo');                    
                 }
                 $new_array[ $key ] = $item;
             }
@@ -1561,7 +1561,7 @@ class RafflePlayWoo_LifeCycle extends RafflePlayWoo_InstallIndicator{
 
     public function drp_woo_product_checkbox(){
         $checkbox_raffle = array(
-            'label' => __('Raffle Play Product', 'raffle-play-woo'), // Text in Label
+            'label' => esc_html__('Raffle Play Product', 'raffle-play-woo'), // Text in Label
             'class' => '',
             'style' => '',
             'wrapper_class' => '',       
@@ -1983,7 +1983,7 @@ class RafflePlayWoo_LifeCycle extends RafflePlayWoo_InstallIndicator{
         $default_raffle_name = $this->default_raffle->get_name();
 
         if( $this->default_raffle->is_terminated() )
-            $default_raffle_name .= ' (' . __('Terminated', 'raffle-play-woo' ) . ')';
+            $default_raffle_name .= ' (' . esc_html__('Terminated', 'raffle-play-woo' ) . ')';
 
         $options = array(        
             '0' => $default_raffle_name

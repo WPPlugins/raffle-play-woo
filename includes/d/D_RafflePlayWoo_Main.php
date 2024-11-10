@@ -804,8 +804,8 @@ class RafflePlayWoo_RaffleTbl{
 
     public function rafflesAsArray( $result ){
       
-        $terminated = __('(Terminated)', 'raffle-play-woo');
-        $deleted    = __('(Deleted)', 'raffle-play-woo' );
+        $terminated = esc_html__('(Terminated)', 'raffle-play-woo');
+        $deleted    = esc_html__('(Deleted)', 'raffle-play-woo' );
 
         $query = $this->db->get_results( "SELECT * FROM {$this->raffle_tbl}");       
 
@@ -826,8 +826,8 @@ class RafflePlayWoo_RaffleTbl{
     public function raffleNamebyProduct( $default_raffle_name, $product_id ){
         $product_id = intval( $product_id );
         $result     = $default_raffle_name;
-        $terminated = __('(T)', 'raffle-play-woo');
-        $deleted    = __('(D)', 'raffle-play-woo' );
+        $terminated = esc_html__('(T)', 'raffle-play-woo');
+        $deleted    = esc_html__('(D)', 'raffle-play-woo' );
         
 
         $query = $this->db->get_results( $this->db->prepare(

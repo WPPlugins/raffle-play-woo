@@ -1668,13 +1668,13 @@ class W_RafflePlayWoo_MainPage{
                                             <select>
                                             <?php 
                                                 $tab_raffle_location = array(
-                                                    __('Before Dashboard', 'raffle-play-woo'),
-                                                    __('Before Order', 'raffle-play-woo'),
-                                                    __('Before Downloads', 'raffle-play-woo'),
-                                                    __('Before Addresses', 'raffle-play-woo'),
-                                                    __('Before Payments Methods', 'raffle-play-woo'),
-                                                    __('Before Account Details', 'raffle-play-woo'),
-                                                    __('Before Logout', 'raffle-play-woo'),
+                                                    esc_html__('Before Dashboard', 'raffle-play-woo'),
+                                                    esc_html__('Before Order', 'raffle-play-woo'),
+                                                    esc_html__('Before Downloads', 'raffle-play-woo'),
+                                                    esc_html__('Before Addresses', 'raffle-play-woo'),
+                                                    esc_html__('Before Payments Methods', 'raffle-play-woo'),
+                                                    esc_html__('Before Account Details', 'raffle-play-woo'),
+                                                    esc_html__('Before Logout', 'raffle-play-woo'),
                                                 );
                                                 foreach( $tab_raffle_location as $key=>$loc ){
                                                     if( $key == 6 )
@@ -1698,8 +1698,8 @@ class W_RafflePlayWoo_MainPage{
                                             <select>
                                             <?php 
                                                 $tab_raffle_location = array(
-                                                    __('Order', 'raffle-play-woo'),
-                                                    __('Raffle', 'raffle-play-woo'),
+                                                    esc_html__('Order', 'raffle-play-woo'),
+                                                    esc_html__('Raffle', 'raffle-play-woo'),
  
                                                 );
                                                 foreach( $tab_raffle_location as $key=>$loc ){

@@ -161,11 +161,10 @@ use RafflePlayWoo_Includes\RafflePlayWoo_Includes as RafflePlayWoo_Includes;
             <select name="" id="gen_c_set_location_block">
                 <?php
 
-                    $options_sel = array(
-                        ''                                      => esc_html('Do not Show', 'raffle-play-woo'),
-                        '.wc-block-components-panel__content'   => esc_html('After Products List', 'raffle-play-woo'),
-                        '.wp-block-woocommerce-checkout-order-summary-block' => esc_html('After Total Section','raffle-play-woo'),
-                        '.container .main_title'                => esc_html('After Checkout Title', 'raffle-play-woo')
+                    $options_sel = array(                
+                        '.wp-block-woocommerce-checkout-order-summary-cart-items-block'     => esc_html__('After Order Summary', 'raffle-play-woo'),
+                        '.wp-block-woocommerce-checkout-order-summary-block'                => esc_html__('After Total Section','raffle-play-woo'),
+                        'form.wc-block-components-form'                                     => esc_html__('After Checkout Title', 'raffle-play-woo')
 
                     );
 

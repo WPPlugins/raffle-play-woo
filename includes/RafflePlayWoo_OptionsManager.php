@@ -65,7 +65,7 @@ class RafflePlayWoo_OptionsManager {
             $result[ 'countdown' ]      = 'no';
             $result[ 'countdown_lbl']   = 'Raffle tickets are reserved for %d minutes at checkout';
             $result[ 'location']        = 'woocommerce_review_order_after_order_total';
-            $result[ 'location_block']  = '.wc-block-components-panel__content';
+            $result[ 'location_block']  = '.wp-block-woocommerce-checkout-order-summary-cart-items-block';
             $result[ 'remove_checkout'] = 'no';
             $result[ 'cycles']          = 1;
             $result[ 'msg_removed']     = 'Tickets are not reserved anymore, but can be purchasable and will be generated after checkout';

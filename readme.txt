@@ -3,8 +3,8 @@ Contributors: dan009
 Donate link: https://www.paypal.com/cgi-bin/webscr?cmd=_s-xclick&hosted_button_id=HH7J3U2U9YYQ2
 Tags: raffle, raffle tickets, raffle tickets generator, woocommerce raffle tickets
 Requires at least: 5.0.1
-Tested up to: 6.6
-Stable tag: 2.4.2
+Tested up to: 6.7
+Stable tag: 2.4.3
 Requires PHP: 5.2.4
 License: GPLv2 or later
 License URI: https://www.gnu.org/licenses/gpl-2.0.html
@@ -34,6 +34,11 @@ Raffle Play Woo integrates a raffle ticket system on your woocommerce websites, 
 == Screenshots ==
 
 == Changelog ==
+
+= 2024-11-22
+* Added functionality when order is deleted, tickets for that order are also deleted
+* Added filters to manage tickets when order is trashed or deleted. 
+* Tested with Wordpress version 6.7
 
 = 2024-11-10
 * Fixed showing raffle tickets when generated and shown at checkout (on mobile)

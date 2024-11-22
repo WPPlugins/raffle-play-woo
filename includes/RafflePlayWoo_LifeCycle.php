@@ -1447,6 +1447,16 @@ class RafflePlayWoo_LifeCycle extends RafflePlayWoo_InstallIndicator{
         <?php
     }
 
+    public function drp_delete_tickets_removed_order_action( $order_id ){
+        try {         
+            $this->db_obj->deleteTicketsByOrderId( $order_id );
+            //delete all tickets from order
+        } catch (\Throwable $th) {
+            RafflePlayWoo_error_log('Cannot delete tickets (drp_delete_tickets_removed_order_action) ' . $th->getMessage() );
+        }
+
+    } 
+
     public function drp_table_shop_order_column( $columns ){
         
         $columns['raffle_play_woo'] = "<span><img style='position: relative; top:8px; margin-right: 5px;' 

@@ -121,6 +121,13 @@ class RafflePlayWoo_MainTbl{
     
     }
 
+    public function deleteTicketsByOrderId( $order_id ){
+        return $this->db->query( $this->db->prepare(" 
+                    DELETE FROM {$this->main_tbl}
+                    WHERE order_id = %d", $order_id
+                ));
+    }
+
     public function insertNewRecMain_old( $record ){     
         $order_id       = (int)sanitize_text_field( $record['orderid'] );
         $product_id     = (int)sanitize_text_field( $record['productid'] );  

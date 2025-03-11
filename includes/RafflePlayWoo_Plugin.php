@@ -71,6 +71,54 @@ class RafflePlayWoo_Plugin extends RafflePlayWoo_LifeCycle\RafflePlayWoo_LifeCyc
         return $sql_query;
     }
 
+    private function createMainTableTs( $table_name, $charset_collate ){
+
+        $backup_field = "backup_name varchar(30) default '',";
+        if( $table_name !== $this->prefixTableName('main_bk') )
+            $backup_field = "";
+
+        $sql_query =  "CREATE TABLE IF NOT EXISTS {$table_name} (
+                    id mediumint(5) NOT NULL auto_increment,
+                    order_id int(10) NOT NULL default '0',                            
+                    customer_id int(5) NOT NULL default '0',
+                    product_id  int(5) NOT NULL default '0',
+                    ticket int(10) NOT NULL default '0',
+                    quantity int(5) NOT NULL default '0',                                   
+                    tickets_purchased int(5) NOT NULL default '0',
+                    catid_one int(5) NOT NULL default '0',
+                    catid_two int(5) NOT NULL default '0',
+                    catid_three int(5) NOT NUll default '0',
+                    ticket_no int(10) NOT NULL default '0',
+                    ticket_from int(10) NOT NULL default '0',
+                    ticket_to int(10) NOT NULL default '0',                            
+                    ticket_txt text NOT NULL default '',
+                    total_price float NOT NULL default '0.0', 
+                    live_order int(1) NOT NULL default '0',
+                    deleted int(1) NOT NULL default '0', 
+                    order_status varchar(30) default '',
+                    woo_session_id varchar(200) default '',
+                    extra_one text default '',
+                    reserved int(1) NOT NULL default '0',
+                    {$backup_field}                   
+                    created_at timestamp NOT NULL default CURRENT_TIMESTAMP,                                 
+                    PRIMARY KEY  (id),
+                    KEY order_id (order_id),                            
+                    KEY customer_id (customer_id),
+                    KEY product_id (product_id),
+                    KEY ticket (ticket),
+                    KEY ticket_no (ticket_no),
+                    KEY catid_one (catid_one),
+                    KEY catid_two (catid_two),
+                    KEY order_status (order_status),
+                    KEY created_at (created_at),
+                    KEY live_order (live_order),
+                    KEY woo_session_id (woo_session_id),
+                    KEY reserved (reserved)
+                ) $charset_collate;";  
+
+        return $sql_query;
+    }
+
     private function createAuditTable( $table_name, $charset_collate ){
         $sql_query =  "CREATE TABLE IF NOT EXISTS {$table_name} (
                     id mediumint(5) NOT NULL auto_increment,
@@ -168,6 +216,9 @@ class RafflePlayWoo_Plugin extends RafflePlayWoo_LifeCycle\RafflePlayWoo_LifeCyc
           
         $sql_main           = $this->createMainTables( $table_main, $charset_collate );
 
+        //create main with timestamp if datetime is not created
+        $sql_main_ts        = $this->createMainTableTs( $table_main, $charset_collate );
+
         $sql_main_b         = $this->createMainTables( $table_main_b, $charset_collate );
 
         $sql_audit          = $this->createAuditTable( $table_audit, $charset_collate );   
@@ -180,7 +231,8 @@ class RafflePlayWoo_Plugin extends RafflePlayWoo_LifeCycle\RafflePlayWoo_LifeCyc
 
         require_once( ABSPATH . 'wp-admin/includes/upgrade.php' );
 
-        dbDelta( $sql_main );  
+        dbDelta( $sql_main ); 
+        dbDelta( $sql_main_ts ); 
         dbDelta( $sql_main_b ) ;    
         dbDelta( $sql_audit  ); 
         dbDelta( $sql_raffle );

@@ -195,6 +195,11 @@ class W_RafflePlayWoo_MainPage{
                                     <?php esc_html_e('User Picks Tickets at Checkout',  'raffle-play-woo' ); ?>                                                                 
                                 </a>
 
+                                <a class="nav-link" id="v-pills-restrictorder-tab" data-toggle="pill" href="#v-pills-restrictordertab"                                
+                                    role="tab" aria-controls="v-pills-restrictordertab" aria-selected="false">
+                                    <?php esc_html_e('Restrict One Order Per Customer Per Raffle',  'raffle-play-woo' ); ?>                                                             
+                                </a>
+
 
                             </div>
                         </div>
@@ -2180,6 +2185,9 @@ header='Days left until Christmas 2025']";
                         <?php include_once( 'main/W_RafflePlayWoo_Main_UserPicks.php'); ?>
                         <!-- end of User Picks tickets at checkout -->
 
+                        <!-- Restrict Order -->
+                        <?php include_once( 'main/W_RafflePlayWoo_Main_RestrictOrder.php'); ?>
+                        <!-- end of Restrict Order-->
 
                             </div>
                         </div>

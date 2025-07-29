@@ -42,28 +42,31 @@ class W_RafflePlayWoo_Raffles{
         <script>
             var rpwoo_data = []; 
         </script>
+
+        <style>
+            .navbar-light .navbar-nav .nav-link, .navbar-light .navbar-nav .show>.nav-link {
+                color: rgba(0, 0, 0, .9);
+                border: 1px solid black;
+                padding: 10px !important;
+                border-radius: 10px !important;
+                margin: 5px !important;
+            }
+        </style>
         
 
           <!-- Modal -->
         <div class="modal" id="modalSaveEdit"  tabindex="-1" role="dialog" >
-           
-            <div class="modal-dialog modal-lg" style='margin-top: 80px !important;'>
+            <div class="modal-dialog modal-xl" style='margin-top: 80px !important;'>
             <div class="modal-content ">
                 <div class='modal-headline'></div>
 
                 <div class="modal-header">
-                    <?php RafflePlayWoo_Includes:: rpwoo_premium_image(); ?>
-                    <h4 class="modal-title" style='text-align: center'>
-                        <?php esc_html_e('Raffle Action', 'raffle-play-woo');?>
-                       
-                    </h4>
-                   
-                    <button type="button" class="close modal-close-btn" id='modal_close_btn' data-dismiss="modal" aria-label="Close">
-                        <span aria-hidden="true">&times;</span>
-                    </button>
-                    
+                    <h4 class="modal-title"><?php esc_html_e('Raffle Action', 'raffle-play-woo');?> </h4>
+                        <button type="button" class="close modal-close-btn" id='modal_close_btn' data-dismiss="modal" aria-label="Close">
+                            <span aria-hidden="true">&times;</span>
+                        </button>
                 </div>
-               
+                
 
                 <div class="modal-body">
 
@@ -76,7 +79,7 @@ class W_RafflePlayWoo_Raffles{
                         </div>
                     </div>
 
-                    <p></p>
+         
 
                     <div class="row bmp-set-row">
                         <div class="col-sm-5">
@@ -85,9 +88,7 @@ class W_RafflePlayWoo_Raffles{
                         <div class="col-sm-7">    
                             <input type="number" min='1' name="" id="start_ticket">                           
                         </div>
-                    </div>
-
-                    <p></p>
+                    </div>           
 
                     <div class="row bmp-set-row">
                         <div class="col-sm-5">
@@ -96,11 +97,11 @@ class W_RafflePlayWoo_Raffles{
                         <div class="col-sm-7">    
                             <input type="checkbox" checked  name="" data-toggle='toggle'
                              data-on="<?php esc_html_e('Yes', 'raffle-play-woo');?>"
-                             data-off="<?php esc_html_e('No', 'raffle-play-woo');?>" id="is_live">                           
+                             data-off="<?php esc_html_e('No', 'raffle-play-woo');?>" id="is_live"
+                             data-size='small'
+                             />                           
                         </div>
-                    </div>
-
-                    <p></p>
+                    </div>           
 
                     <div class="row bmp-set-row">
                         <div class="col-sm-5">
@@ -109,11 +110,43 @@ class W_RafflePlayWoo_Raffles{
                         <div class="col-sm-7">    
                             <input type="checkbox"  name="" data-toggle='toggle'
                             data-on="<?php esc_html_e('Yes', 'raffle-play-woo');?>"
-                            data-off="<?php esc_html_e('No', 'raffle-play-woo');?>" id="is_terminated">                           
+                            data-off="<?php esc_html_e('No', 'raffle-play-woo');?>" id="is_terminated"
+                            data-size='small'
+                            />                           
                         </div>
                     </div>
 
-                    <p></p>
+                    <div class='row bmp-set-row' >
+                        <div class="col-sm-5 " style='display: inline-block'> 
+                            <b>
+                                <?php esc_html_e('Ticket Number Leading Zeros', 'raffle-play-woo' );?> 
+                            </b>
+                            <span data-toggle='tooltip' data-container="#modalSaveEdit"
+                                title="<?php esc_html_e('Put leading zeros to the number, the prefix will be included', 'raffle-play-woo' ); ?>"> 
+                            <i class="fa fa-info-circle text-info"></i> </span>
+                        </div>
+                    
+                        <div class="col-sm-7" 
+                            style='display: inline-block'>                               
+                            <input type="number" 
+                                min='0'
+                                max='20'
+                                placeholder="0"  
+                                id="leading_zeros" 
+                                value="<?php ?>" 
+                            />  
+
+                            <p style='display: inline'> 
+                                <i>                                                                                 
+                                    <?php 
+                                        esc_html_e('Eg: Leading zero set to 5, prefix T-, ticket is 12 => result: T-00012', 'raffle-play-woo');
+                                    ?>
+                                </i>
+                            </p>
+                        </div>
+                    </div>
+
+              
 
                     <div class="row bmp-set-row">
                         <div class="col-sm-5">
@@ -124,7 +157,7 @@ class W_RafflePlayWoo_Raffles{
                         </div>
                     </div>
 
-                    <p></p>
+               
 
                     <div class="row bmp-set-row">
                         <div class="col-sm-5">
@@ -133,12 +166,70 @@ class W_RafflePlayWoo_Raffles{
                         <div class="col-sm-7">    
                             <?php esc_html_e('Yes', 'raffle-play-woo');?> <input type="radio"  name="is_limited" id="is_limited_yes">   
                             <input type="number" name="" min='1' id="limit_no">
+                           
+                            <span data-toggle='tooltip' data-container="#modalSaveEdit"
+                                title="<?php esc_html_e('Generate Random Tickets within the range created by start ticket plus number of tickets. ***IMPORTANT*** Do not change the raffle ticket system from random to inline after tickets have been purchased***', 'raffle-play-woo' ); ?>" > 
+                                <i class="fa fa-info-circle text-info"></i> 
+                            </span>
+
+                            <input type="checkbox"  data-toggle="toggle" data-size='small' id='gen_random_tickets'
+                                data-on="<?php esc_html_e('Yes', 'raffle-play-woo');?>"  
+                                data-off="<?php esc_html_e('No', 'raffle-play-woo');?>"                                
+                                data-size='small'
+                            />  
+
+                            <?php esc_html_e('Generate Random Tickets ', 'raffle-play-woo' ); ?>     
+
+
                             <br />
                             <?php esc_html_e('No', 'raffle-play-woo');?> <input checked type="radio"  name="is_limited" id="is_limited_no">                          
                         </div>
                     </div>
                     
-                    <p></p>
+                    <div class='row bmp-set-row border border-success' style='background-color: rgba(144, 238, 144, 0.4);' >
+                        <div class="col-sm-5 " style='display: inline-block'> 
+                                <?php esc_html_e('Generate and Show Raffle tickets at checkout', 'raffle-play-woo' );?> 
+                            <span data-toggle='tooltip' 
+                                title="<?php esc_html_e('The tickets will be generated and shown at checkout page', 'raffle-play-woo' ); ?>" > 
+                                <i class="fa fa-info-circle text-info"></i> 
+
+                            </span>
+                            <p class='text-success badge badge-primary'>
+                                <?php esc_html_e('New feature', 'raffle-play-woo' );?> 
+                            </p>
+                        </div>
+                    
+                        <div class="col-sm-7" style=''>                               
+                            <input type="checkbox"  data-toggle="toggle" data-size='small' 
+                                id='rdp_gen_checkout'
+                                data-on="<?php esc_html_e('Yes', 'raffle-play-woo');?>"  
+                                data-off="<?php esc_html_e('No', 'raffle-play-woo');?>"                              
+                            />       
+                        </div>
+                    </div>
+
+                    <div class='row bmp-set-row border border-success' style='background-color: rgba(144, 238, 144, 0.4);' >
+                        <div class="col-sm-5 " style='display: inline-block'> 
+                                <?php esc_html_e('Let customers pick tickets at checkout', 'raffle-play-woo' );?> 
+                            <span data-toggle='tooltip' 
+                                title="<?php esc_html_e('This feature only works if tickets are generated at checkout. The customer can change the raffle tickets to the desired ones', 'raffle-play-woo' ); ?>" > 
+                                <i class="fa fa-info-circle text-info"></i> 
+
+                            </span>
+                            <span class='text-success badge badge-primary'>
+                                <?php esc_html_e('Enable Generate and Display tickets at checkout and add background image for ticket', 'raffle-play-woo' );?> 
+                            </span>
+                        </div>
+                    
+                        <div class="col-sm-7" style=''>                               
+                            <input type="checkbox"  data-toggle="toggle" data-size='small' 
+                                id='rdp_user_pick_tickets'
+                                data-on="<?php esc_html_e('Yes', 'raffle-play-woo');?>"  
+                                data-off="<?php esc_html_e('No', 'raffle-play-woo');?>"                             
+                                />       
+                        </div>
+                    </div>
+              
 
                     <div class="row bmp-set-row">
                         <div class="col-sm-5">
@@ -162,7 +253,7 @@ class W_RafflePlayWoo_Raffles{
                         </div>
                     </div>
 
-                    <p></p>
+             
 
                     <div class="row bmp-set-row">
                         <div class="col-sm-5">
@@ -188,40 +279,27 @@ class W_RafflePlayWoo_Raffles{
                         </div>
                     </div>
 
-                    <p></p>
+             
 
-                    <div class='row bmp-set-row border border-success'  >
+                    <div class='row bmp-set-row' >
                         <div class="col-sm-5 " style='display: inline-block'> 
-                                <?php esc_html_e('Let customers pick tickets at checkout', 'raffle-play-woo' );?> 
-                            <span data-toggle='tooltip' 
-                                title="<?php esc_html_e('This feature only works if tickets are generated at checkout. The customer can change the raffle tickets to the desired ones', 'raffle-play-woo' ); ?>" > 
-                                <i class="fa fa-info-circle text-info"></i> 
-
-                            </span>
-                            <span class='text-success badge badge-primary'>
-                                <?php esc_html_e('Enable Generate and Display tickets at checkout and add background image for ticket', 'raffle-play-woo' );?> 
-                            </span>
-                            <br/>
-                            <span>
-                                <i>
-                                    <a href="https://youtu.be/34FZ7mUxUy0" target='_blank'>
-                                        <?php esc_html_e('Watch setup video here', 'raffle-play-woo'); ?> 
-                                    </a>
-                                </i> 
-                            </span>
+                            <b> <?php esc_html_e('Terminate Raffle on Buy Out Product', 'raffle-play-woo' );?>  </b>
+                            <span data-toggle='tooltip' data-container="#modalSaveEdit"
+                                                title="<?php esc_html_e('The raffle will be set to terminated if the "Buyout Product" is out of stock.', 'raffle-play-woo' ); ?>"> 
+                                            <i class="fa fa-info-circle text-info"></i> </span>
                         </div>
                     
                         <div class="col-sm-7" style=''>                               
-                            <input type="checkbox"  data-toggle="toggle" data-size='small' 
-                                id='rdp_user_pick_tickets'
-                                data-on="<?php esc_html_e('Yes', 'raffle-play-woo');?>"  
-                                data-off="<?php esc_html_e('No', 'raffle-play-woo');?>"                                               
-                            />  
-                            <?php RafflePlayWoo_Includes::rpwoo_premium_image(); ?>      
+                            <input type="checkbox"  data-toggle="toggle" data-size='small' id='rdp_enable_buy_product'
+                                data-on="<?php esc_html_e('Yes', 'raffle-play-woo');?>" 
+                                data-off="<?php esc_html_e('No', 'raffle-play-woo');?>" 
+                                data-size='small'
+                            /> 
                         </div>
                     </div>
 
-                    <p></p>
+            
+
                 
                     <div class="row bmp-set-row">
                         <div class="col-sm-5">
@@ -232,7 +310,7 @@ class W_RafflePlayWoo_Raffles{
                         </div>
                     </div>
                 
-                    <p></p>
+            
                  
 
                     <div class="row bmp-set-row">
@@ -242,11 +320,13 @@ class W_RafflePlayWoo_Raffles{
                         <div class="col-sm-7">    
                             <input type="checkbox" checked disabled  name="" data-toggle='toggle'
                             data-on="<?php esc_html_e('Yes', 'raffle-play-woo');?>"
-                            data-off="<?php esc_html_e('No', 'raffle-play-woo');?>" id="is_live">                           
+                            data-off="<?php esc_html_e('No', 'raffle-play-woo');?>" 
+                            data-size='small' id='one_raffle_inherit'
+                            />                           
                         </div>
                     </div>
 
-                    <p></p>
+                 
 
                     <div class="row bmp-set-row">
                         <div class="col-sm-5">
@@ -255,64 +335,64 @@ class W_RafflePlayWoo_Raffles{
                         <div class="col-sm-7">    
                             <input type="checkbox" checked disabled  name="" data-toggle='toggle'
                             data-on="<?php esc_html_e('Yes', 'raffle-play-woo');?>"
-                            data-off="<?php esc_html_e('No', 'raffle-play-woo');?>" id="is_live">                           
+                            data-off="<?php esc_html_e('No', 'raffle-play-woo');?>"
+                            data-size='small' id='two_raffle_inherit'
+                            />                           
                         </div>
                     </div>
 
-                    <div class='row bmp-set-row' >
-                        <div class="col-sm-5 " > 
-                            <b>  <?php esc_html_e('Show Tickets Number with Raffle image in background (Thank you Page / Email )', 'raffle-play-woo' );?>  </b>
-                            <span data-toggle='tooltip' 
-                                title="<?php esc_html_e('Raffle image will be placed in the background of the ticket number. Custom images can be used, or customized in the template', 'raffle-play-woo' ); ?>" > 
-                                <i class="fa fa-info-circle text-info"></i> 
+                    <div class='bmp-set-row'>
+                        <div class='row'  >
+                            <div class="col-sm-5 " > 
+                                <b>  <?php esc_html_e('Show Tickets Number with Raffle image in background (Thank you Page / Email )', 'raffle-play-woo' );?>  </b>
+                                <span data-toggle='tooltip' data-container="#modalSaveEdit"
+                                    title="<?php esc_html_e('Raffle image will be placed in the background of the ticket number. Custom images can be used, or customized in the template', 'raffle-play-woo' ); ?>" > 
+                                    <i class="fa fa-info-circle text-info"></i> 
 
-                            </span>
-                        </div>
-                                                            
-                        <div class="col-sm-7" >                               
-                            <input type="checkbox" id="show_ticket_image" data-toggle='toggle' data-on="<?php esc_html_e('Yes', 'raffle-play-woo');?>" 
-                            data-off="<?php esc_html_e('No', 'raffle-play-woo');?>" data-size='small'/>
-                        </div>
-
-                    </div>
-
-                    <div class='row bmp-set-row' >
-                        <div class="col-sm-5 " style='display: inline-block'> 
-                            <b>
-                                <?php esc_html_e('Raffle Tickets Images', 'raffle-play-woo' );?> 
-                            </b>
-                        </div>                                    
-                    
-                        <div class="col-sm-7" style='display: inline-block; padding-left: 40px;'>  
-                            <select name="select_ticket_image" id="select_ticket_image">
-                                <option value="blue" ><?php esc_html_e('Blue', 'raffle-play-woo' ); ?> </option>
-                                <option value="gold-one"  ><?php esc_html_e('Gold', 'raffle-play-woo' ); ?> </option>
-                                <option value="gold-two" ><?php esc_html_e('Gold Lines', 'raffle-play-woo' ); ?> </option>
-                                <option value="gray" ><?php esc_html_e('Gray', 'raffle-play-woo' ); ?> </option>
-                                <option value="orange"  ><?php esc_html_e('Orange', 'raffle-play-woo' ); ?> </option>
-                                <option value="purple" ><?php esc_html_e('Purple', 'raffle-play-woo' ); ?> </option>
-                                <option value="red"  ><?php esc_html_e('Red', 'raffle-play-woo' ); ?> </option>
-                                <option value="custom"  ><?php esc_html_e('Custom', 'raffle-play-woo' ); ?> </option>                                                
-                            </select>
-                            <img id='ticket_img_show' data-src="<?php echo esc_url( RAFFLE_PLAY_WOO_URL . '/' );?>" 
-                                src="" style='width: 80px;' alt="">
-
-                            <div class='row bmp-set-row' style='margin-top: 12px' >
-                            
-                                <div class="col-sm-12 div-custom-ticket-img" style='display: none' >  
-                                    <button class='button button-primary' id='load_ticket_img' style='display: inline; height: 34px;' >
-                                    <?php esc_html_e('Library', 'raffle-play-woo' ); ?></button>                             
-                                    <div style='display: inline;'>
-                                        <input type="text" id="ticket_image_url"  style='width:80%' style='display: inline;'
-                                        placeholder="https://yourdomain.com/images/raffle-ticket-image.png"
-                                        value="" />
-                                    </div>
-                                </div>
+                                </span>
+                            </div>
+                                                                
+                            <div class="col-sm-7" >                               
+                                <input type="checkbox" id="show_ticket_image" data-toggle='toggle' data-on="<?php esc_html_e('Yes', 'raffle-play-woo');?>" 
+                                data-off="<?php esc_html_e('No', 'raffle-play-woo');?>" data-size='small'/>
                             </div>
 
                         </div>
-                    </div>
 
+                        <div class='row' >
+                            <div class="col-sm-5 " style='display: inline-block'>    
+                            </div>                                    
+                            
+                            <div class="col-sm-7" style='display: inline-block;'>  
+                                <p class='h6'><?php  esc_html_e('Select image for background ticket. (Select custom to add your own)', 'raffle-play-woo' );?> </p>
+                                <select name="select_ticket_image" id="select_ticket_image">
+                                    <option value="blue" ><?php esc_html_e('Blue', 'raffle-play-woo' ); ?> </option>
+                                    <option value="gold-one"  ><?php esc_html_e('Gold', 'raffle-play-woo' ); ?> </option>
+                                    <option value="gold-two" ><?php esc_html_e('Gold Lines', 'raffle-play-woo' ); ?> </option>
+                                    <option value="gray" ><?php esc_html_e('Gray', 'raffle-play-woo' ); ?> </option>
+                                    <option value="orange"  ><?php esc_html_e('Orange', 'raffle-play-woo' ); ?> </option>
+                                    <option value="purple" ><?php esc_html_e('Purple', 'raffle-play-woo' ); ?> </option>
+                                    <option value="red"  ><?php esc_html_e('Red', 'raffle-play-woo' ); ?> </option>
+                                    <option value="custom"  ><?php esc_html_e('Custom', 'raffle-play-woo' ); ?> </option>                                                
+                                </select>
+                                <img id='ticket_img_show' data-src="<?php echo RAFFLE_PLAY_WOO_URL . '/';?>" src="" style='width: 80px;' alt="">
+
+                                <div class='row' style='margin-top: 12px' >
+                                
+                                    <div class="col-sm-12 div-custom-ticket-img" style='display: none' >  
+                                        <button class='button button-primary' id='load_ticket_img' style='display: inline; height: 34px;' >
+                                        <?php esc_html_e('Library', 'raffle-play-woo' ); ?></button>                             
+                                        <div style='display: inline;'>
+                                            <input type="text" id="ticket_image_url"  style='width:80%' style='display: inline;'
+                                            placeholder="https://yourdomain.com/images/raffle-ticket-image.png"
+                                            value="<?php //echo esc_url_raw( $settings['ticket_image_raffles']['0']->ticket_image_url ); ?>" />
+                                        </div>
+                                    </div>
+                                </div>
+
+                            </div>
+                        </div>
+                    </div>
 
                     <div class='row bmp-set-row' >
                         <div class="col-sm-5 " style='display: inline-block'> 
@@ -342,9 +422,111 @@ class W_RafflePlayWoo_Raffles{
                         </div>
                     </div>
 
+                    <div class='row bmp-set-row' >
+                        <div class="col-sm-5 " style='display: inline-block'> 
+                            <b>
+                                <?php esc_html_e('Show Countdown on Card Product', 'raffle-play-woo' );?> 
+                            </b>
+
+                            <span data-toggle='tooltip' data-container="#modalSaveEdit"
+                                title='<?php esc_html_e('Show Countdown if Raffle has start date or end date set for the products linked to this raffle', 'raffle-play-woo' ); ?>'> 
+                                <i class="fa fa-info-circle text-info"></i> 
+                            </span>
+                        </div>
+                        
+                        <div class="col-sm-7" >                               
+                            <input type="checkbox"  data-toggle="toggle" data-size='small'                               
+                                    id='rdp_show_countdown_card'
+                                    data-on="<?php esc_html_e('Yes', 'raffle-play-woo');?>"  
+                                    data-off="<?php esc_html_e('No', 'raffle-play-woo');?>" />  
+                                    
+                            <span>
+                                <img width='120' style='max-width: 120px' 
+                                    src="<?php echo esc_url_raw( RAFFLE_PLAY_WOO_URL .'/images/countdown-card-image.png');?>" 
+                                    alt="<?php esc_html_e('Countdown Image', 'raffle-play-woo');?>" />
+                            </span>
+                        </div>
+                    </div>
+
+
+                    <div class='row bmp-set-row' >
+                        <div class="col-sm-5 " style='display: inline-block'> 
+                            <b>
+                                <?php esc_html_e('Show Progress Bar on Product Page', 'raffle-play-woo' );?> 
+                            </b>
+
+                            <span data-toggle='tooltip' data-container="#modalSaveEdit"
+                                title='<?php esc_html_e('Show Progress Bar in the product page. Position is set in the Main Settings', 'raffle-play-woo' ); ?>'> 
+                                <i class="fa fa-info-circle text-info"></i> 
+                            </span>
+                        </div>
+                        
+                        <div class="col-sm-7" >                               
+                            <input type="checkbox"  data-toggle="toggle" data-size='small'                               
+                                    id='rdp_show_pb'
+                                    data-on="<?php esc_html_e('Yes', 'raffle-play-woo');?>"  
+                                    data-off="<?php esc_html_e('No', 'raffle-play-woo');?>" />  
+                                    
+                            <span>
+                                <img width='200' style='max-width: 200px' 
+                                    src="<?php echo esc_url_raw( RAFFLE_PLAY_WOO_URL .'/images/progress-bar-image.png');?>" 
+                                    alt="<?php esc_html_e('Progress Bar Image', 'raffle-play-woo');?>" />
+                            </span>
+                        </div>
+                    </div>
+
+                    <div class='row bmp-set-row' >
+                        <div class="col-sm-5 " style='display: inline-block'> 
+                            <b>
+                                <?php esc_html_e('Show Progress Bar on Card Product', 'raffle-play-woo' );?> 
+                            </b>
+
+                            <span data-toggle='tooltip' data-container="#modalSaveEdit"
+                                title='<?php esc_html_e('Show Progress Bar on Loop Card (eg: shop page). Position is set in the Main Settings', 'raffle-play-woo' ); ?>'> 
+                                <i class="fa fa-info-circle text-info"></i> 
+                            </span>
+                        </div>
+                        
+                        <div class="col-sm-7" >                               
+                            <input type="checkbox"  data-toggle="toggle" data-size='small'                               
+                                    id='rdp_show_pb_card'
+                                    data-on="<?php esc_html_e('Yes', 'raffle-play-woo');?>"  
+                                    data-off="<?php esc_html_e('No', 'raffle-play-woo');?>" />  
+                                    
+                            <span>
+                                <img width='120' style='max-width: 120px' 
+                                    src="<?php echo esc_url_raw( RAFFLE_PLAY_WOO_URL .'/images/progress-bar-card-image.png');?>" 
+                                    alt="<?php esc_html_e('Progress Bar Image', 'raffle-play-woo');?>" />
+                            </span>
+                        </div>
+                    </div>
+
+                    <div class='row bmp-set-row' >
+                        <div class="col-sm-5 " style='display: inline-block'> 
+                            <b>
+                                <?php esc_html_e('Enable Restrict One Order for this Raffle', 'raffle-play-woo' );?> 
+                            </b>
+                        </div>
+                        
+                        <div class="col-sm-7" >                               
+                            <input type="checkbox"  data-toggle="toggle" data-size='small'                               
+                                    id='restrict_order_raffle'
+                                    data-on="<?php esc_html_e('Yes', 'raffle-play-woo');?>"  
+                                    data-off="<?php esc_html_e('No', 'raffle-play-woo');?>" />  
+                                    
+
+                        </div>
+                    </div>
+
+
                 </div>
 
                 <div class="modal-footer">
+                    <span> 
+                        <?php RafflePlayWoo_Includes::rpwoo_premium_image(); ?>  
+                            <?php esc_html_e('Only Available in Premium Version', 'raffle-play-woo'); ?> 
+                        <?php RafflePlayWoo_Includes::rpwoo_premium_image(); ?> 
+                    </span>
                     <input type="hidden" name="" value='-1' id='modal_action'>
                     <?php wp_nonce_field( 'nonce_field_form_rpr', 'nonce_field_form_rpr' ); ?>
                     <button type="button" class="button button-default" data-dismiss="modal" > <?php esc_html_e('Cancel', 'raffle-play-woo');?> </button>
@@ -356,7 +538,7 @@ class W_RafflePlayWoo_Raffles{
             </div><!-- /.modal-content -->
             
             </div><!-- /.modal-dialog -->
-        </div><!-- /.modal -->        
+        </div><!-- /.modal -->         
 
 
       <?php  

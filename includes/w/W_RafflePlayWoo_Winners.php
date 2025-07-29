@@ -95,6 +95,11 @@ class W_RafflePlayWoo_Winners{
                 <div class="modal-footer">
                     <input type="hidden" name="" value='-1' id='modal_action'>
                     <?php wp_nonce_field( 'nonce_field_form_rpr', 'nonce_field_form_rpr' ); ?>
+                    <span> 
+                        <?php RafflePlayWoo_Includes::rpwoo_premium_image(); ?>  
+                            <?php esc_html_e('Only Available in Premium Version', 'raffle-play-woo'); ?> 
+                        <?php RafflePlayWoo_Includes::rpwoo_premium_image(); ?> 
+                    </span>
                     <button type="button" class="button button-default" data-dismiss="modal" > <?php esc_html_e('Cancel', 'raffle-play-woo');?> </button>
                     <button type="button" class="button button-primary" id="btnSave"><?php esc_html_e('Save', 'raffle-play-woo');?> </button>                                                 
                 </div>

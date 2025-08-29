@@ -39,6 +39,7 @@ use W_RafflePlayWoo_Promotion\W_RafflePlayWoo_Promotion as Promotion;
 use W_RafflePlayWoo_Lucky\W_RafflePlayWoo_Lucky as Lucky;
 use W_RafflePlayWoo_Logs\W_RafflePlayWoo_Logs as Logs;
 
+
 class RafflePlayWoo_LifeCycle extends RafflePlayWoo_InstallIndicator{
     private $db_obj     = null; 
     private $db_report  = null;
@@ -1415,7 +1416,7 @@ class RafflePlayWoo_LifeCycle extends RafflePlayWoo_InstallIndicator{
                     'value'             =>  $value,
                     'id'                => self::PRODUCT_NO_NAME, 
                     'name'              => self::PRODUCT_NO_NAME,            
-                    'label'             => esc_html__( 'Raffle Number of tickets', 'raffle-play-woo' ), 
+                    'label'             => esc_html__( 'Number of raffle tickets per quantity', 'raffle-play-woo' ), 
                     'placeholder'       => '', 
                     'description'       => esc_html__( 'Enter the number or raffle tickets you want to generate for this product.', 'raffle-play-woo' ),
                     'type'              => 'number',             
@@ -1441,7 +1442,24 @@ class RafflePlayWoo_LifeCycle extends RafflePlayWoo_InstallIndicator{
 
                 woocommerce_wp_checkbox( $checkbox_raffle ); 
                 woocommerce_wp_text_input( $no_of_tickets ); 
-                woocommerce_wp_select( $raffle_type );    
+                woocommerce_wp_select( $raffle_type ); 
+
+                echo '<p>--------------------------------------------------------------------------------------------------------------------------------</p>';
+                
+                echo "<p><i>" .  RafflePlayWoo_Includes\RafflePlayWoo_Includes::rpwoo_premium_image() . esc_html__('Force client to answer question is a premium feature', 'raffle-play-woo') . "</i> </p>";             
+                echo "<p> <a href='https://youtu.be/t9enWZvLN1c' target='_blank'>" . __('Watch Video Here on Q/A (below settings)', 'raffle-play-woo') . "</a></p>";            
+
+                woocommerce_wp_checkbox(
+                    array(
+                        'id'            => '_raffle_use_answers',
+                        'wrapper_class' => '',
+                        'label'         => __('Force client to answer a question?', 'raffle-play-woo'),
+                        'description'   => __('Force client to answer a question before adding raffle tickets to the cart', 'raffle-play-woo'),
+                        'desc_tip'      =>true
+                    )
+                );
+               
+                include_once('templates/meta_box_answers.php');   
             ?>
         </div>
         <?php

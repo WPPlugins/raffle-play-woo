@@ -31,7 +31,7 @@ class W_RafflePlayWoo_MainPage{
             <div class="container-fluid"> 
             <div class='h6 row bmp-set-row'>
                 <p>
-                    <?php esc_html_e('146 hours (around 15 working days) of development were dedicated for this free plugin.', 'raffle-play-woo'); ?> <br/>
+                    <?php esc_html_e('246 hours (around 25 working days) of development were dedicated for this free plugin.', 'raffle-play-woo'); ?> <br/>
                     <?php esc_html_e('If you like it and want to show your support, please rate it. Thank you very much.', 'raffle-play-woo'); ?>
                     <a href="https://wordpress.org/support/plugin/raffle-play-woo/reviews/#new-post" target='_blank'> <?php esc_html_e( 'Rate It Here', 'raffle-play-woo');?> </a>
                     <br/>

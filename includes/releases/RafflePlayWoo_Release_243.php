@@ -4,8 +4,7 @@
 
     <div class="border border-info px-2">
 
-        <p class='h4'><?php esc_html_e('Release 2.4.3  - 2024-Nov-22', 'raffle-play-woo'); ?></p>
-        <p class='h4'><?php esc_html_e('Main update - Remove raffle tickets for deleted orders', 'raffle-play-woo'); ?></p>
+        <p class='h4'><?php esc_html_e('Release 2.4.3 - Main update - Remove raffle tickets for deleted orders', 'raffle-play-woo'); ?></p>    
 
         <p>
             <?php esc_html_e('Added functionality when order is deleted, tickets for that order are also deletedt', 'raffle-play-woo'); ?>

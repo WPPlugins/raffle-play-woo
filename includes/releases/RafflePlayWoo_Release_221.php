@@ -3,7 +3,7 @@
 ?>
 
     <div class="border border-info px-2">
-        <p class='h4'><?php esc_html_e('Release 2.2.1  - 2023-December-08', 'raffle-play-woo'); ?></p>
+        <p class='h4'><?php esc_html_e('Release 2.2.1', 'raffle-play-woo'); ?></p>
 
         <p class="border-bottom">
             <b>*</b> <?php esc_html_e('Added Orders Table view raffle tickets', 'raffle-play-woo'); ?>

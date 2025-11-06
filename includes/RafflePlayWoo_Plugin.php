@@ -304,11 +304,11 @@ class RafflePlayWoo_Plugin extends RafflePlayWoo_LifeCycle\RafflePlayWoo_LifeCyc
         return false;
     }
 
-    private function drp_local_txt(){
+   private function drp_local_txt(){
         //here goes all the localization to front-end
         return array(
             'saved'                 => esc_html__('Saved', 'raffle-play-woo' ),
-            'error_parsing_data'    => esc_html__ ('Error Parsing Data', 'raffle-play-woo'),
+            'error_parsing_data'    => __ ('Error Parsing Data', 'raffle-play-woo'),
             'order_id'              => esc_html__('Order Id', 'raffle-play-woo' ),
             'ticket'                => esc_html__('Ticket', 'raffle-play-woo'),
             'ticket_from'           => esc_html__('Ticket From', 'raffle-play-woo'),
@@ -335,7 +335,6 @@ class RafflePlayWoo_Plugin extends RafflePlayWoo_LifeCycle\RafflePlayWoo_LifeCyc
             'yes'                   => esc_html__('Yes', 'raffle-play-woo' ),
             'no'                    => esc_html__('No', 'raffle-play-woo' ),
             'products'              => esc_html__('Products', 'raffle-play-woo' ),
-            'product'               => esc_html__('Product', 'raffle-play-woo' ),
             'limited'               => esc_html__('Limited', 'raffle-play-woo' ),
             'limit_no'              => esc_html__('Limit No', 'raffle-play-woo' ),
             'info'                  => esc_html__('Info', 'raffle-play-woo' ),
@@ -361,9 +360,35 @@ class RafflePlayWoo_Plugin extends RafflePlayWoo_LifeCycle\RafflePlayWoo_LifeCyc
             'delete_row_confirm'    => esc_html__('Are you sure you want to delete it?', 'raffle-play-woo'),
             'shortcode_info'        => esc_html__("To display the raffle name add show_raffle_name in the shortcode", 'raffle-play-woo'),
             'raffle'                => esc_html__("Raffle", 'raffle-play-woo'),
-            'delete_raffle_tkts'    => esc_html__("Are you sure you want to delete this raffle's tickets?", 'raffle-play-woo'),
+            'delete_raffle_tkts'    => esc_html__("Are you sure you want to PERMANENTLY delete this raffle's tickets?", 'raffle-play-woo'),
             'records_deleted'       => esc_html__("Records Deleted", 'raffle-play-woo' ),
-            'duplicated_meta_name'  => esc_html__("Warning. There is another column with same DB Meta Name", 'raffle-play-woo' )
+            'duplicated_meta_name'  => esc_html__("Warning. There is another column with same DB Meta Name", 'raffle-play-woo' ),
+            'buyout'                => esc_html__("Buyout", 'raffle-play-woo' ),
+            'buyout_product'        => esc_html__("Buyout Product", 'raffle-play-woo' ),
+            'product'               => esc_html__("Product", 'raffle-play-woo' ),
+            'order_status'          => esc_html__("Order Status", 'raffle-play-woo' ),
+            'please_wait'           => esc_html__("Please Wait.", 'raffle-play-woo'),
+            'could_not_generate_random' => esc_html__("Could not generate Random ticket", 'raffle-play-woo'),
+            'change_raffle_tkts'    => esc_html__("Are you sure you want to change this ticket?", 'raffle-play-woo'),
+            'confirm_change_ticket' => esc_html__("Confirm Ticket Change", 'raffle-play-woo' ),
+            'could_not_change_ticket' => esc_html__('Error. Could not change the number. Refresh the page and try again', 'raffle-play-woo'),
+            'ticket_changed'        => esc_html__('Ticket Changed Successfully', 'raffle-play-woo'),
+            'no_available_tickets_found'     => esc_html__('No available tickets found, increase the number of available raffle tickets.', 'raffle-play-woo' ),
+            'no_ticket_history'     => esc_html__('Have you waited for the request to load? No Tickets Changes yet recorded', 'raffle-play-woo' ),
+            'not_found'             => esc_html__('Not Found', 'raffle-play-woo'),
+            'new'                   => esc_html__('New', 'raffle-play-woo'),
+            'edit'                  => esc_html__('Edit', 'raffle-play-woo'),
+            'delete'                => esc_html__('Delete', 'raffle-play-woo'),
+            'saving'                => esc_html__('Saving ...', 'raffle-play-woo'),
+            'include_in_draw_after' => esc_html__('Include in draw after tickets purchased cannot be greater than maximum limit', 'raffle-play-woo'),
+            'lucky_number_above'    => esc_html__('Lucky number cannot be above the maximum limit', 'raffle-play-woo'),
+            'tickets_generated_and_dis'  => esc_html__("Raffle tickets are Generated and Displayed at Checkout - Turn Off", 'raffle-play-woo'),
+            'not_have_limit_tickets'  => esc_html__("The Raffle does not have limited tickets - Put a limit", 'raffle-play-woo'),
+            'tickets_not_random_gen'  => esc_html__("The Raffle does not generate tickets randomly - Change to random generated", 'raffle-play-woo'),
+            'delete_lucky_number'     => esc_html__("Delete Lucky Number?", 'raffle-play-woo'),
+            'won_ticket_delete'       => esc_html__("This is a won ticket, are you sure?", 'raffle-play-woo'),
+            'restrict_order'          => esc_html__("Restrict Order", 'raffle-play-woo'),
+            'answer'                  => esc_html__("Answer", 'raffle-play-woo')             
         );
 
     }

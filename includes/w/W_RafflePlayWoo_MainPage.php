@@ -51,7 +51,7 @@ class W_RafflePlayWoo_MainPage{
                     <div class="col-lg-6 col-sm-12">
 
                         <div class="alert alert-warning" id='alert_no_products' role="alert">
-                            <img class='img-fluid' src='<?php echo RAFFLE_PLAY_WOO_URL."/images/product-setup-image.png";?>' /> 
+                            <img class='img-fluid'  src='<?php echo RAFFLE_PLAY_WOO_URL."/images/product-setup-image.png";?>' /> 
                             <p>
                                 <b>
                                     <?php esc_html_e('You have no Raffle Products linked to this raffle.', 'raffle-play-woo'); ?> <br/>
@@ -1013,7 +1013,7 @@ class W_RafflePlayWoo_MainPage{
                                         </div>
                                     
                                         <div class="col-sm-7" style='display: inline-block'>                               
-                                            <input type="text" style='width: 95% !important;'  disabled placeholder="<?php stripslashes( esc_html_e('Eg: Raffle draw is on 25th of June 2021','raffle-play-woo')); ?>"
+                                            <input type="text" style='width: 95% !important;'  disabled placeholder="<?php  esc_html_e('Eg: Raffle draw is on 25th of June 2021','raffle-play-woo'); ?>"
                                             id="rpwoo_email_body_extra_txt"  value="<?php echo $settings['email_extra'];?>" />                                                                         
                                             <?php RafflePlayWoo_Includes::rpwoo_premium_image(); ?>  
                                         </div>

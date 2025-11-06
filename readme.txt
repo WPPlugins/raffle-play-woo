@@ -1,11 +1,11 @@
 === Raffle Play Woocommerce ===
 Contributors: dan009
 Donate link: https://www.paypal.com/cgi-bin/webscr?cmd=_s-xclick&hosted_button_id=HH7J3U2U9YYQ2
-Tags: raffle, raffle tickets, raffle tickets generator, woocommerce raffle tickets
+Tags: raffle, lottery, contest, giveaway, raffle tickets, raffle generator, woocommerce raffle
 Requires at least: 5.0.1
 Tested up to: 6.8
-Stable tag: 2.4.7
-Requires PHP: 5.2.4
+Stable tag: 2.5.0
+Requires PHP: 5.2
 License: GPLv2 or later
 License URI: https://www.gnu.org/licenses/gpl-2.0.html
 
@@ -30,10 +30,18 @@ Demo Video on how to setup Raffle Play woo
 = What is Raffle Play Woo = 
 Raffle Play Woo integrates a raffle ticket system on your woocommerce websites, it allows normal products to be assigned a number of raffle tickets
 
+= Can I generated unlimited number of tickets with the free version? =
+Yes, with the free version you can generated unlimited number of raffle tickets.
 
 == Screenshots ==
 
 == Changelog ==
+
+= 2025-11-06
+* Changed name of Winners tab to Winners & Prizes
+* Updated description of plugin
+* Added Woocommerce plugin as dependency
+* Added Frequently Asked Question
 
 = 2025-08-29
 * Added premium Q/A product 

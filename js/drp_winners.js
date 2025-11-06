@@ -17,6 +17,10 @@
             });
 
         });
+
+        $('.btn-info').on('click', function(){
+            $('#modalInfo').modal();
+        });
     }
 
 

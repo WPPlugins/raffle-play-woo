@@ -288,7 +288,7 @@ class RafflePlayWoo_LifeCycle extends RafflePlayWoo_InstallIndicator{
 
     protected function addRaffleWinnersPage(){
         global $rpwoo_winners_page;
-        $displayName = esc_html__('Winners', 'raffle-play-woo' );  
+        $displayName = esc_html__('Winners & Prizes', 'raffle-play-woo' );  
 
         $rpwoo_winners_page = add_submenu_page( $this->getPluginSlug(),
                                           $displayName,
@@ -302,7 +302,7 @@ class RafflePlayWoo_LifeCycle extends RafflePlayWoo_InstallIndicator{
 
     protected function addRafflePromotionPage(){
         global $rpwoo_promotion_page;
-        $displayName = esc_html__('Promotion', 'raffle-play-woo' );  
+        $displayName = esc_html__('Promotional Raffle', 'raffle-play-woo' );  
 
         $capab = 'manage_options';
 
@@ -332,7 +332,7 @@ class RafflePlayWoo_LifeCycle extends RafflePlayWoo_InstallIndicator{
 
     public function addRaffleReportsPage() {
         global $rpwoo_reports_page;   
-        $displayName = esc_html__('Reports', 'raffle-play-woo' );   
+        $displayName = esc_html__('Reports & Exports', 'raffle-play-woo' );   
 
         $rpwoo_reports_page = add_submenu_page( 
                                             $this->getPluginSlug(),

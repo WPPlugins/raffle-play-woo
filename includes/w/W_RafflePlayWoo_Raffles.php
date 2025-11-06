@@ -22,8 +22,8 @@ class W_RafflePlayWoo_Raffles{
                                 <span class="navbar-toggler-icon"></span>
                             </button>
                             <div class="collapse navbar-collapse" id="navbarNavAltMarkup">
-                                <div class="navbar-nav" style="font-size: 1.2em;">
-                                    <a class="nav-item nav-link active text-primary btn-add" href="#">  <i class="fa fa-plus-square"></i>   </a>
+                                <div class="navbar-nav" style="font-size: 1em;">
+                                    <a class="nav-item nav-link text-primary btn-add" href="#">  <i class="fa fa-plus-square"></i>   </a>
                                     <a class="nav-item nav-link text-primary btn-edit" href="#"> <i class="fa fa-edit"></i> </a>                                
                                     <a class="nav-item nav-link text-primary btn-delete" href="#"> <i class="fa fa-trash"></i> </a>
                                 </div>
@@ -44,6 +44,13 @@ class W_RafflePlayWoo_Raffles{
         </script>
 
         <style>
+
+            .wrap .navbar .nav-item i.fa{
+                border: 1px solid black;
+                border-radius: 5px;                
+                padding: 8px
+            }
+            /*
             .navbar-light .navbar-nav .nav-link, .navbar-light .navbar-nav .show>.nav-link {
                 color: rgba(0, 0, 0, .9);
                 border: 1px solid black;
@@ -51,6 +58,7 @@ class W_RafflePlayWoo_Raffles{
                 border-radius: 10px !important;
                 margin: 5px !important;
             }
+                */
         </style>
         
 

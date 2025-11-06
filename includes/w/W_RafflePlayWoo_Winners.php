@@ -14,7 +14,7 @@ class W_RafflePlayWoo_Winners{
     public static function drp_WinnersPage( $settings ){
         RafflePlayWoo_Includes::rpwoo_loading_screen();     
     ?>     
-        <div class='wrap'>
+        <div class='wrap winners-page'>
             <div class="container-fluid bmp-set-row">
                 <div>                 
                     <div>
@@ -25,8 +25,11 @@ class W_RafflePlayWoo_Winners{
                             </button>
                             <div class="collapse navbar-collapse" id="navbarNavAltMarkup">
                                 <div class="navbar-nav" style="font-size: 1.2em;">
-                                    <a class="nav-item nav-link active text-primary btn-add" href="#">  <i class="fa fa-plus-square"></i>   </a>
-                                    <a class="nav-item nav-link text-primary btn-delete" href="#"> <i class="fa fa-trash-alt"></i> </a>
+                                    <a class="nav-item nav-link active text-primary btn-add" href="#" title='<?php esc_html_e('Add', 'raffle-play-woo'); ?>' >  <i class="fa fa-plus-square"></i>   </a>
+                                    <a class="nav-item nav-link text-primary btn-edit" href="#" title='<?php esc_html_e('Edit', 'raffle-play-woo'); ?>' >  <i class="fa fa-pen-alt"></i>   </a>
+                                    <a class="nav-item nav-link text-primary btn-delete" href="#" title='<?php esc_html_e('Delete', 'raffle-play-woo'); ?>' > <i class="fa fa-trash-alt"></i> </a>
+
+                                    <a class="nav-item nav-link text-secondary btn-info" style='margin-left: 100px;' href="#" title='<?php esc_html_e('Info Shortcodes', 'raffle-play-woo'); ?>' > <i class="fa fa-info-circle"></i> </a>
                                   
                                 </div>
                                 <?php RafflePlayWoo_Includes:: rpwoo_premium_image(); ?>
@@ -41,6 +44,14 @@ class W_RafflePlayWoo_Winners{
                 </div>
             </div> <!-- /container-fluid -->
         </div> <!-- /wrap -->
+
+        <style>
+            .winners-page .navbar .nav-item i.fa{
+                border: 1px solid black;
+                border-radius: 5px;                
+                padding: 8px
+            }
+        </style>
         
           <!-- Modal -->
         <div class="modal" id="modalSaveEdit"  tabindex="-1" role="dialog" >
@@ -109,7 +120,38 @@ class W_RafflePlayWoo_Winners{
             </div><!-- /.modal-content -->
             
             </div><!-- /.modal-dialog -->
-        </div><!-- /.modal -->        
+        </div><!-- /.modal -->    
+        
+        
+        <div class="modal" id='modalInfo' tabindex="-1">
+            <div class="modal-dialog modal-lg">
+                <div class="modal-content">
+                <div class="modal-header">
+                    <h5 class="modal-title"><?php esc_html_e('Info Shortcodes','raffle-play-woo');?> </h5>
+                    <button type="button" class="close" data-dismiss="modal" aria-label="Close">
+                    <span aria-hidden="true">&times;</span>
+                    </button>
+                </div>
+                <div class="modal-body">
+                    <h5> <?php esc_html_e('How to display winners and prizes on your pages.', 'raffle-play-woo');?> </h5>
+                    <p> <?php esc_html_e('Basic Shortcode');?> </p> 
+                    <p> <code> [RAFFLE_PRIZES_WINNERS] </code>  <-- <?php esc_html_e('This shortcode will display all winners and prizes', 'raffle-play-woo');?> </p>
+                    <p> <code> [RAFFLE_PRIZES_WINNERS type='winner'] </code> <-- <?php esc_html_e('Will display all winners','raffle-play-woo');?> </p>
+                    <p> <code> [RAFFLE_PRIZES_WINNERS type='prize'] </code> <-- <?php esc_html_e('Will display all prizes without winners', 'raffle-play-woo');?> </p>
+                    <p> <code> [RAFFLE_PRIZES_WINNERS type=''] </code> <-- <?php esc_html_e('Will display all winners and prizes', 'raffle-play-woo');?> </p>
+                    <p> <code> [RAFFLE_PRIZES_WINNERS type='' winner_raffle_id='0'] </code> <-- <?php esc_html_e('Will display all winners and prizes from raffles with id of 0', 'raffle-play-woo'); ?> </p>
+                    <p> <code> [RAFFLE_PRIZES_WINNERS type='' winner_raffle_id='0,2,5'] </code> <-- <?php esc_html_e('Will display all winners and prizes from raffles with id of either 0,2,5', 'raffle-play-woo'); ?> </p>
+                    <p> <code> [RAFFLE_PRIZES_WINNERS type='' winner_raffle_id='' not_won_text='Not Won'] </code> <-- <?php esc_html_e('Will display \'Not won\' in the ticket number from prizes.', 'raffle-play-woo'); ?> </p>
+                    <p> <code> [RAFFLE_PRIZES_WINNERS type='' winner_raffle_id='' not_won_text=''] </code> <-- <?php esc_html_e('Will display all winners and prizes', 'raffle-play-woo'); ?> </p>
+                    <p> <code> [RAFFLE_PRIZES_WINNERS type='' winner_raffle_id='' not_won_text='' show_extra='yes'] </code> <-- <?php esc_html_e('Show extra text - yes/no - default is no', 'raffle-play-woo'); ?> </p>
+                    <p> <code> [RAFFLE_PRIZES_WINNERS type='' winner_raffle_id='' not_won_text='' show_extra=''] </code> <-- <?php esc_html_e('Show all winners, no extra text shown.', 'raffle-play-woo'); ?> </p>
+                </div>
+                <div class="modal-footer">
+                    <button type="button" class="btn btn-secondary" data-dismiss="modal"> <?php esc_html_e('Close', 'raffle-play-woo');?> </button>                 
+                </div>
+                </div>
+            </div>
+        </div>
 
 
       <?php  

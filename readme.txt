@@ -3,8 +3,8 @@ Contributors: dan009
 Donate link: https://www.paypal.com/cgi-bin/webscr?cmd=_s-xclick&hosted_button_id=HH7J3U2U9YYQ2
 Tags: raffle, lottery, contest, giveaway, raffle tickets, raffle generator, woocommerce raffle
 Requires at least: 5.0.1
-Tested up to: 6.8
-Stable tag: 2.5.0
+Tested up to: 6.9
+Stable tag: 2.5.1
 Requires PHP: 5.2
 License: GPLv2 or later
 License URI: https://www.gnu.org/licenses/gpl-2.0.html
@@ -36,6 +36,12 @@ Yes, with the free version you can generated unlimited number of raffle tickets.
 == Screenshots ==
 
 == Changelog ==
+
+= 2025-12-12
+* Tested with Wordpress 6.9
+* Added index to column 'deleted' in main table
+* Added QR code tab for premium display
+* Added slider option checkbox in the product page - premium display
 
 = 2025-11-06
 * Changed name of Winners tab to Winners & Prizes

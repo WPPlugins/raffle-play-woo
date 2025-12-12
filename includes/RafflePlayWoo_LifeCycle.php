@@ -21,6 +21,7 @@ include_once('RafflePlayWoo_Includes.php');
 include_once('w/W_RafflePlayWoo_Promotion.php');
 include_once('w/W_RafflePlayWoo_Lucky.php');
 include_once('w/W_RafflePlayWoo_Logs.php');
+include_once('w/W_RafflePlayWoo_QrCode.php');
 
 use RafflePlayWoo_InstallIndicator\RafflePlayWoo_InstallIndicator as RafflePlayWoo_InstallIndicator;
 use RafflePlayWoo_MainTbl;
@@ -38,6 +39,7 @@ use W_RafflePlayWoo_Releases\W_RafflePlayWoo_Releases as Releases;
 use W_RafflePlayWoo_Promotion\W_RafflePlayWoo_Promotion as Promotion;
 use W_RafflePlayWoo_Lucky\W_RafflePlayWoo_Lucky as Lucky;
 use W_RafflePlayWoo_Logs\W_RafflePlayWoo_Logs as Logs;
+use W_RafflePlayWoo_QrCode\W_RafflePlayWoo_QrCode as QrCode;
 
 
 class RafflePlayWoo_LifeCycle extends RafflePlayWoo_InstallIndicator{
@@ -186,7 +188,8 @@ class RafflePlayWoo_LifeCycle extends RafflePlayWoo_InstallIndicator{
         $this->addRaffleWinnersPage(); 
         $this->addRafflePromotionPage(); 
         $this->addRaffleLuckyPage();  
-        $this->addRaffleReportsPage(); 
+        $this->addRaffleQrCode();
+        $this->addRaffleReportsPage();         
         $this->addRaffleInstructionsPage();    
         $this->addRaffleReleasesPage();   
         $this->addRaffleLogsPage();                 
@@ -239,6 +242,10 @@ class RafflePlayWoo_LifeCycle extends RafflePlayWoo_InstallIndicator{
 
     protected function getPluginReleasesSlug(){
         return  'Raffle_raffle_play_releases';
+    }
+
+    protected function getPluginQrCodeSlug(){
+        return 'raffle-play-qrcode';
     }
 
 
@@ -327,6 +334,20 @@ class RafflePlayWoo_LifeCycle extends RafflePlayWoo_InstallIndicator{
                                           $this->getPluginLuckySlug(),
                                           array( &$this, 'drp_lucky_page'),
                                           173
+                        );
+    }
+
+    protected function addRaffleQrCode(){
+        global $rpwoo_qrcode_page;
+        $displayName = esc_html__('QR Code', 'raffle-play-woo' );         
+
+        $rpwoo_qrcode_page = add_submenu_page( $this->getPluginSlug(),
+                                          $displayName,
+                                          $displayName,
+                                          'manage_options',
+                                          $this->getPluginQrCodeSlug(),
+                                          array( &$this, 'drp_qrcode_page'),
+                                          176
                         );
     }
 
@@ -1425,6 +1446,18 @@ class RafflePlayWoo_LifeCycle extends RafflePlayWoo_InstallIndicator{
                             'min'	=> '1'
                         ) 
                 );
+
+                $checkbox_slider = array(
+                    'label' => esc_html__('Show Raffle Tickets Slider in the Product & Cards Shop page (***Premium FEATURE***)', 'raffle-play-woo') . '<a href="https://youtu.be/KZ_bSUylgVs" target="_blank"> Watch Setup Video </a>', // Text in Label
+                    'class' => '',
+                    'style' => '',
+                    'wrapper_class' => '',       
+                    'id' => 'raffle_ckb_slider', 
+                    'name' => 'raffle_ckb_slider',     
+                    'desc_tip' => '',
+                    'custom_attributes' => '', 
+                    'description' => esc_html__('Show raffle tickets slider in the product page', 'raffle-play-woo')
+                );
             
                 $raffles = $this->get_simple_raffles();
                 $raffle_type = array(
@@ -1440,8 +1473,12 @@ class RafflePlayWoo_LifeCycle extends RafflePlayWoo_InstallIndicator{
                     $checkbox_raffle['description'] = esc_html__('Free Version only works with Simple Product', 'raffle-play-woo'); // Text in Label              
                 }
 
-                woocommerce_wp_checkbox( $checkbox_raffle ); 
-                woocommerce_wp_text_input( $no_of_tickets ); 
+                woocommerce_wp_checkbox( $checkbox_raffle );
+                woocommerce_wp_text_input( $no_of_tickets );
+                 
+                if( $product_object->get_type() != 'variable'){
+                    woocommerce_wp_checkbox( $checkbox_slider );
+                } 
                 woocommerce_wp_select( $raffle_type ); 
 
                 echo '<p>--------------------------------------------------------------------------------------------------------------------------------</p>';
@@ -2128,6 +2165,20 @@ class RafflePlayWoo_LifeCycle extends RafflePlayWoo_InstallIndicator{
             
             Logs::drp_logsPage( $settings );  
         }
+    }
+
+    public function drp_qrcode_page(){
+
+        if ( is_user_logged_in() && 
+            current_user_can( 'manage_options' )  && 
+            is_admin() ) {
+    
+                $settings = array(
+                );                          
+
+                QrCode::drp_qrCodePage( $settings );  
+
+            }
     }
 
 }

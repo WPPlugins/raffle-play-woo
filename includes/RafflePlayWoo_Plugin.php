@@ -62,6 +62,7 @@ class RafflePlayWoo_Plugin extends RafflePlayWoo_LifeCycle\RafflePlayWoo_LifeCyc
                     KEY catid_one (catid_one),
                     KEY catid_two (catid_two),
                     KEY order_status (order_status),
+                    key deleted (deleted),
                     KEY created_at (created_at),
                     KEY live_order (live_order),
                     KEY woo_session_id (woo_session_id),
@@ -289,6 +290,16 @@ class RafflePlayWoo_Plugin extends RafflePlayWoo_LifeCycle\RafflePlayWoo_LifeCyc
             }
         } catch (\Throwable $th) {
             RafflePlayWoo_error_log( 'Raffle Play woo - Error adding column reserved - ' . $th->getMessage() );            
+        }
+
+        //add index to deleted column
+        try {
+            $del_index_columns = $wpdb->get_results(" SHOW INDEX FROM {$table_main} WHERE key_name = 'deleted'; "); 
+            if( count( $del_index_columns ) == 0) {
+                $wpdb->query("ALTER TABLE {$table_main} ADD KEY deleted (deleted)");
+            }
+        } catch (\Throwable $th) {
+            RafflePlayWoo_error_log( 'Raffle Play woo - Error adding key to deleted - ' . $th->getMessage() );   
         }
     
     }
@@ -527,6 +538,7 @@ class RafflePlayWoo_Plugin extends RafflePlayWoo_LifeCycle\RafflePlayWoo_LifeCyc
         global $rpwoo_promotion_page;
         global $rpwoo_lucky_page;
         global $rpwoo_logs_page;
+        global $rpwoo_qrcode_page;
 
         if( $hook === 'edit.php'){
             //raffle_column with, wrap issue
@@ -538,7 +550,7 @@ class RafflePlayWoo_Plugin extends RafflePlayWoo_LifeCycle\RafflePlayWoo_LifeCyc
             ($rpwoo_info_page != $hook) && ( $rpwoo_product_page != $hook ) &&
             ($rpwoo_winners_page != $hook ) && ( $rpwoo_releases_page != $hook ) &&
             ($rpwoo_promotion_page != $hook )  && ( $rpwoo_lucky_page != $hook ) &&
-            ($rpwoo_logs_page != $hook ) )
+            ($rpwoo_logs_page != $hook ) && ( $rpwoo_qrcode_page != $hook ) )
             return;
 
         wp_enqueue_style('rpwoo-style-main', RAFFLE_PLAY_WOO_URL.'/css/drp_main.css' . '?v='.$this->getVersion(), array(), $this->getVersion() );

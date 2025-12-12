@@ -3,7 +3,7 @@
 * Plugin Name: Raffle Play Woo
 * Requires Plugins: woocommerce
 * Plugin URI: https://tuskcode.com
-* Version: 2.5.0
+* Version: 2.5.1
 * Author: dan009
 * Author URI: https://tuskcode.com
 * Description: Raffle Play Woo is the next raffle plugin for your website. It offers a complete workflow of managing raffle tickets from the admin view to the user experience.
@@ -17,28 +17,17 @@
 if( ! defined('ABSPATH') )
     die('No Access to this page');
 
-if( ! defined('RAFFLE_PLAY_WOO_VERSION')) define('RAFFLE_PLAY_WOO_VERSION', '2.5.0');
-if( ! defined('RAFFLE_PLAY_WOO_WP_TESTED')) define('RAFFLE_PLAY_WOO_WP_TESTED', '6.8');
+if( ! defined('RAFFLE_PLAY_WOO_VERSION')) define('RAFFLE_PLAY_WOO_VERSION', '2.5.1');
+if( ! defined('RAFFLE_PLAY_WOO_WP_TESTED')) define('RAFFLE_PLAY_WOO_WP_TESTED', '6.9');
 if( ! defined('RAFFLE_PLAY_WOO_URL')) define( 'RAFFLE_PLAY_WOO_URL', esc_url( plugins_url( '', __FILE__ ) ) );
 if( ! defined('RAFFLE_PLAY_WOO_DIR_PATH') ) define('RAFFLE_PLAY_WOO_DIR_PATH', plugin_dir_path( __FILE__ ));
 if( ! defined('RAFFLE_PLAY_WOO_LOG_FILE')) define( 'RAFFLE_PLAY_WOO_LOG_FILE', RAFFLE_PLAY_WOO_DIR_PATH . 'logs/RafflePlayWoo_error.log' );
 
-function RafflePlayWoo_RaffleNotLicensed(){
-    echo '<div class="notice notice-error is-dismissible"><strong>' .
-    esc_html__( 'Raffle Play Woo', 'raffle-play-woo' ). '<br/>' .
-    esc_html__( 'The plugin is not licensed', 'raffle-play-woo' ) .' </strong></div>';
-}
 
 function RafflePlayWoo_NoticeWoocommerceNotInstalled(){   
     echo '<div class="notice notice-error is-dismissible"><strong>' .
         esc_html__( 'Raffle Play Woo', 'raffle-play-woo' ). '<br/>' .
         esc_html__( ' WooCommerce is not installed/active', 'raffle-play-woo' ) .' </strong></div>';
-}
-
-function RafflePlayWoo_InvalidLicense(){
-    echo '<div class="notice notice-warning is-dismissible"><p><strong>' .
-    esc_html__( 'Raffle Play Woo', 'raffle-play-woo' ). ' - ' .
-    esc_html__( 'Your license is not valid', 'raffle-play-woo' ) .' </strong></p></div>';  
 }
 
 function RafflePlayWoo_error_log( $message ){

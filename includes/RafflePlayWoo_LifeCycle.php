@@ -1151,6 +1151,11 @@ class RafflePlayWoo_LifeCycle extends RafflePlayWoo_InstallIndicator{
                         }
                     }
 
+                    //if tickets have been updated, skip it - done in case the same raffle ticket is added multiple times and woo is handling it by one product.
+                    if( in_array( $raffle_id, $updated_checkout_tickets )){
+                        continue;
+                    }
+
                     if( $type == 'checkout' &&                        
                         isset( $raffles_gen_tickets_checkout[ $raffle_id ] ) && $raffles_gen_tickets_checkout[ $raffle_id ] == 'no' ){
                             continue;
@@ -1474,14 +1479,13 @@ class RafflePlayWoo_LifeCycle extends RafflePlayWoo_InstallIndicator{
                 }
 
                 woocommerce_wp_checkbox( $checkbox_raffle );
-                woocommerce_wp_text_input( $no_of_tickets );
-                 
-                if( $product_object->get_type() != 'variable'){
-                    woocommerce_wp_checkbox( $checkbox_slider );
-                } 
+                woocommerce_wp_text_input( $no_of_tickets );                  
                 woocommerce_wp_select( $raffle_type ); 
 
                 echo '<p>--------------------------------------------------------------------------------------------------------------------------------</p>';
+                if( $product_object->get_type() != 'variable'){
+                    woocommerce_wp_checkbox( $checkbox_slider );
+                } 
                 
                 echo "<p><i>" .  RafflePlayWoo_Includes\RafflePlayWoo_Includes::rpwoo_premium_image() . esc_html__('Force client to answer question is a premium feature', 'raffle-play-woo') . "</i> </p>";             
                 echo "<p> <a href='https://youtu.be/t9enWZvLN1c' target='_blank'>" . __('Watch Video Here on Q/A (below settings)', 'raffle-play-woo') . "</a></p>";            

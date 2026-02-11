@@ -27,7 +27,7 @@
 			?>
 		</div>
 		<div class="toolbar">
-			<button type="button" class="button add_rpwoo_answer"><?php _e( 'Add Answer', 'raffle-play-woo' ); ?></button>
+			<button type="button" class="button add_rpwoo_answer"><?php esc_html_e( 'Add Answer', 'raffle-play-woo' ); ?></button>
 		</div>
 	</div>
 

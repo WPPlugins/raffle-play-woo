@@ -6,7 +6,7 @@
 					<td colspan='3'>
 						<input type="text" class="rpwoo_answer  input_text" name="rpwoo_answer[<?php echo esc_attr( $answer_key ); ?>]" size="20" value="<?php echo esc_attr( $answer['text'] ); ?>" data-answer-id="<?php echo esc_attr( $answer_key ) ?>" />
 					</td>
-					<td class="remove-answer"><a href="#" class="remove_row delete"><?php _e( 'Remove', 'raffle-play-woo' ); ?></a></td>
+					<td class="remove-answer"><a href="#" class="remove_row delete"><?php esc_html_e( 'Remove', 'raffle-play-woo' ); ?></a></td>
 				</tr>
 			</tbody>
 		</table>

@@ -37,6 +37,10 @@ class W_RafflePlayWoo_Releases{
 
                                 
                                 <?php
+                                    include_once( RAFFLE_PLAY_WOO_DIR_PATH . '/includes/releases/RafflePlayWoo_Release_253.php');
+                                ?>   
+
+                                <?php
                                     include_once( RAFFLE_PLAY_WOO_DIR_PATH . '/includes/releases/RafflePlayWoo_Release_252.php');
                                 ?>   
 

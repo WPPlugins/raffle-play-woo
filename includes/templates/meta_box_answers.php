@@ -29,6 +29,27 @@
 		<div class="toolbar">
 			<button type="button" class="button add_rpwoo_answer"><?php esc_html_e( 'Add Answer', 'raffle-play-woo' ); ?></button>
 		</div>
+
+
+        <div class="toolbar">
+			<p>
+                <?php esc_html_e('Correct answer to validate. (leave empty if no validation required)', 'raffle-play-woo');?>
+            </p>
+			<p>
+				<input type="text" name="_rpwoo_correct_answer" placeholder="Correct Answer" value="">
+			</p>
+		</div>
+
+        <div class="toolbar">
+			<p>
+				<?php esc_html_e( 'Wrong Answer Message', 'raffle-play-woo');?>
+            </p>
+			<p> 
+				<input type="text" name="_rpwoo_wrong_answer_mess" placeholder="Wrong Answer Message" value="">
+			</p>
+		</div>
+
+
 	</div>
 
 	<script>

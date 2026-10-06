@@ -35,7 +35,10 @@ class W_RafflePlayWoo_Releases{
                             <div class="tab-pane fade active show" id="v-pills-release221" role="tabpanel"
                                 aria-labelledby="v-pills-release221-tab">  
 
-                                
+                                <?php
+                                    include_once( RAFFLE_PLAY_WOO_DIR_PATH . '/includes/releases/RafflePlayWoo_Release_254.php');
+                                ?>  
+
                                 <?php
                                     include_once( RAFFLE_PLAY_WOO_DIR_PATH . '/includes/releases/RafflePlayWoo_Release_253.php');
                                 ?>   

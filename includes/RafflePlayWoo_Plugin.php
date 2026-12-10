@@ -497,19 +497,7 @@ class RafflePlayWoo_Plugin extends RafflePlayWoo_LifeCycle\RafflePlayWoo_LifeCyc
 
         add_action( 'admin_footer', array( &$this, 'drp_feedback_uninstall') );
 
-        $raffle_delete_tickets_trash_order = false;
-        $raffle_delete_tickets_trash_order = apply_filters( 'raffle_delete_tickets_trash_order', $raffle_delete_tickets_trash_order );
-
-        if( $raffle_delete_tickets_trash_order ){           
-            add_action( 'wp_trash_post', array( &$this,'drp_delete_tickets_removed_order_action'));
-        }
-
-        $raffle_delete_tickets_delete_order = true;
-        $raffle_delete_tickets_delete_order  = apply_filters( 'raffle_delete_tickets_delete_order', $raffle_delete_tickets_delete_order );
-
-        if( $raffle_delete_tickets_delete_order ){
-            add_action( 'delete_post', array( &$this,'drp_delete_tickets_removed_order_action'));   
-        }
+        add_action('after_setup_theme', array(&$this, 'drp_after_setup_theme_actions') );  
                
     }
 

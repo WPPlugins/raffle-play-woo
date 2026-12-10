@@ -337,6 +337,10 @@ class W_RafflePlayWoo_MainPage{
                                                 <i class="fa fa-info-circle text-info"></i> 
 
                                             </span>
+
+                                           
+                                            <b><p class='text-danger'> This feature enabled? You might get gaps in the raffle tickets generated. <a href='https://youtu.be/jaA7TRwaIMQ' target='_blank'> Watch explanation video here </a> </p> </b>
+                                           
                                         </div>
                                     
                                         <div class="col-sm-7" style=''>                               

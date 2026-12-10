@@ -3,13 +3,13 @@
 * Plugin Name: Raffle Play Woo
 * Requires Plugins: woocommerce
 * Plugin URI: https://tuskcode.com
-* Version: 2.5.4
+* Version: 2.5.5
 * Author: dan009
 * Author URI: https://tuskcode.com
 * Description: Raffle Play Woo is the next raffle plugin for your website. It offers a complete workflow of managing raffle tickets from the admin view to the user experience.
 * Text Domain: raffle-play-woo
 * Requires at least: 5.6
-* Requires PHP: 7.4
+* Requires PHP: 8.1
 * License: GPLv3
 * Domain Path: /languages
 */
@@ -17,8 +17,8 @@
 if( ! defined('ABSPATH') )
     die('No Access to this page');
 
-if( ! defined('RAFFLE_PLAY_WOO_VERSION')) define('RAFFLE_PLAY_WOO_VERSION', '2.5.4');
-if( ! defined('RAFFLE_PLAY_WOO_WP_TESTED')) define('RAFFLE_PLAY_WOO_WP_TESTED', '7.1');
+if( ! defined('RAFFLE_PLAY_WOO_VERSION')) define('RAFFLE_PLAY_WOO_VERSION', '2.5.5');
+if( ! defined('RAFFLE_PLAY_WOO_WP_TESTED')) define('RAFFLE_PLAY_WOO_WP_TESTED', '7.2');
 if( ! defined('RAFFLE_PLAY_WOO_URL')) define( 'RAFFLE_PLAY_WOO_URL', esc_url( plugins_url( '', __FILE__ ) ) );
 if( ! defined('RAFFLE_PLAY_WOO_DIR_PATH') ) define('RAFFLE_PLAY_WOO_DIR_PATH', plugin_dir_path( __FILE__ ));
 if( ! defined('RAFFLE_PLAY_WOO_LOG_FILE')) define( 'RAFFLE_PLAY_WOO_LOG_FILE', RAFFLE_PLAY_WOO_DIR_PATH . 'logs/RafflePlayWoo_error.log' );

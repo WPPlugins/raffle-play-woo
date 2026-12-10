@@ -67,6 +67,7 @@ class W_RafflePlayWoo_ViewPage{
                                     echo RafflePlayWoo_Includes::rpwoo_create_dropdown( $settings['raffles'], 'raffles_list' );
                                     echo "</span>";
                                 ?>
+                                <b><p class='text-danger'> Do you get number haps in the raffle tickets? <a href='https://youtu.be/jaA7TRwaIMQ' target='_blank'> Watch explanation video here </a> </p> </b>
                             </div>
 
                             <div id='div_filter_status' class='bmp-set-row'>

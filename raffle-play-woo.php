@@ -3,13 +3,13 @@
 * Plugin Name: Raffle Play Woo
 * Requires Plugins: woocommerce
 * Plugin URI: https://tuskcode.com
-* Version: 2.5.5
+* Version: 2.5.6
 * Author: dan009
 * Author URI: https://tuskcode.com
 * Description: Raffle Play Woo is the next raffle plugin for your website. It offers a complete workflow of managing raffle tickets from the admin view to the user experience.
 * Text Domain: raffle-play-woo
 * Requires at least: 5.6
-* Requires PHP: 8.1
+* Requires PHP: 7.4
 * License: GPLv3
 * Domain Path: /languages
 */
